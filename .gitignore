@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local study inputs and generated products
+/data/
+/work/
+/runs/
+/film_assets/
+/checkpoints/
+/vendor/
+.env.*
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.r3d
+*.R3D
+*.exr
+*.hdr
+*.avif
+*.parquet
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
