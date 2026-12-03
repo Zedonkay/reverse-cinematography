@@ -1,32 +1,21 @@
 {
-  "snapshot_time": "2026-12-03T13:28-05:00",
+  "snapshot_time": "2026-12-03T16:04-05:00",
   "lighting_runs": {
     "planned": 66,
-    "scored": 65,
+    "scored": 66,
     "by_cohort": {
       "training-v1": 22,
-      "training-full": 21,
+      "training-full": 22,
       "training-hdr": 22
     }
   },
-  "pending": [
-    {
-      "cohort": "training-full",
-      "task": "direct",
-      "regime": "scratch",
-      "arm": "combined",
-      "status": "training",
-      "protocol": "data/faceolat/training-full/direct/runs/scratch/combined/protocol.json",
-      "history": "data/faceolat/training-full/direct/runs/scratch/combined/history.json",
-      "saved_epochs": 228
-    }
-  ],
+  "pending": [],
   "demos": {
     "hdr_maps": 209,
     "scene_maps": 124,
-    "direction_predictions": 1076,
+    "direction_predictions": 1095,
     "stills": 24,
-    "direction_models": 54,
+    "direction_models": 55,
     "hdr_models": 11,
     "scene_models": 7
   }

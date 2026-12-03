@@ -841,8 +841,13 @@
   },
   {
     "file": "data/faceolat/run-index.json",
-    "bytes": 28585,
-    "sha256": "29fdddac2288274c5fc0aaacdab943e034500b0553ed3984dc36e47361635c89"
+    "bytes": 28679,
+    "sha256": "5bfff1cb84852d687161f7e3660033e358097661f55100ee5668863f9ce55628"
+  },
+  {
+    "file": "data/faceolat/training-full/complete.json",
+    "bytes": 77,
+    "sha256": "60a6a2cec62dfd01ede97358496865480e2dcce07e2ac9938391fa0a9796f121"
   },
   {
     "file": "data/faceolat/training-full/direct/runs/frozen/combined/history.json",
@@ -981,13 +986,18 @@
   },
   {
     "file": "data/faceolat/training-full/direct/runs/scratch/combined/history.json",
-    "bytes": 33156,
-    "sha256": "3abe1f697c3a48c2c86fe2246be4f8b6b88ba155d3719c04793a0346215b44de"
+    "bytes": 43665,
+    "sha256": "27f9fbef96b8659c4a0f50504a53c9481b917c57ed08a1d30ccba00822eece2e"
   },
   {
     "file": "data/faceolat/training-full/direct/runs/scratch/combined/protocol.json",
     "bytes": 350,
     "sha256": "a51e4e600d65593c9a56fde0f6030b17fa817ccfaff452ef5acf76b75bc9934d"
+  },
+  {
+    "file": "data/faceolat/training-full/direct/runs/scratch/combined/test-report.json",
+    "bytes": 296,
+    "sha256": "cf03e4b5bd84c984383c168a24b3337840b7815256eb2d7a26893e1bd6aa2f72"
   },
   {
     "file": "data/faceolat/training-full/direct/runs/scratch/portrait/history.json",
@@ -1006,8 +1016,8 @@
   },
   {
     "file": "data/faceolat/training-full/direct/scores.json.gz",
-    "bytes": 2152209,
-    "sha256": "a3b779457c9a366e1a183b56b502b3301a8253b34427e4bdde56c223b5789e12"
+    "bytes": 2303312,
+    "sha256": "47f3165ebfa1aadff6784bd1d9a7d65a62c0351a53158ce1723dbcb4b8a54358"
   },
   {
     "file": "data/faceolat/training-full/mixed/runs/frozen/combined/history.json",
@@ -1181,8 +1191,8 @@
   },
   {
     "file": "data/faceolat/training-full/paired-lighting-gains.json",
-    "bytes": 403256,
-    "sha256": "32eea552936e08d04c27dfc44694b4d90dca66aa63532f1e64a73a2b0091b671"
+    "bytes": 425303,
+    "sha256": "49b5a9a08717f2c66698ddd6910fe871633b316b7252091466649615c1986a5f"
   },
   {
     "file": "data/faceolat/training-hdr/complete.json",
@@ -1891,8 +1901,8 @@
   },
   {
     "file": "data/figure_inputs/camera-and-people.json",
-    "bytes": 403256,
-    "sha256": "32eea552936e08d04c27dfc44694b4d90dca66aa63532f1e64a73a2b0091b671"
+    "bytes": 425303,
+    "sha256": "49b5a9a08717f2c66698ddd6910fe871633b316b7252091466649615c1986a5f"
   },
   {
     "file": "data/figure_inputs/depth-ambiguity-test-pair.json.gz",
@@ -1936,8 +1946,8 @@
   },
   {
     "file": "data/status.json",
-    "bytes": 777,
-    "sha256": "fc180e666e077971ccb3350cf03a700a91e29a54eaf9151fcec344b3bc58d68a"
+    "bytes": 417,
+    "sha256": "a78d8bdc303856927b500e36afe1d3021d625b8e4f00451d96ba3f1d0ef37dd6"
   },
   {
     "file": "demos/gallery.js",
@@ -8221,13 +8231,13 @@
   },
   {
     "file": "demos/predictions.js",
-    "bytes": 225763,
-    "sha256": "444538c91ae0b205bfb0bf57457d04a8ffa920d3013de63f9b9d85ec2e290264"
+    "bytes": 229530,
+    "sha256": "de4533d9f904ab84dc3cd8dff83c783d1644f6b3f0f0cf03ae0e458b6b8e2fc5"
   },
   {
     "file": "demos/predictions.json",
-    "bytes": 450789,
-    "sha256": "6027e0e4b9a7d96c8b8836a8227487281ca0e1f8cf3d05a8df112d6def9d9e35"
+    "bytes": 458535,
+    "sha256": "7f99c265447d580db785835e9cbd8ca899628accea2c51224840717fbf31b8ab"
   },
   {
     "file": "demos/scene/a-clockwork-orange--backup/all/depth.json.gz",
@@ -9490,6 +9500,31 @@
     "sha256": "9afe31f458f012c49b650c0a5bf970bbc0d8e4eb37b8492b2faa086158c276c4"
   },
   {
+    "file": "figures/eyenerf-coverage.png",
+    "bytes": 242947,
+    "sha256": "6d194de49d00d176035d42b57e9006fe43d1dba7641d9d592ad0fd9df52243c3"
+  },
+  {
+    "file": "figures/film-catalog-1.png",
+    "bytes": 251071,
+    "sha256": "12122c1cc90f9f889b6f11ab5969b60db9a78ed09ee7fbafbf57982026b0898e"
+  },
+  {
+    "file": "figures/film-catalog-2.png",
+    "bytes": 235577,
+    "sha256": "92510307c96dd9ffb2384740c2e7e2586e3b6e56dfe4dca531649afde243b599"
+  },
+  {
+    "file": "figures/film-same-exposure-hdr.png",
+    "bytes": 123591,
+    "sha256": "67e67c21cb89c64debf79011108b373f37cffd1a98b48d1b624670af30178183"
+  },
+  {
+    "file": "figures/film-scene-depth-modes.png",
+    "bytes": 64469,
+    "sha256": "f9e8389bc14f4e596d5f6c0e8f8f3ba9cd5fe660606df5d8441867928868c8f3"
+  },
+  {
     "file": "figures/held-out-model-hdr.png",
     "bytes": 60941,
     "sha256": "3c0d96b0ef6b206ebef39bd45102c22e4cc58f79d98cdcc5c1d8e87fde5b70cb"
@@ -9503,6 +9538,11 @@
     "file": "figures/people.png",
     "bytes": 96756,
     "sha256": "9b8f93fc0b5f3d717793292745577529c34ac64ede8a48d26252ca424098eab2"
+  },
+  {
+    "file": "figures/report_figures.py",
+    "bytes": 5272,
+    "sha256": "b2fc607938f89cf674930bd71889cb2a4cdb6e90e3457ec7b389497a2986d612"
   },
   {
     "file": "figures/reproduce.py",
@@ -9528,5 +9568,175 @@
     "file": "figures/weakfill.png",
     "bytes": 43824,
     "sha256": "b93035b553c1cb1304d6ed91dc3d8cfdb3d631d2255ffddb78302125969af483"
+  },
+  {
+    "file": "report/ACM-README",
+    "bytes": 16070,
+    "sha256": "da010ee9e29be2e15d9679f915c2cee29a97d31d7e33439c48afdbb01c0b93d3"
+  },
+  {
+    "file": "report/ACM-Reference-Format.bst",
+    "bytes": 94292,
+    "sha256": "7a1307213cd4bb8661530587293578fe9b32fcd47040bebd2de0b423135b8765"
+  },
+  {
+    "file": "report/acmart.cls",
+    "bytes": 122707,
+    "sha256": "240f8f02aeda394e2912b75751d0cbb671f59159001fc09d6bef682093df4f1b"
+  },
+  {
+    "file": "report/acmart.dtx",
+    "bytes": 308271,
+    "sha256": "a9356da563514a1d48c15fe47d0e5022be2ed538a198a7c6c15d047e234ada4d"
+  },
+  {
+    "file": "report/acmart.ins",
+    "bytes": 1016,
+    "sha256": "fa7daaa9375775ce699f33f909667bdb83c0408fd8d67606926df86c346c4044"
+  },
+  {
+    "file": "report/archive-edition.tex",
+    "bytes": 20,
+    "sha256": "2aaa09652bdf70c57aaaa5391d1b019c2cb8db9cce628a9bd53e46b84d8f238d"
+  },
+  {
+    "file": "report/corneal-imaging-siggraph-report.pdf",
+    "bytes": 2338668,
+    "sha256": "367aebca32df01859827413254ab10d165263f968c0b344e1447b00a6ab534c9"
+  },
+  {
+    "file": "report/demo-index.tex",
+    "bytes": 3073,
+    "sha256": "0f5a751b482d3f50ca7f0c142b57a06cf0ebf816254e9067701a53e7cbf2fa0f"
+  },
+  {
+    "file": "report/edition.json",
+    "bytes": 1144,
+    "sha256": "314cf8b5743ed23a338b8f8722640b1ddc73dc04a2c1b9b736fd0d90585b1444"
+  },
+  {
+    "file": "report/extended-methods.tex",
+    "bytes": 4845,
+    "sha256": "91d0d947ca16c064a538901fb6fb539859fb9879e623b848f1aa9f51f64a3cb9"
+  },
+  {
+    "file": "report/extended-results.tex",
+    "bytes": 16495,
+    "sha256": "6cbf7960cee9e9c69dc034312ff6598c6a1ef0b20ff68e0f7df4b85fab320f02"
+  },
+  {
+    "file": "report/figures/camera.png",
+    "bytes": 86011,
+    "sha256": "32bb04d8d088af9c41c3df54350fdfcfed95e0567def601b4359f5ca29814ff8"
+  },
+  {
+    "file": "report/figures/catadioptric-rays.png",
+    "bytes": 75574,
+    "sha256": "1ea7a71692f7cbd849df1c220a56638b2a211e5758b62110b75c90532960dc3e"
+  },
+  {
+    "file": "report/figures/depth-ambiguity.png",
+    "bytes": 76841,
+    "sha256": "cd264a68dccbd429c6fb785ff9de76bd7ad4264e898d03b738ba3ee86bd247a2"
+  },
+  {
+    "file": "report/figures/external.png",
+    "bytes": 113085,
+    "sha256": "9afe31f458f012c49b650c0a5bf970bbc0d8e4eb37b8492b2faa086158c276c4"
+  },
+  {
+    "file": "report/figures/eyenerf-coverage.png",
+    "bytes": 242947,
+    "sha256": "6d194de49d00d176035d42b57e9006fe43d1dba7641d9d592ad0fd9df52243c3"
+  },
+  {
+    "file": "report/figures/film-catalog-1.png",
+    "bytes": 251071,
+    "sha256": "12122c1cc90f9f889b6f11ab5969b60db9a78ed09ee7fbafbf57982026b0898e"
+  },
+  {
+    "file": "report/figures/film-catalog-2.png",
+    "bytes": 235577,
+    "sha256": "92510307c96dd9ffb2384740c2e7e2586e3b6e56dfe4dca531649afde243b599"
+  },
+  {
+    "file": "report/figures/film-same-exposure-hdr.png",
+    "bytes": 123591,
+    "sha256": "67e67c21cb89c64debf79011108b373f37cffd1a98b48d1b624670af30178183"
+  },
+  {
+    "file": "report/figures/film-scene-depth-modes.png",
+    "bytes": 64469,
+    "sha256": "f9e8389bc14f4e596d5f6c0e8f8f3ba9cd5fe660606df5d8441867928868c8f3"
+  },
+  {
+    "file": "report/figures/held-out-model-hdr.png",
+    "bytes": 60941,
+    "sha256": "3c0d96b0ef6b206ebef39bd45102c22e4cc58f79d98cdcc5c1d8e87fde5b70cb"
+  },
+  {
+    "file": "report/figures/matched.png",
+    "bytes": 239120,
+    "sha256": "bc6e385c6d2cb304340ee8c869e4ead0d92050e1d3770a221154dde20bb8fb5a"
+  },
+  {
+    "file": "report/figures/people.png",
+    "bytes": 96756,
+    "sha256": "9b8f93fc0b5f3d717793292745577529c34ac64ede8a48d26252ca424098eab2"
+  },
+  {
+    "file": "report/figures/sampling.png",
+    "bytes": 100770,
+    "sha256": "944b3a833d8c716f5f08d4bc429b6cd92f3bb68ee327ffc7f5adb245654366a9"
+  },
+  {
+    "file": "report/figures/stereo.png",
+    "bytes": 60439,
+    "sha256": "101098f50dc0814b2385512fc85d7a6964fae60f25aa64b7aff2b1ffc0febdd6"
+  },
+  {
+    "file": "report/figures/training.png",
+    "bytes": 271955,
+    "sha256": "6188f968f21809f24104f3c89c4914b23c40afa072c5d44594217ae0c463716d"
+  },
+  {
+    "file": "report/figures/weakfill.png",
+    "bytes": 43824,
+    "sha256": "b93035b553c1cb1304d6ed91dc3d8cfdb3d631d2255ffddb78302125969af483"
+  },
+  {
+    "file": "report/figures.tex",
+    "bytes": 8444,
+    "sha256": "d548b783792f8aff35c97a9240e78c2ee3203634bb92356a6470baeb3902a6fc"
+  },
+  {
+    "file": "report/generated/extended-tables.tex",
+    "bytes": 6733,
+    "sha256": "309fd6db5b00d635fdac4809a1aa9edaad1939c417cc8dc46b6b8ad5961029b9"
+  },
+  {
+    "file": "report/generated/film-table.tex",
+    "bytes": 1744,
+    "sha256": "9d83feffff732f4e813eb5f0bf6df2d6c5bffce4e973e47a9193ed6b8068f7c0"
+  },
+  {
+    "file": "report/generated/status.tex",
+    "bytes": 545,
+    "sha256": "e66df6ba0c192ef94cde89dc649f3ddaf43f1096bf402bee7c8645ccdcabb90f"
+  },
+  {
+    "file": "report/generated/tables.tex",
+    "bytes": 2304,
+    "sha256": "0127ed1bffca3da70c0926817b2f922b77c12ce9e3c616581ec01aa771726eeb"
+  },
+  {
+    "file": "report/paper.tex",
+    "bytes": 29261,
+    "sha256": "42b56cfa4e4557ec6999341e2e8d50d94ffab99aabf9b3e6e784800f47c31333"
+  },
+  {
+    "file": "report/references.bib",
+    "bytes": 5112,
+    "sha256": "119c720c95ba177e888e507f89d4c48e59b09c565fc32e47d63e419c14aa10cb"
   }
 ]

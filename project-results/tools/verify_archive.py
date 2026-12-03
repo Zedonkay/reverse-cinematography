@@ -8,6 +8,7 @@ import gzip
 import json
 import math
 import re
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -94,12 +95,36 @@ def files():
         assert sha256(p.read_bytes()).hexdigest() == row['sha256']
         if p.suffix in ('.json', '.gz'):
             read(p)
-    assert len([p for p in (ROOT / 'figures').glob('*.png')]) == 10
+    assert len([p for p in (ROOT / 'figures').glob('*.png')]) == 15
     print(f'Checked {len(FILE_NAMES):,} named archive files.')
+
+
+def report_edition(status):
+    folder = ROOT / 'report'
+    metadata = folder / 'edition.json'
+    if not metadata.exists():
+        return
+    record = read(metadata)
+    runs = status['lighting_runs']
+    assert record['completed_lighting_runs'] == runs['scored']
+    assert record['planned_lighting_runs'] == runs['planned'] == 66
+    assert record['stills'] == status['demos']['stills'] == 24
+    assert record['direction_checkpoints'] == status['demos']['direction_models']
+    pdf_name = 'corneal-imaging-siggraph-report.pdf'
+    expected = set(record['source_files']) | {metadata.name, pdf_name}
+    assert expected == {str(p.relative_to(folder)) for p in folder.rglob('*') if p.is_file()}
+    pdf = checked(folder / pdf_name)
+    info = subprocess.run(['/usr/bin/pdfinfo', str(pdf)], check=True, capture_output=True, text=True).stdout
+    extracted = subprocess.run(['/usr/bin/pdftotext', '-raw', str(pdf), '-'], check=True,
+                               capture_output=True, text=True).stdout
+    assert int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)) == record['pages'] >= 20
+    assert f'{runs["scored"]} of 66 lighting arms' in extracted
+    assert 'Complete film demonstration roster' in extracted
 
 
 if __name__ == '__main__':
     info = report_scores()
     demo_assets(info)
+    report_edition(info)
     files()
     print(info['lighting_runs'], info['demos'])

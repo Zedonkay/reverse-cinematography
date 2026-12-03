@@ -356,10 +356,11 @@
     "task": "direct",
     "regime": "scratch",
     "arm": "combined",
-    "status": "training",
+    "status": "scored",
     "protocol": "data/faceolat/training-full/direct/runs/scratch/combined/protocol.json",
     "history": "data/faceolat/training-full/direct/runs/scratch/combined/history.json",
-    "saved_epochs": 228
+    "saved_epochs": 300,
+    "test_report": "data/faceolat/training-full/direct/runs/scratch/combined/test-report.json"
   },
   {
     "cohort": "training-full",

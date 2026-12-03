@@ -231,7 +231,7 @@ def manifest():
     for path in sorted(OUT.rglob('*')):
         rel = path.relative_to(OUT)
         if (not path.is_file() or 'local' in rel.parts or '__pycache__' in rel.parts
-                or rel.as_posix() == 'data/files.json' or not rel.parts[0] in ('figures', 'demos', 'data')):
+                or rel.as_posix() == 'data/files.json' or rel.parts[0] not in ('figures', 'demos', 'data', 'report')):
             continue
         records.append({'file': str(rel), 'bytes': path.stat().st_size, 'sha256': sha256(path.read_bytes()).hexdigest()})
     write(DATA / 'files.json', records)
@@ -302,6 +302,7 @@ def build():
         'demos': demos,
     })
     subprocess.run([sys.executable, str(OUT / 'figures/reproduce.py')], check=True)
+    subprocess.run([sys.executable, str(OUT / 'figures/report_figures.py')], check=True)
     manifest()
     print('Archived', sum(durations.values()), 'of', len(runs), 'FaceOLAT scores and', demos)
 

@@ -1,6 +1,7 @@
 """Push an isolated archive-only commit, using a fast-forward update on refresh."""
 
 import argparse
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -23,7 +24,13 @@ def remote_head():
     return refs.split()[0] if refs else None
 
 
-def publish(refresh):
+def publish(refresh, require_complete_report):
+    if require_complete_report:
+        status = json.loads((BUNDLE / 'data/status.json').read_text())
+        report = json.loads((BUNDLE / 'report/edition.json').read_text())
+        if (status['lighting_runs']['scored'] != 66 or report['completed_lighting_runs'] != 66
+                or status['demos']['direction_models'] != 55 or report['direction_checkpoints'] != 55):
+            raise ValueError('Publish requires all 66 scored lighting arms and all 55 direction checkpoints in the gallery.')
     subprocess.run([sys.executable, str(BUNDLE / 'tools/verify_archive.py')], check=True)
     current = remote_head()
     if refresh:
@@ -54,7 +61,9 @@ def publish(refresh):
                 return
             if any(not p.startswith(BUNDLE.name + '/') or '/local/' in p for p in paths):
                 raise ValueError('Stage contains paths outside the portable archive.')
-            msg = 'Refresh corneal imaging archive with completed evaluations' if refresh else 'Archive corneal imaging experiments, figure data, and film demos'
+            msg = ('Publish expanded SIGGRAPH report and final corneal imaging evaluations' if require_complete_report
+                   else 'Refresh corneal imaging archive with completed evaluations' if refresh
+                   else 'Archive corneal imaging experiments, figure data, and film demos')
             git('-c', f'user.name={author[0]}', '-c', f'user.email={author[1]}', 'commit', '-m', msg, cwd=w)
             commit = git('rev-parse', 'HEAD', cwd=w)
             subprocess.run(['git', 'push', 'origin', f'HEAD:{REF}'], cwd=w, check=True)
@@ -70,4 +79,6 @@ def publish(refresh):
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
     p.add_argument('--refresh', action='store_true')
-    publish(p.parse_args().refresh)
+    p.add_argument('--require-complete-report', action='store_true')
+    args = p.parse_args()
+    publish(args.refresh, args.require_complete_report)
