@@ -2,6 +2,7 @@
 
 This course project tests when images recovered from eye reflections improve lighting estimation. The imaging pipeline fits each cornea, back-projects native eye pixels into RGB scene views, and uses corneal epipolar curves to align the two eyes. EyeNeRF supplies native-resolution image examples, and POLAR supplies measured two-eye correspondences and lighting targets.
 
+- [Project results, expanded SIGGRAPH report, and portable demos](project-results/README.md)
 - [Recovered corneal images and paper-scale stereo ablation](docs/CORNEAL_STEREO.md)
 - [Joint lighting, metric depth, and novel-view recovery](docs/CORNEAL_EXPANDED_STUDY.md)
 - [High-resolution lighting and geometry with ViTs](docs/CORNEAL_HIGH_RESOLUTION.md)

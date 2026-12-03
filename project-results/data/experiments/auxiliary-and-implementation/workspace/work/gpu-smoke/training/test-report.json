@@ -1,0 +1,530 @@
+{
+  "split": "test",
+  "metrics": {
+    "smoothing_deg": 3,
+    "peak_prominence": 0.1,
+    "match_deg": 17,
+    "min_source_fraction": 0.03,
+    "min_width_directions": 4
+  },
+  "coverage": {
+    "portraits": 6,
+    "excluded_portraits": [
+      "person-e--test-hard",
+      "person-e--test-mixed",
+      "person-e--test-wide"
+    ],
+    "people": 2,
+    "excluded_people": [
+      "person-e"
+    ],
+    "unique_successful_geometry": 1,
+    "baseline_exclusions": [],
+    "eye_attempts": 9,
+    "passing_eye_attempts": 3
+  },
+  "samples": [
+    {
+      "direction_deg": 26.075561239406063,
+      "reference_visible": false,
+      "degenerate": false,
+      "map_loss": 0.6781845686619891,
+      "condition": "frozen-split",
+      "seed": "fixed",
+      "id": "person-d--test-hard",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 4.3207833786511225,
+      "reference_visible": false,
+      "degenerate": false,
+      "condition": "geometry-only",
+      "seed": "fixed",
+      "id": "person-d--test-hard",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 27.1396189959408,
+      "reference_visible": false,
+      "degenerate": false,
+      "map_loss": 0.6082973462052188,
+      "condition": "face-only",
+      "seed": 0,
+      "id": "person-d--test-hard",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 27.353154409391433,
+      "reference_visible": false,
+      "degenerate": false,
+      "map_loss": 0.6068804400404837,
+      "condition": "face-cornea",
+      "seed": 0,
+      "id": "person-d--test-hard",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 30.679681545969625,
+      "reference_visible": false,
+      "degenerate": false,
+      "map_loss": 0.6295691223294236,
+      "condition": "cornea-only",
+      "seed": 0,
+      "id": "person-d--test-hard",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "detections": 1,
+      "matches": 0,
+      "matched_angle_deg": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 46.24003819589186,
+      "map_loss": 0.6812497622429208,
+      "condition": "frozen-split",
+      "seed": "fixed",
+      "id": "person-d--test-mixed",
+      "identity": "person-d",
+      "family": "test-multi"
+    },
+    {
+      "weighted_recall": 1.0,
+      "recall": 1.0,
+      "precision": 0.4,
+      "detections": 5,
+      "matches": 2,
+      "matched_angle_deg": 2.5443022538957996,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 46.24003819589186,
+      "condition": "geometry-only",
+      "seed": "fixed",
+      "id": "person-d--test-mixed",
+      "identity": "person-d",
+      "family": "test-multi"
+    },
+    {
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "detections": 1,
+      "matches": 0,
+      "matched_angle_deg": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 46.24003819589186,
+      "map_loss": 0.6114832171288797,
+      "condition": "face-only",
+      "seed": 0,
+      "id": "person-d--test-mixed",
+      "identity": "person-d",
+      "family": "test-multi"
+    },
+    {
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "detections": 1,
+      "matches": 0,
+      "matched_angle_deg": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 46.24003819589186,
+      "map_loss": 0.6100005927669754,
+      "condition": "face-cornea",
+      "seed": 0,
+      "id": "person-d--test-mixed",
+      "identity": "person-d",
+      "family": "test-multi"
+    },
+    {
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "detections": 1,
+      "matches": 0,
+      "matched_angle_deg": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 46.24003819589186,
+      "map_loss": 0.6328146274347473,
+      "condition": "cornea-only",
+      "seed": 0,
+      "id": "person-d--test-mixed",
+      "identity": "person-d",
+      "family": "test-multi"
+    },
+    {
+      "direction_deg": 15.447883164514725,
+      "reference_visible": false,
+      "degenerate": false,
+      "width_deg": 106.22984151398215,
+      "reference_width_deg": 8.971283229633823,
+      "map_loss": 0.6860800305272557,
+      "condition": "frozen-split",
+      "seed": "fixed",
+      "id": "person-d--test-wide",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 2.683086543995281,
+      "reference_visible": false,
+      "degenerate": false,
+      "width_deg": 7.661164683042834,
+      "reference_width_deg": 8.971283229633823,
+      "condition": "geometry-only",
+      "seed": "fixed",
+      "id": "person-d--test-wide",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 14.500045812019541,
+      "reference_visible": false,
+      "degenerate": false,
+      "width_deg": 94.13628830096839,
+      "reference_width_deg": 8.971283229633823,
+      "map_loss": 0.6168861213930878,
+      "condition": "face-only",
+      "seed": 0,
+      "id": "person-d--test-wide",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 14.286062938053792,
+      "reference_visible": false,
+      "degenerate": false,
+      "width_deg": 92.50633814184592,
+      "reference_width_deg": 8.971283229633823,
+      "map_loss": 0.6156145515491745,
+      "condition": "face-cornea",
+      "seed": 0,
+      "id": "person-d--test-wide",
+      "identity": "person-d",
+      "family": "test-single"
+    },
+    {
+      "direction_deg": 0.2404347082020917,
+      "reference_visible": false,
+      "degenerate": false,
+      "width_deg": 171.02871677036617,
+      "reference_width_deg": 8.971283229633823,
+      "map_loss": 0.6398033048030461,
+      "condition": "cornea-only",
+      "seed": 0,
+      "id": "person-d--test-wide",
+      "identity": "person-d",
+      "family": "test-single"
+    }
+  ],
+  "paired": [
+    {
+      "id": "person-d--test-hard",
+      "identity": "person-d",
+      "family": "test-single",
+      "seed": 0,
+      "reference_visible": false,
+      "secondary_ratio": null,
+      "minimum_separation_deg": null,
+      "direction_deg": 0.2135354134506322,
+      "map_loss": -0.00141690616473511
+    },
+    {
+      "id": "person-d--test-mixed",
+      "identity": "person-d",
+      "family": "test-multi",
+      "seed": 0,
+      "reference_visible": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 46.24003819589186,
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "map_loss": -0.0014826243619042723
+    },
+    {
+      "id": "person-d--test-wide",
+      "identity": "person-d",
+      "family": "test-single",
+      "seed": 0,
+      "reference_visible": false,
+      "secondary_ratio": null,
+      "minimum_separation_deg": null,
+      "direction_deg": -0.21398287396574922,
+      "width_deg": -1.6299501591224725,
+      "map_loss": -0.0012715698439133005
+    }
+  ],
+  "summary": {
+    "frozen-split / fixed": {
+      "direction_deg": {
+        "mean": 20.761722201960396,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": 106.22984151398215,
+        "n": 1
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.6818381204773886,
+        "n": 3
+      },
+      "pooled_precision": 0.0,
+      "zero_detections": 0
+    },
+    "geometry-only / fixed": {
+      "direction_deg": {
+        "mean": 3.501934961323202,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": 7.661164683042834,
+        "n": 1
+      },
+      "weighted_recall": {
+        "mean": 1.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 1.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.4,
+        "n": 1
+      },
+      "matched_angle_deg": {
+        "mean": 2.5443022538957996,
+        "n": 1
+      },
+      "pooled_precision": 0.4,
+      "zero_detections": 0
+    },
+    "face-only / 0": {
+      "direction_deg": {
+        "mean": 20.819832403980172,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": 94.13628830096839,
+        "n": 1
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.6122222282423955,
+        "n": 3
+      },
+      "pooled_precision": 0.0,
+      "zero_detections": 0
+    },
+    "face-cornea / 0": {
+      "direction_deg": {
+        "mean": 20.819608673722612,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": 92.50633814184592,
+        "n": 1
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.6108318614522111,
+        "n": 3
+      },
+      "pooled_precision": 0.0,
+      "zero_detections": 0
+    },
+    "cornea-only / 0": {
+      "direction_deg": {
+        "mean": 15.460058127085858,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": 171.02871677036617,
+        "n": 1
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.6340623515224056,
+        "n": 3
+      },
+      "pooled_precision": 0.0,
+      "zero_detections": 0
+    }
+  },
+  "paired_by_seed": {
+    "0": {
+      "direction_deg": {
+        "mean": -0.00022373025755850762,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": -1.6299501591224725,
+        "n": 1
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0013903667901842276,
+        "n": 3
+      }
+    }
+  },
+  "paired_grouped_95_percent": {},
+  "paired_by_identity": {
+    "person-d / 0": {
+      "direction_deg": {
+        "mean": -0.00022373025755850762,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": -1.6299501591224725,
+        "n": 1
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0013903667901842276,
+        "n": 3
+      }
+    }
+  },
+  "paired_by_family": {
+    "test-single / 0": {
+      "direction_deg": {
+        "mean": -0.00022373025755850762,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": -1.6299501591224725,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0013442380043242053,
+        "n": 2
+      }
+    },
+    "test-multi / 0": {
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0014826243619042723,
+        "n": 1
+      }
+    }
+  },
+  "paired_by_visibility": {
+    "False / 0": {
+      "direction_deg": {
+        "mean": -0.00022373025755850762,
+        "n": 2
+      },
+      "width_deg": {
+        "mean": -1.6299501591224725,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0013442380043242053,
+        "n": 2
+      }
+    },
+    "None / 0": {
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0014826243619042723,
+        "n": 1
+      }
+    }
+  }
+}

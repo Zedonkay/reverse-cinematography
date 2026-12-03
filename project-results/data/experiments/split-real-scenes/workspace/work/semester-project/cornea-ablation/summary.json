@@ -1,0 +1,826 @@
+{
+  "overall": {
+    "face-only": {
+      "means": {
+        "direction_deg": 25.43503947573273,
+        "map_loss": 0.3211136517608648,
+        "weighted_recall": 0.2888538407094096
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 99,
+        "map_loss": 99,
+        "weighted_recall": 78
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 25.480713549479187,
+        "map_loss": 0.32318501868155536,
+        "weighted_recall": 0.288585490860931
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.045674073746449974,
+        "map_loss": 0.002071366920690524,
+        "weighted_recall": -0.0002683498484785725
+      },
+      "counts": {
+        "direction_deg": 99,
+        "map_loss": 99,
+        "weighted_recall": 78
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 25.449245516411697,
+        "map_loss": 0.3195286955053467,
+        "weighted_recall": 0.2899711915581995
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.014206040678962107,
+        "map_loss": -0.0015849562555181845,
+        "weighted_recall": 0.0011173508487898668
+      },
+      "counts": {
+        "direction_deg": 99,
+        "map_loss": 99,
+        "weighted_recall": 78
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 25.530521620457545,
+        "map_loss": 0.3175100196724084,
+        "weighted_recall": 0.2870485676243781
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.09548214472481249,
+        "map_loss": -0.00360363208845642,
+        "weighted_recall": -0.0018052730850314858
+      },
+      "counts": {
+        "direction_deg": 99,
+        "map_loss": 99,
+        "weighted_recall": 78
+      }
+    }
+  },
+  "indoor": {
+    "face-only": {
+      "means": {
+        "direction_deg": 26.577847890075166,
+        "map_loss": 0.3326031307283237,
+        "weighted_recall": 0.35059992180414157
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 62,
+        "map_loss": 62,
+        "weighted_recall": 55
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 26.56499986951595,
+        "map_loss": 0.3345449988977082,
+        "weighted_recall": 0.35021935292811746
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.012848020559228372,
+        "map_loss": 0.0019418681693845429,
+        "weighted_recall": -0.0003805688760241573
+      },
+      "counts": {
+        "direction_deg": 62,
+        "map_loss": 62,
+        "weighted_recall": 55
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 26.540056385675825,
+        "map_loss": 0.3313132479491367,
+        "weighted_recall": 0.35218452846242543
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.037791504399348294,
+        "map_loss": -0.0012898827791868559,
+        "weighted_recall": 0.001584606658283811
+      },
+      "counts": {
+        "direction_deg": 62,
+        "map_loss": 62,
+        "weighted_recall": 55
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 26.558263125157065,
+        "map_loss": 0.3278477025582793,
+        "weighted_recall": 0.34803971633809694
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.019584764918109995,
+        "map_loss": -0.004755428170044335,
+        "weighted_recall": -0.002560205466044653
+      },
+      "counts": {
+        "direction_deg": 62,
+        "map_loss": 62,
+        "weighted_recall": 55
+      }
+    }
+  },
+  "outdoor": {
+    "face-only": {
+      "means": {
+        "direction_deg": 23.520063213861615,
+        "map_loss": 0.3018610113289068,
+        "weighted_recall": 0.14120016852635467
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 37,
+        "map_loss": 37,
+        "weighted_recall": 23
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 23.663801337525683,
+        "map_loss": 0.30414937615719106,
+        "weighted_recall": 0.14120016852635467
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.14373812366407315,
+        "map_loss": 0.0022883648282843293,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 37,
+        "map_loss": 37,
+        "weighted_recall": 23
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 23.621400276023145,
+        "map_loss": 0.29978160762656314,
+        "weighted_recall": 0.14120016852635467
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.1013370621615363,
+        "map_loss": -0.002079403702343655,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 37,
+        "map_loss": 37,
+        "weighted_recall": 23
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 23.80836018015024,
+        "map_loss": 0.3001874159177058,
+        "weighted_recall": 0.14120016852635467
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.28829696628862855,
+        "map_loss": -0.001673595411200994,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 37,
+        "map_loss": 37,
+        "weighted_recall": 23
+      }
+    }
+  },
+  "indoor-white-atrium-and-gallery": {
+    "face-only": {
+      "means": {
+        "direction_deg": 23.005110048155924,
+        "map_loss": 0.28386697543385553,
+        "weighted_recall": 0.09549702329981637
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 14,
+        "map_loss": 14,
+        "weighted_recall": 7
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 23.04388874769962,
+        "map_loss": 0.28807090749549935,
+        "weighted_recall": 0.09549702329981637
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.038778699543695935,
+        "map_loss": 0.004203932061643761,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 14,
+        "map_loss": 14,
+        "weighted_recall": 7
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 23.0599414944341,
+        "map_loss": 0.28789462173742525,
+        "weighted_recall": 0.10969226441039627
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.05483144627817353,
+        "map_loss": 0.004027646303569708,
+        "weighted_recall": 0.014195241110579898
+      },
+      "counts": {
+        "direction_deg": 14,
+        "map_loss": 14,
+        "weighted_recall": 7
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 23.096145960723984,
+        "map_loss": 0.2880679912055641,
+        "weighted_recall": 0.074849105712987
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0910359125680639,
+        "map_loss": 0.004201015771708543,
+        "weighted_recall": -0.020647917586829358
+      },
+      "counts": {
+        "direction_deg": 14,
+        "map_loss": 14,
+        "weighted_recall": 7
+      }
+    }
+  },
+  "indoor-metal-lined-corridor": {
+    "face-only": {
+      "means": {
+        "direction_deg": 20.725078634691698,
+        "map_loss": 0.3464725525663229,
+        "weighted_recall": 0.3479373268091736
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 20.355477680605937,
+        "map_loss": 0.3493520977893492,
+        "weighted_recall": 0.3479373268091736
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.36960095408576754,
+        "map_loss": 0.0028795452230262705,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 20.211836361407048,
+        "map_loss": 0.33849063154413633,
+        "weighted_recall": 0.3344059902137604
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.5132422732846506,
+        "map_loss": -0.007981921022186608,
+        "weighted_recall": -0.013531336595413182
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 20.235324252352243,
+        "map_loss": 0.3253036753973486,
+        "weighted_recall": 0.34793732680917355
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.48975438233945845,
+        "map_loss": -0.021168877168974316,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    }
+  },
+  "indoor-small-classroom": {
+    "face-only": {
+      "means": {
+        "direction_deg": 26.86002695173007,
+        "map_loss": 0.28938058926675975,
+        "weighted_recall": 0.4761360399709809
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 7,
+        "map_loss": 7,
+        "weighted_recall": 7
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 26.857236035452775,
+        "map_loss": 0.29428100783450767,
+        "weighted_recall": 0.48985566442738887
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.002790916277290682,
+        "map_loss": 0.004900418567747916,
+        "weighted_recall": 0.013719624456407968
+      },
+      "counts": {
+        "direction_deg": 7,
+        "map_loss": 7,
+        "weighted_recall": 7
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 26.845036462242213,
+        "map_loss": 0.2946043002818953,
+        "weighted_recall": 0.48985566442738887
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.014990489487855556,
+        "map_loss": 0.005223711015135547,
+        "weighted_recall": 0.013719624456407968
+      },
+      "counts": {
+        "direction_deg": 7,
+        "map_loss": 7,
+        "weighted_recall": 7
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 26.87257117422109,
+        "map_loss": 0.2916027693151114,
+        "weighted_recall": 0.48985566442738887
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.012544222491022628,
+        "map_loss": 0.0022221800483516927,
+        "weighted_recall": 0.013719624456407968
+      },
+      "counts": {
+        "direction_deg": 7,
+        "map_loss": 7,
+        "weighted_recall": 7
+      }
+    }
+  },
+  "indoor-glass-lobby": {
+    "face-only": {
+      "means": {
+        "direction_deg": 30.425017401162595,
+        "map_loss": 0.356886615813614,
+        "weighted_recall": 0.40126034767183505
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 25,
+        "map_loss": 25,
+        "weighted_recall": 25
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 30.46809702729956,
+        "map_loss": 0.35720634731367257,
+        "weighted_recall": 0.40126034767183505
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.043079626136962104,
+        "map_loss": 0.0003197315000585709,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 25,
+        "map_loss": 25,
+        "weighted_recall": 25
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 30.472248120251294,
+        "map_loss": 0.35651629166056403,
+        "weighted_recall": 0.40126034767183505
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.047230719088698365,
+        "map_loss": -0.00037032415304990055,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 25,
+        "map_loss": 25,
+        "weighted_recall": 25
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 30.469985076970932,
+        "map_loss": 0.35653257191265625,
+        "weighted_recall": 0.40126034767183505
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.04496767580833778,
+        "map_loss": -0.00035404390095765826,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 25,
+        "map_loss": 25,
+        "weighted_recall": 25
+      }
+    }
+  },
+  "indoor-tiered-lecture-room": {
+    "face-only": {
+      "means": {
+        "direction_deg": 26.41359696772113,
+        "map_loss": 0.36595581354297957,
+        "weighted_recall": 0.3083196187578682
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 26.48358125833603,
+        "map_loss": 0.36548183834034453,
+        "weighted_recall": 0.2936985363358451
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.06998429061490248,
+        "map_loss": -0.0004739752026351047,
+        "weighted_recall": -0.014621082422023054
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 26.40352073207372,
+        "map_loss": 0.35347927783525845,
+        "weighted_recall": 0.3083196187578682
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.010076235647411263,
+        "map_loss": -0.012476535707721179,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 26.440756393370425,
+        "map_loss": 0.34208032444180536,
+        "weighted_recall": 0.2967804626679299
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.027159425649293748,
+        "map_loss": -0.023875489101174274,
+        "weighted_recall": -0.011539156089938267
+      },
+      "counts": {
+        "direction_deg": 8,
+        "map_loss": 8,
+        "weighted_recall": 8
+      }
+    }
+  },
+  "outdoor-rounded-building-plaza": {
+    "face-only": {
+      "means": {
+        "direction_deg": 7.348592193647261,
+        "map_loss": 0.3434891767696253,
+        "weighted_recall": 0.8463380569390596
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 2
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 7.648094282524738,
+        "map_loss": 0.351324261604451,
+        "weighted_recall": 0.8463380569390596
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.29950208887747654,
+        "map_loss": 0.00783508483482579,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 2
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 7.495517638794727,
+        "map_loss": 0.34419978667967205,
+        "weighted_recall": 0.8463380569390596
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.14692544514746494,
+        "map_loss": 0.0007106099100468137,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 2
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 7.453732413884531,
+        "map_loss": 0.3423576338432907,
+        "weighted_recall": 0.8463380569390596
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.10514022023727021,
+        "map_loss": -0.0011315429263346413,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 2
+      }
+    }
+  },
+  "outdoor-tree-lined-courtyard": {
+    "face-only": {
+      "means": {
+        "direction_deg": 19.98097168135982,
+        "map_loss": 0.3026634996030684,
+        "weighted_recall": 0.0740441791537161
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 21,
+        "map_loss": 21,
+        "weighted_recall": 21
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 20.047859859121036,
+        "map_loss": 0.3017889707116379,
+        "weighted_recall": 0.0740441791537161
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0668881777612171,
+        "map_loss": -0.0008745288914303841,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 21,
+        "map_loss": 21,
+        "weighted_recall": 21
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 20.04694977853117,
+        "map_loss": 0.3034945902634861,
+        "weighted_recall": 0.0740441791537161
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.06597809717135632,
+        "map_loss": 0.0008310906604176519,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 21,
+        "map_loss": 21,
+        "weighted_recall": 21
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 20.053984710931022,
+        "map_loss": 0.30343617281537594,
+        "weighted_recall": 0.0740441791537161
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.07301302957120578,
+        "map_loss": 0.0007726732123075622,
+        "weighted_recall": 0.0
+      },
+      "counts": {
+        "direction_deg": 21,
+        "map_loss": 21,
+        "weighted_recall": 21
+      }
+    }
+  },
+  "outdoor-open-plaza": {
+    "face-only": {
+      "means": {
+        "direction_deg": 8.946952241572887,
+        "map_loss": 0.4039534405378869
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 0
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 9.082518138047424,
+        "map_loss": 0.46085367207096545
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.13556589647453773,
+        "map_loss": 0.05690023153307852
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 0
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 8.869578977943208,
+        "map_loss": 0.40441386542534535
+      },
+      "delta_from_face_only": {
+        "direction_deg": -0.07737326362967792,
+        "map_loss": 0.0004604248874584363
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 0
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 8.985545616214875,
+        "map_loss": 0.3871595606012812
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.038593374641987414,
+        "map_loss": -0.01679387993660574
+      },
+      "counts": {
+        "direction_deg": 3,
+        "map_loss": 3,
+        "weighted_recall": 0
+      }
+    }
+  },
+  "outdoor-low-resolution": {
+    "face-only": {
+      "means": {
+        "direction_deg": 40.1755300298663,
+        "map_loss": 0.2570596075582579
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.0,
+        "map_loss": 0.0
+      },
+      "counts": {
+        "direction_deg": 10,
+        "map_loss": 10,
+        "weighted_recall": 0
+      }
+    },
+    "support-only": {
+      "means": {
+        "direction_deg": 40.436375518519206,
+        "map_loss": 0.24794247318454246
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.26084548865291063,
+        "map_loss": -0.009117134373715466
+      },
+      "counts": {
+        "direction_deg": 10,
+        "map_loss": 10,
+        "weighted_recall": 0
+      }
+    },
+    "shuffled-rgb": {
+      "means": {
+        "direction_deg": 40.3910575013488,
+        "map_loss": 0.24726921303345772
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.21552747148250004,
+        "map_loss": -0.009790394524800166
+      },
+      "counts": {
+        "direction_deg": 10,
+        "map_loss": 10,
+        "weighted_recall": 0
+      }
+    },
+    "face-cornea": {
+      "means": {
+        "direction_deg": 41.045781364570914,
+        "map_loss": 0.25462231764985044
+      },
+      "delta_from_face_only": {
+        "direction_deg": 0.870251334704616,
+        "map_loss": -0.0024372899084074452
+      },
+      "counts": {
+        "direction_deg": 10,
+        "map_loss": 10,
+        "weighted_recall": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "scope": "Exploratory. Registration uses the same training-only camera-to-rig rotation as staging. Glint errors use real individual-lamp frames and nominal directions, among detected and successfully traced glints. Composite recovery is at the same descriptive 10% fold-level false alarm cutoff. Optical support uses the programmed fill direction.",
+  "folds": {
+    "1": {
+      "038": {
+        "valid_detected_glints": 70,
+        "median_glint_error_deg": 8.449192944453833,
+        "valid_glints_on_test_key_families": 10,
+        "median_error_on_test_key_families_deg": 5.865010133710329,
+        "median_iris_diameter_px": 31.43713432630784,
+        "positive_trials": 596,
+        "no_fill_trials": 149,
+        "false_alarms": 0.0,
+        "joint_sources": 0.45625000000000004,
+        "joint_sources_without_presence_gate": 0.7248322147651006,
+        "programmed_fill_direction_in_optical_support_fraction": 1.0
+      },
+      "053": {
+        "valid_detected_glints": 63,
+        "median_glint_error_deg": 30.581241435122344,
+        "valid_glints_on_test_key_families": 10,
+        "median_error_on_test_key_families_deg": 27.15113326254675,
+        "median_iris_diameter_px": 29.36623046553779,
+        "positive_trials": 592,
+        "no_fill_trials": 148,
+        "false_alarms": 0.2006756756756757,
+        "joint_sources": 0.0,
+        "joint_sources_without_presence_gate": 0.0,
+        "programmed_fill_direction_in_optical_support_fraction": 0.9594594594594594
+      }
+    },
+    "2": {
+      "028": {
+        "valid_detected_glints": 50,
+        "median_glint_error_deg": 9.311171922513779,
+        "valid_glints_on_test_key_families": 8,
+        "median_error_on_test_key_families_deg": 8.924760745674101,
+        "median_iris_diameter_px": 28.414524900047773,
+        "positive_trials": 596,
+        "no_fill_trials": 149,
+        "false_alarms": 0.018120805369127534,
+        "joint_sources": 0.030201342281879196,
+        "joint_sources_without_presence_gate": 0.06711409395973154,
+        "programmed_fill_direction_in_optical_support_fraction": 0.8389261744966443
+      },
+      "031": {
+        "valid_detected_glints": 45,
+        "median_glint_error_deg": 21.28344449015828,
+        "valid_glints_on_test_key_families": 8,
+        "median_error_on_test_key_families_deg": 20.745436160750284,
+        "median_iris_diameter_px": 29.616648837492598,
+        "positive_trials": 592,
+        "no_fill_trials": 148,
+        "false_alarms": 0.18243243243243243,
+        "joint_sources": 0.0,
+        "joint_sources_without_presence_gate": 0.0,
+        "programmed_fill_direction_in_optical_support_fraction": 0.9324324324324325
+      }
+    },
+    "3": {
+      "040": {
+        "valid_detected_glints": 72,
+        "median_glint_error_deg": 14.828988661046411,
+        "valid_glints_on_test_key_families": 15,
+        "median_error_on_test_key_families_deg": 18.511715155048016,
+        "median_iris_diameter_px": 29.742354236596242,
+        "positive_trials": 596,
+        "no_fill_trials": 149,
+        "false_alarms": 0.013422818791946308,
+        "joint_sources": 0.03859060402684564,
+        "joint_sources_without_presence_gate": 0.04530201342281879,
+        "programmed_fill_direction_in_optical_support_fraction": 0.9664429530201343
+      },
+      "051": {
+        "valid_detected_glints": 63,
+        "median_glint_error_deg": 9.315567814373155,
+        "valid_glints_on_test_key_families": 13,
+        "median_error_on_test_key_families_deg": 8.234870417360746,
+        "median_iris_diameter_px": 31.009757848740783,
+        "positive_trials": 592,
+        "no_fill_trials": 148,
+        "false_alarms": 0.1871621621621622,
+        "joint_sources": 0.5304054054054054,
+        "joint_sources_without_presence_gate": 0.5608108108108109,
+        "programmed_fill_direction_in_optical_support_fraction": 0.9932432432432432
+      }
+    }
+  }
+}

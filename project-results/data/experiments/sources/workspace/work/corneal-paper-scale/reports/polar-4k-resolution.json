@@ -1,0 +1,62 @@
+{
+  "take": "work/polar-pilot/027/01/C11",
+  "reference": "000022.jpg",
+  "upright_raster": [
+    3000,
+    4096
+  ],
+  "estimated_iris_diameter_px": [
+    117.80048705846386,
+    115.98728870866995
+  ],
+  "held_out_lamps": 74,
+  "eye_opportunities": 148,
+  "calibration_lamps": [
+    [
+      "000065.jpg",
+      "000152.jpg",
+      "000102.jpg",
+      "000109.jpg",
+      "000046.jpg",
+      "000107.jpg",
+      "000123.jpg",
+      "000088.jpg"
+    ],
+    [
+      "000065.jpg",
+      "000143.jpg",
+      "000139.jpg",
+      "000088.jpg",
+      "000090.jpg",
+      "000107.jpg",
+      "000104.jpg",
+      "000126.jpg"
+    ]
+  ],
+  "summary": {
+    "1": {
+      "valid_glints": 33,
+      "native_and_current": 33,
+      "median_error_at_resolution": 6.02841241839099,
+      "native_error_on_same_glints": 6.02841241839099
+    },
+    "2": {
+      "valid_glints": 34,
+      "native_and_current": 30,
+      "median_error_at_resolution": 5.425078608741787,
+      "native_error_on_same_glints": 5.7542008346241635
+    },
+    "4": {
+      "valid_glints": 33,
+      "native_and_current": 29,
+      "median_error_at_resolution": 5.966223051826911,
+      "native_error_on_same_glints": 6.02841241839099
+    },
+    "8": {
+      "valid_glints": 17,
+      "native_and_current": 13,
+      "median_error_at_resolution": 6.873934969725584,
+      "native_error_on_same_glints": 4.886569736020647
+    }
+  }
+}

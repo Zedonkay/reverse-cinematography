@@ -1,0 +1,61 @@
+{
+  "split": "val",
+  "fill_trials": 1240,
+  "lateral_fill_trials": 908,
+  "methods": {
+    "portrait-rays": {
+      "checkpoint_epoch": 3,
+      "original eye": {
+        "joint_recovery": 0.3016129032258065,
+        "median_fill_error_deg": 16.99342272189635,
+        "mean_fill_presence_logit": 2.271765947341919,
+        "no_fill_false_alarm": 0.0967741935483871,
+        "lateral_fill_median_error_deg": 17.273601124266396,
+        "lateral_fill_mirrored_target_median_error_deg": 61.85327425108842
+      },
+      "eye from matched no-fill render": {
+        "joint_recovery": 0.02903225806451613,
+        "median_fill_error_deg": 43.127733703358004,
+        "mean_fill_presence_logit": -0.6051077246665955,
+        "no_fill_false_alarm": 0.0967741935483871,
+        "lateral_fill_median_error_deg": 43.83254486279459,
+        "lateral_fill_mirrored_target_median_error_deg": 57.6911835207076
+      },
+      "horizontally mirrored eyes": {
+        "joint_recovery": 0.018548387096774192,
+        "median_fill_error_deg": 41.45386636026071,
+        "mean_fill_presence_logit": 1.4242448806762695,
+        "no_fill_false_alarm": 0.05161290322580645,
+        "lateral_fill_median_error_deg": 49.32716233506211,
+        "lateral_fill_mirrored_target_median_error_deg": 30.977654886686913
+      }
+    },
+    "rays": {
+      "checkpoint_epoch": 16,
+      "original eye": {
+        "joint_recovery": 0.2153225806451613,
+        "median_fill_error_deg": 18.7092887290119,
+        "mean_fill_presence_logit": 6.176994323730469,
+        "no_fill_false_alarm": 0.0967741935483871,
+        "lateral_fill_median_error_deg": 23.714046503940835,
+        "lateral_fill_mirrored_target_median_error_deg": 60.02840916284784
+      },
+      "eye from matched no-fill render": {
+        "joint_recovery": 0.00967741935483871,
+        "median_fill_error_deg": 46.46772290376009,
+        "mean_fill_presence_logit": 1.3399555683135986,
+        "no_fill_false_alarm": 0.0967741935483871,
+        "lateral_fill_median_error_deg": 46.82958239169735,
+        "lateral_fill_mirrored_target_median_error_deg": 51.976267123220744
+      },
+      "horizontally mirrored eyes": {
+        "joint_recovery": 0.0032258064516129032,
+        "median_fill_error_deg": 49.586661346076426,
+        "mean_fill_presence_logit": 6.9099531173706055,
+        "no_fill_false_alarm": 0.2645161290322581,
+        "lateral_fill_median_error_deg": 63.109743960142936,
+        "lateral_fill_mirrored_target_median_error_deg": 19.56645826642098
+      }
+    }
+  }
+}

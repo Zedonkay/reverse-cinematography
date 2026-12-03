@@ -1,0 +1,1175 @@
+{
+  "test": {
+    "frozen-head-portrait": {
+      "radiance_relative_l1": 0.8240395784378052,
+      "sh_normalized_rmse": 0.44774603843688965,
+      "key_direction_mae_deg": 26.849311733938453,
+      "key_width_mae_deg": 10.043796697182382,
+      "both_sources": 0.0,
+      "false_alarm": 0.10437710437710437,
+      "validation_cutoff": 1.8125,
+      "selection": 1.4952723717862666
+    },
+    "frozen-head-eyes": {
+      "radiance_relative_l1": 0.9040073752403259,
+      "sh_normalized_rmse": 0.5047643184661865,
+      "key_direction_mae_deg": 40.679102977455074,
+      "key_width_mae_deg": 10.794692345737225,
+      "both_sources": 0.0,
+      "false_alarm": 0.0,
+      "validation_cutoff": 1.125,
+      "selection": 1.9209849496767029
+    },
+    "frozen-head-both": {
+      "radiance_relative_l1": 0.8869231343269348,
+      "sh_normalized_rmse": 0.3600010275840759,
+      "key_direction_mae_deg": 23.867023709203334,
+      "key_width_mae_deg": 8.9563400379769,
+      "both_sources": 0.011784511784511785,
+      "false_alarm": 0.17845117845117844,
+      "validation_cutoff": 1.1015625,
+      "selection": 1.4718142152725064
+    },
+    "direct-vit-portrait": {
+      "radiance_relative_l1": 0.8958116769790649,
+      "sh_normalized_rmse": 0.3360235393047333,
+      "key_direction_mae_deg": 18.967321762388213,
+      "key_width_mae_deg": 12.29563487452945,
+      "both_sources": 0.011784511784511785,
+      "false_alarm": 0.006734006734006734,
+      "validation_cutoff": 2.40625,
+      "selection": 1.3582102092542585
+    },
+    "direct-vit-eyes": {
+      "radiance_relative_l1": 0.8375950455665588,
+      "sh_normalized_rmse": 0.49791595339775085,
+      "key_direction_mae_deg": 34.418982398252616,
+      "key_width_mae_deg": 10.146339670177385,
+      "both_sources": 0.0,
+      "false_alarm": 0.0,
+      "validation_cutoff": 1.2421875,
+      "selection": 1.6980696055228743
+    },
+    "direct-vit-both": {
+      "radiance_relative_l1": 0.830470621585846,
+      "sh_normalized_rmse": 0.48449575901031494,
+      "key_direction_mae_deg": 29.711316817194284,
+      "key_width_mae_deg": 10.578040074722562,
+      "both_sources": 0.003367003367003367,
+      "false_alarm": 0.1414141414141414,
+      "validation_cutoff": 1.15625,
+      "selection": 1.5698865386486995
+    }
+  },
+  "selected_epochs": {
+    "frozen-head-portrait": 19,
+    "frozen-head-eyes": 14,
+    "frozen-head-both": 22,
+    "direct-vit-portrait": 14,
+    "direct-vit-eyes": 6,
+    "direct-vit-both": 4
+  },
+  "gains": {
+    "frozen-head-eyes vs frozen-head-portrait": {
+      "radiance_relative_l1": {
+        "gain": -0.07996788523949089,
+        "panorama_bootstrap_ci95": [
+          -0.09428626796536116,
+          -0.06529714949352418
+        ],
+        "by_person": {
+          "038": -0.007986376349557966,
+          "042": -0.15243575567597742
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": -13.829791243516619,
+        "panorama_bootstrap_ci95": [
+          -15.812043205804828,
+          -11.859483754117841
+        ],
+        "by_person": {
+          "038": -8.29076573620401,
+          "042": -19.406242598851613
+        }
+      },
+      "both_sources": {
+        "gain": 0.0,
+        "panorama_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "by_person": {
+          "038": 0.0,
+          "042": 0.0
+        }
+      }
+    },
+    "frozen-head-both vs frozen-head-portrait": {
+      "radiance_relative_l1": {
+        "gain": -0.0628836428042079,
+        "panorama_bootstrap_ci95": [
+          -0.07018139748624738,
+          -0.05568859149337271
+        ],
+        "by_person": {
+          "038": -0.06403510482519265,
+          "042": -0.0617244006344327
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 2.9822880247351162,
+        "panorama_bootstrap_ci95": [
+          2.0042518323614598,
+          3.9207447357637153
+        ],
+        "by_person": {
+          "038": 3.6112274865836413,
+          "042": 2.349098971928155
+        }
+      },
+      "both_sources": {
+        "gain": 0.011784511784511785,
+        "panorama_bootstrap_ci95": [
+          0.003401072293324109,
+          0.0218157650099764
+        ],
+        "by_person": {
+          "038": 0.006711409395973154,
+          "042": 0.016891891891891893
+        }
+      }
+    },
+    "frozen-head-both vs frozen-head-eyes": {
+      "radiance_relative_l1": {
+        "gain": 0.017084242435282997,
+        "panorama_bootstrap_ci95": [
+          0.0026193857744783193,
+          0.030846775110962905
+        ],
+        "by_person": {
+          "038": -0.05604872847563468,
+          "042": 0.09071135504154472
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 16.812079268251736,
+        "panorama_bootstrap_ci95": [
+          14.871986355829076,
+          18.88388943772976
+        ],
+        "by_person": {
+          "038": 11.901993222787649,
+          "042": 21.75534157077977
+        }
+      },
+      "both_sources": {
+        "gain": 0.011784511784511785,
+        "panorama_bootstrap_ci95": [
+          0.003401072293324109,
+          0.0218157650099764
+        ],
+        "by_person": {
+          "038": 0.006711409395973154,
+          "042": 0.016891891891891893
+        }
+      }
+    },
+    "direct-vit-eyes vs direct-vit-portrait": {
+      "radiance_relative_l1": {
+        "gain": 0.05821663666386931,
+        "panorama_bootstrap_ci95": [
+          0.050211283612318094,
+          0.06592590749435323
+        ],
+        "by_person": {
+          "038": 0.07534986834398053,
+          "042": 0.04096763990483843
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": -15.4516606358644,
+        "panorama_bootstrap_ci95": [
+          -17.126709085918748,
+          -13.870735442519436
+        ],
+        "by_person": {
+          "038": -19.5099801879697,
+          "042": -11.36592000570434
+        }
+      },
+      "both_sources": {
+        "gain": -0.011784511784511785,
+        "panorama_bootstrap_ci95": [
+          -0.018518518518518517,
+          -0.005681818181818182
+        ],
+        "by_person": {
+          "038": -0.0016778523489932886,
+          "042": -0.02195945945945946
+        }
+      }
+    },
+    "direct-vit-both vs direct-vit-portrait": {
+      "radiance_relative_l1": {
+        "gain": 0.06534108561364355,
+        "panorama_bootstrap_ci95": [
+          0.05769726272890043,
+          0.07250839793420764
+        ],
+        "by_person": {
+          "038": 0.07835761299335983,
+          "042": 0.05223660872460486
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": -10.74399505480607,
+        "panorama_bootstrap_ci95": [
+          -11.90589647556994,
+          -9.664650231436394
+        ],
+        "by_person": {
+          "038": -16.125391054826736,
+          "042": -5.326238271001486
+        }
+      },
+      "both_sources": {
+        "gain": -0.008417508417508417,
+        "panorama_bootstrap_ci95": [
+          -0.015993265993265993,
+          -0.0008590329755684229
+        ],
+        "by_person": {
+          "038": 0.0,
+          "042": -0.016891891891891893
+        }
+      }
+    },
+    "direct-vit-both vs direct-vit-eyes": {
+      "radiance_relative_l1": {
+        "gain": 0.00712444894977424,
+        "panorama_bootstrap_ci95": [
+          0.004733540956847003,
+          0.009545084995572314
+        ],
+        "by_person": {
+          "038": 0.003007744649379312,
+          "042": 0.01126896881976643
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 4.707665581058329,
+        "panorama_bootstrap_ci95": [
+          3.146891890960495,
+          6.247027021530254
+        ],
+        "by_person": {
+          "038": 3.384589133142966,
+          "042": 6.03968173470285
+        }
+      },
+      "both_sources": {
+        "gain": 0.003367003367003367,
+        "panorama_bootstrap_ci95": [
+          0.0,
+          0.007758620689655172
+        ],
+        "by_person": {
+          "038": 0.0016778523489932886,
+          "042": 0.005067567567567568
+        }
+      }
+    },
+    "direct-vit-portrait vs frozen-head-portrait": {
+      "radiance_relative_l1": {
+        "gain": -0.07177220570920693,
+        "panorama_bootstrap_ci95": [
+          -0.08040724605247897,
+          -0.06291943745619323
+        ],
+        "by_person": {
+          "038": -0.09159075080415013,
+          "042": -0.0518197515257844
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 7.8819899715502375,
+        "panorama_bootstrap_ci95": [
+          6.6307420325849415,
+          9.140882414946752
+        ],
+        "by_person": {
+          "038": 13.486874855974449,
+          "042": 2.239234243312348
+        }
+      },
+      "both_sources": {
+        "gain": 0.011784511784511785,
+        "panorama_bootstrap_ci95": [
+          0.005681818181818182,
+          0.018518518518518517
+        ],
+        "by_person": {
+          "038": 0.0016778523489932886,
+          "042": 0.02195945945945946
+        }
+      }
+    },
+    "direct-vit-eyes vs frozen-head-eyes": {
+      "radiance_relative_l1": {
+        "gain": 0.06641231619415326,
+        "panorama_bootstrap_ci95": [
+          0.05139627806836887,
+          0.08111528604395844
+        ],
+        "by_person": {
+          "038": -0.008254506110611645,
+          "042": 0.14158364405503143
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 6.260120579202457,
+        "panorama_bootstrap_ci95": [
+          4.497449632385677,
+          8.055539458656668
+        ],
+        "by_person": {
+          "038": 2.2676604042087622,
+          "042": 10.279556836459623
+        }
+      },
+      "both_sources": {
+        "gain": 0.0,
+        "panorama_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "by_person": {
+          "038": 0.0,
+          "042": 0.0
+        }
+      }
+    },
+    "direct-vit-both vs frozen-head-both": {
+      "radiance_relative_l1": {
+        "gain": 0.0564525227086445,
+        "panorama_bootstrap_ci95": [
+          0.048616276652569394,
+          0.06414514497455694
+        ],
+        "by_person": {
+          "038": 0.05080196701440235,
+          "042": 0.06214125783325316
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": -5.844293107990949,
+        "panorama_bootstrap_ci95": [
+          -6.86174605340453,
+          -4.858316549346677
+        ],
+        "by_person": {
+          "038": -6.249743685435923,
+          "042": -5.436102999617295
+        }
+      },
+      "both_sources": {
+        "gain": -0.008417508417508417,
+        "panorama_bootstrap_ci95": [
+          -0.018732291062424702,
+          0.0008307036744852714
+        ],
+        "by_person": {
+          "038": -0.0050335570469798654,
+          "042": -0.011824324324324325
+        }
+      }
+    }
+  },
+  "conditional_source_recovery": {
+    "frozen-head-eyes vs frozen-head-portrait": {
+      "development": {
+        "all_two_light_trials": {
+          "trials": 1240,
+          "gain": -0.0032258064516129032
+        },
+        "fill_6%": {
+          "trials": 310,
+          "gain": 0.0
+        },
+        "fill_12%": {
+          "trials": 310,
+          "gain": 0.0
+        },
+        "fill_25%": {
+          "trials": 310,
+          "gain": -0.0032258064516129032
+        },
+        "fill_50%": {
+          "trials": 310,
+          "gain": -0.00967741935483871
+        },
+        "separation_27_deg": {
+          "trials": 380,
+          "gain": -0.007894736842105263
+        },
+        "separation_49_deg": {
+          "trials": 480,
+          "gain": -0.0020833333333333333
+        },
+        "separation_72_deg": {
+          "trials": 380,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1140,
+          "gain": -0.0035087719298245615
+        },
+        "outdoor": {
+          "trials": 100,
+          "gain": 0.0
+        }
+      },
+      "held_out": {
+        "all_two_light_trials": {
+          "trials": 1188,
+          "gain": 0.0
+        },
+        "fill_6%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "fill_12%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "fill_25%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "fill_50%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "separation_27_deg": {
+          "trials": 396,
+          "gain": 0.0
+        },
+        "separation_49_deg": {
+          "trials": 352,
+          "gain": 0.0
+        },
+        "separation_72_deg": {
+          "trials": 440,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1096,
+          "gain": 0.0
+        },
+        "outdoor": {
+          "trials": 92,
+          "gain": 0.0
+        }
+      }
+    },
+    "frozen-head-both vs frozen-head-portrait": {
+      "development": {
+        "all_two_light_trials": {
+          "trials": 1240,
+          "gain": 0.0024193548387096775
+        },
+        "fill_6%": {
+          "trials": 310,
+          "gain": 0.0
+        },
+        "fill_12%": {
+          "trials": 310,
+          "gain": 0.0032258064516129032
+        },
+        "fill_25%": {
+          "trials": 310,
+          "gain": 0.0064516129032258064
+        },
+        "fill_50%": {
+          "trials": 310,
+          "gain": 0.0
+        },
+        "separation_27_deg": {
+          "trials": 380,
+          "gain": 0.010526315789473684
+        },
+        "separation_49_deg": {
+          "trials": 480,
+          "gain": -0.0020833333333333333
+        },
+        "separation_72_deg": {
+          "trials": 380,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1140,
+          "gain": 0.002631578947368421
+        },
+        "outdoor": {
+          "trials": 100,
+          "gain": 0.0
+        }
+      },
+      "held_out": {
+        "all_two_light_trials": {
+          "trials": 1188,
+          "gain": 0.011784511784511785
+        },
+        "fill_6%": {
+          "trials": 297,
+          "gain": 0.003367003367003367
+        },
+        "fill_12%": {
+          "trials": 297,
+          "gain": 0.006734006734006734
+        },
+        "fill_25%": {
+          "trials": 297,
+          "gain": 0.016835016835016835
+        },
+        "fill_50%": {
+          "trials": 297,
+          "gain": 0.020202020202020204
+        },
+        "separation_27_deg": {
+          "trials": 396,
+          "gain": 0.030303030303030304
+        },
+        "separation_49_deg": {
+          "trials": 352,
+          "gain": 0.005681818181818182
+        },
+        "separation_72_deg": {
+          "trials": 440,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1096,
+          "gain": 0.010036496350364963
+        },
+        "outdoor": {
+          "trials": 92,
+          "gain": 0.03260869565217391
+        }
+      },
+      "candidate_chosen_on_development": {
+        "condition": "separation_27_deg",
+        "development": {
+          "trials": 380,
+          "gain": 0.010526315789473684
+        },
+        "held_out": {
+          "trials": 396,
+          "gain": 0.030303030303030304
+        }
+      }
+    },
+    "frozen-head-both vs frozen-head-eyes": {
+      "development": {
+        "all_two_light_trials": {
+          "trials": 1240,
+          "gain": 0.00564516129032258
+        },
+        "fill_6%": {
+          "trials": 310,
+          "gain": 0.0
+        },
+        "fill_12%": {
+          "trials": 310,
+          "gain": 0.0032258064516129032
+        },
+        "fill_25%": {
+          "trials": 310,
+          "gain": 0.00967741935483871
+        },
+        "fill_50%": {
+          "trials": 310,
+          "gain": 0.00967741935483871
+        },
+        "separation_27_deg": {
+          "trials": 380,
+          "gain": 0.018421052631578946
+        },
+        "separation_49_deg": {
+          "trials": 480,
+          "gain": 0.0
+        },
+        "separation_72_deg": {
+          "trials": 380,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1140,
+          "gain": 0.0061403508771929825
+        },
+        "outdoor": {
+          "trials": 100,
+          "gain": 0.0
+        }
+      },
+      "held_out": {
+        "all_two_light_trials": {
+          "trials": 1188,
+          "gain": 0.011784511784511785
+        },
+        "fill_6%": {
+          "trials": 297,
+          "gain": 0.003367003367003367
+        },
+        "fill_12%": {
+          "trials": 297,
+          "gain": 0.006734006734006734
+        },
+        "fill_25%": {
+          "trials": 297,
+          "gain": 0.016835016835016835
+        },
+        "fill_50%": {
+          "trials": 297,
+          "gain": 0.020202020202020204
+        },
+        "separation_27_deg": {
+          "trials": 396,
+          "gain": 0.030303030303030304
+        },
+        "separation_49_deg": {
+          "trials": 352,
+          "gain": 0.005681818181818182
+        },
+        "separation_72_deg": {
+          "trials": 440,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1096,
+          "gain": 0.010036496350364963
+        },
+        "outdoor": {
+          "trials": 92,
+          "gain": 0.03260869565217391
+        }
+      },
+      "candidate_chosen_on_development": {
+        "condition": "separation_27_deg",
+        "development": {
+          "trials": 380,
+          "gain": 0.018421052631578946
+        },
+        "held_out": {
+          "trials": 396,
+          "gain": 0.030303030303030304
+        }
+      }
+    },
+    "direct-vit-eyes vs direct-vit-portrait": {
+      "development": {
+        "all_two_light_trials": {
+          "trials": 1240,
+          "gain": -0.010483870967741936
+        },
+        "fill_6%": {
+          "trials": 310,
+          "gain": -0.00967741935483871
+        },
+        "fill_12%": {
+          "trials": 310,
+          "gain": -0.0032258064516129032
+        },
+        "fill_25%": {
+          "trials": 310,
+          "gain": -0.0064516129032258064
+        },
+        "fill_50%": {
+          "trials": 310,
+          "gain": -0.02258064516129032
+        },
+        "separation_27_deg": {
+          "trials": 380,
+          "gain": -0.02368421052631579
+        },
+        "separation_49_deg": {
+          "trials": 480,
+          "gain": -0.00625
+        },
+        "separation_72_deg": {
+          "trials": 380,
+          "gain": -0.002631578947368421
+        },
+        "indoor": {
+          "trials": 1140,
+          "gain": -0.011403508771929825
+        },
+        "outdoor": {
+          "trials": 100,
+          "gain": 0.0
+        }
+      },
+      "held_out": {
+        "all_two_light_trials": {
+          "trials": 1188,
+          "gain": -0.011784511784511785
+        },
+        "fill_6%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "fill_12%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "fill_25%": {
+          "trials": 297,
+          "gain": -0.006734006734006734
+        },
+        "fill_50%": {
+          "trials": 297,
+          "gain": -0.04040404040404041
+        },
+        "separation_27_deg": {
+          "trials": 396,
+          "gain": -0.015151515151515152
+        },
+        "separation_49_deg": {
+          "trials": 352,
+          "gain": 0.0
+        },
+        "separation_72_deg": {
+          "trials": 440,
+          "gain": -0.01818181818181818
+        },
+        "indoor": {
+          "trials": 1096,
+          "gain": -0.012773722627737226
+        },
+        "outdoor": {
+          "trials": 92,
+          "gain": 0.0
+        }
+      }
+    },
+    "direct-vit-both vs direct-vit-portrait": {
+      "development": {
+        "all_two_light_trials": {
+          "trials": 1240,
+          "gain": -0.0008064516129032258
+        },
+        "fill_6%": {
+          "trials": 310,
+          "gain": -0.0064516129032258064
+        },
+        "fill_12%": {
+          "trials": 310,
+          "gain": 0.0032258064516129032
+        },
+        "fill_25%": {
+          "trials": 310,
+          "gain": 0.00967741935483871
+        },
+        "fill_50%": {
+          "trials": 310,
+          "gain": -0.00967741935483871
+        },
+        "separation_27_deg": {
+          "trials": 380,
+          "gain": 0.007894736842105263
+        },
+        "separation_49_deg": {
+          "trials": 480,
+          "gain": -0.00625
+        },
+        "separation_72_deg": {
+          "trials": 380,
+          "gain": -0.002631578947368421
+        },
+        "indoor": {
+          "trials": 1140,
+          "gain": -0.0008771929824561404
+        },
+        "outdoor": {
+          "trials": 100,
+          "gain": 0.0
+        }
+      },
+      "held_out": {
+        "all_two_light_trials": {
+          "trials": 1188,
+          "gain": -0.008417508417508417
+        },
+        "fill_6%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "fill_12%": {
+          "trials": 297,
+          "gain": 0.006734006734006734
+        },
+        "fill_25%": {
+          "trials": 297,
+          "gain": -0.003367003367003367
+        },
+        "fill_50%": {
+          "trials": 297,
+          "gain": -0.037037037037037035
+        },
+        "separation_27_deg": {
+          "trials": 396,
+          "gain": -0.005050505050505051
+        },
+        "separation_49_deg": {
+          "trials": 352,
+          "gain": 0.0
+        },
+        "separation_72_deg": {
+          "trials": 440,
+          "gain": -0.01818181818181818
+        },
+        "indoor": {
+          "trials": 1096,
+          "gain": -0.010948905109489052
+        },
+        "outdoor": {
+          "trials": 92,
+          "gain": 0.021739130434782608
+        }
+      },
+      "candidate_chosen_on_development": {
+        "condition": "fill_25%",
+        "development": {
+          "trials": 310,
+          "gain": 0.00967741935483871
+        },
+        "held_out": {
+          "trials": 297,
+          "gain": -0.003367003367003367
+        }
+      }
+    },
+    "direct-vit-both vs direct-vit-eyes": {
+      "development": {
+        "all_two_light_trials": {
+          "trials": 1240,
+          "gain": 0.00967741935483871
+        },
+        "fill_6%": {
+          "trials": 310,
+          "gain": 0.0032258064516129032
+        },
+        "fill_12%": {
+          "trials": 310,
+          "gain": 0.0064516129032258064
+        },
+        "fill_25%": {
+          "trials": 310,
+          "gain": 0.016129032258064516
+        },
+        "fill_50%": {
+          "trials": 310,
+          "gain": 0.012903225806451613
+        },
+        "separation_27_deg": {
+          "trials": 380,
+          "gain": 0.031578947368421054
+        },
+        "separation_49_deg": {
+          "trials": 480,
+          "gain": 0.0
+        },
+        "separation_72_deg": {
+          "trials": 380,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1140,
+          "gain": 0.010526315789473684
+        },
+        "outdoor": {
+          "trials": 100,
+          "gain": 0.0
+        }
+      },
+      "held_out": {
+        "all_two_light_trials": {
+          "trials": 1188,
+          "gain": 0.003367003367003367
+        },
+        "fill_6%": {
+          "trials": 297,
+          "gain": 0.0
+        },
+        "fill_12%": {
+          "trials": 297,
+          "gain": 0.006734006734006734
+        },
+        "fill_25%": {
+          "trials": 297,
+          "gain": 0.003367003367003367
+        },
+        "fill_50%": {
+          "trials": 297,
+          "gain": 0.003367003367003367
+        },
+        "separation_27_deg": {
+          "trials": 396,
+          "gain": 0.010101010101010102
+        },
+        "separation_49_deg": {
+          "trials": 352,
+          "gain": 0.0
+        },
+        "separation_72_deg": {
+          "trials": 440,
+          "gain": 0.0
+        },
+        "indoor": {
+          "trials": 1096,
+          "gain": 0.0018248175182481751
+        },
+        "outdoor": {
+          "trials": 92,
+          "gain": 0.021739130434782608
+        }
+      },
+      "candidate_chosen_on_development": {
+        "condition": "separation_27_deg",
+        "development": {
+          "trials": 380,
+          "gain": 0.031578947368421054
+        },
+        "held_out": {
+          "trials": 396,
+          "gain": 0.010101010101010102
+        }
+      }
+    }
+  },
+  "descriptive_matched_test_false_alarm": {
+    "frozen-head-portrait": {
+      "false alarms": 0.1,
+      "joint sources": 0.0,
+      "joint sources without presence gate": 0.005050505050505051,
+      "per_ratio": {
+        "0.06": 0.0,
+        "0.12": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0
+      },
+      "per_optical_support": {
+        "in view": {
+          "trials": 1052,
+          "joint_sources": 0.0
+        },
+        "outside view": {
+          "trials": 136,
+          "joint_sources": 0.0
+        }
+      },
+      "per_person_at_shared_cutoff": {
+        "038": {
+          "positive_trials": 596,
+          "no_fill_trials": 149,
+          "false_alarms": 0.0,
+          "joint_sources": 0.0,
+          "joint_sources_without_presence_gate": 0.008389261744966443
+        },
+        "042": {
+          "positive_trials": 592,
+          "no_fill_trials": 148,
+          "false_alarms": 0.2006756756756757,
+          "joint_sources": 0.0,
+          "joint_sources_without_presence_gate": 0.0016891891891891893
+        }
+      }
+    },
+    "frozen-head-eyes": {
+      "false alarms": 0.1,
+      "joint sources": 0.0025252525252525255,
+      "joint sources without presence gate": 0.02441077441077441,
+      "per_ratio": {
+        "0.06": 0.003367003367003367,
+        "0.12": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.006734006734006734
+      },
+      "per_optical_support": {
+        "in view": {
+          "trials": 1052,
+          "joint_sources": 0.0028517110266159697
+        },
+        "outside view": {
+          "trials": 136,
+          "joint_sources": 0.0
+        }
+      },
+      "per_person_at_shared_cutoff": {
+        "038": {
+          "positive_trials": 596,
+          "no_fill_trials": 149,
+          "false_alarms": 0.13073825503355704,
+          "joint_sources": 0.0050335570469798654,
+          "joint_sources_without_presence_gate": 0.04865771812080537
+        },
+        "042": {
+          "positive_trials": 592,
+          "no_fill_trials": 148,
+          "false_alarms": 0.06905405405405407,
+          "joint_sources": 0.0,
+          "joint_sources_without_presence_gate": 0.0
+        }
+      }
+    },
+    "frozen-head-both": {
+      "false alarms": 0.1,
+      "joint sources": 0.011784511784511785,
+      "joint sources without presence gate": 0.020202020202020204,
+      "per_ratio": {
+        "0.06": 0.003367003367003367,
+        "0.12": 0.006734006734006734,
+        "0.25": 0.016835016835016835,
+        "0.5": 0.020202020202020204
+      },
+      "per_optical_support": {
+        "in view": {
+          "trials": 1052,
+          "joint_sources": 0.013307984790874524
+        },
+        "outside view": {
+          "trials": 136,
+          "joint_sources": 0.0
+        }
+      },
+      "per_person_at_shared_cutoff": {
+        "038": {
+          "positive_trials": 596,
+          "no_fill_trials": 149,
+          "false_alarms": 0.020134228187919462,
+          "joint_sources": 0.006711409395973154,
+          "joint_sources_without_presence_gate": 0.018456375838926176
+        },
+        "042": {
+          "positive_trials": 592,
+          "no_fill_trials": 148,
+          "false_alarms": 0.18040540540540542,
+          "joint_sources": 0.016891891891891893,
+          "joint_sources_without_presence_gate": 0.02195945945945946
+        }
+      }
+    },
+    "direct-vit-portrait": {
+      "false alarms": 0.1,
+      "joint sources": 0.029461279461279462,
+      "joint sources without presence gate": 0.06313131313131314,
+      "per_ratio": {
+        "0.06": 0.006734006734006734,
+        "0.12": 0.02356902356902357,
+        "0.25": 0.02356902356902357,
+        "0.5": 0.06397306397306397
+      },
+      "per_optical_support": {
+        "in view": {
+          "trials": 1052,
+          "joint_sources": 0.03231939163498099
+        },
+        "outside view": {
+          "trials": 136,
+          "joint_sources": 0.007352941176470588
+        }
+      },
+      "per_person_at_shared_cutoff": {
+        "038": {
+          "positive_trials": 596,
+          "no_fill_trials": 149,
+          "false_alarms": 0.018120805369127534,
+          "joint_sources": 0.015100671140939598,
+          "joint_sources_without_presence_gate": 0.08221476510067115
+        },
+        "042": {
+          "positive_trials": 592,
+          "no_fill_trials": 148,
+          "false_alarms": 0.18243243243243243,
+          "joint_sources": 0.04391891891891892,
+          "joint_sources_without_presence_gate": 0.04391891891891892
+        }
+      }
+    },
+    "direct-vit-eyes": {
+      "false alarms": 0.09999999999999999,
+      "joint sources": 0.0025252525252525255,
+      "joint sources without presence gate": 0.026936026936026935,
+      "per_ratio": {
+        "0.06": 0.003367003367003367,
+        "0.12": 0.003367003367003367,
+        "0.25": 0.0,
+        "0.5": 0.003367003367003367
+      },
+      "per_optical_support": {
+        "in view": {
+          "trials": 1052,
+          "joint_sources": 0.0028517110266159697
+        },
+        "outside view": {
+          "trials": 136,
+          "joint_sources": 0.0
+        }
+      },
+      "per_person_at_shared_cutoff": {
+        "038": {
+          "positive_trials": 596,
+          "no_fill_trials": 149,
+          "false_alarms": 0.18736017897091722,
+          "joint_sources": 0.0050335570469798654,
+          "joint_sources_without_presence_gate": 0.05201342281879195
+        },
+        "042": {
+          "positive_trials": 592,
+          "no_fill_trials": 148,
+          "false_alarms": 0.012049549549549551,
+          "joint_sources": 0.0,
+          "joint_sources_without_presence_gate": 0.0016891891891891893
+        }
+      }
+    },
+    "direct-vit-both": {
+      "false alarms": 0.1,
+      "joint sources": 0.0016835016835016834,
+      "joint sources without presence gate": 0.021885521885521887,
+      "per_ratio": {
+        "0.06": 0.0,
+        "0.12": 0.0,
+        "0.25": 0.003367003367003367,
+        "0.5": 0.003367003367003367
+      },
+      "per_optical_support": {
+        "in view": {
+          "trials": 1052,
+          "joint_sources": 0.0019011406844106464
+        },
+        "outside view": {
+          "trials": 136,
+          "joint_sources": 0.0
+        }
+      },
+      "per_person_at_shared_cutoff": {
+        "038": {
+          "positive_trials": 596,
+          "no_fill_trials": 149,
+          "false_alarms": 0.006711409395973154,
+          "joint_sources": 0.0016778523489932886,
+          "joint_sources_without_presence_gate": 0.030201342281879196
+        },
+        "042": {
+          "positive_trials": 592,
+          "no_fill_trials": 148,
+          "false_alarms": 0.19391891891891894,
+          "joint_sources": 0.0016891891891891893,
+          "joint_sources_without_presence_gate": 0.013513513513513514
+        }
+      }
+    }
+  }
+}

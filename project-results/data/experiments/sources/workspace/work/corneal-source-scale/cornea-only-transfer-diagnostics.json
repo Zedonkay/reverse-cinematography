@@ -1,0 +1,78 @@
+{
+  "1": {
+    "direct": {
+      "key_within_15": 0.44696969696969696,
+      "fill_within_15": 0.3779461279461279,
+      "both_with_presence_ignored": 0.36363636363636365,
+      "median_fill_error_deg": 21.99001471473892,
+      "confidence_pos_median": 9.875,
+      "confidence_null_median": 1.3671875,
+      "per_person": {
+        "038": {
+          "both_with_presence_ignored": 0.7248322147651006,
+          "median_fill_error_deg": 12.262909616099149
+        },
+        "053": {
+          "both_with_presence_ignored": 0.0,
+          "median_fill_error_deg": 36.11068219103828
+        }
+      }
+    },
+    "paired-optics": {
+      "key_within_15": 0.494949494949495,
+      "fill_within_15": 0.2836700336700337,
+      "both_with_presence_ignored": 0.2760942760942761,
+      "median_fill_error_deg": 21.529660972460103,
+      "confidence_pos_median": 16.0,
+      "confidence_null_median": -0.2197265625,
+      "per_person": {
+        "038": {
+          "both_with_presence_ignored": 0.5503355704697986,
+          "median_fill_error_deg": 14.450921277766522
+        },
+        "053": {
+          "both_with_presence_ignored": 0.0,
+          "median_fill_error_deg": 32.13626069865718
+        }
+      }
+    }
+  },
+  "2": {
+    "direct": {
+      "key_within_15": 0.18097643097643099,
+      "fill_within_15": 0.10774410774410774,
+      "both_with_presence_ignored": 0.03367003367003367,
+      "median_fill_error_deg": 23.917127475448723,
+      "confidence_pos_median": 10.46875,
+      "confidence_null_median": 2.6875,
+      "per_person": {
+        "028": {
+          "both_with_presence_ignored": 0.06711409395973154,
+          "median_fill_error_deg": 24.996630160970426
+        },
+        "031": {
+          "both_with_presence_ignored": 0.0,
+          "median_fill_error_deg": 21.408285143274654
+        }
+      }
+    },
+    "paired-optics": {
+      "key_within_15": 0.2398989898989899,
+      "fill_within_15": 0.10437710437710437,
+      "both_with_presence_ignored": 0.06481481481481481,
+      "median_fill_error_deg": 23.843783705318735,
+      "confidence_pos_median": 9.5,
+      "confidence_null_median": 3.609375,
+      "per_person": {
+        "028": {
+          "both_with_presence_ignored": 0.12583892617449666,
+          "median_fill_error_deg": 25.135356250394025
+        },
+        "031": {
+          "both_with_presence_ignored": 0.0033783783783783786,
+          "median_fill_error_deg": 20.372111386165496
+        }
+      }
+    }
+  }
+}

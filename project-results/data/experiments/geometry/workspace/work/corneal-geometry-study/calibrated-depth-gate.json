@@ -1,0 +1,39 @@
+{
+  "selection": "Development relative-depth error. No held-out scenes are used.",
+  "selected_geometry": "central",
+  "max_stereo_depth_mm": 1500,
+  "minimum_photometric_improvement": 0.04,
+  "train_median_mm": 2356.0,
+  "validation": {
+    "mae_mm": 796.5608763694763,
+    "abs_rel": 0.471743420464918,
+    "rgb_psnr_db": 13.811541140079498,
+    "stereo_coverage": 0.0944832710083574,
+    "near_mae_mm": 1253.4719051188692,
+    "mid_mae_mm": 1064.7441812030602,
+    "far_mae_mm": 731.4751362855113,
+    "ordering_accuracy": 0.6876790830945558
+  },
+  "test": {
+    "median_prior": {
+      "mae_mm": 769.9120829105377,
+      "abs_rel": 0.5222316368017346,
+      "rgb_psnr_db": 13.467771086841822,
+      "stereo_coverage": 0.0,
+      "near_mae_mm": 1903.4298398183707,
+      "mid_mae_mm": 1165.7227962431873,
+      "far_mae_mm": 649.4234351751198,
+      "ordering_accuracy": 0.0
+    },
+    "calibrated_gate": {
+      "mae_mm": 808.5900981426239,
+      "abs_rel": 0.49773978057783097,
+      "rgb_psnr_db": 13.550290055572987,
+      "stereo_coverage": 0.06202062018564902,
+      "near_mae_mm": 1514.2710054936579,
+      "mid_mae_mm": 1109.3836884861919,
+      "far_mae_mm": 724.3770863037394,
+      "ordering_accuracy": 0.6421253689876715
+    }
+  }
+}

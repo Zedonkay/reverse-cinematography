@@ -1,0 +1,310 @@
+{
+  "completed_pairs": 0,
+  "planned_pairs": 102,
+  "initializations": [
+    "scratch",
+    "base"
+  ],
+  "development_policy": "One positive candidate per metric chosen on validation. The condition and coverage quantiles are then applied within the same fold to held-out data.",
+  "score_sign": "A positive gain always favors the first arm.",
+  "paired_runs": {},
+  "conditional_comparisons": {},
+  "previous_stereo_development_only": {
+    "portrait-simple-stereo": {
+      "joint_source_recovery": {
+        "all two-light scenes": {
+          "count": 1240,
+          "gain": -0.08306451612903226
+        },
+        "fill at 6% of key": {
+          "count": 310,
+          "gain": -0.06451612903225806
+        },
+        "fill at 12% of key": {
+          "count": 310,
+          "gain": -0.11612903225806452
+        },
+        "fill at 25% of key": {
+          "count": 310,
+          "gain": -0.0935483870967742
+        },
+        "fill at 50% of key": {
+          "count": 310,
+          "gain": -0.05806451612903226
+        },
+        "27\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": -0.013157894736842105
+        },
+        "49\u00b0 key\u2013fill separation": {
+          "count": 480,
+          "gain": -0.052083333333333336
+        },
+        "72\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": -0.19210526315789472
+        },
+        "indoor two-light scenes": {
+          "count": 1140,
+          "gain": -0.0824561403508772
+        },
+        "outdoor two-light scenes": {
+          "count": 100,
+          "gain": -0.09
+        },
+        "high binocular match coverage": {
+          "count": 309,
+          "gain": -0.06796116504854369
+        },
+        "low binocular match coverage": {
+          "count": 329,
+          "gain": -0.0790273556231003
+        }
+      },
+      "key_error_deg": {
+        "single-key scenes": {
+          "count": 310,
+          "gain": -1.4692645461297091
+        },
+        "18\u00b0 single key": {
+          "count": 90,
+          "gain": -1.8234956140166967
+        },
+        "30\u00b0 single key": {
+          "count": 69,
+          "gain": -1.3662128023877658
+        },
+        "42\u00b0 single key": {
+          "count": 81,
+          "gain": -1.38478460151416
+        },
+        "54\u00b0 single key": {
+          "count": 70,
+          "gain": -1.21315954216149
+        }
+      }
+    },
+    "portrait-epipolar": {
+      "joint_source_recovery": {
+        "all two-light scenes": {
+          "count": 1240,
+          "gain": 0.0008064516129032258
+        },
+        "fill at 6% of key": {
+          "count": 310,
+          "gain": 0.03225806451612903
+        },
+        "fill at 12% of key": {
+          "count": 310,
+          "gain": 0.01935483870967742
+        },
+        "fill at 25% of key": {
+          "count": 310,
+          "gain": 0.025806451612903226
+        },
+        "fill at 50% of key": {
+          "count": 310,
+          "gain": -0.07419354838709677
+        },
+        "27\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": 0.02631578947368421
+        },
+        "49\u00b0 key\u2013fill separation": {
+          "count": 480,
+          "gain": 0.052083333333333336
+        },
+        "72\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": -0.08947368421052632
+        },
+        "indoor two-light scenes": {
+          "count": 1140,
+          "gain": 0.0
+        },
+        "outdoor two-light scenes": {
+          "count": 100,
+          "gain": 0.01
+        },
+        "high binocular match coverage": {
+          "count": 309,
+          "gain": -0.025889967637540454
+        },
+        "low binocular match coverage": {
+          "count": 329,
+          "gain": 0.0121580547112462
+        }
+      },
+      "key_error_deg": {
+        "single-key scenes": {
+          "count": 310,
+          "gain": -0.2803603656669277
+        },
+        "18\u00b0 single key": {
+          "count": 90,
+          "gain": -0.32782805259130354
+        },
+        "30\u00b0 single key": {
+          "count": 69,
+          "gain": -1.984206085302181
+        },
+        "42\u00b0 single key": {
+          "count": 81,
+          "gain": -0.19869745900808583
+        },
+        "54\u00b0 single key": {
+          "count": 70,
+          "gain": 1.3656789348853593
+        }
+      }
+    },
+    "portrait-epipolar-matched": {
+      "joint_source_recovery": {
+        "all two-light scenes": {
+          "count": 1240,
+          "gain": -0.01935483870967742
+        },
+        "fill at 6% of key": {
+          "count": 310,
+          "gain": -0.01935483870967742
+        },
+        "fill at 12% of key": {
+          "count": 310,
+          "gain": -0.01935483870967742
+        },
+        "fill at 25% of key": {
+          "count": 310,
+          "gain": -0.0064516129032258064
+        },
+        "fill at 50% of key": {
+          "count": 310,
+          "gain": -0.03225806451612903
+        },
+        "27\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": 0.04473684210526316
+        },
+        "49\u00b0 key\u2013fill separation": {
+          "count": 480,
+          "gain": 0.025
+        },
+        "72\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": -0.1394736842105263
+        },
+        "indoor two-light scenes": {
+          "count": 1140,
+          "gain": -0.021929824561403508
+        },
+        "outdoor two-light scenes": {
+          "count": 100,
+          "gain": 0.01
+        },
+        "high binocular match coverage": {
+          "count": 309,
+          "gain": -0.061488673139158574
+        },
+        "low binocular match coverage": {
+          "count": 329,
+          "gain": 0.00303951367781155
+        }
+      },
+      "key_error_deg": {
+        "single-key scenes": {
+          "count": 310,
+          "gain": -1.8332240536600208
+        },
+        "18\u00b0 single key": {
+          "count": 90,
+          "gain": -3.0049840262026906
+        },
+        "30\u00b0 single key": {
+          "count": 69,
+          "gain": -2.4508470392049957
+        },
+        "42\u00b0 single key": {
+          "count": 81,
+          "gain": -0.28742267894021256
+        },
+        "54\u00b0 single key": {
+          "count": 70,
+          "gain": -1.5065887368151798
+        }
+      }
+    },
+    "portrait-independent": {
+      "joint_source_recovery": {
+        "all two-light scenes": {
+          "count": 1240,
+          "gain": -0.05241935483870968
+        },
+        "fill at 6% of key": {
+          "count": 310,
+          "gain": -0.054838709677419356
+        },
+        "fill at 12% of key": {
+          "count": 310,
+          "gain": -0.0935483870967742
+        },
+        "fill at 25% of key": {
+          "count": 310,
+          "gain": -0.041935483870967745
+        },
+        "fill at 50% of key": {
+          "count": 310,
+          "gain": -0.01935483870967742
+        },
+        "27\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": 0.007894736842105263
+        },
+        "49\u00b0 key\u2013fill separation": {
+          "count": 480,
+          "gain": -0.025
+        },
+        "72\u00b0 key\u2013fill separation": {
+          "count": 380,
+          "gain": -0.14736842105263157
+        },
+        "indoor two-light scenes": {
+          "count": 1140,
+          "gain": -0.054385964912280704
+        },
+        "outdoor two-light scenes": {
+          "count": 100,
+          "gain": -0.03
+        },
+        "high binocular match coverage": {
+          "count": 309,
+          "gain": -0.02912621359223301
+        },
+        "low binocular match coverage": {
+          "count": 329,
+          "gain": -0.057750759878419454
+        }
+      },
+      "key_error_deg": {
+        "single-key scenes": {
+          "count": 310,
+          "gain": -0.6777625956917952
+        },
+        "18\u00b0 single key": {
+          "count": 90,
+          "gain": -0.6149586664979318
+        },
+        "30\u00b0 single key": {
+          "count": 69,
+          "gain": -1.05121213987914
+        },
+        "42\u00b0 single key": {
+          "count": 81,
+          "gain": -1.0295868313430199
+        },
+        "54\u00b0 single key": {
+          "count": 70,
+          "gain": 0.016714947297180288
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+:root { color-scheme: light; font: 16px/1.45 system-ui; color: #162536; background: #f5f7f9; }
+body { margin: 0; }
+main { max-width: 1220px; margin: 0 auto; padding: 32px 24px; }
+header { max-width: 670px; margin-bottom: 26px; }
+h1 { font-size: clamp(1.9rem, 4vw, 3rem); margin: 0 0 .5rem; }
+h2 { font-size: 1.22rem; margin-top: 0; }
+section { min-width: 0; }
+.panels { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.panels section { background: white; border: 1px solid #ccd6df; padding: 17px; border-radius: 7px; }
+label { display: block; margin: 6px 0; }
+select { width: 100%; max-width: 510px; min-height: 37px; background: white; border: 1px solid #8c9aa9; border-radius: 4px; padding: 5px 8px; }
+a { color: #185283; }
+svg, img { display: block; max-width: 100%; margin: 13px auto 0; }
+img { background: #17222d; }
+#hdrImage { width: 100%; }
+#depthImage { width: 72%; image-rendering: pixelated; }
+[hidden] { display: none; }
+svg line, svg rect { fill: none; stroke: #8ca0b3; }
+svg circle { fill: #b94c29; }
+@media (max-width: 850px) { .panels { grid-template-columns: 1fr; } }

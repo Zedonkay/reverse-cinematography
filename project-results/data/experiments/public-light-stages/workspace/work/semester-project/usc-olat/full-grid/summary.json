@@ -1,0 +1,325 @@
+[
+  {
+    "archive": "andrew",
+    "capture": "person",
+    "sha256": "1bf1be6a52560a5f89c4ac010134048e408514df192235328ed36b5c97d85ae5",
+    "eyes": [
+      {
+        "center": [
+          190.11526107788086,
+          242.34658813476562
+        ],
+        "radius_px": 11.546243348176649,
+        "box": [
+          166,
+          218,
+          215,
+          267
+        ]
+      },
+      {
+        "center": [
+          298.7955322265625,
+          246.61978912353516
+        ],
+        "radius_px": 10.344493278030043,
+        "box": [
+          278,
+          226,
+          321,
+          269
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 3.814697265625e-06
+  },
+  {
+    "archive": "emily",
+    "capture": "person",
+    "sha256": "5bb1a69336c4a1e07c51d4a6cd39475d498a553462dfeeb341f739b902394ec1",
+    "eyes": [
+      {
+        "center": [
+          163.4286117553711,
+          309.46673583984375
+        ],
+        "radius_px": 10.872918745139751,
+        "box": [
+          141,
+          287,
+          186,
+          332
+        ]
+      },
+      {
+        "center": [
+          273.8579864501953,
+          310.2605667114258
+        ],
+        "radius_px": 10.791533759973444,
+        "box": [
+          252,
+          288,
+          297,
+          333
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 7.62939453125e-06
+  },
+  {
+    "archive": "eric",
+    "capture": "person",
+    "sha256": "967ae974ed56f65cf5b1c65250047d36d10598457c64c51ca739d66698033fcd",
+    "eyes": [
+      {
+        "center": [
+          192.91336059570312,
+          194.5964813232422
+        ],
+        "radius_px": 8.291666608229662,
+        "box": [
+          176,
+          178,
+          211,
+          213
+        ]
+      },
+      {
+        "center": [
+          279.2606735229492,
+          213.55874061584473
+        ],
+        "radius_px": 7.538846715570651,
+        "box": [
+          263,
+          198,
+          296,
+          231
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 1.1444091796875e-05
+  },
+  {
+    "archive": "george",
+    "capture": "person",
+    "sha256": "af447cc09d524a45d2cb0056af9350d5ae7bb962b63000f5fa8c32caaf961223",
+    "eyes": [
+      {
+        "center": [
+          285.37811279296875,
+          162.87826538085938
+        ],
+        "radius_px": 4.874513644423004,
+        "box": [
+          275,
+          153,
+          296,
+          174
+        ]
+      },
+      {
+        "center": [
+          337.12514877319336,
+          159.111328125
+        ],
+        "radius_px": 5.48437949720387,
+        "box": [
+          326,
+          148,
+          349,
+          171
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 1.52587890625e-05
+  },
+  {
+    "archive": "headdress",
+    "capture": "artifact",
+    "sha256": "54342e1e56d559da82a9af04a0c363a60a7f1b83f92ec797ca62cec7f205405d",
+    "eyes": [],
+    "decoded_grid_directions_per_eye": 0,
+    "max_error_in_eight_decoder_checks": null
+  },
+  {
+    "archive": "hp",
+    "capture": "person",
+    "sha256": "49bfff577cc0405e4bbed78e910a0570f025dadb49517addbcc36044109f14d4",
+    "eyes": [
+      {
+        "center": [
+          190.5974006652832,
+          188.732271194458
+        ],
+        "radius_px": 9.117899772246606,
+        "box": [
+          172,
+          170,
+          211,
+          209
+        ]
+      },
+      {
+        "center": [
+          277.5941276550293,
+          215.19301414489746
+        ],
+        "radius_px": 7.9316953782035755,
+        "box": [
+          262,
+          199,
+          295,
+          232
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 1.52587890625e-05
+  },
+  {
+    "archive": "jessica",
+    "capture": "person",
+    "sha256": "4ffe64d075fecf9c6af2c78a2062970751fe3452d2ae001d27801b014e94ff55",
+    "eyes": [
+      {
+        "center": [
+          175.4780101776123,
+          193.46813106536865
+        ],
+        "radius_px": 8.090430045636218,
+        "box": [
+          158,
+          176,
+          193,
+          211
+        ]
+      },
+      {
+        "center": [
+          256.1788902282715,
+          199.9061794281006
+        ],
+        "radius_px": 7.67096342580105,
+        "box": [
+          240,
+          184,
+          273,
+          217
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 5.7220458984375e-06
+  },
+  {
+    "archive": "paul",
+    "capture": "person",
+    "sha256": "8db4a6331113fb51f31184ea66f3fcfb673fb2eb104c34981e4b4d6bf20873d2",
+    "eyes": [
+      {
+        "center": [
+          174.3343849182129,
+          198.33666229248047
+        ],
+        "radius_px": 9.53029666453298,
+        "box": [
+          154,
+          178,
+          195,
+          219
+        ]
+      },
+      {
+        "center": [
+          254.92943572998047,
+          219.1563892364502
+        ],
+        "radius_px": 7.800092024066444,
+        "box": [
+          239,
+          203,
+          272,
+          236
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 3.0517578125e-05
+  },
+  {
+    "archive": "tim",
+    "capture": "person",
+    "sha256": "9e9520bc0f0457b47bcc43a570cda7d175f6d1033ddef6d305e1df67b93f6860",
+    "eyes": [
+      {
+        "center": [
+          191.63461685180664,
+          217.4886703491211
+        ],
+        "radius_px": 8.689321931625997,
+        "box": [
+          174,
+          199,
+          211,
+          236
+        ]
+      },
+      {
+        "center": [
+          281.5858459472656,
+          236.0661506652832
+        ],
+        "radius_px": 7.660024735792072,
+        "box": [
+          266,
+          220,
+          299,
+          253
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 8.58306884765625e-06
+  },
+  {
+    "archive": "westley",
+    "capture": "person",
+    "sha256": "0b4b645ee8d1179fc7394024099044f8cee7b7461f507c46dc5cca2ca5ada27b",
+    "eyes": [
+      {
+        "center": [
+          195.09332656860352,
+          188.66266250610352
+        ],
+        "radius_px": 9.090989149066957,
+        "box": [
+          176,
+          170,
+          215,
+          209
+        ]
+      },
+      {
+        "center": [
+          281.627197265625,
+          210.7289171218872
+        ],
+        "radius_px": 8.443406335564912,
+        "box": [
+          265,
+          194,
+          300,
+          229
+        ]
+      }
+    ],
+    "decoded_grid_directions_per_eye": 512,
+    "max_error_in_eight_decoder_checks": 8.58306884765625e-06
+  }
+]

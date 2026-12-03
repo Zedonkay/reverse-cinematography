@@ -1,0 +1,130 @@
+"""Validate the portable evidence independently of the original workstation."""
+
+from collections import Counter
+from hashlib import sha256
+from pathlib import Path
+from statistics import mean, median
+import gzip
+import json
+import math
+import re
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+DEMO = ROOT / 'demos'
+SECRET_URL = re.compile(r'(?i)(?:https?://\S+[?&](?:token|signature|sig|x-amz-signature)=|/home/[^/\s]+/|/mnt/[^/\s]+/|/data/ishayu/)')
+FILE_NAMES = set()
+
+
+def read(path):
+    content = gzip.decompress(path.read_bytes()) if path.suffix == '.gz' else path.read_bytes()
+    document = content.decode()
+    if SECRET_URL.search(document):
+        raise ValueError(f'Private path or access URL in {path.relative_to(ROOT)}')
+    return json.loads(document)
+
+
+def checked(path):
+    if not path.is_file():
+        raise FileNotFoundError(path)
+    FILE_NAMES.add(path)
+    return path
+
+
+def report_scores():
+    index = read(DATA / 'faceolat/run-index.json')
+    status = read(DATA / 'status.json')
+    assert len(index) == status['lighting_runs']['planned'] == 66
+    assert Counter(r['status'] for r in index)['scored'] == status['lighting_runs']['scored']
+    base = DATA / 'faceolat'
+    for folder in sorted(base.glob('*/*/scores.json.gz')):
+        data = read(folder)
+        cohort, task = folder.relative_to(base).parts[:2]
+        rows, score_map = data['rows'], data['scores_by_arm']
+        assert rows and all(row['person'].startswith('F') for row in rows)
+        planned = {r['regime'] + '/' + r['arm']: r for r in index
+                   if r['cohort'] == cohort and r['task'] == task and r['status'] == 'scored'}
+        assert set(planned) == set(score_map)
+        for arm, metrics in score_map.items():
+            saved = read(checked(ROOT / planned[arm]['test_report']))
+            assert saved['test_examples'] == len(rows)
+            assert all(len(values) == len(rows) for values in metrics.values())
+            if cohort == 'training-hdr':
+                for key, values in metrics.items():
+                    # The training ledger reduces all exposures in float32; Python sums in higher precision.
+                    assert math.isclose(mean(values), saved['overall'][key], rel_tol=5e-6, abs_tol=2e-6)
+            else:
+                assert math.isclose(median(v for r, v in zip(rows, metrics['error_deg'], strict=True)
+                                           if r['primary']), saved['median_primary_error_deg'])
+    transfer = read(DATA / 'becominglit/paired-transfer.json')
+    assert len(transfer['exposures']) == 20
+    assert len({row['person'] for row in transfer['exposures']}) == 5
+    assert all('frame' not in row and 'capture_sha256' not in row for row in transfer['exposures'])
+    return status
+
+
+def demo_assets(status):
+    manifest = read(DEMO / 'predictions.json')
+    film = manifest['stills']
+    assert len(film) == status['demos']['stills']
+    assert sum(len(row['directions']) for row in film.values()) == status['demos']['direction_predictions']
+    assert sum(len(row['hdr']) for row in film.values()) == status['demos']['hdr_maps']
+    assert sum(len(row['scene']) for row in film.values()) == status['demos']['scene_maps']
+    for still in film.values():
+        for location in still['hdr'].values():
+            model = DEMO / location
+            for exposure in (-4, -2, 0, 2, 4):
+                checked(model / f'ev{exposure:+}.png')
+            radiance = read(checked(model / 'radiance.json.gz'))
+            assert (radiance['width'], radiance['height']) == (128, 64)
+            assert len(radiance['data']) == 64 and all(len(row) == 128 for row in radiance['data'])
+            assert all(len(p) == 4 and 0. <= p[3] <= 1. for row in radiance['data'] for p in row)
+        for model in still['scene'].values():
+            location = DEMO / model['folder']
+            checked(location / 'depth.png')
+            data = read(checked(location / 'depth.json.gz'))
+            assert len(data['depth_m']) == len(data['support'])
+            assert all(len(z) == len(m) for z, m in zip(data['depth_m'], data['support'], strict=True))
+
+
+def files():
+    for row in read(DATA / 'files.json'):
+        p = checked(ROOT / row['file'])
+        assert p.stat().st_size == row['bytes']
+        assert sha256(p.read_bytes()).hexdigest() == row['sha256']
+        if p.suffix in ('.json', '.gz'):
+            read(p)
+    assert len([p for p in (ROOT / 'figures').glob('*.png')]) == 15
+    print(f'Checked {len(FILE_NAMES):,} named archive files.')
+
+
+def report_edition(status):
+    folder = ROOT / 'report'
+    metadata = folder / 'edition.json'
+    if not metadata.exists():
+        return
+    record = read(metadata)
+    runs = status['lighting_runs']
+    assert record['completed_lighting_runs'] == runs['scored']
+    assert record['planned_lighting_runs'] == runs['planned'] == 66
+    assert record['stills'] == status['demos']['stills'] == 24
+    assert record['direction_checkpoints'] == status['demos']['direction_models']
+    pdf_name = 'corneal-imaging-siggraph-report.pdf'
+    expected = set(record['source_files']) | {metadata.name, pdf_name}
+    assert expected == {str(p.relative_to(folder)) for p in folder.rglob('*') if p.is_file()}
+    pdf = checked(folder / pdf_name)
+    info = subprocess.run(['/usr/bin/pdfinfo', str(pdf)], check=True, capture_output=True, text=True).stdout
+    extracted = subprocess.run(['/usr/bin/pdftotext', '-raw', str(pdf), '-'], check=True,
+                               capture_output=True, text=True).stdout
+    assert int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)) == record['pages'] >= 20
+    assert f'{runs["scored"]} of 66 lighting arms' in extracted
+    assert 'Complete film demonstration roster' in extracted
+
+
+if __name__ == '__main__':
+    info = report_scores()
+    demo_assets(info)
+    report_edition(info)
+    files()
+    print(info['lighting_runs'], info['demos'])

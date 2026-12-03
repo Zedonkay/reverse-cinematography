@@ -1,0 +1,130 @@
+{
+  "color": {
+    "pairs": 7425,
+    "optical": 0.8191245791245791,
+    "raw_template": 0.7253198653198654,
+    "shuffled": 0.5583838383838384,
+    "optical_difference_vs_color": {
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  },
+  "dark -2 EV": {
+    "pairs": 7425,
+    "optical": 0.8175084175084175,
+    "raw_template": 0.7264646464646465,
+    "shuffled": 0.5566329966329966,
+    "optical_difference_vs_color": {
+      "difference": -0.0016161616161616162,
+      "ci95": [
+        -0.010336200551131566,
+        0.0010166330705936371
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  },
+  "dark -4 EV": {
+    "pairs": 7425,
+    "optical": 0.8148148148148148,
+    "raw_template": 0.7173737373737373,
+    "shuffled": 0.5496969696969697,
+    "optical_difference_vs_color": {
+      "difference": -0.0043097643097643095,
+      "ci95": [
+        -0.025205723267532707,
+        0.001530260237297984
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  },
+  "dark -6 EV": {
+    "pairs": 7425,
+    "optical": 0.8155555555555556,
+    "raw_template": 0.7204040404040404,
+    "shuffled": 0.5574410774410774,
+    "optical_difference_vs_color": {
+      "difference": -0.003569023569023569,
+      "ci95": [
+        -0.047513685523481765,
+        0.0464225830302073
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  },
+  "grayscale": {
+    "pairs": 7425,
+    "optical": 0.8189898989898989,
+    "raw_template": 0.7253872053872054,
+    "shuffled": 0.557979797979798,
+    "optical_difference_vs_color": {
+      "difference": -0.00013468013468013467,
+      "ci95": [
+        -0.0014572420525621882,
+        0.0010099227150715923
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  },
+  "noise -2 EV": {
+    "pairs": 7425,
+    "optical": 0.8192592592592592,
+    "raw_template": 0.7212794612794613,
+    "shuffled": 0.5525252525252525,
+    "optical_difference_vs_color": {
+      "difference": 0.00013468013468013467,
+      "ci95": [
+        -0.010219613144527918,
+        0.012674559925861844
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  },
+  "noise -4 EV": {
+    "pairs": 7425,
+    "optical": 0.8010101010101011,
+    "raw_template": 0.7125925925925926,
+    "shuffled": 0.5439057239057239,
+    "optical_difference_vs_color": {
+      "difference": -0.018114478114478114,
+      "ci95": [
+        -0.057508016477665035,
+        0.02775554739221559
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  },
+  "noise -6 EV": {
+    "pairs": 7425,
+    "optical": 0.7241077441077441,
+    "raw_template": 0.611986531986532,
+    "shuffled": 0.5145454545454545,
+    "optical_difference_vs_color": {
+      "difference": -0.09501683501683501,
+      "ci95": [
+        -0.18987428892299657,
+        0.013260584964723642
+      ],
+      "subjects": 10,
+      "lighting_families": 28,
+      "panoramas": 297
+    }
+  }
+}

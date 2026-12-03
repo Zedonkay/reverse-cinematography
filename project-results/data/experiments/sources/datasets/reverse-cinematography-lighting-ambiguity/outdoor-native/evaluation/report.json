@@ -1,0 +1,82 @@
+{
+  "all native HDRIs": {
+    "pairs": 820,
+    "panoramas": 205,
+    "median_face_rms": 0.09307403862476349,
+    "accuracy": {
+      "physical rays": 0.8152439024390243,
+      "raw templates": 0.7189024390243902,
+      "shuffled physics": 0.524390243902439,
+      "masked face": 0.499390243902439
+    },
+    "paired": {
+      "physical rays vs raw templates": {
+        "delta": 0.09634146341463415,
+        "ci95": [
+          -0.06894536095261722,
+          0.25055800622313773
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs shuffled physics": {
+        "delta": 0.29085365853658535,
+        "ci95": [
+          0.09466928663357235,
+          0.4516212076474495
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs masked face": {
+        "delta": 0.31585365853658537,
+        "ci95": [
+          0.13216627499615574,
+          0.466840376362286
+        ],
+        "people": 10,
+        "environments": 205
+      }
+    }
+  },
+  "unseen native HDRIs": {
+    "pairs": 692,
+    "panoramas": 173,
+    "median_face_rms": 0.09306696429848671,
+    "accuracy": {
+      "physical rays": 0.8171965317919075,
+      "raw templates": 0.7153179190751445,
+      "shuffled physics": 0.5202312138728323,
+      "masked face": 0.5
+    },
+    "paired": {
+      "physical rays vs raw templates": {
+        "delta": 0.101878612716763,
+        "ci95": [
+          -0.07710401702764913,
+          0.2643069726040515
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs shuffled physics": {
+        "delta": 0.29696531791907516,
+        "ci95": [
+          0.09565001329610424,
+          0.46120747280103264
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs masked face": {
+        "delta": 0.3171965317919075,
+        "ci95": [
+          0.13360586875211,
+          0.46884072758118467
+        ],
+        "people": 10,
+        "environments": 173
+      }
+    }
+  }
+}

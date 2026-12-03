@@ -1,0 +1,242 @@
+{
+  "all native HDRIs": {
+    "pairs": 820,
+    "panoramas": 205,
+    "median_face_rms": 0.09307403862476349,
+    "accuracy": {
+      "physical rays": 0.8152439024390243,
+      "raw templates": 0.7189024390243902,
+      "shuffled physics": 0.524390243902439,
+      "masked face": 0.499390243902439,
+      "scratch face": 0.4560975609756098,
+      "scratch face+raw": 0.5237804878048781,
+      "scratch face+ray": 0.49115853658536585,
+      "imagenet face": 0.5009146341463414,
+      "imagenet face+raw": 0.5551829268292683,
+      "imagenet face+ray": 0.5420731707317074,
+      "scratch raw": 0.6359756097560976,
+      "scratch ray": 0.6283536585365853
+    },
+    "paired": {
+      "physical rays vs raw templates": {
+        "delta": 0.09634146341463415,
+        "ci95": [
+          -0.06894536095261722,
+          0.25055800622313773
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs shuffled physics": {
+        "delta": 0.29085365853658535,
+        "ci95": [
+          0.09466928663357235,
+          0.4516212076474495
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs masked face": {
+        "delta": 0.31585365853658537,
+        "ci95": [
+          0.13216627499615574,
+          0.466840376362286
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs scratch face": {
+        "delta": 0.3591463414634146,
+        "ci95": [
+          0.15689683419871955,
+          0.5300409046974973
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs scratch face+raw": {
+        "delta": 0.2914634146341463,
+        "ci95": [
+          0.09290911626800968,
+          0.4555291767939015
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs scratch face+ray": {
+        "delta": 0.32408536585365855,
+        "ci95": [
+          0.13368877075955551,
+          0.48148406498015867
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs imagenet face": {
+        "delta": 0.31432926829268293,
+        "ci95": [
+          0.11093555571266968,
+          0.4888778184739393
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs imagenet face+raw": {
+        "delta": 0.2600609756097561,
+        "ci95": [
+          0.06913438109161793,
+          0.41467586405529944
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs imagenet face+ray": {
+        "delta": 0.2731707317073171,
+        "ci95": [
+          0.08492637428840848,
+          0.43260898109243684
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs scratch raw": {
+        "delta": 0.17926829268292682,
+        "ci95": [
+          -0.036385323236120815,
+          0.36104537486515637
+        ],
+        "people": 10,
+        "environments": 205
+      },
+      "physical rays vs scratch ray": {
+        "delta": 0.18689024390243902,
+        "ci95": [
+          0.03838762006259443,
+          0.3241478706757302
+        ],
+        "people": 10,
+        "environments": 205
+      }
+    }
+  },
+  "unseen native HDRIs": {
+    "pairs": 692,
+    "panoramas": 173,
+    "median_face_rms": 0.09306696429848671,
+    "accuracy": {
+      "physical rays": 0.8171965317919075,
+      "raw templates": 0.7153179190751445,
+      "shuffled physics": 0.5202312138728323,
+      "masked face": 0.5,
+      "scratch face": 0.4595375722543353,
+      "scratch face+raw": 0.525650289017341,
+      "scratch face+ray": 0.49241329479768786,
+      "imagenet face": 0.5046965317919075,
+      "imagenet face+raw": 0.5567196531791907,
+      "imagenet face+ray": 0.5447976878612717,
+      "scratch raw": 0.6365606936416185,
+      "scratch ray": 0.6340317919075145
+    },
+    "paired": {
+      "physical rays vs raw templates": {
+        "delta": 0.101878612716763,
+        "ci95": [
+          -0.07710401702764913,
+          0.2643069726040515
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs shuffled physics": {
+        "delta": 0.29696531791907516,
+        "ci95": [
+          0.09565001329610424,
+          0.46120747280103264
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs masked face": {
+        "delta": 0.3171965317919075,
+        "ci95": [
+          0.13360586875211,
+          0.46884072758118467
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs scratch face": {
+        "delta": 0.35765895953757226,
+        "ci95": [
+          0.15625,
+          0.5293059323459388
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs scratch face+raw": {
+        "delta": 0.2915462427745665,
+        "ci95": [
+          0.09075582030009527,
+          0.45429905335628207
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs scratch face+ray": {
+        "delta": 0.3247832369942196,
+        "ci95": [
+          0.13114994345312894,
+          0.48657270052178125
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs imagenet face": {
+        "delta": 0.3125,
+        "ci95": [
+          0.11081179211892402,
+          0.484127956081081
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs imagenet face+raw": {
+        "delta": 0.2604768786127168,
+        "ci95": [
+          0.06932398986992057,
+          0.41644054500412864
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs imagenet face+ray": {
+        "delta": 0.27239884393063585,
+        "ci95": [
+          0.08241506968641114,
+          0.42934046920821106
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs scratch raw": {
+        "delta": 0.18063583815028902,
+        "ci95": [
+          -0.047952715693342945,
+          0.3702658002289434
+        ],
+        "people": 10,
+        "environments": 173
+      },
+      "physical rays vs scratch ray": {
+        "delta": 0.18316473988439305,
+        "ci95": [
+          0.02946736144188895,
+          0.32165771915871316
+        ],
+        "people": 10,
+        "environments": 173
+      }
+    }
+  }
+}

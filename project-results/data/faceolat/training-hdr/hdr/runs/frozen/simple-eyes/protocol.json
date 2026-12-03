@@ -1,0 +1,12 @@
+{
+  "code": "bcc9f62af3529dc647b7650ae55d9a8a73808de995ab7a3f168ada83b6a00dfe",
+  "examples": "c0c1085e5ae72108f2585dd2a1e84f77e758e12e994432f04b26b66c9a020640",
+  "features": "2000c92425594c799c690e0b611c95b74f110e19fdf5c60a9c8d7d20ca0a54b3",
+  "task": "hdr",
+  "regime": "frozen",
+  "mode": "simple-eyes",
+  "epochs": 120,
+  "effective_batch": 256,
+  "microbatch": 64,
+  "seed": 492607
+}

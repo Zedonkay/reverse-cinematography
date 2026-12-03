@@ -1,0 +1,241 @@
+{
+  "models": {
+    "portrait": {
+      "4": {
+        "pairs": 800,
+        "median_deg": 20.10996566554077,
+        "mean_deg": 21.496314156884118,
+        "within_15deg": 0.3125,
+        "selected_epochs": [
+          4,
+          3
+        ],
+        "realized_median_deg": 19.857377538337964,
+        "zero_difference_count": 0
+      },
+      "20": {
+        "pairs": 800,
+        "median_deg": 14.568524807627993,
+        "mean_deg": 17.374040086472565,
+        "within_15deg": 0.50875,
+        "selected_epochs": [
+          18,
+          19
+        ],
+        "realized_median_deg": 13.863611467170504,
+        "zero_difference_count": 0
+      },
+      "60": {
+        "pairs": 800,
+        "median_deg": 14.54720890284786,
+        "mean_deg": 16.677699307865204,
+        "within_15deg": 0.52,
+        "selected_epochs": [
+          59,
+          60
+        ],
+        "realized_median_deg": 13.667887819752803,
+        "zero_difference_count": 0
+      }
+    },
+    "nominal": {
+      "4": {
+        "pairs": 800,
+        "median_deg": 62.52348408337319,
+        "mean_deg": 64.73718597712248,
+        "within_15deg": 0.035,
+        "selected_epochs": [
+          4,
+          4
+        ],
+        "realized_median_deg": 61.268923745232506,
+        "zero_difference_count": 10
+      },
+      "20": {
+        "pairs": 800,
+        "median_deg": 41.73569793542346,
+        "mean_deg": 48.505346623738134,
+        "within_15deg": 0.09875,
+        "selected_epochs": [
+          17,
+          17
+        ],
+        "realized_median_deg": 41.36618721092461,
+        "zero_difference_count": 10
+      }
+    },
+    "registered": {
+      "4": {
+        "pairs": 800,
+        "median_deg": 64.28757547086548,
+        "mean_deg": 66.13684326969322,
+        "within_15deg": 0.03625,
+        "selected_epochs": [
+          4,
+          4
+        ],
+        "realized_median_deg": 64.67716711298583,
+        "zero_difference_count": 8
+      },
+      "20": {
+        "pairs": 800,
+        "median_deg": 51.10780852602599,
+        "mean_deg": 57.81506006420504,
+        "within_15deg": 0.095,
+        "selected_epochs": [
+          20,
+          17
+        ],
+        "realized_median_deg": 51.16651028216566,
+        "zero_difference_count": 8
+      },
+      "60": {
+        "pairs": 800,
+        "median_deg": 53.47394457455313,
+        "mean_deg": 58.65402800707196,
+        "within_15deg": 0.0825,
+        "selected_epochs": [
+          54,
+          57
+        ],
+        "realized_median_deg": 52.72975102824903,
+        "zero_difference_count": 8
+      }
+    },
+    "shuffled": {
+      "4": {
+        "pairs": 800,
+        "median_deg": 65.32846070567848,
+        "mean_deg": 66.54107936116841,
+        "within_15deg": 0.01625,
+        "selected_epochs": [
+          4,
+          4
+        ],
+        "realized_median_deg": 65.52987708137479,
+        "zero_difference_count": 11
+      },
+      "20": {
+        "pairs": 800,
+        "median_deg": 71.00916018637702,
+        "mean_deg": 74.1789839815044,
+        "within_15deg": 0.025,
+        "selected_epochs": [
+          15,
+          19
+        ],
+        "realized_median_deg": 70.6266776437961,
+        "zero_difference_count": 9
+      }
+    },
+    "portrait-plus-registered": {
+      "4": {
+        "pairs": 800,
+        "median_deg": 19.443650803106053,
+        "mean_deg": 20.800555753604403,
+        "within_15deg": 0.32875,
+        "selected_epochs": [
+          4,
+          3
+        ],
+        "realized_median_deg": 19.213508476934063,
+        "zero_difference_count": 0
+      },
+      "20": {
+        "pairs": 800,
+        "median_deg": 16.57710678759271,
+        "mean_deg": 18.083816210852053,
+        "within_15deg": 0.43875,
+        "selected_epochs": [
+          19,
+          20
+        ],
+        "realized_median_deg": 15.58743247132619,
+        "zero_difference_count": 0
+      }
+    },
+    "portrait-plus-shuffled": {
+      "4": {
+        "pairs": 800,
+        "median_deg": 20.31901446692921,
+        "mean_deg": 21.81069297196551,
+        "within_15deg": 0.295,
+        "selected_epochs": [
+          4,
+          3
+        ],
+        "realized_median_deg": 19.697717300184088,
+        "zero_difference_count": 0
+      },
+      "20": {
+        "pairs": 800,
+        "median_deg": 15.357474195478972,
+        "mean_deg": 17.818466822519582,
+        "within_15deg": 0.4825,
+        "selected_epochs": [
+          14,
+          19
+        ],
+        "realized_median_deg": 14.674040462710401,
+        "zero_difference_count": 0
+      }
+    }
+  },
+  "contrasts": {
+    "registration": {
+      "median_difference_deg": 9.372110590602531,
+      "subject_bootstrap_95_deg": [
+        -3.301078826057215,
+        22.5369641328106
+      ]
+    },
+    "eye_order": {
+      "median_difference_deg": -19.901351660351025,
+      "subject_bootstrap_95_deg": [
+        -27.259169287781212,
+        -10.941073766951066
+      ]
+    },
+    "extra_eyes": {
+      "median_difference_deg": 2.0085819799647187,
+      "subject_bootstrap_95_deg": [
+        -0.9045829491105614,
+        4.088727726182651
+      ]
+    },
+    "fusion_order": {
+      "median_difference_deg": 1.21963259211374,
+      "subject_bootstrap_95_deg": [
+        -0.7347011831318044,
+        2.7766235124482277
+      ]
+    }
+  },
+  "frontal_guess": {
+    "pairs": 800,
+    "median_deg": 58.479496191975535,
+    "mean_deg": 55.68032153056427,
+    "within_15deg": 0.0325
+  },
+  "optical": {
+    "coverage": 0.68125,
+    "nominal": {
+      "pairs": 545,
+      "median_deg": 13.84844537698002,
+      "mean_deg": 15.154652445882789,
+      "within_15deg": 0.5669724770642202
+    },
+    "registered": {
+      "pairs": 545,
+      "median_deg": 15.56192992768203,
+      "mean_deg": 18.120357075325426,
+      "within_15deg": 0.48073394495412847
+    }
+  },
+  "lamp_discretization": {
+    "pairs": 800,
+    "median_deg": 4.28975085832402,
+    "mean_deg": 4.407961297879886,
+    "within_15deg": 1.0
+  }
+}

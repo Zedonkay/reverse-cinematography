@@ -1,0 +1,109 @@
+{
+  "held_out_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "expected_folds": 5,
+  "max_second_order_sh_difference": 5.90842148540105e-08,
+  "methods": {
+    "optical solver": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.8187205387205387
+    },
+    "raw-template control": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.7632323232323233
+    },
+    "shuffled optical control": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.48249158249158247
+    }
+  },
+  "comparisons": {
+    "all": {
+      "pairs": 7425,
+      "accuracy": {
+        "optical solver": 0.8187205387205387,
+        "raw-template control": 0.7632323232323233,
+        "shuffled optical control": 0.48249158249158247
+      },
+      "paired": {
+        "optical solver vs raw-template control": {
+          "difference": 0.05548821548821549,
+          "ci95": [
+            -0.19101748526859394,
+            0.2985975170868186
+          ],
+          "subjects": 10,
+          "lighting_families": 22,
+          "panoramas": 297
+        },
+        "optical solver vs shuffled optical control": {
+          "difference": 0.3362289562289562,
+          "ci95": [
+            0.10763491703049798,
+            0.5099991571007724
+          ],
+          "subjects": 10,
+          "lighting_families": 22,
+          "panoramas": 297
+        }
+      }
+    },
+    "both-candidate-difference-in-view": {
+      "pairs": 6682,
+      "accuracy": {
+        "optical solver": 0.8246782400478898,
+        "raw-template control": 0.807467824004789,
+        "shuffled optical control": 0.4787488775815624
+      },
+      "paired": {
+        "optical solver vs raw-template control": {
+          "difference": 0.01721041604310087,
+          "ci95": [
+            -0.23745305780321205,
+            0.2675647901435703
+          ],
+          "subjects": 10,
+          "lighting_families": 20,
+          "panoramas": 297
+        },
+        "optical solver vs shuffled optical control": {
+          "difference": 0.34592936246632744,
+          "ci95": [
+            0.12241927413565407,
+            0.5155341261324371
+          ],
+          "subjects": 10,
+          "lighting_families": 20,
+          "panoramas": 297
+        }
+      }
+    }
+  },
+  "complete": false
+}
