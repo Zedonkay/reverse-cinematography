@@ -330,10 +330,12 @@ def becominglit(config_path, output):
     calibration = spec["calibration"]
     transform = np.asarray(calibration["world_to_cam"])
     center = np.asarray(calibration["subject_center_world"])
+    patterns = metadata["light_pattern"] if "light_pattern" in metadata else metadata["light_patterns"]
+    pattern_key = spec.get("pattern_key", "light_index_durations" if "light_pattern" in metadata else "lights")
     lights = []
     for key in spec["frames"]:
-        pattern = metadata["light_patterns"][mapping[str(key)]]
-        pulses = pattern[spec.get("pattern_key", "lights")]
+        pattern = patterns[mapping[str(key)]]
+        pulses = pattern[pattern_key]
         if len(pulses) != 1 or pulses[0][1] <= 0:
             raise ValueError(f"Frame {key} does not contain one calibrated light")
         light, duration = pulses[0]
