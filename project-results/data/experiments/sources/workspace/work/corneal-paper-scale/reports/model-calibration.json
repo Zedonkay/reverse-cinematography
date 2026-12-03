@@ -1,0 +1,143 @@
+{
+  "portrait and ray architectures": {
+    "folds": [
+      1,
+      2
+    ],
+    "complete": false,
+    "results": {
+      "portrait-rays": {
+        "original": {
+          "joint_matched_test_fpr": 0.21416666666666667,
+          "joint_development_cutoff": 0.23916666666666667,
+          "false_alarms_development_cutoff": 0.15666666666666668,
+          "positive_trials": 1200,
+          "no_fill_trials": 300,
+          "people": 4
+        },
+        "shared pose, matched pixels": {
+          "joint_matched_test_fpr": 0.17833333333333334,
+          "joint_development_cutoff": 0.21833333333333332,
+          "false_alarms_development_cutoff": 0.18666666666666668,
+          "positive_trials": 1200,
+          "no_fill_trials": 300,
+          "people": 4
+        },
+        "personal pose, matched pixels": {
+          "joint_matched_test_fpr": 0.37,
+          "joint_development_cutoff": 0.44166666666666665,
+          "false_alarms_development_cutoff": 0.19666666666666666,
+          "positive_trials": 1200,
+          "no_fill_trials": 300,
+          "people": 4
+        },
+        "matched_pixel_gain_ci95_person_bootstrap": [
+          -0.02147435897435896,
+          0.48880597014925375
+        ]
+      },
+      "rays": {
+        "original": {
+          "joint_matched_test_fpr": 0.077,
+          "joint_development_cutoff": 0.08833333333333333,
+          "false_alarms_development_cutoff": 0.16333333333333333,
+          "positive_trials": 1200,
+          "no_fill_trials": 300,
+          "people": 4
+        },
+        "shared pose, matched pixels": {
+          "joint_matched_test_fpr": 0.05333333333333334,
+          "joint_development_cutoff": 0.058333333333333334,
+          "false_alarms_development_cutoff": 0.26,
+          "positive_trials": 1200,
+          "no_fill_trials": 300,
+          "people": 4
+        },
+        "personal pose, matched pixels": {
+          "joint_matched_test_fpr": 0.16666666666666666,
+          "joint_development_cutoff": 0.06916666666666667,
+          "false_alarms_development_cutoff": 0.30333333333333334,
+          "positive_trials": 1200,
+          "no_fill_trials": 300,
+          "people": 4
+        },
+        "matched_pixel_gain_ci95_person_bootstrap": [
+          -0.02694610778443115,
+          0.25838926174496646
+        ]
+      }
+    }
+  },
+  "cornea-only supervision models": {
+    "folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "complete": true,
+    "results": {
+      "direct": {
+        "original": {
+          "joint_matched_test_fpr": 0.2579065469904963,
+          "joint_development_cutoff": 0.3144139387539599,
+          "false_alarms_development_cutoff": 0.34107708553326294,
+          "positive_trials": 3788,
+          "no_fill_trials": 947,
+          "people": 10
+        },
+        "shared pose, matched pixels": {
+          "joint_matched_test_fpr": 0.2118620204153467,
+          "joint_development_cutoff": 0.22808870116156282,
+          "false_alarms_development_cutoff": 0.2122492080253432,
+          "positive_trials": 3788,
+          "no_fill_trials": 947,
+          "people": 10
+        },
+        "personal pose, matched pixels": {
+          "joint_matched_test_fpr": 0.32675994368180217,
+          "joint_development_cutoff": 0.31573389651531153,
+          "false_alarms_development_cutoff": 0.33368532206969376,
+          "positive_trials": 3788,
+          "no_fill_trials": 947,
+          "people": 10
+        },
+        "matched_pixel_gain_ci95_person_bootstrap": [
+          0.016250076046678847,
+          0.22676513863120998
+        ]
+      },
+      "paired-optics": {
+        "original": {
+          "joint_matched_test_fpr": 0.2605596620908131,
+          "joint_development_cutoff": 0.26689545934530096,
+          "false_alarms_development_cutoff": 0.2375923970432946,
+          "positive_trials": 3788,
+          "no_fill_trials": 947,
+          "people": 10
+        },
+        "shared pose, matched pixels": {
+          "joint_matched_test_fpr": 0.221583949313622,
+          "joint_development_cutoff": 0.21013727560718057,
+          "false_alarms_development_cutoff": 0.07391763463569166,
+          "positive_trials": 3788,
+          "no_fill_trials": 947,
+          "people": 10
+        },
+        "personal pose, matched pixels": {
+          "joint_matched_test_fpr": 0.3942713833157339,
+          "joint_development_cutoff": 0.32761351636747627,
+          "false_alarms_development_cutoff": 0.191129883843717,
+          "positive_trials": 3788,
+          "no_fill_trials": 947,
+          "people": 10
+        },
+        "matched_pixel_gain_ci95_person_bootstrap": [
+          0.06879899497487436,
+          0.2984246711690456
+        ]
+      }
+    }
+  }
+}

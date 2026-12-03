@@ -1,0 +1,27 @@
+{
+  "0.75": {
+    "before_rotation_deg": 24.4868613345516,
+    "after_rotation_deg": 9.382328395213477,
+    "matched_glints": 336
+  },
+  "1.0": {
+    "before_rotation_deg": 25.931329603688383,
+    "after_rotation_deg": 9.895549732656413,
+    "matched_glints": 336
+  },
+  "1.5": {
+    "before_rotation_deg": 26.91410261575961,
+    "after_rotation_deg": 10.254422790965146,
+    "matched_glints": 336
+  },
+  "2.0": {
+    "before_rotation_deg": 27.26883599271203,
+    "after_rotation_deg": 10.144499506752858,
+    "matched_glints": 336
+  },
+  "3.0": {
+    "before_rotation_deg": 27.627019179065236,
+    "after_rotation_deg": 9.910726464959641,
+    "matched_glints": 336
+  }
+}

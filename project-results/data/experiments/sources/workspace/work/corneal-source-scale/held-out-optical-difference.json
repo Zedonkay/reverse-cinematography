@@ -1,0 +1,398 @@
+{
+  "split": "test",
+  "scope": "The intended key direction excludes nearby candidates. The differential methods also receive a matched no-fill render.",
+  "folds": {
+    "fold-1": {
+      "0.06": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 7,
+          "matched_contrast_difference": 55,
+          "matched_rms_contrast_difference": 58
+        },
+        "by_person": {
+          "038": {
+            "portraits": 149,
+            "eligible": 149,
+            "correct": {
+              "single_image_contrast": 1,
+              "matched_contrast_difference": 55,
+              "matched_rms_contrast_difference": 58
+            }
+          },
+          "053": {
+            "portraits": 148,
+            "eligible": 142,
+            "correct": {
+              "single_image_contrast": 6,
+              "matched_contrast_difference": 0,
+              "matched_rms_contrast_difference": 0
+            }
+          }
+        }
+      },
+      "0.12": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 14,
+          "matched_contrast_difference": 58,
+          "matched_rms_contrast_difference": 59
+        },
+        "by_person": {
+          "038": {
+            "portraits": 149,
+            "eligible": 149,
+            "correct": {
+              "single_image_contrast": 8,
+              "matched_contrast_difference": 58,
+              "matched_rms_contrast_difference": 59
+            }
+          },
+          "053": {
+            "portraits": 148,
+            "eligible": 142,
+            "correct": {
+              "single_image_contrast": 6,
+              "matched_contrast_difference": 0,
+              "matched_rms_contrast_difference": 0
+            }
+          }
+        }
+      },
+      "0.25": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 21,
+          "matched_contrast_difference": 59,
+          "matched_rms_contrast_difference": 59
+        },
+        "by_person": {
+          "038": {
+            "portraits": 149,
+            "eligible": 149,
+            "correct": {
+              "single_image_contrast": 15,
+              "matched_contrast_difference": 59,
+              "matched_rms_contrast_difference": 59
+            }
+          },
+          "053": {
+            "portraits": 148,
+            "eligible": 142,
+            "correct": {
+              "single_image_contrast": 6,
+              "matched_contrast_difference": 0,
+              "matched_rms_contrast_difference": 0
+            }
+          }
+        }
+      },
+      "0.5": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 42,
+          "matched_contrast_difference": 59,
+          "matched_rms_contrast_difference": 59
+        },
+        "by_person": {
+          "038": {
+            "portraits": 149,
+            "eligible": 149,
+            "correct": {
+              "single_image_contrast": 37,
+              "matched_contrast_difference": 59,
+              "matched_rms_contrast_difference": 59
+            }
+          },
+          "053": {
+            "portraits": 148,
+            "eligible": 142,
+            "correct": {
+              "single_image_contrast": 5,
+              "matched_contrast_difference": 0,
+              "matched_rms_contrast_difference": 0
+            }
+          }
+        }
+      }
+    },
+    "fold-2": {
+      "0.06": {
+        "portraits": 297,
+        "eligible": 263,
+        "correct": {
+          "single_image_contrast": 0,
+          "matched_contrast_difference": 48,
+          "matched_rms_contrast_difference": 48
+        },
+        "by_person": {
+          "028": {
+            "portraits": 149,
+            "eligible": 125,
+            "correct": {
+              "single_image_contrast": 0,
+              "matched_contrast_difference": 37,
+              "matched_rms_contrast_difference": 37
+            }
+          },
+          "031": {
+            "portraits": 148,
+            "eligible": 138,
+            "correct": {
+              "single_image_contrast": 0,
+              "matched_contrast_difference": 11,
+              "matched_rms_contrast_difference": 11
+            }
+          }
+        }
+      },
+      "0.12": {
+        "portraits": 297,
+        "eligible": 263,
+        "correct": {
+          "single_image_contrast": 10,
+          "matched_contrast_difference": 48,
+          "matched_rms_contrast_difference": 52
+        },
+        "by_person": {
+          "028": {
+            "portraits": 149,
+            "eligible": 125,
+            "correct": {
+              "single_image_contrast": 10,
+              "matched_contrast_difference": 37,
+              "matched_rms_contrast_difference": 41
+            }
+          },
+          "031": {
+            "portraits": 148,
+            "eligible": 138,
+            "correct": {
+              "single_image_contrast": 0,
+              "matched_contrast_difference": 11,
+              "matched_rms_contrast_difference": 11
+            }
+          }
+        }
+      },
+      "0.25": {
+        "portraits": 297,
+        "eligible": 263,
+        "correct": {
+          "single_image_contrast": 22,
+          "matched_contrast_difference": 48,
+          "matched_rms_contrast_difference": 56
+        },
+        "by_person": {
+          "028": {
+            "portraits": 149,
+            "eligible": 125,
+            "correct": {
+              "single_image_contrast": 21,
+              "matched_contrast_difference": 37,
+              "matched_rms_contrast_difference": 45
+            }
+          },
+          "031": {
+            "portraits": 148,
+            "eligible": 138,
+            "correct": {
+              "single_image_contrast": 1,
+              "matched_contrast_difference": 11,
+              "matched_rms_contrast_difference": 11
+            }
+          }
+        }
+      },
+      "0.5": {
+        "portraits": 297,
+        "eligible": 263,
+        "correct": {
+          "single_image_contrast": 29,
+          "matched_contrast_difference": 50,
+          "matched_rms_contrast_difference": 62
+        },
+        "by_person": {
+          "028": {
+            "portraits": 149,
+            "eligible": 125,
+            "correct": {
+              "single_image_contrast": 26,
+              "matched_contrast_difference": 39,
+              "matched_rms_contrast_difference": 51
+            }
+          },
+          "031": {
+            "portraits": 148,
+            "eligible": 138,
+            "correct": {
+              "single_image_contrast": 3,
+              "matched_contrast_difference": 11,
+              "matched_rms_contrast_difference": 11
+            }
+          }
+        }
+      }
+    },
+    "fold-3": {
+      "0.06": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 3,
+          "matched_contrast_difference": 65,
+          "matched_rms_contrast_difference": 85
+        },
+        "by_person": {
+          "040": {
+            "portraits": 149,
+            "eligible": 144,
+            "correct": {
+              "single_image_contrast": 1,
+              "matched_contrast_difference": 7,
+              "matched_rms_contrast_difference": 20
+            }
+          },
+          "051": {
+            "portraits": 148,
+            "eligible": 147,
+            "correct": {
+              "single_image_contrast": 2,
+              "matched_contrast_difference": 58,
+              "matched_rms_contrast_difference": 65
+            }
+          }
+        }
+      },
+      "0.12": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 10,
+          "matched_contrast_difference": 70,
+          "matched_rms_contrast_difference": 90
+        },
+        "by_person": {
+          "040": {
+            "portraits": 149,
+            "eligible": 144,
+            "correct": {
+              "single_image_contrast": 1,
+              "matched_contrast_difference": 11,
+              "matched_rms_contrast_difference": 24
+            }
+          },
+          "051": {
+            "portraits": 148,
+            "eligible": 147,
+            "correct": {
+              "single_image_contrast": 9,
+              "matched_contrast_difference": 59,
+              "matched_rms_contrast_difference": 66
+            }
+          }
+        }
+      },
+      "0.25": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 25,
+          "matched_contrast_difference": 72,
+          "matched_rms_contrast_difference": 92
+        },
+        "by_person": {
+          "040": {
+            "portraits": 149,
+            "eligible": 144,
+            "correct": {
+              "single_image_contrast": 4,
+              "matched_contrast_difference": 11,
+              "matched_rms_contrast_difference": 24
+            }
+          },
+          "051": {
+            "portraits": 148,
+            "eligible": 147,
+            "correct": {
+              "single_image_contrast": 21,
+              "matched_contrast_difference": 61,
+              "matched_rms_contrast_difference": 68
+            }
+          }
+        }
+      },
+      "0.5": {
+        "portraits": 297,
+        "eligible": 291,
+        "correct": {
+          "single_image_contrast": 47,
+          "matched_contrast_difference": 76,
+          "matched_rms_contrast_difference": 92
+        },
+        "by_person": {
+          "040": {
+            "portraits": 149,
+            "eligible": 144,
+            "correct": {
+              "single_image_contrast": 8,
+              "matched_contrast_difference": 15,
+              "matched_rms_contrast_difference": 24
+            }
+          },
+          "051": {
+            "portraits": 148,
+            "eligible": 147,
+            "correct": {
+              "single_image_contrast": 39,
+              "matched_contrast_difference": 61,
+              "matched_rms_contrast_difference": 68
+            }
+          }
+        }
+      }
+    }
+  },
+  "pooled": {
+    "0.06": {
+      "portraits": 891,
+      "eligible": 845,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.011834319526627219,
+        "matched_contrast_difference": 0.19881656804733727,
+        "matched_rms_contrast_difference": 0.22603550295857988
+      }
+    },
+    "0.12": {
+      "portraits": 891,
+      "eligible": 845,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.040236686390532544,
+        "matched_contrast_difference": 0.20828402366863905,
+        "matched_rms_contrast_difference": 0.2378698224852071
+      }
+    },
+    "0.25": {
+      "portraits": 891,
+      "eligible": 845,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.08047337278106509,
+        "matched_contrast_difference": 0.2118343195266272,
+        "matched_rms_contrast_difference": 0.24497041420118343
+      }
+    },
+    "0.5": {
+      "portraits": 891,
+      "eligible": 845,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.13964497041420118,
+        "matched_contrast_difference": 0.21893491124260356,
+        "matched_rms_contrast_difference": 0.25207100591715975
+      }
+    }
+  }
+}

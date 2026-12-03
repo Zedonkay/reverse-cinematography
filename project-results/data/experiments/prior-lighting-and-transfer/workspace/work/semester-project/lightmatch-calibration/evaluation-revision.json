@@ -1,0 +1,5 @@
+{
+  "original_stage_and_train_code": "d78b3a29f82b49524dcb1e482532fa49c61eb24f439dbc1fb2794cde218ca31b",
+  "current_code": "ea75fd5029f1d0e2116463f20962fef6c26782ee78f79bf7c57bafc04671457d",
+  "changes": "Only evaluator changed. An identically zero signed lamp vector uses the fixed frontal prior. No checkpoint selection, staged image, or cached feature change."
+}

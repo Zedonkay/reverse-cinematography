@@ -1,0 +1,364 @@
+{
+  "held_out_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "expected_folds": 5,
+  "max_second_order_sh_difference": 6.253436879433139e-08,
+  "methods": {
+    "optical solver": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.8148148148148148
+    },
+    "raw-template control": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.7173737373737373
+    },
+    "shuffled optical control": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.5496969696969697
+    },
+    "second-order SH matching": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.5
+    },
+    "scratch explicit-cornea": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.7528619528619529
+    },
+    "scratch hybrid": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.7986531986531986
+    },
+    "scratch implicit-hybrid": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.49168350168350167
+    },
+    "scratch implicit-iris": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.53
+    },
+    "scratch portrait": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.5066329966329967
+    },
+    "portrait plus fixed optical score": {
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "test_pairs": 7425,
+      "accuracy": 0.8220875420875421
+    }
+  },
+  "comparisons": {
+    "all": {
+      "pairs": 7425,
+      "accuracy": {
+        "optical solver": 0.8148148148148148,
+        "raw-template control": 0.7173737373737373,
+        "shuffled optical control": 0.5496969696969697,
+        "second-order SH matching": 0.5,
+        "scratch explicit-cornea": 0.7528619528619529,
+        "scratch hybrid": 0.7986531986531986,
+        "scratch implicit-hybrid": 0.49168350168350167,
+        "scratch implicit-iris": 0.53,
+        "scratch portrait": 0.5066329966329967,
+        "portrait plus fixed optical score": 0.8220875420875421
+      },
+      "paired": {
+        "optical solver vs scratch portrait": {
+          "difference": 0.30818181818181817,
+          "ci95": [
+            0.08123552828562355,
+            0.4777726043926661
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "portrait plus fixed optical score vs scratch portrait": {
+          "difference": 0.31545454545454543,
+          "ci95": [
+            0.09191730539502745,
+            0.4805291297786707
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "scratch explicit-cornea vs scratch portrait": {
+          "difference": 0.24622895622895624,
+          "ci95": [
+            0.01044434308054767,
+            0.4198176889516056
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "scratch hybrid vs scratch portrait": {
+          "difference": 0.292020202020202,
+          "ci95": [
+            0.044976593096036355,
+            0.4690377090115364
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "scratch hybrid vs scratch explicit-cornea": {
+          "difference": 0.04579124579124579,
+          "ci95": [
+            -0.024618606946712033,
+            0.12515341561308443
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "scratch explicit-cornea vs scratch implicit-iris": {
+          "difference": 0.22286195286195287,
+          "ci95": [
+            -0.07989563588601008,
+            0.4400669573556346
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "scratch hybrid vs scratch implicit-hybrid": {
+          "difference": 0.30696969696969695,
+          "ci95": [
+            0.05237977407180005,
+            0.4897294637633912
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "optical solver vs raw-template control": {
+          "difference": 0.09744107744107744,
+          "ci95": [
+            -0.12307355798853828,
+            0.30295857151264555
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "optical solver vs shuffled optical control": {
+          "difference": 0.26511784511784514,
+          "ci95": [
+            0.021881862099253406,
+            0.4656211259333738
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        },
+        "optical solver vs second-order SH matching": {
+          "difference": 0.3148148148148148,
+          "ci95": [
+            0.09203622807128095,
+            0.4815991318550267
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 297
+        }
+      }
+    },
+    "both-candidate-difference-in-view": {
+      "pairs": 6309,
+      "accuracy": {
+        "optical solver": 0.8147091456649231,
+        "raw-template control": 0.7645427167538437,
+        "shuffled optical control": 0.5350293231890949,
+        "second-order SH matching": 0.5,
+        "scratch explicit-cornea": 0.7571722935488984,
+        "scratch hybrid": 0.791963861150737,
+        "scratch implicit-hybrid": 0.4902916468537011,
+        "scratch implicit-iris": 0.5446584244729751,
+        "scratch portrait": 0.5087969567284831,
+        "portrait plus fixed optical score": 0.8171659533999049
+      },
+      "paired": {
+        "optical solver vs scratch portrait": {
+          "difference": 0.30591218893644,
+          "ci95": [
+            0.05859428040454772,
+            0.47714925387774076
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "portrait plus fixed optical score vs scratch portrait": {
+          "difference": 0.30836899667142176,
+          "ci95": [
+            0.05846700861115997,
+            0.48097811261211176
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "scratch explicit-cornea vs scratch portrait": {
+          "difference": 0.2483753368204153,
+          "ci95": [
+            -0.002903501531659767,
+            0.4312161489936677
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "scratch hybrid vs scratch portrait": {
+          "difference": 0.2831669044222539,
+          "ci95": [
+            0.0067200170376121495,
+            0.47433167001323595
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "scratch hybrid vs scratch explicit-cornea": {
+          "difference": 0.034791567601838644,
+          "ci95": [
+            -0.04560430145039678,
+            0.11076409462723658
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "scratch explicit-cornea vs scratch implicit-iris": {
+          "difference": 0.2125138690759233,
+          "ci95": [
+            -0.12074671055196831,
+            0.4428620496022125
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "scratch hybrid vs scratch implicit-hybrid": {
+          "difference": 0.301672214297036,
+          "ci95": [
+            0.015491218513351099,
+            0.5006166418356031
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "optical solver vs raw-template control": {
+          "difference": 0.05016642891107941,
+          "ci95": [
+            -0.171624007067346,
+            0.25410524922243655
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "optical solver vs shuffled optical control": {
+          "difference": 0.2796798224758282,
+          "ci95": [
+            0.044425231568022305,
+            0.47086589749123836
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        },
+        "optical solver vs second-order SH matching": {
+          "difference": 0.31470914566492314,
+          "ci95": [
+            0.07677030202854923,
+            0.48371824393062696
+          ],
+          "subjects": 10,
+          "lighting_families": 25,
+          "panoramas": 297
+        }
+      }
+    }
+  },
+  "primary_differences_exclude_zero_in_favor_of_cornea": {
+    "scratch explicit-cornea vs scratch portrait": true,
+    "scratch hybrid vs scratch portrait": true
+  },
+  "complete": false
+}

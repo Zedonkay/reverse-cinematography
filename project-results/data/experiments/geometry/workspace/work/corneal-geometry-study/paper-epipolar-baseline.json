@@ -1,0 +1,18 @@
+{
+  "method": "Mutual epipolar matching and ray triangulation",
+  "missing_depth_mm": 2356.0,
+  "test": {
+    "scenes": 8192,
+    "mae_mm": 799.3594360351562,
+    "abs_rel": 0.5209647417068481,
+    "rgb_psnr_db": 13.477428436279297,
+    "depth_coverage": 0.03432019427418709,
+    "near_mae_mm": 1787.7074763714008,
+    "mid_mae_mm": 1137.7782977799613,
+    "far_mae_mm": 695.4356128543114,
+    "ordering_accuracy": 0.22903281819760374,
+    "observed_pixels": 647772,
+    "observed_pixel_mae_mm": 1726.219482421875,
+    "observed_pixel_abs_rel": 0.7248973250389099
+  }
+}

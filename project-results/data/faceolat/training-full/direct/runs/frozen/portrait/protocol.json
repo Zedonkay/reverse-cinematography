@@ -1,0 +1,17 @@
+{
+  "task": "direct",
+  "mode": "portrait",
+  "regime": "frozen",
+  "batch": 256,
+  "micro": 64,
+  "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+  "phases": [
+    [
+      "base",
+      20,
+      0.0003
+    ]
+  ],
+  "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+  "code": "7dfdf447e39ff38eaf559bcd6e8331f342dd5d6f5674e8b78204562cf72382cd"
+}

@@ -1,0 +1,313 @@
+{
+  "full": {
+    "n": 150,
+    "accepted": 22,
+    "coverage": 0.14666666666666667,
+    "face_error_deg": 26.39049533137254,
+    "correction_error_deg": 26.343135458574466,
+    "accepted_face_error_deg": 27.68271555957061,
+    "accepted_correction_error_deg": 27.35980733594736
+  },
+  "paired": {
+    "n": 99,
+    "accepted": 22,
+    "coverage": 0.2222222222222222,
+    "face_error_deg": 25.64797162765023,
+    "correction_error_deg": 25.576214244622843,
+    "accepted_face_error_deg": 27.68271555957061,
+    "accepted_correction_error_deg": 27.35980733594736
+  },
+  "paired_fixed_fusion_error_deg": 25.659022144196054,
+  "paired_dense_cornea_error_deg": 55.450627756953665,
+  "measurement_status": {
+    "unstable ray support": 14,
+    "measured": 100,
+    "outside traced front hemisphere": 36,
+    "fit rejected": 31,
+    "no compact highlight": 15,
+    "excluded at label qualification": 2
+  },
+  "rule_sweep": [
+    {
+      "rule": [
+        5,
+        false,
+        0.25
+      ],
+      "n": 150,
+      "accepted": 8,
+      "coverage": 0.05333333333333334,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.308703926681666,
+      "accepted_face_error_deg": 32.413619941275016,
+      "accepted_correction_error_deg": 30.880031103321098
+    },
+    {
+      "rule": [
+        5,
+        false,
+        0.5
+      ],
+      "n": 150,
+      "accepted": 8,
+      "coverage": 0.05333333333333334,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.26483245582625,
+      "accepted_face_error_deg": 32.413619941275016,
+      "accepted_correction_error_deg": 30.057441024782104
+    },
+    {
+      "rule": [
+        5,
+        false,
+        1.0
+      ],
+      "n": 150,
+      "accepted": 8,
+      "coverage": 0.05333333333333334,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.353016767802195,
+      "accepted_face_error_deg": 32.413619941275016,
+      "accepted_correction_error_deg": 31.710896874331034
+    },
+    {
+      "rule": [
+        5,
+        true,
+        0.25
+      ],
+      "n": 150,
+      "accepted": 0,
+      "coverage": 0.0,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.39049533137254,
+      "accepted_face_error_deg": null,
+      "accepted_correction_error_deg": null
+    },
+    {
+      "rule": [
+        5,
+        true,
+        0.5
+      ],
+      "n": 150,
+      "accepted": 0,
+      "coverage": 0.0,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.39049533137254,
+      "accepted_face_error_deg": null,
+      "accepted_correction_error_deg": null
+    },
+    {
+      "rule": [
+        5,
+        true,
+        1.0
+      ],
+      "n": 150,
+      "accepted": 0,
+      "coverage": 0.0,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.39049533137254,
+      "accepted_face_error_deg": null,
+      "accepted_correction_error_deg": null
+    },
+    {
+      "rule": [
+        10,
+        false,
+        0.25
+      ],
+      "n": 150,
+      "accepted": 25,
+      "coverage": 0.16666666666666666,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.183233663302854,
+      "accepted_face_error_deg": 27.88989033743772,
+      "accepted_correction_error_deg": 26.64632032901961
+    },
+    {
+      "rule": [
+        10,
+        false,
+        0.5
+      ],
+      "n": 150,
+      "accepted": 25,
+      "coverage": 0.16666666666666666,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.100649366467636,
+      "accepted_face_error_deg": 27.88989033743772,
+      "accepted_correction_error_deg": 26.150814548008274
+    },
+    {
+      "rule": [
+        10,
+        false,
+        1.0
+      ],
+      "n": 150,
+      "accepted": 25,
+      "coverage": 0.16666666666666666,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.417581843033677,
+      "accepted_face_error_deg": 27.88989033743772,
+      "accepted_correction_error_deg": 28.052409407404554
+    },
+    {
+      "rule": [
+        10,
+        true,
+        0.25
+      ],
+      "n": 150,
+      "accepted": 6,
+      "coverage": 0.04,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.249764310974783,
+      "accepted_face_error_deg": 29.4095528765107,
+      "accepted_correction_error_deg": 25.891277366566694
+    },
+    {
+      "rule": [
+        10,
+        true,
+        0.5
+      ],
+      "n": 150,
+      "accepted": 6,
+      "coverage": 0.04,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.159365441163086,
+      "accepted_face_error_deg": 29.4095528765107,
+      "accepted_correction_error_deg": 23.63130562127442
+    },
+    {
+      "rule": [
+        10,
+        true,
+        1.0
+      ],
+      "n": 150,
+      "accepted": 6,
+      "coverage": 0.04,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.097853414666865,
+      "accepted_face_error_deg": 29.4095528765107,
+      "accepted_correction_error_deg": 22.093504958868788
+    },
+    {
+      "rule": [
+        20,
+        false,
+        0.25
+      ],
+      "n": 150,
+      "accepted": 31,
+      "coverage": 0.20666666666666667,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.274737032281905,
+      "accepted_face_error_deg": 26.357088615689502,
+      "accepted_correction_error_deg": 25.796967813638055
+    },
+    {
+      "rule": [
+        20,
+        false,
+        0.5
+      ],
+      "n": 150,
+      "accepted": 31,
+      "coverage": 0.20666666666666667,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.342440557862204,
+      "accepted_face_error_deg": 26.357088615689502,
+      "accepted_correction_error_deg": 26.124565518058866
+    },
+    {
+      "rule": [
+        20,
+        false,
+        1.0
+      ],
+      "n": 150,
+      "accepted": 31,
+      "coverage": 0.20666666666666667,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 27.06175684970173,
+      "accepted_face_error_deg": 26.357088615689502,
+      "accepted_correction_error_deg": 29.605128220508167
+    },
+    {
+      "rule": [
+        20,
+        true,
+        0.25
+      ],
+      "n": 150,
+      "accepted": 8,
+      "coverage": 0.05333333333333334,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.2689402301256,
+      "accepted_face_error_deg": 24.821884653017882,
+      "accepted_correction_error_deg": 22.542726504637834
+    },
+    {
+      "rule": [
+        20,
+        true,
+        0.5
+      ],
+      "n": 150,
+      "accepted": 8,
+      "coverage": 0.05333333333333334,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.227245116778985,
+      "accepted_face_error_deg": 24.821884653017882,
+      "accepted_correction_error_deg": 21.76094312938871
+    },
+    {
+      "rule": [
+        20,
+        true,
+        1.0
+      ],
+      "n": 150,
+      "accepted": 8,
+      "coverage": 0.05333333333333334,
+      "face_error_deg": 26.39049533137254,
+      "correction_error_deg": 26.277073965546887,
+      "accepted_face_error_deg": 24.821884653017882,
+      "accepted_correction_error_deg": 22.69523404378684
+    }
+  ],
+  "by_fold": {
+    "1": {
+      "n": 64,
+      "accepted": 14,
+      "coverage": 0.21875,
+      "face_error_deg": 26.310732694264587,
+      "correction_error_deg": 26.167143024143034,
+      "accepted_face_error_deg": 34.083434973229394,
+      "accepted_correction_error_deg": 33.42702505267371
+    },
+    "2": {
+      "n": 48,
+      "accepted": 1,
+      "coverage": 0.020833333333333332,
+      "face_error_deg": 34.781098300329596,
+      "correction_error_deg": 34.52531029265023,
+      "accepted_face_error_deg": 26.174755445367953,
+      "accepted_correction_error_deg": 13.896931076758793
+    },
+    "3": {
+      "n": 38,
+      "accepted": 7,
+      "coverage": 0.18421052631578946,
+      "face_error_deg": 15.926176022555966,
+      "correction_error_deg": 16.304165031415888,
+      "accepted_face_error_deg": 15.096699605710572,
+      "accepted_correction_error_deg": 17.14863993952157
+    }
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "portrait-rays/seed-0 vs portrait/seed-0": {
+    "single / direction_error": {
+      "pairs": 1485,
+      "difference": -0.1803554591570723,
+      "ci95": [
+        -2.355073747733553,
+        1.6614940897598998
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "single / width_error": {
+      "pairs": 1485,
+      "difference": 0.14148246886154622,
+      "ci95": [
+        -1.5207693751497604,
+        1.6533256216847776
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / weighted_recall": {
+      "pairs": 5940,
+      "difference": -0.015100722710785601,
+      "ci95": [
+        -0.1255743851847608,
+        0.07818036863673346
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / both_found": {
+      "pairs": 5940,
+      "difference": 0.00202020202020202,
+      "ci95": [
+        -0.020719348345398764,
+        0.02597421343091089
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "fill outside either eye / both_found": {
+      "pairs": 352,
+      "difference": 0.011363636363636364,
+      "ci95": [
+        0.0,
+        0.14285714285714285
+      ],
+      "subjects": 9,
+      "lighting_families": 25,
+      "panoramas": 81
+    },
+    "fill within either eye / both_found": {
+      "pairs": 5588,
+      "difference": 0.0014316392269148174,
+      "ci95": [
+        -0.02212876327065191,
+        0.02590619910733701
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "no fill / second_reported": {
+      "pairs": 1485,
+      "difference": -0.08417508417508418,
+      "ci95": [
+        -0.285344830639962,
+        0.114692408118832
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "6% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.0026936026936026937,
+      "ci95": [
+        -0.01950085430661301,
+        0.010670666421939735
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "12% fill / both_found": {
+      "pairs": 1485,
+      "difference": 0.0,
+      "ci95": [
+        -0.021795820016263394,
+        0.031069733924369042
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "25% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.003367003367003367,
+      "ci95": [
+        -0.03319451183732425,
+        0.02605981296931873
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "50% fill / both_found": {
+      "pairs": 1485,
+      "difference": 0.014141414141414142,
+      "ci95": [
+        -0.03179796563408754,
+        0.07889998099758261
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "18 degree key / width_error": {
+      "pairs": 369,
+      "difference": -5.214761656006893,
+      "ci95": [
+        -8.39922715488581,
+        -1.7231756535613365
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 222
+    },
+    "30 degree key / width_error": {
+      "pairs": 379,
+      "difference": -0.8975860328695096,
+      "ci95": [
+        -3.1021508350278864,
+        1.0762418908115328
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    },
+    "42 degree key / width_error": {
+      "pairs": 373,
+      "difference": 1.6581524815691515,
+      "ci95": [
+        -0.45281343470090046,
+        3.7118578283824797
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 226
+    },
+    "54 degree key / width_error": {
+      "pairs": 364,
+      "difference": 5.099018538896127,
+      "ci95": [
+        2.43152013573666,
+        8.523426538984372
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    }
+  },
+  "portrait-raw/seed-0 vs portrait/seed-0": {
+    "single / direction_error": {
+      "pairs": 1485,
+      "difference": 0.7196679050356268,
+      "ci95": [
+        -2.138561847213947,
+        3.6352289063457004
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "single / width_error": {
+      "pairs": 1485,
+      "difference": 1.3677013100645958,
+      "ci95": [
+        -0.948357058227734,
+        3.912733570802893
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / weighted_recall": {
+      "pairs": 5940,
+      "difference": -0.024162030608571493,
+      "ci95": [
+        -0.1883243631900528,
+        0.13871734715769599
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / both_found": {
+      "pairs": 5940,
+      "difference": 0.02744107744107744,
+      "ci95": [
+        -0.01776944341087019,
+        0.09609830397799975
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "fill outside either eye / both_found": {
+      "pairs": 352,
+      "difference": 0.022727272727272728,
+      "ci95": [
+        0.0,
+        0.09135607798165123
+      ],
+      "subjects": 9,
+      "lighting_families": 25,
+      "panoramas": 81
+    },
+    "fill within either eye / both_found": {
+      "pairs": 5588,
+      "difference": 0.02773801002147459,
+      "ci95": [
+        -0.01853196298953849,
+        0.101174128101945
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "no fill / second_reported": {
+      "pairs": 1485,
+      "difference": -0.04579124579124579,
+      "ci95": [
+        -0.2819245627232719,
+        0.18297600368359576
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "6% fill / both_found": {
+      "pairs": 1485,
+      "difference": 0.01818181818181818,
+      "ci95": [
+        -0.012365409328891004,
+        0.07215282460478006
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "12% fill / both_found": {
+      "pairs": 1485,
+      "difference": 0.026936026936026935,
+      "ci95": [
+        -0.016704124667447418,
+        0.10149314686776152
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "25% fill / both_found": {
+      "pairs": 1485,
+      "difference": 0.027609427609427608,
+      "ci95": [
+        -0.02531056210461295,
+        0.1084910218952802
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "50% fill / both_found": {
+      "pairs": 1485,
+      "difference": 0.037037037037037035,
+      "ci95": [
+        -0.03179488788885127,
+        0.12369785828474204
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "18 degree key / width_error": {
+      "pairs": 369,
+      "difference": -3.9717047410033515,
+      "ci95": [
+        -8.526689668492232,
+        1.0497719990872165
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 222
+    },
+    "30 degree key / width_error": {
+      "pairs": 379,
+      "difference": -0.314945070738817,
+      "ci95": [
+        -2.806973689454102,
+        2.103036802554798
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    },
+    "42 degree key / width_error": {
+      "pairs": 373,
+      "difference": 2.392026663125373,
+      "ci95": [
+        -0.6964721925279002,
+        6.377114085866967
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 226
+    },
+    "54 degree key / width_error": {
+      "pairs": 364,
+      "difference": 7.482784976209915,
+      "ci95": [
+        3.464079901033247,
+        12.106690583108213
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    }
+  },
+  "rays/seed-0 vs raw/seed-0": {
+    "single / direction_error": {
+      "pairs": 1485,
+      "difference": 3.4116236324122786,
+      "ci95": [
+        -3.5019279733613473,
+        12.101847080064628
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "single / width_error": {
+      "pairs": 1485,
+      "difference": 0.22770529480816745,
+      "ci95": [
+        -1.983425030265043,
+        2.507153239857141
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / weighted_recall": {
+      "pairs": 5940,
+      "difference": 0.0026100402043798244,
+      "ci95": [
+        -0.12628348194809522,
+        0.12107900079299903
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / both_found": {
+      "pairs": 5940,
+      "difference": -0.004208754208754209,
+      "ci95": [
+        -0.03661865425472437,
+        0.032408557625948915
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "fill outside either eye / both_found": {
+      "pairs": 352,
+      "difference": -0.03409090909090909,
+      "ci95": [
+        -0.2222222222222222,
+        0.0
+      ],
+      "subjects": 9,
+      "lighting_families": 25,
+      "panoramas": 81
+    },
+    "fill within either eye / both_found": {
+      "pairs": 5588,
+      "difference": -0.0023264137437365782,
+      "ci95": [
+        -0.03332223210796035,
+        0.03524153957224072
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "no fill / second_reported": {
+      "pairs": 1485,
+      "difference": 0.016835016835016835,
+      "ci95": [
+        -0.23263712520658494,
+        0.27884213014940257
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "6% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.0013468013468013469,
+      "ci95": [
+        -0.029247974517881786,
+        0.023145543713683246
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "12% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.00202020202020202,
+      "ci95": [
+        -0.03144665326985583,
+        0.031276074557034635
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "25% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.0047138047138047135,
+      "ci95": [
+        -0.04659300872073883,
+        0.04286821867424543
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "50% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.008754208754208754,
+      "ci95": [
+        -0.06384724689765404,
+        0.04835074227772707
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "18 degree key / width_error": {
+      "pairs": 369,
+      "difference": 0.8056275795100953,
+      "ci95": [
+        -2.4712629577670664,
+        4.585249723345102
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 222
+    },
+    "30 degree key / width_error": {
+      "pairs": 379,
+      "difference": 1.0224566696831627,
+      "ci95": [
+        -1.708829178967733,
+        3.677654209374144
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    },
+    "42 degree key / width_error": {
+      "pairs": 373,
+      "difference": 0.008467681397237825,
+      "ci95": [
+        -4.3896352762758,
+        4.110444556615974
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 226
+    },
+    "54 degree key / width_error": {
+      "pairs": 364,
+      "difference": -0.9609992775279806,
+      "ci95": [
+        -5.804789724698575,
+        4.676171196407141
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    }
+  },
+  "portrait-rays/seed-0 vs portrait-raw/seed-0": {
+    "single / direction_error": {
+      "pairs": 1485,
+      "difference": -0.9000233641926987,
+      "ci95": [
+        -4.057814937015232,
+        2.0351353545344075
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "single / width_error": {
+      "pairs": 1485,
+      "difference": -1.2262188412030497,
+      "ci95": [
+        -3.844026259749156,
+        1.0258091007457688
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / weighted_recall": {
+      "pairs": 5940,
+      "difference": 0.009061307897785876,
+      "ci95": [
+        -0.15456705542510446,
+        0.19624853997822697
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / both_found": {
+      "pairs": 5940,
+      "difference": -0.02542087542087542,
+      "ci95": [
+        -0.10013280452303883,
+        0.0226995108735643
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "fill outside either eye / both_found": {
+      "pairs": 352,
+      "difference": -0.011363636363636364,
+      "ci95": [
+        -0.08696284125379171,
+        0.1334090909090898
+      ],
+      "subjects": 9,
+      "lighting_families": 25,
+      "panoramas": 81
+    },
+    "fill within either eye / both_found": {
+      "pairs": 5588,
+      "difference": -0.02630637079455977,
+      "ci95": [
+        -0.10588359920239282,
+        0.022827876342517393
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "no fill / second_reported": {
+      "pairs": 1485,
+      "difference": -0.03838383838383838,
+      "ci95": [
+        -0.19850224279278,
+        0.08460640865848659
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "6% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.020875420875420877,
+      "ci95": [
+        -0.07268204274603221,
+        0.004566733693603109
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "12% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.026936026936026935,
+      "ci95": [
+        -0.1019049318483541,
+        0.010294180577199408
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "25% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.030976430976430977,
+      "ci95": [
+        -0.12455715319909474,
+        0.026659358285599045
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "50% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.022895622895622896,
+      "ci95": [
+        -0.12295305412057286,
+        0.06935949269582148
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "18 degree key / width_error": {
+      "pairs": 369,
+      "difference": -1.2430569150035415,
+      "ci95": [
+        -5.672419346372666,
+        2.3673425354237327
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 222
+    },
+    "30 degree key / width_error": {
+      "pairs": 379,
+      "difference": -0.5826409621306926,
+      "ci95": [
+        -3.1590844420476287,
+        1.6677027364170842
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    },
+    "42 degree key / width_error": {
+      "pairs": 373,
+      "difference": -0.7338741815562217,
+      "ci95": [
+        -4.983266287344339,
+        2.6492004535891143
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 226
+    },
+    "54 degree key / width_error": {
+      "pairs": 364,
+      "difference": -2.3837664373137875,
+      "ci95": [
+        -8.316348481177954,
+        2.771651218072269
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    }
+  },
+  "optical vs portrait/seed-0": {
+    "single / direction_error": {
+      "pairs": 1485,
+      "difference": 40.51018075189259,
+      "ci95": [
+        28.501097818323426,
+        52.50796922353002
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "single / width_error": {
+      "pairs": 1485,
+      "difference": 4.074722202720469,
+      "ci95": [
+        2.02741828537107,
+        6.111497424425743
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / weighted_recall": {
+      "pairs": 5940,
+      "difference": -0.0963395485250831,
+      "ci95": [
+        -0.28661478100570703,
+        0.08641019542622505
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "all fills / both_found": {
+      "pairs": 5940,
+      "difference": -0.010606060606060607,
+      "ci95": [
+        -0.033002551172010966,
+        0.004950822679885456
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "fill outside either eye / both_found": {
+      "pairs": 352,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "subjects": 9,
+      "lighting_families": 25,
+      "panoramas": 81
+    },
+    "fill within either eye / both_found": {
+      "pairs": 5588,
+      "difference": -0.011274158911954187,
+      "ci95": [
+        -0.03457279915429506,
+        0.00532935582315084
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "no fill / second_reported": {
+      "pairs": 1485,
+      "difference": -0.06464646464646465,
+      "ci95": [
+        -0.29471447702522396,
+        0.19953251900892863
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "6% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.006734006734006734,
+      "ci95": [
+        -0.02313001130973481,
+        0.0
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "12% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.00808080808080808,
+      "ci95": [
+        -0.028369889477350085,
+        0.007158360985559784
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "25% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.016835016835016835,
+      "ci95": [
+        -0.04673939332446912,
+        0.0037042209807572864
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "50% fill / both_found": {
+      "pairs": 1485,
+      "difference": -0.010774410774410775,
+      "ci95": [
+        -0.05317079854765762,
+        0.03357342912510293
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 297
+    },
+    "18 degree key / width_error": {
+      "pairs": 369,
+      "difference": -5.758737939644164,
+      "ci95": [
+        -10.110242367942682,
+        -1.9708182015358995
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 222
+    },
+    "30 degree key / width_error": {
+      "pairs": 379,
+      "difference": 0.16661901249580233,
+      "ci95": [
+        -2.4868906285047716,
+        3.5171219779627907
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    },
+    "42 degree key / width_error": {
+      "pairs": 373,
+      "difference": 7.053386483052253,
+      "ci95": [
+        3.5122294921213966,
+        10.218791211424822
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 226
+    },
+    "54 degree key / width_error": {
+      "pairs": 364,
+      "difference": 15.06009617267636,
+      "ci95": [
+        11.004003998490465,
+        18.81480764352785
+      ],
+      "subjects": 10,
+      "lighting_families": 36,
+      "panoramas": 227
+    }
+  }
+}

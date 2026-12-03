@@ -1,0 +1,262 @@
+{
+  "axes": [
+    "task",
+    "architecture",
+    "training_regime",
+    "imaging_system"
+  ],
+  "tasks": {
+    "hdr": "128 \u00d7 64 relative linear RGB panorama",
+    "direction": "unit vector to the brightest in-FOV cell"
+  },
+  "architectures": {
+    "vit-b-16": "DINOv3 ViT-B/16",
+    "deit-tiny-16": "DeiT-Ti/16"
+  },
+  "training_regimes": {
+    "frozen": "Frozen pretrained encoder",
+    "scratch": "Randomly initialized end-to-end transformer"
+  },
+  "imaging_systems": {
+    "portrait": [
+      "portrait"
+    ],
+    "eyes": [
+      "left",
+      "right"
+    ],
+    "combined": [
+      "portrait",
+      "left",
+      "right"
+    ],
+    "simple-eyes": [
+      "simple-left",
+      "simple-right"
+    ],
+    "simple-combined": [
+      "portrait",
+      "simple-left",
+      "simple-right"
+    ],
+    "epipolar-eyes": [
+      "epipolar-left",
+      "epipolar-right"
+    ],
+    "epipolar-combined": [
+      "portrait",
+      "epipolar-left",
+      "epipolar-right"
+    ],
+    "matched-eyes": [
+      "epipolar-left",
+      "matched-right"
+    ],
+    "matched-combined": [
+      "portrait",
+      "epipolar-left",
+      "matched-right"
+    ]
+  },
+  "fov": "Shared union of the two calibrated ellipsoidal limbus footprints. Secondary score on traced native samples.",
+  "arms": [
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "portrait",
+      "output": "runs/hdr/frozen/portrait",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "portrait",
+      "output": "runs/direction/frozen/portrait",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "eyes",
+      "output": "runs/hdr/frozen/eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "eyes",
+      "output": "runs/direction/frozen/eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "combined",
+      "output": "runs/hdr/frozen/combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "combined",
+      "output": "runs/direction/frozen/combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "simple-eyes",
+      "output": "runs/hdr/frozen/simple-eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "simple-eyes",
+      "output": "runs/direction/frozen/simple-eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "simple-combined",
+      "output": "runs/hdr/frozen/simple-combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "simple-combined",
+      "output": "runs/direction/frozen/simple-combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "epipolar-eyes",
+      "output": "runs/hdr/frozen/epipolar-eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "epipolar-eyes",
+      "output": "runs/direction/frozen/epipolar-eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "epipolar-combined",
+      "output": "runs/hdr/frozen/epipolar-combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "epipolar-combined",
+      "output": "runs/direction/frozen/epipolar-combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "matched-eyes",
+      "output": "runs/hdr/frozen/matched-eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "matched-eyes",
+      "output": "runs/direction/frozen/matched-eyes",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "matched-combined",
+      "output": "runs/hdr/frozen/matched-combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "direction",
+      "architecture": "vit-b-16",
+      "training_regime": "frozen",
+      "imaging_system": "matched-combined",
+      "output": "runs/direction/frozen/matched-combined",
+      "effective_batch": 256,
+      "epochs": 120
+    },
+    {
+      "task": "hdr",
+      "architecture": "deit-tiny-16",
+      "training_regime": "scratch",
+      "imaging_system": "portrait",
+      "output": "runs/hdr/scratch/portrait",
+      "effective_batch": 256,
+      "epochs": 300
+    },
+    {
+      "task": "direction",
+      "architecture": "deit-tiny-16",
+      "training_regime": "scratch",
+      "imaging_system": "portrait",
+      "output": "runs/direction/scratch/portrait",
+      "effective_batch": 256,
+      "epochs": 300
+    },
+    {
+      "task": "hdr",
+      "architecture": "deit-tiny-16",
+      "training_regime": "scratch",
+      "imaging_system": "combined",
+      "output": "runs/hdr/scratch/combined",
+      "effective_batch": 256,
+      "epochs": 300
+    },
+    {
+      "task": "direction",
+      "architecture": "deit-tiny-16",
+      "training_regime": "scratch",
+      "imaging_system": "combined",
+      "output": "runs/direction/scratch/combined",
+      "effective_batch": 256,
+      "epochs": 300
+    }
+  ]
+}

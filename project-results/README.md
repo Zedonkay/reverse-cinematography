@@ -1,0 +1,68 @@
+# Reverse Cinematography Project Results
+
+This archive collects the evidence for when recovered corneal RGB helps predict lighting and scene structure. It includes the reported findings, the complete 66-arm FaceOLAT run inventory, saved test errors and training histories, portable model-output demos on 24 film stills, and the data and Python code behind the quantitative figures.
+
+[Evidence cutoff and run status](data/status.json) · [Scientific findings](FINDINGS.md) · [Film gallery](demos/index.html) · [File manifest](data/files.json)
+
+## Start here
+
+| Need | Destination |
+| --- | --- |
+| Compare all FaceOLAT arms | [Run index](data/faceolat/run-index.json) and [per-arm scores, protocols, and histories](data/faceolat/) |
+| Recompute paired test results | [First and expanded direct and mixed runs](data/faceolat/), [matched direction and HDR](data/faceolat/training-hdr/), [score file format](#data-formats) |
+| Check the clean external transfer | [BecomingLit paired output for 20 exposures](data/becominglit/paired-transfer.json) |
+| Inspect earlier experiments | [Experiment catalog](data/experiments/catalog.json) and [archived result records](data/experiments/) |
+| Compare film models on the same still | [Portable gallery](demos/index.html) and [per-still predictions](demos/predictions.json) |
+| Rebuild a figure | [Figure source index](#figure-source-index) and [plotting script](figures/reproduce.py) |
+
+Open the film gallery from a local checkout. The direction selector exposes every available checkpoint for each still and the earlier direction estimates. The HDR selector includes exposure previews and downloadable relative RGB with footprint alpha. The scene selector provides numeric depth and its support mask. Source credits link to the still providers. The saved estimates are qualitative. The gallery includes a source-credit link in place of the original film frame.
+
+## Data formats
+
+- Each FaceOLAT task has a `scores.json.gz` file. `rows[i]` describes the same scored observation across model arms, and `scores_by_arm[arm][metric][i]` holds its error. The exporter verifies row equality before writing. Angular errors are in degrees. Directions labeled `actual` are camera-frame unit vectors.
+- The measured direct and mixed tasks report pooled primary-camera medians. Their paired gains are the mean of the per-person medians of trial differences. The matched HDR and direction tasks report pooled means. Their paired gains are means within people, then across people. A positive plotted gain favors the alternative arm.
+- HDR map scores and probe scores are in the reported log space. The portable film radiance exports are floating-point relative linear RGB plus alpha, in row-major equirectangular order. Scene assets contain depth in meters and the model's displayed support. Missing depth is encoded as `null`.
+- FaceOLAT and BecomingLit subject labels are replaced with archive-specific aliases. BecomingLit rows preserve paired errors, lamp, reference and predicted directions, traceable sample counts and numeric quality checks. Original capture filenames, frame numbers and tracking imagery are kept with the local materials.
+- The historical catalog retains original scores, thresholds and units for each experiment. A catalog entry marked `missing` records an evidence pattern for which no staged file was found. A validation history or protocol for a partial run does not count as a held-out result.
+- Most JSON files open directly. Use Python's standard `gzip.open(path, "rt")` and `json.load()` for compressed JSON.
+
+## Reproduce the quantitative figures
+
+From this directory, with Python 3.10+ and Matplotlib and NumPy installed:
+
+```sh
+python -m pip install matplotlib numpy
+python figures/reproduce.py
+```
+
+The plot script uses the included data only. Scores, plotted coordinates and intervals travel with the archive. The figure inputs are retained as numbers or arrays so they can also be inspected with other tools.
+
+## Figure source index
+
+| Figure or demonstration | Input data |
+| --- | --- |
+| [Camera effects](figures/camera.png) and [individual gains](figures/people.png) | [Expanded FaceOLAT paired error and uncertainty](data/figure_inputs/camera-and-people.json) |
+| [Matched direction, map and probe gains](figures/matched.png) | [Matched HDR and direction paired comparisons](data/figure_inputs/matched-scores.json) |
+| [Training convergence](figures/training.png) | [Per-epoch objectives and metrics](data/figure_inputs/training.json) |
+| [BecomingLit transfer](figures/external.png) | [Five-person and 20-exposure paired predictions](data/figure_inputs/becominglit.json) |
+| [Weak-fill recovery](figures/weakfill.png) | [Three held-out folds with fixed and matched false-alarm rates](data/figure_inputs/weak-fill.json) |
+| [Native sampling and glint detection](figures/sampling.png) | [POLAR counts and EyeNeRF angular sensitivity](data/figure_inputs/sampling.json) |
+| [Stereo matching](figures/stereo.png) | [POLAR correspondences, search ranks and camera measurements](data/figure_inputs/stereo.json) |
+| [Depth ambiguity](figures/depth-ambiguity.png) | [First pair of synthetic test inputs, masks and metric depth](data/figure_inputs/depth-ambiguity-test-pair.json.gz) |
+| [Held-out model HDR maps](figures/held-out-model-hdr.png) | [Three model estimates and their evaluation masks](data/figure_inputs/held-out-model-radiance.json.gz) |
+| Native EyeNeRF optics and stereo examples | [Recorded capture coverage](data/figure_inputs/eyenerf-stereo-coverage.json) and [native resolution summary](data/figure_inputs/sampling.json) |
+| Film direction, HDR and depth demonstrations | [Prediction index and per-still assets](demos/) |
+
+## Full local reports and demonstrations
+
+The workstation assembles its full media and report sources under the ignored `project-results/local/` directory. This contains the complete scientific report (PDF and Word), the SIGGRAPH paper and editable LaTeX source, the full film atlas and the direction, HDR and scene galleries, the POLAR catchlight figure and video, and the licensed optics and capture diagnostics used in the report. It also holds the full held-out reference HDR example, including its source-based reference array.
+
+The pushed snapshot contains result data and project-generated predictions. Original film stills, gated dataset imagery, source HDR textures, trained weights, and intake records are kept on the workstation. Some source datasets require separate access to run training again. The readout and figures can be reproduced from the directory as published. Reproducing the trained weights requires the original staged bases and implementation revisions recorded in the protocols.
+
+To refresh the archive from the original workstation environment:
+
+```sh
+work/real-data-pilot/env/bin/python project-results/tools/build_archive.py --local
+```
+
+The command is run from the repository root. It refreshes scores, demos, plots and hashes. Git history identifies the cutoff of each pushed snapshot.

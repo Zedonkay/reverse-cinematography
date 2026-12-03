@@ -1,0 +1,13 @@
+{
+  "task": "mixed",
+  "people": 5,
+  "median_primary_error_deg": 51.345185550134445,
+  "test_examples": 2720,
+  "median_by_camera_deg": {
+    "Cam06": 51.345185550134445,
+    "Cam08": 76.28120282174956,
+    "Cam38": 54.35178001592255,
+    "Cam39": 51.92396264244685
+  },
+  "unresolved": 0
+}

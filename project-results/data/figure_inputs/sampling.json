@@ -1,0 +1,82 @@
+{
+  "polar": {
+    "1": {
+      "width_per_eye_crop_px": 240,
+      "eye_crops": 14,
+      "within_tolerance": 14,
+      "wrong_location": 0,
+      "below_threshold": 0,
+      "median_inlier_error_native_px": 0.004055271376504145
+    },
+    "2": {
+      "width_per_eye_crop_px": 120,
+      "eye_crops": 14,
+      "within_tolerance": 14,
+      "wrong_location": 0,
+      "below_threshold": 0,
+      "median_inlier_error_native_px": 0.24186129891220404
+    },
+    "4": {
+      "width_per_eye_crop_px": 60,
+      "eye_crops": 14,
+      "within_tolerance": 8,
+      "wrong_location": 0,
+      "below_threshold": 6,
+      "median_inlier_error_native_px": 0.9016445518026318
+    },
+    "8": {
+      "width_per_eye_crop_px": 30,
+      "eye_crops": 14,
+      "within_tolerance": 0,
+      "wrong_location": 0,
+      "below_threshold": 14,
+      "median_inlier_error_native_px": null
+    },
+    "16": {
+      "width_per_eye_crop_px": 15,
+      "eye_crops": 14,
+      "within_tolerance": 0,
+      "wrong_location": 0,
+      "below_threshold": 14,
+      "median_inlier_error_native_px": null
+    }
+  },
+  "eyenerf": {
+    "1": {
+      "eyes": 42,
+      "median_iris_diameter_px": 253.97984825791508,
+      "one_pixel_ray_change_median_deg": 0.621992651384555,
+      "median_release_mask_iou": {
+        "ellseg_visible": 0.8154774743405245,
+        "sam31": 0.9493384126348385
+      }
+    },
+    "2": {
+      "eyes": 42,
+      "median_iris_diameter_px": 126.98992412895754,
+      "one_pixel_ray_change_median_deg": 1.2440128081249093,
+      "median_release_mask_iou": {
+        "ellseg_visible": 0.8147424405889329,
+        "sam31": 0.9501909701948574
+      }
+    },
+    "4": {
+      "eyes": 42,
+      "median_iris_diameter_px": 63.49496206447877,
+      "one_pixel_ray_change_median_deg": 2.4881011152522925,
+      "median_release_mask_iou": {
+        "ellseg_visible": 0.8252025415238022,
+        "sam31": 0.9465607977180694
+      }
+    },
+    "8": {
+      "eyes": 42,
+      "median_iris_diameter_px": 31.747481032239385,
+      "one_pixel_ray_change_median_deg": 4.976047216877353,
+      "median_release_mask_iou": {
+        "ellseg_visible": 0.8071033871168112,
+        "sam31": 0.917158138395698
+      }
+    }
+  }
+}

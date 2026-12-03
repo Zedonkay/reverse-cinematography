@@ -1,0 +1,48 @@
+{
+  "state": "feasibility_completed_paired_evaluation_ineligible",
+  "triplets_released_by_stem": {
+    "indoor": 84,
+    "outdoor": 66
+  },
+  "triplets_passing_inventory": {
+    "indoor": 84,
+    "outdoor": 48
+  },
+  "indoor_portraits_with_frozen_face_estimate": 84,
+  "native_width_min_max": [
+    593,
+    1255
+  ],
+  "native_height_min_max": [
+    594,
+    1256
+  ],
+  "indoor_release_masks_with_detected_eye_pixels_retained": 79,
+  "eye_perturbation_replay": {
+    "sample": "I-7377",
+    "bitwise_equal": false,
+    "max_abs_delta": 3.4570693969726562e-06,
+    "allclose_rtol_1e-5_atol_1e-6": true
+  },
+  "automatic_eyes_attempted": 168,
+  "automatic_geometry_pass_ids": [
+    "I-7709",
+    "I-8011"
+  ],
+  "manual_development_attempts": 9,
+  "manual_eyes_hand_traced": 7,
+  "manual_passes": 0,
+  "nonexclusive_eye_failure_counts": {
+    "ambiguous gaze sign; supply a label-blind gaze_xy annotation": 109,
+    "visible iris too small": 62,
+    "limbus arc too short": 17,
+    "limbus tilt exceeds the frontal cohort limit": 129,
+    "limbus too small": 3,
+    "insufficient limbus inliers": 9
+  },
+  "paired_portraits": 0,
+  "room_scoring_available": false,
+  "indoor_face_inference_seconds": 15.482048607897013,
+  "indoor_sam_fit_seconds": 22.680127466097474,
+  "indoor_sam_peak_allocated_bytes": 1523619328
+}

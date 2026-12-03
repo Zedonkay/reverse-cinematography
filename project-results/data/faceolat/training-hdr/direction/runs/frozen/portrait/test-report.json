@@ -1,0 +1,121 @@
+{
+  "task": "direction",
+  "overall": {
+    "brightest_direction_error_deg": 47.7129020690918
+  },
+  "test_examples": 7118,
+  "person": {
+    "FFFE3A23": {
+      "count": 392,
+      "brightest_direction_error_deg": 54.28982162475586
+    },
+    "F25F6845": {
+      "count": 388,
+      "brightest_direction_error_deg": 53.30228042602539
+    },
+    "FA9D7E4D": {
+      "count": 388,
+      "brightest_direction_error_deg": 56.07484817504883
+    },
+    "FC5405C7": {
+      "count": 388,
+      "brightest_direction_error_deg": 40.188926696777344
+    },
+    "F599EF80": {
+      "count": 392,
+      "brightest_direction_error_deg": 44.2075080871582
+    },
+    "F722D5F6": {
+      "count": 392,
+      "brightest_direction_error_deg": 42.32447814941406
+    },
+    "FEA3E803": {
+      "count": 392,
+      "brightest_direction_error_deg": 45.658294677734375
+    },
+    "F3DDCCE0": {
+      "count": 294,
+      "brightest_direction_error_deg": 48.817562103271484
+    },
+    "F3F77737": {
+      "count": 294,
+      "brightest_direction_error_deg": 36.957542419433594
+    },
+    "FC69C413": {
+      "count": 392,
+      "brightest_direction_error_deg": 38.17192077636719
+    },
+    "FACDF2EF": {
+      "count": 291,
+      "brightest_direction_error_deg": 30.350440979003906
+    },
+    "FBC58191": {
+      "count": 392,
+      "brightest_direction_error_deg": 54.63523483276367
+    },
+    "F977082A": {
+      "count": 98,
+      "brightest_direction_error_deg": 38.47146987915039
+    },
+    "F7B124B8": {
+      "count": 196,
+      "brightest_direction_error_deg": 60.79643249511719
+    },
+    "F2ED6EB5": {
+      "count": 194,
+      "brightest_direction_error_deg": 60.41410446166992
+    },
+    "F64DCC67": {
+      "count": 388,
+      "brightest_direction_error_deg": 45.6807861328125
+    },
+    "FEF01D5F": {
+      "count": 388,
+      "brightest_direction_error_deg": 52.22174835205078
+    },
+    "FF7CCCA3": {
+      "count": 392,
+      "brightest_direction_error_deg": 51.44153594970703
+    },
+    "FE9F9DB9": {
+      "count": 388,
+      "brightest_direction_error_deg": 51.872074127197266
+    },
+    "FAEB26F1": {
+      "count": 388,
+      "brightest_direction_error_deg": 54.65833282470703
+    },
+    "F2CC1795": {
+      "count": 291,
+      "brightest_direction_error_deg": 38.373260498046875
+    }
+  },
+  "camera": {
+    "Cam06": {
+      "count": 2048,
+      "brightest_direction_error_deg": 37.755706787109375
+    },
+    "Cam08": {
+      "count": 1560,
+      "brightest_direction_error_deg": 70.92530059814453
+    },
+    "Cam38": {
+      "count": 1755,
+      "brightest_direction_error_deg": 39.40537643432617
+    },
+    "Cam39": {
+      "count": 1755,
+      "brightest_direction_error_deg": 47.00672912597656
+    }
+  },
+  "catalog": {
+    "indoor": {
+      "count": 6515,
+      "brightest_direction_error_deg": 47.8154182434082
+    },
+    "outdoor": {
+      "count": 603,
+      "brightest_direction_error_deg": 46.60527801513672
+    }
+  }
+}

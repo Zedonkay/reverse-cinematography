@@ -1,0 +1,49 @@
+{
+  "definition": "Nearest-bin collisions and angular deviation. This measures grid quantization only.",
+  "datasets": {
+    "EyeNeRF": {
+      "224x224": {
+        "median_ray_count": 35131.0,
+        "median_distinct_bin_capacity_fraction": 0.4132615454988126,
+        "median_p95_quantization_deg": 0.7413020035733837
+      },
+      "336x336": {
+        "median_ray_count": 35131.0,
+        "median_distinct_bin_capacity_fraction": 0.7386876526008522,
+        "median_p95_quantization_deg": 0.49384987970056593
+      },
+      "512x512": {
+        "median_ray_count": 35131.0,
+        "median_distinct_bin_capacity_fraction": 0.9732129366704261,
+        "median_p95_quantization_deg": 0.32408273642760776
+      },
+      "512x1024": {
+        "median_ray_count": 35131.0,
+        "median_distinct_bin_capacity_fraction": 1.0,
+        "median_p95_quantization_deg": 0.19815261624494568
+      }
+    },
+    "POLAR 027": {
+      "224x224": {
+        "median_ray_count": 6686.5,
+        "median_distinct_bin_capacity_fraction": 0.9680938597340736,
+        "median_p95_quantization_deg": 0.6359804467569519
+      },
+      "336x336": {
+        "median_ray_count": 6686.5,
+        "median_distinct_bin_capacity_fraction": 0.9960171126869178,
+        "median_p95_quantization_deg": 0.42350995351542636
+      },
+      "512x512": {
+        "median_ray_count": 6686.5,
+        "median_distinct_bin_capacity_fraction": 0.9990007137758743,
+        "median_p95_quantization_deg": 0.28025441428567166
+      },
+      "512x1024": {
+        "median_ray_count": 6686.5,
+        "median_distinct_bin_capacity_fraction": 1.0,
+        "median_p95_quantization_deg": 0.18407268013327988
+      }
+    }
+  }
+}

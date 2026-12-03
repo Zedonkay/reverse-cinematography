@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "environment": {
+    "torch": "2.7.1+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "device": "cuda"
+  },
+  "training": {
+    "face-only-0": {
+      "best_epoch": 2,
+      "val_loss": 0.6105851175565666,
+      "history": [
+        0.6374622701992029,
+        0.6105851175565666
+      ]
+    },
+    "face-cornea-0": {
+      "best_epoch": 2,
+      "val_loss": 0.6091888752098032,
+      "history": [
+        0.6371428239675131,
+        0.6091888752098032
+      ]
+    },
+    "cornea-only-0": {
+      "best_epoch": 2,
+      "val_loss": 0.6322620024881925,
+      "history": [
+        0.6596136122386062,
+        0.6322620024881925
+      ]
+    }
+  },
+  "reports": {
+    "val": {
+      "coverage": {
+        "portraits": 3,
+        "excluded_portraits": [],
+        "people": 1,
+        "excluded_people": [],
+        "unique_successful_geometry": 1,
+        "baseline_exclusions": [],
+        "eye_attempts": 6,
+        "passing_eye_attempts": 3
+      },
+      "paired_by_seed": {
+        "0": {
+          "direction_deg": {
+            "mean": -0.4624262604480176,
+            "n": 2
+          },
+          "weighted_recall": {
+            "mean": 0.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.0,
+            "n": 1
+          },
+          "map_loss": {
+            "mean": -0.0013944421201055694,
+            "n": 3
+          }
+        }
+      }
+    },
+    "test": {
+      "coverage": {
+        "portraits": 6,
+        "excluded_portraits": [
+          "person-e--test-hard",
+          "person-e--test-mixed",
+          "person-e--test-wide"
+        ],
+        "people": 2,
+        "excluded_people": [
+          "person-e"
+        ],
+        "unique_successful_geometry": 1,
+        "baseline_exclusions": [],
+        "eye_attempts": 9,
+        "passing_eye_attempts": 3
+      },
+      "paired_by_seed": {
+        "0": {
+          "direction_deg": {
+            "mean": -0.00022373025755850762,
+            "n": 2
+          },
+          "width_deg": {
+            "mean": -1.6299501591224725,
+            "n": 1
+          },
+          "weighted_recall": {
+            "mean": 0.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.0,
+            "n": 1
+          },
+          "map_loss": {
+            "mean": -0.0013903667901842276,
+            "n": 3
+          }
+        }
+      }
+    }
+  },
+  "peak_cuda_memory_bytes": 38480896
+}

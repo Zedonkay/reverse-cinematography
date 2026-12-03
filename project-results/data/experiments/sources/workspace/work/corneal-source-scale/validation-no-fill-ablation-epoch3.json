@@ -1,0 +1,32 @@
+{
+  "split": "val",
+  "fill_trials": 1240,
+  "methods": {
+    "portrait-rays": {
+      "checkpoint_epoch": 3,
+      "original eye": {
+        "joint_recovery": 0.3016129032258065,
+        "median_fill_error_deg": 16.99342272189635,
+        "mean_fill_presence_logit": 2.271765947341919
+      },
+      "eye from matched no-fill render": {
+        "joint_recovery": 0.02903225806451613,
+        "median_fill_error_deg": 43.127733703358004,
+        "mean_fill_presence_logit": -0.6051077246665955
+      }
+    },
+    "rays": {
+      "checkpoint_epoch": 3,
+      "original eye": {
+        "joint_recovery": 0.16532258064516128,
+        "median_fill_error_deg": 26.551219408047395,
+        "mean_fill_presence_logit": 5.660469055175781
+      },
+      "eye from matched no-fill render": {
+        "joint_recovery": 0.0,
+        "median_fill_error_deg": 46.858133493093945,
+        "mean_fill_presence_logit": 2.438382863998413
+      }
+    }
+  }
+}

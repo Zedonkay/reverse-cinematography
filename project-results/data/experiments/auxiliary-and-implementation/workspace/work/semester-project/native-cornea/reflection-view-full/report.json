@@ -1,0 +1,92 @@
+{
+  "captures": {
+    "capture_2": {
+      "held_out_native_files": [
+        "capture_2/DSC00310-Enhanced-NR.tif",
+        "capture_2/DSC00315-Enhanced-NR.tif"
+      ],
+      "training_eyes": 16,
+      "test_eyes": 4,
+      "test_rays": 162370,
+      "overlapping_test_rays": 162001,
+      "observed_grid_fraction": 0.7522243923611112,
+      "log_rgb_mae": {
+        "mean_color": 0.18085187673568726,
+        "iris_texture_only": 0.15322431921958923,
+        "direct_angular_map": 0.13407506048679352,
+        "angular_map_plus_iris_texture": 0.1588428020477295
+      }
+    },
+    "capture_3": {
+      "held_out_native_files": [
+        "capture_3/DSC00297-Enhanced-NR.tif",
+        "capture_3/DSC00305-Enhanced-NR.tif"
+      ],
+      "training_eyes": 16,
+      "test_eyes": 4,
+      "test_rays": 100823,
+      "overlapping_test_rays": 100491,
+      "observed_grid_fraction": 0.8978949652777778,
+      "log_rgb_mae": {
+        "mean_color": 0.10253511369228363,
+        "iris_texture_only": 0.07579229772090912,
+        "direct_angular_map": 0.09917492419481277,
+        "angular_map_plus_iris_texture": 0.08346476405858994
+      }
+    },
+    "capture_4": {
+      "held_out_native_files": [
+        "capture_4/DSC00321-Enhanced-NR.tif",
+        "capture_4/DSC00326-Enhanced-NR.tif"
+      ],
+      "training_eyes": 16,
+      "test_eyes": 4,
+      "test_rays": 138502,
+      "overlapping_test_rays": 138102,
+      "observed_grid_fraction": 0.9348958333333334,
+      "log_rgb_mae": {
+        "mean_color": 0.2831587493419647,
+        "iris_texture_only": 0.25225764513015747,
+        "direct_angular_map": 0.259570449590683,
+        "angular_map_plus_iris_texture": 0.25531378388404846
+      }
+    },
+    "capture_5": {
+      "held_out_native_files": [
+        "capture_5/DSC00423-Enhanced-NR.tif",
+        "capture_5/DSC00428-Enhanced-NR.tif",
+        "capture_5/DSC00434-Enhanced-NR.tif"
+      ],
+      "training_eyes": 22,
+      "test_eyes": 6,
+      "test_rays": 190802,
+      "overlapping_test_rays": 190381,
+      "observed_grid_fraction": 0.9310980902777778,
+      "log_rgb_mae": {
+        "mean_color": 0.32461026310920715,
+        "iris_texture_only": 0.24605140089988708,
+        "direct_angular_map": 0.31569933891296387,
+        "angular_map_plus_iris_texture": 0.25422540307044983
+      }
+    },
+    "capture_6": {
+      "held_out_native_files": [
+        "capture_6/DSC00486-Enhanced-NR.tif",
+        "capture_6/DSC00496-Enhanced-NR.tif"
+      ],
+      "training_eyes": 16,
+      "test_eyes": 4,
+      "test_rays": 129110,
+      "overlapping_test_rays": 119145,
+      "observed_grid_fraction": 0.7211371527777778,
+      "log_rgb_mae": {
+        "mean_color": 0.4166160523891449,
+        "iris_texture_only": 0.2776990234851837,
+        "direct_angular_map": 0.41851362586021423,
+        "angular_map_plus_iris_texture": 0.29635173082351685
+      }
+    }
+  },
+  "rejected_eyes": {},
+  "scope": "Distant reflected RGB prediction in observed directions. Camera initialization is approximate."
+}

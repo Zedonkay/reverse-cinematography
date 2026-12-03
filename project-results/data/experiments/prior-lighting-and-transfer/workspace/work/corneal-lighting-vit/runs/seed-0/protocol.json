@@ -1,0 +1,41 @@
+{
+  "code": "bfd8606f6ef9f3de28e5e2f52b4c59d7222ef14cd2fed6907b70fcc6b5ea9411",
+  "data": "dd6ebbcbd87f05a83e96107d81094b00b43cae666a81f12689dd168e682dd470",
+  "seed": 0,
+  "epochs": 24,
+  "batch": 256,
+  "updates_per_model": 1152,
+  "models": {
+    "frozen-head-portrait": [
+      "frozen-head",
+      "portrait"
+    ],
+    "frozen-head-eyes": [
+      "frozen-head",
+      "eyes"
+    ],
+    "frozen-head-both": [
+      "frozen-head",
+      "both"
+    ],
+    "direct-vit-portrait": [
+      "direct-vit",
+      "portrait"
+    ],
+    "direct-vit-eyes": [
+      "direct-vit",
+      "eyes"
+    ],
+    "direct-vit-both": [
+      "direct-vit",
+      "both"
+    ]
+  },
+  "validation_selection": "relative RGB light-field error + key angular MAE / 40 - both-source recovery",
+  "lighting_target": "149-direction RGB radiance, key/fill direction, fill presence, key width",
+  "scope": {
+    "train": 12288,
+    "val": 1860,
+    "test": 1782
+  }
+}

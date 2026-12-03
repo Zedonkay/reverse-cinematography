@@ -1,0 +1,28 @@
+{
+  "opportunities_with_native_detection": 375,
+  "common_valid_glints": 3,
+  "calibration": "joint-8 on reserved native-resolution lamps; fixed across scales",
+  "summary": {
+    "1": {
+      "valid_glints": 340,
+      "common_median_deg": 8.327554905452255,
+      "matched_with_native": 340,
+      "factor_median_matched_deg": 4.922387164931876,
+      "native_median_matched_deg": 4.922387164931876
+    },
+    "2": {
+      "valid_glints": 259,
+      "common_median_deg": 7.965020340960864,
+      "matched_with_native": 258,
+      "factor_median_matched_deg": 5.2721156458309135,
+      "native_median_matched_deg": 4.71836688455622
+    },
+    "4": {
+      "valid_glints": 3,
+      "common_median_deg": 13.953208767905384,
+      "matched_with_native": 3,
+      "factor_median_matched_deg": 13.953208767905384,
+      "native_median_matched_deg": 8.327554905452255
+    }
+  }
+}

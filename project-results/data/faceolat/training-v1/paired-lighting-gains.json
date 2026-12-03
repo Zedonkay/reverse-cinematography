@@ -1,0 +1,2998 @@
+{
+  "direct/frozen": {
+    "combined": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": 4.53834412473738,
+        "person_bootstrap_95_deg": [
+          -0.15012459219545776,
+          12.376232674434757
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.2593002019301536,
+          "F25F6845": 20.086900780560086,
+          "FA9D7E4D": 1.8797612324236739,
+          "FC5405C7": 1.7747201431235595,
+          "F599EF80": -0.7903613304902697
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.2386346081316792,
+        "person_bootstrap_95_deg": [
+          -3.402336232419798,
+          7.317275651364445
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.6836309599684682,
+          "F25F6845": 10.116934918175154,
+          "FA9D7E4D": -4.76432529654922,
+          "FC5405C7": -1.0817021490676852
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": 4.53834412473738,
+        "person_bootstrap_95_deg": [
+          -0.15012459219545776,
+          12.376232674434757
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.2593002019301536,
+          "F25F6845": 20.086900780560086,
+          "FA9D7E4D": 1.8797612324236739,
+          "FC5405C7": 1.7747201431235595,
+          "F599EF80": -0.7903613304902697
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -4.25005588965099,
+        "person_bootstrap_95_deg": [
+          -11.174006723786064,
+          2.1625059906631403
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.5821802249372432,
+          "F25F6845": 3.7428317563890374,
+          "FA9D7E4D": -15.092735706693833,
+          "FC5405C7": -6.232499833236407
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 2.4419995392931755,
+        "person_bootstrap_95_deg": [
+          -0.27385839850608606,
+          5.1578574770924375
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -1.0262278283305353,
+          "F25F6845": 6.672797864910965,
+          "FA9D7E4D": 0.47851103131836314,
+          "FC5405C7": 3.64291708927391
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 2.271128546022923,
+        "person_bootstrap_95_deg": [
+          -18.885554862113313,
+          29.555392051558805
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.067275627820413,
+          "F25F6845": 42.66724897893636,
+          "FA9D7E4D": -25.86983169209122,
+          "FC5405C7": -9.780178730573859
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": 5.694423162535318,
+        "person_bootstrap_95_deg": [
+          -0.996561866179888,
+          16.73233104930056
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -1.6720643266180195,
+          "F25F6845": 27.64914037361403,
+          "FA9D7E4D": 2.3862984522787194,
+          "FC5405C7": 1.8561633044671249,
+          "F599EF80": -1.747421991065263
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": 4.645299382341679,
+        "person_bootstrap_95_deg": [
+          -0.6240668882878987,
+          13.008849188048481
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -1.3919024801506974,
+          "F25F6845": 20.944311183906137,
+          "FA9D7E4D": 0.4782761596946177,
+          "FC5405C7": 3.6032148686746974,
+          "F599EF80": -0.4074028204163582
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": 4.052684674839701,
+        "person_bootstrap_95_deg": [
+          0.4568904147050176,
+          10.60337244486203
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.5248110036267877,
+          "F25F6845": 16.97127413806121,
+          "FA9D7E4D": 1.5782288064997303,
+          "FC5405C7": 1.1286386715445818,
+          "F599EF80": 0.06047075446618999
+        }
+      }
+    },
+    "epipolar-combined": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.9349737372205496,
+        "person_bootstrap_95_deg": [
+          -2.5312956202586756,
+          0.6001064341116689
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.06698989026336832,
+          "F25F6845": -3.5416957309050616,
+          "FA9D7E4D": 0.9652078436438742,
+          "FC5405C7": 0.568553186766982,
+          "F599EF80": -2.5999440953451742
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.03259162704603824,
+        "person_bootstrap_95_deg": [
+          -1.6503589573023927,
+          1.7155422113944692
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.458959547434425,
+          "F25F6845": 2.136856695519036,
+          "FA9D7E4D": -0.8417583671703603,
+          "FC5405C7": 1.2942277272699023
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.9349737372205496,
+        "person_bootstrap_95_deg": [
+          -2.5312956202586756,
+          0.6001064341116689
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.06698989026336832,
+          "F25F6845": -3.5416957309050616,
+          "FA9D7E4D": 0.9652078436438742,
+          "FC5405C7": 0.568553186766982,
+          "F599EF80": -2.5999440953451742
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -4.233056494973901,
+        "person_bootstrap_95_deg": [
+          -5.0016639014663,
+          -3.650933065987515
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.450292111471732,
+          "F25F6845": -3.655779271450001,
+          "FA9D7E4D": -4.180067736448841,
+          "FC5405C7": -3.6460868605250294
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.8493020324212097,
+        "person_bootstrap_95_deg": [
+          -1.3982956274511953,
+          2.4855868584364105
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.4624030905203886,
+          "F25F6845": 2.9383814876483996,
+          "FA9D7E4D": 1.1272029708004432,
+          "FC5405C7": 1.7940267617563848
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.8345617150261018,
+        "person_bootstrap_95_deg": [
+          -1.0173353483723622,
+          2.6864587784245657
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.5305937943391612,
+          "F25F6845": 3.205639630061839,
+          "FA9D7E4D": -1.5040769024055631,
+          "FC5405C7": 2.1672779267872926
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.03784762711677647,
+        "person_bootstrap_95_deg": [
+          -1.1586173094478271,
+          0.806965394718047
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.01607151963948894,
+          "F25F6845": 0.3220476273964721,
+          "FA9D7E4D": 1.242950288611084,
+          "FC5405C7": 0.45032028938987967,
+          "F599EF80": -2.188484821341829
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": 0.1784089983702275,
+        "person_bootstrap_95_deg": [
+          -1.95454799021213,
+          3.049255203013904
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.1261384294144965,
+          "F25F6845": -1.5879081883494734,
+          "FA9D7E4D": -0.02995324554172285,
+          "FC5405C7": 5.621379149653571,
+          "F599EF80": -3.2376111533257346
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": -1.0827700897168024,
+        "person_bootstrap_95_deg": [
+          -2.9808471701103745,
+          0.643866225459824
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.18840248519492286,
+          "F25F6845": -4.271007742664191,
+          "FA9D7E4D": 1.3026215593477892,
+          "FC5405C7": 0.401245246899232,
+          "F599EF80": -2.658307026971921
+        }
+      }
+    },
+    "epipolar-eyes": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -12.759588326643652,
+        "person_bootstrap_95_deg": [
+          -23.72576376180791,
+          2.6426000052731498
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -17.837771292892043,
+          "F25F6845": 16.29618087071661,
+          "FA9D7E4D": -13.184257460173384,
+          "FC5405C7": -19.88690652581913,
+          "F599EF80": -29.185187225050313
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": -17.507102085655205,
+        "person_bootstrap_95_deg": [
+          -30.686632135710983,
+          6.298168641292444
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -27.59451628038167,
+          "F25F6845": 17.95461460329409,
+          "FA9D7E4D": -31.71733742082076,
+          "FC5405C7": -28.671169244712495
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -12.759588326643652,
+        "person_bootstrap_95_deg": [
+          -23.72576376180791,
+          2.6426000052731498
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -17.837771292892043,
+          "F25F6845": 16.29618087071661,
+          "FA9D7E4D": -13.184257460173384,
+          "FC5405C7": -19.88690652581913,
+          "F599EF80": -29.185187225050313
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -44.43561612848994,
+        "person_bootstrap_95_deg": [
+          -63.414948536779356,
+          -11.591516976834097
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -63.33181353853627,
+          "F25F6845": 5.655248543733293,
+          "FA9D7E4D": -56.567815984134334,
+          "FC5405C7": -63.498083535022445
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -10.272995815577445,
+        "person_bootstrap_95_deg": [
+          -22.357081376335252,
+          9.704461717907853
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -21.09716207705578,
+          "F25F6845": 19.971669649562397,
+          "FA9D7E4D": -23.61700067561472,
+          "FC5405C7": -16.349490159201675
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -11.601412619523654,
+        "person_bootstrap_95_deg": [
+          -25.868370228963343,
+          9.864428075372983
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -15.354822800189144,
+          "F25F6845": 20.685912780021205,
+          "FA9D7E4D": -29.136714419354995,
+          "FC5405C7": -22.600026038571684
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": -22.93720534097735,
+        "person_bootstrap_95_deg": [
+          -36.429882615258634,
+          -5.331094964092406
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -31.171848761894122,
+          "F25F6845": 9.363572877361392,
+          "FA9D7E4D": -23.574344690652083,
+          "FC5405C7": -25.760805312812664,
+          "F599EF80": -43.54260081688928
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": -9.090084114800206,
+        "person_bootstrap_95_deg": [
+          -24.02535539888302,
+          10.31228878973492
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -10.303371980829791,
+          "F25F6845": 27.74915168159039,
+          "FA9D7E4D": -12.033305860055341,
+          "FC5405C7": -21.382639115266777,
+          "F599EF80": -29.480255299439513
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": -5.019949877551147,
+        "person_bootstrap_95_deg": [
+          -13.021252919583901,
+          6.252826658462228
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -10.845265953431483,
+          "F25F6845": 17.03370207347995,
+          "FA9D7E4D": -4.157686185560188,
+          "FC5405C7": -15.679286742568527,
+          "F599EF80": -11.451212579675488
+        }
+      }
+    },
+    "eyes": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -5.6873839049654125,
+        "person_bootstrap_95_deg": [
+          -25.005944932881725,
+          17.223514934760125
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -13.24939202313702,
+          "F25F6845": 35.18876138270779,
+          "FA9D7E4D": -6.199317451185731,
+          "FC5405C7": -7.5011896352276874,
+          "F599EF80": -36.67578179798441
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": -10.218457656546436,
+        "person_bootstrap_95_deg": [
+          -25.36178548291838,
+          10.992974200435727
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -13.159103169893669,
+          "F25F6845": 23.008843509544675,
+          "FA9D7E4D": -25.05463372689112,
+          "FC5405C7": -25.66893723894563
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -5.6873839049654125,
+        "person_bootstrap_95_deg": [
+          -25.005944932881725,
+          17.223514934760125
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -13.24939202313702,
+          "F25F6845": 35.18876138270779,
+          "FA9D7E4D": -6.199317451185731,
+          "FC5405C7": -7.5011896352276874,
+          "F599EF80": -36.67578179798441
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -30.03463356175998,
+        "person_bootstrap_95_deg": [
+          -48.900891523763505,
+          -5.214684340331315
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -30.04629124371992,
+          "F25F6845": 7.709540044206996,
+          "FA9D7E4D": -53.81442555358075,
+          "FC5405C7": -43.98735749394625
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.16104988007965204,
+        "person_bootstrap_95_deg": [
+          -11.37132174975839,
+          19.898524690567278
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -9.445434730444152,
+          "F25F6845": 29.67984449757109,
+          "FA9D7E4D": -6.642671870695711,
+          "FC5405C7": -12.947538376112618
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -7.586441026023178,
+        "person_bootstrap_95_deg": [
+          -27.78202621355873,
+          17.337551396274975
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -6.1044311493252295,
+          "F25F6845": 31.32271947234997,
+          "FA9D7E4D": -30.94609959516744,
+          "FC5405C7": -24.617952831950014
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": -10.47788599230402,
+        "person_bootstrap_95_deg": [
+          -30.427821235321243,
+          12.229021088823725
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -19.728384803158356,
+          "F25F6845": 29.472919445197917,
+          "FA9D7E4D": -7.545268088316772,
+          "FC5405C7": -11.626983369122456,
+          "F599EF80": -42.96171314612044
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": -8.916349105219535,
+        "person_bootstrap_95_deg": [
+          -35.78018269136858,
+          20.81051006096111
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -15.092262441423816,
+          "F25F6845": 44.47902611184563,
+          "FA9D7E4D": -7.010042264021168,
+          "FC5405C7": -14.692264015365664,
+          "F599EF80": -52.266202917132645
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.7835319706398842,
+        "person_bootstrap_95_deg": [
+          -16.290648080685546,
+          19.350397032814097
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -8.271242881166042,
+          "F25F6845": 35.948205259607064,
+          "FA9D7E4D": -3.8568689270808587,
+          "FC5405C7": -2.8213877335846567,
+          "F599EF80": -24.91636557097493
+        }
+      }
+    },
+    "matched-combined": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.026579257204424778,
+        "person_bootstrap_95_deg": [
+          -1.1004198776867906,
+          1.1037506776903787
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.025881697329436903,
+          "F25F6845": -1.6203575541550919,
+          "FA9D7E4D": 1.7929867147042504,
+          "FC5405C7": -1.2589745774282601,
+          "F599EF80": 0.9793308281864146
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.6805870116221144,
+        "person_bootstrap_95_deg": [
+          -0.17384008121699845,
+          1.476155222256805
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.534126770780496,
+          "F25F6845": 0.5718718001795793,
+          "FA9D7E4D": 0.9070199874734941,
+          "FC5405C7": 1.7775830296158803
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.026579257204424778,
+        "person_bootstrap_95_deg": [
+          -1.1004198776867906,
+          1.1037506776903787
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.025881697329436903,
+          "F25F6845": -1.6203575541550919,
+          "FA9D7E4D": 1.7929867147042504,
+          "FC5405C7": -1.2589745774282601,
+          "F599EF80": 0.9793308281864146
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -2.790825901800466,
+        "person_bootstrap_95_deg": [
+          -4.6071993304453684,
+          -0.6449890927474575
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -3.29283378915159,
+          "F25F6845": -5.16035084883864,
+          "FA9D7E4D": 0.23762580605392003,
+          "FC5405C7": -2.947744775265555
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.5100709117811186,
+        "person_bootstrap_95_deg": [
+          0.6864345004193089,
+          2.2324413612388296
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.477786155065635,
+          "F25F6845": 1.9870965674120242,
+          "FA9D7E4D": 1.3225204465584115,
+          "FC5405C7": 0.25288047808840375
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.626811617024823,
+        "person_bootstrap_95_deg": [
+          -2.672788835025907,
+          6.219672414019666
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -4.105217523439923,
+          "F25F6845": 1.624497230216143,
+          "FA9D7E4D": 1.042605313945277,
+          "FC5405C7": 7.945361447377795
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.24509017617433698,
+        "person_bootstrap_95_deg": [
+          -1.5275946947336965,
+          0.7907360151598379
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.37359598266590144,
+          "F25F6845": -2.529293256644209,
+          "FA9D7E4D": 1.2475168227987434,
+          "FC5405C7": -0.8597956534600213,
+          "F599EF80": 0.5425252237679006
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.09398399125995818,
+        "person_bootstrap_95_deg": [
+          -1.892953025839411,
+          1.2018181732639206
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.21216251162490996,
+          "F25F6845": -3.6615677684046943,
+          "FA9D7E4D": 1.732100687641938,
+          "FC5405C7": 0.798529781140024,
+          "F599EF80": 0.8731798549478511
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.014900607904964235,
+        "person_bootstrap_95_deg": [
+          -1.4226680687517885,
+          1.5312824008118917
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.5902702434859881,
+          "F25F6845": -1.4197134296971399,
+          "FA9D7E4D": 2.6494115898294766,
+          "FC5405C7": -1.8418216204393376,
+          "F599EF80": 1.1278906642681679
+        }
+      }
+    },
+    "matched-eyes": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -15.547038070546616,
+        "person_bootstrap_95_deg": [
+          -25.043200706464507,
+          -1.5221199014511853
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -23.740263429657105,
+          "F25F6845": 11.249875361915343,
+          "FA9D7E4D": -17.61996216334485,
+          "FC5405C7": -17.658516832616883,
+          "F599EF80": -29.96632328902959
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": -17.669372559415034,
+        "person_bootstrap_95_deg": [
+          -30.111270195414384,
+          0.7968345643063035
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -23.699431083184777,
+          "F25F6845": 8.96225644680333,
+          "FA9D7E4D": -32.25238259018942,
+          "FC5405C7": -23.68793301108927
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -15.547038070546616,
+        "person_bootstrap_95_deg": [
+          -25.043200706464507,
+          -1.5221199014511853
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -23.740263429657105,
+          "F25F6845": 11.249875361915343,
+          "FA9D7E4D": -17.61996216334485,
+          "FC5405C7": -17.658516832616883,
+          "F599EF80": -29.96632328902959
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -39.0821585905813,
+        "person_bootstrap_95_deg": [
+          -58.446190468822465,
+          -8.722518674914532
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -46.52695616927955,
+          "F25F6845": 7.090702744599255,
+          "FA9D7E4D": -60.730198004189035,
+          "FC5405C7": -56.162182933455895
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -13.748959658308031,
+        "person_bootstrap_95_deg": [
+          -26.3416082345854,
+          5.2701917247934436
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -17.571187118966435,
+          "F25F6845": 15.258564954905111,
+          "FA9D7E4D": -24.69492796554156,
+          "FC5405C7": -27.98828850362924
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -11.008549538553241,
+        "person_bootstrap_95_deg": [
+          -20.159775352298677,
+          -0.3497026074688896
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -15.268061301460417,
+          "F25F6845": 4.6230836238616195,
+          "FA9D7E4D": -23.624940466290273,
+          "FC5405C7": -9.764280010323894
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": -21.086654432095322,
+        "person_bootstrap_95_deg": [
+          -32.34329848834469,
+          -2.2017867547697576
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -32.76995153808142,
+          "F25F6845": 15.938867133629714,
+          "FA9D7E4D": -26.055583636656507,
+          "FC5405C7": -28.91661887317617,
+          "F599EF80": -33.62998524619222
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": -14.15584201249214,
+        "person_bootstrap_95_deg": [
+          -23.65096102661325,
+          -0.3256495882325794
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -22.267913811502645,
+          "F25F6845": 13.15150738095143,
+          "FA9D7E4D": -20.58003354789231,
+          "FC5405C7": -14.513298102932861,
+          "F599EF80": -26.569471981084323
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": -9.14844207492414,
+        "person_bootstrap_95_deg": [
+          -19.099579523479672,
+          2.039863428251507
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -14.382512579897668,
+          "F25F6845": 10.617261864720604,
+          "FA9D7E4D": -8.532979415866997,
+          "FC5405C7": -7.269955873006607,
+          "F599EF80": -26.174024370570038
+        }
+      }
+    },
+    "simple-combined": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.2906316805959953,
+        "person_bootstrap_95_deg": [
+          -2.1570521070888153,
+          1.575788745896825
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.3913007169830145,
+          "F25F6845": -3.2141105342211347,
+          "FA9D7E4D": 2.048213779757214,
+          "FC5405C7": 1.695607726493341,
+          "F599EF80": -2.3741700919924114
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.0028010582020738806,
+        "person_bootstrap_95_deg": [
+          -3.5695919614038543,
+          3.006363875644544
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.557857695920653,
+          "F25F6845": 3.617522509142546,
+          "FA9D7E4D": -0.4436658225601384,
+          "FC5405C7": 2.395205242146541
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.2906316805959953,
+        "person_bootstrap_95_deg": [
+          -2.1570521070888153,
+          1.575788745896825
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.3913007169830145,
+          "F25F6845": -3.2141105342211347,
+          "FA9D7E4D": 2.048213779757214,
+          "FC5405C7": 1.695607726493341,
+          "F599EF80": -2.3741700919924114
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -4.924086898334004,
+        "person_bootstrap_95_deg": [
+          -11.437088805276536,
+          2.057318323752048
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -14.252667497397027,
+          "F25F6845": 5.341300331016058,
+          "FA9D7E4D": -7.794627698039982,
+          "FC5405C7": -2.990352728915063
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -0.8048007905906935,
+        "person_bootstrap_95_deg": [
+          -6.274280388260718,
+          2.30777670221912
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -8.995710477946385,
+          "F25F6845": 1.21419274774275,
+          "FA9D7E4D": 1.8900098807962848,
+          "FC5405C7": 2.6723046870445764
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 2.7239146977685587,
+        "person_bootstrap_95_deg": [
+          -0.780319320085777,
+          6.228148715622894
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.783742915353983,
+          "F25F6845": 6.636952878377947,
+          "FA9D7E4D": 1.223104275182429,
+          "FC5405C7": 5.819344552867841
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": 0.075525657356589,
+        "person_bootstrap_95_deg": [
+          -1.6554869282458822,
+          1.8525929576265265
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.2926696243299727,
+          "F25F6845": -2.3181834716920413,
+          "FA9D7E4D": 2.6245125405853873,
+          "FC5405C7": 1.8606350413159425,
+          "F599EF80": -2.082005447756316
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.8177679337394803,
+        "person_bootstrap_95_deg": [
+          -2.0707836695404653,
+          0.8007887218804519
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.9236881377689725,
+          "F25F6845": -1.4784745581780925,
+          "FA9D7E4D": -1.1122188758980096,
+          "FC5405C7": 2.1982123478261206,
+          "F599EF80": -2.7726704446784476
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.5736913119322984,
+        "person_bootstrap_95_deg": [
+          -2.8354198945902995,
+          1.5329540829177315
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.6650195787286148,
+          "F25F6845": -4.297704777402089,
+          "FA9D7E4D": 2.048213779757214,
+          "FC5405C7": 1.4516616381728076,
+          "F599EF80": -2.7356467789180394
+        }
+      }
+    },
+    "simple-eyes": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -15.11589437518614,
+        "person_bootstrap_95_deg": [
+          -25.560501939974888,
+          -4.178540434139029
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -21.548585797509844,
+          "F25F6845": 3.506586290857939,
+          "FA9D7E4D": -9.61990082028419,
+          "FC5405C7": -15.706230521634481,
+          "F599EF80": -32.211341027360135
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": -15.036537572045296,
+        "person_bootstrap_95_deg": [
+          -27.60353396594079,
+          5.794253421958796
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -24.195941896093814,
+          "F25F6845": 15.790985194643,
+          "FA9D7E4D": -29.3364711385164,
+          "FC5405C7": -22.404722448213967
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": -15.11589437518614,
+        "person_bootstrap_95_deg": [
+          -25.560501939974888,
+          -4.178540434139029
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -21.548585797509844,
+          "F25F6845": 3.506586290857939,
+          "FA9D7E4D": -9.61990082028419,
+          "FC5405C7": -15.706230521634481,
+          "F599EF80": -32.211341027360135
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -42.27600537786772,
+        "person_bootstrap_95_deg": [
+          -63.40247292553556,
+          -7.512469191193323
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -52.511519929663365,
+          "F25F6845": 10.212444269263631,
+          "FA9D7E4D": -66.11773627850694,
+          "FC5405C7": -60.687209572564186
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -15.390727007418334,
+        "person_bootstrap_95_deg": [
+          -27.654598370105077,
+          1.6132548824715727
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -17.79174146299537,
+          "F25F6845": 9.640984378711309,
+          "FA9D7E4D": -30.942217339141642,
+          "FC5405C7": -22.469933606247636
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -0.010393709458357936,
+        "person_bootstrap_95_deg": [
+          -11.165437421568601,
+          18.75806947233118
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -11.631239627121367,
+          "F25F6845": 28.577304368446853,
+          "FA9D7E4D": -10.699635216015833,
+          "FC5405C7": -6.288004363143084
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": -21.201724311706965,
+        "person_bootstrap_95_deg": [
+          -30.75443627338013,
+          -10.027216785853433
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -27.33194712900541,
+          "F25F6845": -0.7032988745052862,
+          "FA9D7E4D": -16.24316206008553,
+          "FC5405C7": -24.997856102335362,
+          "F599EF80": -36.732357392603234
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": -18.558485601421985,
+        "person_bootstrap_95_deg": [
+          -31.4689803653753,
+          -4.766213782695399
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -24.247296389348318,
+          "F25F6845": 3.255618594684975,
+          "FA9D7E4D": -5.251947493682493,
+          "FC5405C7": -28.345977203849426,
+          "F599EF80": -38.202825514914664
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": -9.988143244636666,
+        "person_bootstrap_95_deg": [
+          -20.31424964891993,
+          -1.3538378034372462
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -16.998260551234946,
+          "F25F6845": 3.664648968796989,
+          "FA9D7E4D": -5.574919637045599,
+          "FC5405C7": -4.261783658867305,
+          "F599EF80": -26.770401344832464
+        }
+      }
+    }
+  },
+  "direct/scratch": {
+    "combined": {
+      "primary": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": 0.8836915776134884,
+        "person_bootstrap_95_deg": [
+          -0.23944195365736584,
+          1.608624207486026
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.6929249228447794,
+          "F25F6845": 1.697865602695373,
+          "FA9D7E4D": 1.0942584098319994,
+          "FC5405C7": 1.2615399863498258,
+          "F599EF80": -1.328131033654536
+        }
+      },
+      "separate_camera": {
+        "examples": 2820,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.2141486440244338,
+        "person_bootstrap_95_deg": [
+          0.10578521355964021,
+          2.3225120744892274
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.659524778230093,
+          "F25F6845": 2.4629091039655435,
+          "FA9D7E4D": 2.182115045012911,
+          "FC5405C7": -0.4479543511108126
+        }
+      },
+      "camera_Cam06": {
+        "examples": 1175,
+        "people": 5,
+        "mean_person_median_gain_deg": 0.8836915776134884,
+        "person_bootstrap_95_deg": [
+          -0.23944195365736584,
+          1.608624207486026
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.6929249228447794,
+          "F25F6845": 1.697865602695373,
+          "FA9D7E4D": 1.0942584098319994,
+          "FC5405C7": 1.2615399863498258,
+          "F599EF80": -1.328131033654536
+        }
+      },
+      "camera_Cam08": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": -0.0988713757417472,
+        "person_bootstrap_95_deg": [
+          -1.779589669389241,
+          1.5818469179057466
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -1.6517266345983614,
+          "F25F6845": 2.0587416617768497,
+          "FA9D7E4D": 1.1049521740346435,
+          "FC5405C7": -1.9074527041801206
+        }
+      },
+      "camera_Cam38": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.3885689798451,
+        "person_bootstrap_95_deg": [
+          0.38201319096516695,
+          2.445003266866831
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.0911035424057847,
+          "F25F6845": 2.8963031750205133,
+          "FA9D7E4D": 1.586277421000819,
+          "FC5405C7": -0.01940821904671708
+        }
+      },
+      "camera_Cam39": {
+        "examples": 940,
+        "people": 4,
+        "mean_person_median_gain_deg": 2.4275134015688953,
+        "person_bootstrap_95_deg": [
+          1.5987845237196656,
+          3.1369467410256835
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.7830080051665753,
+          "F25F6845": 2.3106098747560964,
+          "FA9D7E4D": 3.412392363115546,
+          "FC5405C7": 1.2040433632373624
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 603,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.0438155488070802,
+        "person_bootstrap_95_deg": [
+          -1.5984380713532738,
+          3.693840403523528
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.0915222355608893,
+          "F25F6845": 6.1031130753740825,
+          "FA9D7E4D": -3.027118929108134,
+          "FC5405C7": 0.04107522296722621,
+          "F599EF80": -0.9895138607586631
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 79,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.328411145502872,
+        "person_bootstrap_95_deg": [
+          -1.3410187515254173,
+          4.191255563541839
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.0399515012629292,
+          "F25F6845": 6.515977813318123,
+          "FA9D7E4D": 3.099782274157606,
+          "FC5405C7": 0.7576850377043449,
+          "F599EF80": -1.6914378964027863
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 493,
+        "people": 5,
+        "mean_person_median_gain_deg": 0.7146236451119454,
+        "person_bootstrap_95_deg": [
+          -0.9958731423962783,
+          2.4363686959303417
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.3535614118110333,
+          "F25F6845": -0.37060804091969146,
+          "FA9D7E4D": 3.1564348665577295,
+          "FC5405C7": 3.0831469208982103,
+          "F599EF80": -1.9422941091654877
+        }
+      }
+    }
+  },
+  "mixed/frozen": {
+    "combined": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": 3.2205220396704575,
+        "person_bootstrap_95_deg": [
+          1.1417640960209676,
+          4.809086502833945
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.583628279578007,
+          "F25F6845": 4.788788026214464,
+          "FA9D7E4D": 3.9852098564420775,
+          "FC5405C7": 5.24132330264936,
+          "F599EF80": 2.670917292624395
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": -0.6161635142378327,
+        "person_bootstrap_95_deg": [
+          -5.308997089433834,
+          5.528360751405659
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -6.831021731149363,
+          "F25F6845": 8.502076083568678,
+          "FA9D7E4D": -3.392785245083399,
+          "FC5405C7": -0.7429231642872467
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": 3.2205220396704575,
+        "person_bootstrap_95_deg": [
+          1.1417640960209676,
+          4.809086502833945
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.583628279578007,
+          "F25F6845": 4.788788026214464,
+          "FA9D7E4D": 3.9852098564420775,
+          "FC5405C7": 5.24132330264936,
+          "F599EF80": 2.670917292624395
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -9.54802463296302,
+        "person_bootstrap_95_deg": [
+          -19.331838438076034,
+          5.4089548227232775
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -13.149945015301448,
+          "F25F6845": 12.642751614221424,
+          "FA9D7E4D": -21.392469579000895,
+          "FC5405C7": -16.292435551771163
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.9387078167039491,
+        "person_bootstrap_95_deg": [
+          -0.0963529027838479,
+          1.822694971806675
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.6994558803078199,
+          "F25F6845": 1.9324339138252817,
+          "FA9D7E4D": 1.7129560297880682,
+          "FC5405C7": 0.8088972035102664
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.9082399054381691,
+        "person_bootstrap_95_deg": [
+          -4.35583145143489,
+          8.384933223483257
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -4.77415326760317,
+          "F25F6845": 12.49241417639988,
+          "FA9D7E4D": -3.9375096352666104,
+          "FC5405C7": 3.852208348222577
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": 4.227563299300293,
+        "person_bootstrap_95_deg": [
+          1.5208831113659063,
+          7.2302317186982545
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.494073989318597,
+          "F25F6845": -0.15916170603432178,
+          "FA9D7E4D": 3.384673837260509,
+          "FC5405C7": 4.6972268376719875,
+          "F599EF80": 9.721003538284695
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": 2.0686815869175392,
+        "person_bootstrap_95_deg": [
+          -1.4211987077508812,
+          5.127603959123308
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.4317796746414047,
+          "F25F6845": -0.9715005794043776,
+          "FA9D7E4D": 3.4479660919311,
+          "FC5405C7": 7.6551539685564665,
+          "F599EF80": -3.2199912211368957
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": 3.261917060759218,
+        "person_bootstrap_95_deg": [
+          -0.1356280740499006,
+          5.935841352055664
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.4453574778378595,
+          "F25F6845": 7.473285954965391,
+          "FA9D7E4D": 4.623724763404482,
+          "FC5405C7": 5.054455043471528,
+          "F599EF80": 1.6034770197925479
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": 3.2516970595321046,
+        "person_bootstrap_95_deg": [
+          0.2819017489382672,
+          6.226531481422366
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -1.022569163618435,
+          "F25F6845": 8.284463318386868,
+          "FA9D7E4D": 3.6821520902015896,
+          "FC5405C7": 5.428191561827193,
+          "F599EF80": -0.11375250913669177
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": 3.783107400388888,
+        "person_bootstrap_95_deg": [
+          2.27985337274004,
+          5.286361428037735
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.4048142628188511,
+          "F25F6845": 4.4549407476737315,
+          "FA9D7E4D": 5.29770540538704,
+          "FC5405C7": 5.690727790870433,
+          "F599EF80": 2.067348795194383
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": 2.8194458237716162,
+        "person_bootstrap_95_deg": [
+          0.6662479541200671,
+          4.4585193590132235
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -1.1466089165586038,
+          "F25F6845": 2.2097672991493518,
+          "FA9D7E4D": 3.7755446774685515,
+          "FC5405C7": 4.6972268376719875,
+          "F599EF80": 4.561299221126795
+        }
+      }
+    },
+    "epipolar-combined": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -6.531036310651077,
+        "person_bootstrap_95_deg": [
+          -10.380961087471814,
+          -3.06405228734826
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -6.309593627368134,
+          "F25F6845": -1.1695215110599761,
+          "FA9D7E4D": -8.301934278345446,
+          "FC5405C7": -3.5097626252159273,
+          "F599EF80": -13.364369511265899
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": -3.4086941642505755,
+        "person_bootstrap_95_deg": [
+          -7.128990205316699,
+          0.31160187681554774
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.1626987892639562,
+          "F25F6845": 0.7859025428950517,
+          "FA9D7E4D": -8.976615273723793,
+          "FC5405C7": -5.281365136909605
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -6.531036310651077,
+        "person_bootstrap_95_deg": [
+          -10.380961087471814,
+          -3.06405228734826
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -6.309593627368134,
+          "F25F6845": -1.1695215110599761,
+          "FA9D7E4D": -8.301934278345446,
+          "FC5405C7": -3.5097626252159273,
+          "F599EF80": -13.364369511265899
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -6.670444356470776,
+        "person_bootstrap_95_deg": [
+          -12.637127924462185,
+          -0.13280481809540068
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.348354444787187,
+          "F25F6845": 3.9408328678284557,
+          "FA9D7E4D": -12.35371787586697,
+          "FC5405C7": -12.920537973057401
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -6.815153435219849,
+        "person_bootstrap_95_deg": [
+          -9.688785761729326,
+          -4.10147460732305
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.9925344896343233,
+          "F25F6845": -7.4282949603892305,
+          "FA9D7E4D": -10.95767937803073,
+          "FC5405C7": -5.88210491282511
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 3.256792079490042,
+        "person_bootstrap_95_deg": [
+          -1.1589354889911991,
+          6.964481706990037
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 8.349425038836088,
+          "F25F6845": 5.579538375143986,
+          "FA9D7E4D": -3.4050934437029277,
+          "FC5405C7": 2.503298347683021
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.6907074014762982,
+        "person_bootstrap_95_deg": [
+          -3.7120906648167575,
+          3.964659680889928
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -3.091494497231622,
+          "F25F6845": 8.504804681591118,
+          "FA9D7E4D": -4.642984916194462,
+          "FC5405C7": -2.59962114309209,
+          "F599EF80": -1.6242411324544346
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": -7.585485462102942,
+        "person_bootstrap_95_deg": [
+          -11.502550677362285,
+          -3.711243192460583
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -14.738311360832276,
+          "F25F6845": -2.1634881000413344,
+          "FA9D7E4D": -8.95987618746219,
+          "FC5405C7": -2.7203747737966193,
+          "F599EF80": -9.34537688838229
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": -11.326272482269076,
+        "person_bootstrap_95_deg": [
+          -15.318738911259235,
+          -7.844991195693714
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -9.856848656374243,
+          "F25F6845": -9.54121930084041,
+          "FA9D7E4D": -14.609452513158068,
+          "FC5405C7": -5.142834360206756,
+          "F599EF80": -17.481007580765898
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": -6.1567957452084485,
+        "person_bootstrap_95_deg": [
+          -12.906761370812294,
+          1.34093910404319
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -6.703943177419024,
+          "F25F6845": 6.704193958351333,
+          "FA9D7E4D": -9.849513988185087,
+          "FC5405C7": -3.4420830740363613,
+          "F599EF80": -17.492632444753102
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": -6.205839709243497,
+        "person_bootstrap_95_deg": [
+          -9.105068737449262,
+          -3.2623332879327114
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -7.407039774852564,
+          "F25F6845": -1.1695215110599761,
+          "FA9D7E4D": -9.409616602375552,
+          "FC5405C7": -3.3934853041080775,
+          "F599EF80": -9.649535353821319
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": -7.208342513288727,
+        "person_bootstrap_95_deg": [
+          -10.368386920521266,
+          -5.002534904681769
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.748650749758848,
+          "F25F6845": -4.489177526618244,
+          "FA9D7E4D": -7.315196356795637,
+          "FC5405C7": -5.142834360206756,
+          "F599EF80": -13.34585357306415
+        }
+      }
+    },
+    "epipolar-eyes": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -24.452634110853175,
+        "person_bootstrap_95_deg": [
+          -38.99157993412171,
+          -11.017568165932882
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -10.4395301988347,
+          "F25F6845": -24.319128400187033,
+          "FA9D7E4D": -29.838527791928218,
+          "FC5405C7": -4.944826015903987,
+          "F599EF80": -52.721158147411955
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": -20.594581911491673,
+        "person_bootstrap_95_deg": [
+          -29.393880825430678,
+          -13.81102840370287
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -11.89923554082315,
+          "F25F6845": -19.546406992342035,
+          "FA9D7E4D": -33.32141909446059,
+          "FC5405C7": -17.611266018340935
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -24.452634110853175,
+        "person_bootstrap_95_deg": [
+          -38.99157993412171,
+          -11.017568165932882
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -10.4395301988347,
+          "F25F6845": -24.319128400187033,
+          "FA9D7E4D": -29.838527791928218,
+          "FC5405C7": -4.944826015903987,
+          "F599EF80": -52.721158147411955
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -26.825816946609322,
+        "person_bootstrap_95_deg": [
+          -31.14143140826502,
+          -22.510202484953624
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -29.507225886091476,
+          "F25F6845": -32.775636930438566,
+          "FA9D7E4D": -20.362191895942836,
+          "FC5405C7": -24.658213073964415
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -18.450678119236347,
+        "person_bootstrap_95_deg": [
+          -34.15032489056306,
+          -8.016671555614137
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -13.360069717590928,
+          "F25F6845": -6.2355388349552054,
+          "FA9D7E4D": -41.197097818926494,
+          "FC5405C7": -13.010006105472764
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -19.95230882144773,
+        "person_bootstrap_95_deg": [
+          -34.7196857271432,
+          -5.513560320656805
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.29608614411638357,
+          "F25F6845": -22.94249971497637,
+          "FA9D7E4D": -40.85796059682093,
+          "FC5405C7": -16.304861118109997
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": -38.14988319023528,
+        "person_bootstrap_95_deg": [
+          -53.51950396677974,
+          -22.780262413690814
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -17.196330316949727,
+          "F25F6845": -41.451252507174914,
+          "FA9D7E4D": -53.63893105989751,
+          "FC5405C7": -19.028699463689847,
+          "F599EF80": -59.434202603464385
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": -27.752031505968496,
+        "person_bootstrap_95_deg": [
+          -50.373528547111796,
+          -12.063333924184597
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -25.186738774865628,
+          "F25F6845": -20.031339638860935,
+          "FA9D7E4D": -16.885000758234494,
+          "FC5405C7": -5.032863735732143,
+          "F599EF80": -71.62421462214928
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": -19.203559017637613,
+        "person_bootstrap_95_deg": [
+          -34.14961951090155,
+          -4.88284247369057
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.206527581537159,
+          "F25F6845": -21.119145107589738,
+          "FA9D7E4D": -24.245864854174222,
+          "FC5405C7": 0.5589939511056041,
+          "F599EF80": -49.00525149599255
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": -32.10243402569212,
+        "person_bootstrap_95_deg": [
+          -57.89482930390526,
+          -10.317860538846062
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -18.128375400321175,
+          "F25F6845": -12.085704728459659,
+          "FA9D7E4D": -49.78577572624397,
+          "FC5405C7": -4.644758918494908,
+          "F599EF80": -75.86755535494089
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": -22.61674816193918,
+        "person_bootstrap_95_deg": [
+          -36.01946243394783,
+          -9.619263510390414
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.363340219673841,
+          "F25F6845": -25.235313405180513,
+          "FA9D7E4D": -27.261461507479908,
+          "FC5405C7": -6.067161853711934,
+          "F599EF80": -49.156463823649716
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": -19.88618204094854,
+        "person_bootstrap_95_deg": [
+          -31.63431526001923,
+          -8.138048821877852
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -6.178542280071909,
+          "F25F6845": -28.680343333939593,
+          "FA9D7E4D": -24.254148545997104,
+          "FC5405C7": -2.03950550162417,
+          "F599EF80": -38.27837054310993
+        }
+      }
+    },
+    "eyes": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -7.501387062767273,
+        "person_bootstrap_95_deg": [
+          -16.851140116071534,
+          -0.16681119055551505
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.495640636223714,
+          "F25F6845": 3.385741773223284,
+          "FA9D7E4D": -9.631385617009183,
+          "FC5405C7": -1.3363187690658842,
+          "F599EF80": -24.429332064760867
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": -19.805925061644786,
+        "person_bootstrap_95_deg": [
+          -30.930942968263544,
+          -13.60067842261114
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -12.987602854895147,
+          "F25F6845": -15.439905125759115,
+          "FA9D7E4D": -36.46378980356465,
+          "FC5405C7": -14.332402462360225
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -7.501387062767273,
+        "person_bootstrap_95_deg": [
+          -16.851140116071534,
+          -0.16681119055551505
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.495640636223714,
+          "F25F6845": 3.385741773223284,
+          "FA9D7E4D": -9.631385617009183,
+          "FC5405C7": -1.3363187690658842,
+          "F599EF80": -24.429332064760867
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -38.476219177425506,
+        "person_bootstrap_95_deg": [
+          -46.65357071101691,
+          -30.30649535423683
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -30.7274774760225,
+          "F25F6845": -41.32961754521331,
+          "FA9D7E4D": -51.96226845601505,
+          "FC5405C7": -29.88551323245116
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -12.50597469270779,
+        "person_bootstrap_95_deg": [
+          -20.728500345741494,
+          -4.443955790934739
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -15.97270571168232,
+          "F25F6845": -1.4637546307415938,
+          "FA9D7E4D": -25.163281477279362,
+          "FC5405C7": -7.424156951127884
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -16.204837744939905,
+        "person_bootstrap_95_deg": [
+          -29.492266190106953,
+          -2.9174092997728582
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.3462767949702457,
+          "F25F6845": -22.996708384970916,
+          "FA9D7E4D": -35.98782399524299,
+          "FC5405C7": -7.181095394515962
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": -21.802912644232386,
+        "person_bootstrap_95_deg": [
+          -40.72696734848654,
+          -6.706921575668417
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -13.118353537386069,
+          "F25F6845": 1.200081733091821,
+          "FA9D7E4D": -32.41880985051532,
+          "FC5405C7": -11.408208903569829,
+          "F599EF80": -53.26927266278251
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": -19.080081832473898,
+        "person_bootstrap_95_deg": [
+          -40.76762121829921,
+          -4.000273525597061
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.4281571739392565,
+          "F25F6845": -17.886276544822827,
+          "FA9D7E4D": -6.399562604980247,
+          "FC5405C7": -10.094819036500605,
+          "F599EF80": -62.44790815000506
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": -3.0799418864323576,
+        "person_bootstrap_95_deg": [
+          -12.125899248880417,
+          4.117410809820018
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.118285711609353,
+          "F25F6845": 5.570267093204137,
+          "FA9D7E4D": -6.9817623088031056,
+          "FC5405C7": 4.632833748095534,
+          "F599EF80": -19.739333676267705
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": -10.268887383463284,
+        "person_bootstrap_95_deg": [
+          -22.087466547290767,
+          -0.23342226228188637
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -9.601066757144185,
+          "F25F6845": 4.152851707081327,
+          "FA9D7E4D": -13.280316532805939,
+          "FC5405C7": -0.34534989984747355,
+          "F599EF80": -32.27055543460015
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": -5.933738266768129,
+        "person_bootstrap_95_deg": [
+          -16.149088096229086,
+          1.7136004804126224
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.3379696603967766,
+          "F25F6845": 5.271111844361512,
+          "FA9D7E4D": -6.601909044086019,
+          "FC5405C7": -0.6434240869354033,
+          "F599EF80": -25.356500386783956
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": -5.414489990636297,
+        "person_bootstrap_95_deg": [
+          -12.052406488446154,
+          0.005650535013277747
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.118285711609353,
+          "F25F6845": 0.07923296657781442,
+          "FA9D7E4D": -8.68414322068677,
+          "FC5405C7": -2.366784681307946,
+          "F599EF80": -17.219040729373937
+        }
+      }
+    },
+    "matched-combined": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.1682358794900836,
+        "person_bootstrap_95_deg": [
+          -0.7166964424069194,
+          3.0324596701136213
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.341380692570618,
+          "F25F6845": -2.5034478082872704,
+          "FA9D7E4D": 4.206281851322967,
+          "FC5405C7": 2.066973262780934,
+          "F599EF80": -0.27000860093683166
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": 2.011133344872289,
+        "person_bootstrap_95_deg": [
+          0.10479259570861199,
+          4.279474093892971
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.5778801024980371,
+          "F25F6845": 5.324146791956625,
+          "FA9D7E4D": 2.1528106903285593,
+          "FC5405C7": 1.1454559997020084
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.1682358794900836,
+        "person_bootstrap_95_deg": [
+          -0.7166964424069194,
+          3.0324596701136213
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.341380692570618,
+          "F25F6845": -2.5034478082872704,
+          "FA9D7E4D": 4.206281851322967,
+          "FC5405C7": 2.066973262780934,
+          "F599EF80": -0.27000860093683166
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.092428443950455,
+        "person_bootstrap_95_deg": [
+          -2.130083477909864,
+          5.56210834576161
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.2947370416421258,
+          "F25F6845": 7.5143901415628545,
+          "FA9D7E4D": -0.01474203035863475,
+          "FC5405C7": -2.835197293760274
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.7602346802969844,
+        "person_bootstrap_95_deg": [
+          -1.2050647480025698,
+          3.8818990000776923
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.782248239218113,
+          "F25F6845": 2.059388960250666,
+          "FA9D7E4D": 3.5264857256440596,
+          "FC5405C7": 4.237312274511325
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 4.060605835301681,
+        "person_bootstrap_95_deg": [
+          3.271983174274789,
+          5.364533211824233
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.152660797106118,
+          "F25F6845": 5.99916030448856,
+          "FA9D7E4D": 3.629950305780801,
+          "FC5405C7": 3.4606519338312474
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": 2.2906222683302473,
+        "person_bootstrap_95_deg": [
+          -4.030590865584068,
+          6.604855249666673
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 4.345513160328614,
+          "F25F6845": -9.614660216192522,
+          "FA9D7E4D": 4.632787911848494,
+          "FC5405C7": 3.794824184497603,
+          "F599EF80": 8.294646301169049
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.8408284357376932,
+        "person_bootstrap_95_deg": [
+          -3.589686886599383,
+          7.271343758074769
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.968558069377532,
+          "F25F6845": -6.6250105978636356,
+          "FA9D7E4D": 9.589705626134341,
+          "FC5405C7": 7.604374734363817,
+          "F599EF80": -3.3334856533235886
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": 0.816018846855535,
+        "person_bootstrap_95_deg": [
+          -0.423180218513034,
+          2.0548302177624707
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.30351611425626857,
+          "F25F6845": 2.387386805437078,
+          "FA9D7E4D": 2.597930681840964,
+          "FC5405C7": 0.22597722192957548,
+          "F599EF80": -1.4347165891862108
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.048569817523493077,
+        "person_bootstrap_95_deg": [
+          -1.686551810053976,
+          1.5169889923339246
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.270181352586172,
+          "F25F6845": -2.961522734744001,
+          "FA9D7E4D": 0.5880204903463881,
+          "FC5405C7": 1.2282808830754455,
+          "F599EF80": -1.3678090788814696
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": 2.3055455187942138,
+        "person_bootstrap_95_deg": [
+          0.6562524117496334,
+          3.954838625838794
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.1411698956481615,
+          "F25F6845": 0.7498425126908224,
+          "FA9D7E4D": 4.767129802766576,
+          "FC5405C7": 4.049381814006329,
+          "F599EF80": -0.17979643114081956
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.074652304852727,
+        "person_bootstrap_95_deg": [
+          -2.430617013349376,
+          4.190056880542672
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.513018635344338,
+          "F25F6845": -5.257413280135438,
+          "FA9D7E4D": 6.416314116829312,
+          "FC5405C7": 1.1061361383150956,
+          "F599EF80": 0.595205913910327
+        }
+      }
+    },
+    "matched-eyes": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -28.337563318532762,
+        "person_bootstrap_95_deg": [
+          -45.06349360628418,
+          -18.64873757805148
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -17.28052339416109,
+          "F25F6845": -21.663329782126887,
+          "FA9D7E4D": -19.628601123488885,
+          "FC5405C7": -21.773516584285243,
+          "F599EF80": -61.341845708601696
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": -24.94185594465288,
+        "person_bootstrap_95_deg": [
+          -31.16952883322854,
+          -14.664377982674544
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -9.723747034432844,
+          "F25F6845": -28.497051208711486,
+          "FA9D7E4D": -32.06035470806756,
+          "FC5405C7": -29.486270827399643
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -28.337563318532762,
+        "person_bootstrap_95_deg": [
+          -45.06349360628418,
+          -18.64873757805148
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -17.28052339416109,
+          "F25F6845": -21.663329782126887,
+          "FA9D7E4D": -19.628601123488885,
+          "FC5405C7": -21.773516584285243,
+          "F599EF80": -61.341845708601696
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -24.437472363836093,
+        "person_bootstrap_95_deg": [
+          -29.582989690144018,
+          -19.29195503752817
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -31.67085058681606,
+          "F25F6845": -19.985968761968017,
+          "FA9D7E4D": -27.495128793471977,
+          "FC5405C7": -18.59794131308832
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -31.70831709989816,
+        "person_bootstrap_95_deg": [
+          -41.173891287493035,
+          -20.26924410310215
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -15.359674398157976,
+          "F25F6845": -34.99795321793467,
+          "FA9D7E4D": -44.10996218323608,
+          "FC5405C7": -32.36567860026392
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -24.005987585080256,
+        "person_bootstrap_95_deg": [
+          -37.88002984432717,
+          -6.7278083619516185
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.460566116235947,
+          "F25F6845": -34.29293179651432,
+          "FA9D7E4D": -22.72445676790262,
+          "FC5405C7": -41.46712789214002
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": -43.01450730513638,
+        "person_bootstrap_95_deg": [
+          -56.03155832377352,
+          -33.64999662732945
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -34.94084837265929,
+          "F25F6845": -29.815716810735196,
+          "FA9D7E4D": -43.861984331782374,
+          "FC5405C7": -39.20416941264753,
+          "F599EF80": -67.24981759785751
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": -30.072046843295915,
+        "person_bootstrap_95_deg": [
+          -60.984048897270284,
+          -9.92601875530678
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -26.721117830063477,
+          "F25F6845": -17.348055496172393,
+          "FA9D7E4D": -7.749001406098973,
+          "FC5405C7": -8.392017734081778,
+          "F599EF80": -90.15004175006297
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": -22.66068441437797,
+        "person_bootstrap_95_deg": [
+          -40.35717256117321,
+          -9.899286573066743
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -8.90434404299139,
+          "F25F6845": -20.482800791335976,
+          "FA9D7E4D": -19.379012459403263,
+          "FC5405C7": -6.70309601033545,
+          "F599EF80": -57.83416876782378
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": -30.827395087114553,
+        "person_bootstrap_95_deg": [
+          -49.079547293883316,
+          -19.064595034060858
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -15.298599604402085,
+          "F25F6845": -21.450817061789046,
+          "FA9D7E4D": -28.31359933360207,
+          "FC5405C7": -21.824141837922028,
+          "F599EF80": -67.24981759785751
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": -28.269715838157957,
+        "person_bootstrap_95_deg": [
+          -44.75689922342668,
+          -18.264353388125834
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -19.795701716743842,
+          "F25F6845": -19.31074950862744,
+          "FA9D7E4D": -16.452283103315217,
+          "FC5405C7": -25.018660786245853,
+          "F599EF80": -60.77118407585744
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": -24.349974108620557,
+        "person_bootstrap_95_deg": [
+          -37.76617056553626,
+          -14.184391673723542
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -22.526064977583182,
+          "F25F6845": -23.14920073867292,
+          "FA9D7E4D": -18.34395618605381,
+          "FC5405C7": -8.41556421745387,
+          "F599EF80": -49.31508442333901
+        }
+      }
+    },
+    "simple-combined": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.6557194042880556,
+        "person_bootstrap_95_deg": [
+          -2.365304606928178,
+          5.281851220243271
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -4.656814329869896,
+          "F25F6845": 8.08844538208252,
+          "FA9D7E4D": 3.4357766398975933,
+          "FC5405C7": -1.2918566849287973,
+          "F599EF80": 2.7030460142588577
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": -0.4504664245238077,
+        "person_bootstrap_95_deg": [
+          -4.822102468580955,
+          3.921169619533339
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.198971111320244,
+          "F25F6845": 4.643368127746434,
+          "FA9D7E4D": -2.5732909797711985,
+          "FC5405C7": -7.07091395739071
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.6557194042880556,
+        "person_bootstrap_95_deg": [
+          -2.365304606928178,
+          5.281851220243271
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -4.656814329869896,
+          "F25F6845": 8.08844538208252,
+          "FA9D7E4D": 3.4357766398975933,
+          "FC5405C7": -1.2918566849287973,
+          "F599EF80": 2.7030460142588577
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 1.6333686786475208,
+        "person_bootstrap_95_deg": [
+          -3.104876328028691,
+          8.64101031168451
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.501472562881224,
+          "F25F6845": 11.778208193094446,
+          "FA9D7E4D": -0.7705833325452929,
+          "FC5405C7": -3.9726775830778465
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -0.5258201737392683,
+        "person_bootstrap_95_deg": [
+          -4.427653874451843,
+          3.3760135269733063
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.756779332857013,
+          "F25F6845": 2.9952477210895996,
+          "FA9D7E4D": -2.627377501902286,
+          "FC5405C7": -6.2279302470013995
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -1.4221380448876006,
+        "person_bootstrap_95_deg": [
+          -6.6229689291603595,
+          3.778692839385158
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 5.5735369163562964,
+          "F25F6845": 1.98384876241402,
+          "FA9D7E4D": -4.281466662912074,
+          "FC5405C7": -8.964471195408645
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": 5.238255797254868,
+        "person_bootstrap_95_deg": [
+          -1.254110456336243,
+          14.904337950469415
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -3.388196615046253,
+          "F25F6845": 23.542550729629845,
+          "FA9D7E4D": 3.934447789266775,
+          "FC5405C7": -0.04041022580923226,
+          "F599EF80": 2.142887308233206
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": -2.4299913664605812,
+        "person_bootstrap_95_deg": [
+          -10.443436935534113,
+          6.837668939052085
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -15.507781063393915,
+          "F25F6845": 14.103566314852316,
+          "FA9D7E4D": 1.9937373551852637,
+          "FC5405C7": -5.0519005962725005,
+          "F599EF80": -7.687578842674069
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": 0.8185051689371793,
+        "person_bootstrap_95_deg": [
+          -2.867668523635028,
+          3.8094419877455565
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -5.505711338556505,
+          "F25F6845": 4.128967310919599,
+          "FA9D7E4D": 3.2904784748284275,
+          "FC5405C7": -1.570607023535704,
+          "F599EF80": 3.7493984210300795
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": 2.0253172326461684,
+        "person_bootstrap_95_deg": [
+          -1.5319840607416595,
+          5.330972091246227
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -3.909232626258887,
+          "F25F6845": 7.426147045395023,
+          "FA9D7E4D": 4.630336098207374,
+          "FC5405C7": -0.5625585231390104,
+          "F599EF80": 2.5418941690263424
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.6784447733524452,
+        "person_bootstrap_95_deg": [
+          -2.0068785645488023,
+          5.219529526864735
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -4.107001510019561,
+          "F25F6845": 7.937011975669668,
+          "FA9D7E4D": 2.275601693797448,
+          "FC5405C7": -0.4086840005061827,
+          "F599EF80": 2.695295707820854
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": 1.026665104823091,
+        "person_bootstrap_95_deg": [
+          -3.8273690889167256,
+          5.4670731838691085
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -6.283991734186076,
+          "F25F6845": 8.185135916357709,
+          "FA9D7E4D": 3.517051583969221,
+          "FC5405C7": -4.008891493355851,
+          "F599EF80": 3.724021251330452
+        }
+      }
+    },
+    "simple-eyes": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -28.52059282729153,
+        "person_bootstrap_95_deg": [
+          -36.21724248634787,
+          -20.823943168235182
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -22.49849681462846,
+          "F25F6845": -38.401135358352676,
+          "FA9D7E4D": -15.020839903958187,
+          "FC5405C7": -29.081042404002616,
+          "F599EF80": -37.6014496555157
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": -26.848612037909234,
+        "person_bootstrap_95_deg": [
+          -33.6327715874406,
+          -19.660251226647823
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -16.09681482174087,
+          "F25F6845": -30.350560441368685,
+          "FA9D7E4D": -36.7920067306175,
+          "FC5405C7": -24.155066157909882
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -28.52059282729153,
+        "person_bootstrap_95_deg": [
+          -36.21724248634787,
+          -20.823943168235182
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -22.49849681462846,
+          "F25F6845": -38.401135358352676,
+          "FA9D7E4D": -15.020839903958187,
+          "FC5405C7": -29.081042404002616,
+          "F599EF80": -37.6014496555157
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -38.47165144768349,
+        "person_bootstrap_95_deg": [
+          -49.11969445603846,
+          -28.769335084880794
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -54.11631515700941,
+          "F25F6845": -24.718441029462117,
+          "FA9D7E4D": -34.12983235312561,
+          "FC5405C7": -40.922017251136836
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -25.22680226188878,
+        "person_bootstrap_95_deg": [
+          -44.97116838538667,
+          -6.063920104613173
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -3.590627653766399,
+          "F25F6845": -31.663548509633195,
+          "FA9D7E4D": -57.11582032869558,
+          "FC5405C7": -8.537212555459947
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -19.56437526636768,
+        "person_bootstrap_95_deg": [
+          -30.317332612145833,
+          -5.788324945806402
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -0.006908685022168015,
+          "F25F6845": -33.07565589814694,
+          "FA9D7E4D": -22.042362754142502,
+          "FC5405C7": -23.132573728159105
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": -49.31885522144016,
+        "person_bootstrap_95_deg": [
+          -61.25753227472761,
+          -37.38017816815271
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -39.84220611880876,
+          "F25F6845": -37.31518962246605,
+          "FA9D7E4D": -36.21415273851135,
+          "FC5405C7": -66.8634970192024,
+          "F599EF80": -66.35923060821226
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": -32.94369273655931,
+        "person_bootstrap_95_deg": [
+          -51.83844098936038,
+          -13.633533326520535
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -2.9058419869099614,
+          "F25F6845": -43.398664867554,
+          "FA9D7E4D": -16.051475804318784,
+          "FC5405C7": -35.781792932370806,
+          "F599EF80": -66.58068809164303
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": -18.59099832498602,
+        "person_bootstrap_95_deg": [
+          -29.533982727020636,
+          -8.222240712375145
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -13.80144082833922,
+          "F25F6845": -38.10825469472911,
+          "FA9D7E4D": -9.812818621308091,
+          "FC5405C7": -3.8420627454601615,
+          "F599EF80": -27.390414735093515
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": -33.16597862211146,
+        "person_bootstrap_95_deg": [
+          -41.00283041107851,
+          -25.054515465145496
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -23.957398073329504,
+          "F25F6845": -44.00238582374284,
+          "FA9D7E4D": -20.543977014494004,
+          "FC5405C7": -37.642883990074964,
+          "F599EF80": -39.68324820891597
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": -28.189156966793256,
+        "person_bootstrap_95_deg": [
+          -37.69849038869827,
+          -18.622164486585934
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -21.223458083544948,
+          "F25F6845": -38.73145263008567,
+          "FA9D7E4D": -11.05197057309968,
+          "FC5405C7": -28.848260411151955,
+          "F599EF80": -41.09064313608403
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": -21.39473307133497,
+        "person_bootstrap_95_deg": [
+          -26.00808713630306,
+          -16.59403146251206
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -26.500412009103243,
+          "F25F6845": -26.02647072365487,
+          "FA9D7E4D": -15.71832531742373,
+          "FC5405C7": -13.7417870904939,
+          "F599EF80": -24.98667021599909
+        }
+      }
+    }
+  },
+  "mixed/scratch": {
+    "combined": {
+      "primary": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -1.6168768636695028,
+        "person_bootstrap_95_deg": [
+          -3.073658642499179,
+          -0.19607398586069857
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.4402049901384659,
+          "F25F6845": -1.9156835763081617,
+          "FA9D7E4D": -0.385301323410729,
+          "FC5405C7": -1.84391066860805,
+          "F599EF80": -4.379693740159039
+        }
+      },
+      "separate_camera": {
+        "examples": 1920,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.951237071252821,
+        "person_bootstrap_95_deg": [
+          -0.3218453518496256,
+          2.466961976927651
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.3390412848697633,
+          "F25F6845": -0.494414756800567,
+          "FA9D7E4D": 1.1095977038407718,
+          "FC5405C7": -0.14927594689868418
+        }
+      },
+      "camera_Cam06": {
+        "examples": 800,
+        "people": 5,
+        "mean_person_median_gain_deg": -1.6168768636695028,
+        "person_bootstrap_95_deg": [
+          -3.073658642499179,
+          -0.19607398586069857
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.4402049901384659,
+          "F25F6845": -1.9156835763081617,
+          "FA9D7E4D": -0.385301323410729,
+          "FC5405C7": -1.84391066860805,
+          "F599EF80": -4.379693740159039
+        }
+      },
+      "camera_Cam08": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 0.4888350885828411,
+        "person_bootstrap_95_deg": [
+          -1.357649080462723,
+          2.335319257628405
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.1451530213362435,
+          "F25F6845": -1.9466448603295134,
+          "FA9D7E4D": 1.5254854939205669,
+          "FC5405C7": -0.7686533005959326
+        }
+      },
+      "camera_Cam38": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": 3.889256453781199,
+        "person_bootstrap_95_deg": [
+          2.714644978496459,
+          5.397879277364429
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.8660528564840924,
+          "F25F6845": 2.622821852478559,
+          "FA9D7E4D": 6.261683001647786,
+          "FC5405C7": 2.8064681045143587
+        }
+      },
+      "camera_Cam39": {
+        "examples": 640,
+        "people": 4,
+        "mean_person_median_gain_deg": -1.817513056562297,
+        "person_bootstrap_95_deg": [
+          -4.5035513119612265,
+          1.3843555912625911
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 2.9080416267284406,
+          "F25F6845": -5.511406955001117,
+          "FA9D7E4D": -3.186702515134957,
+          "FC5405C7": -1.4799843828415535
+        }
+      },
+      "primary_eye_support_0": {
+        "examples": 239,
+        "people": 5,
+        "mean_person_median_gain_deg": -1.242358656010358,
+        "person_bootstrap_95_deg": [
+          -2.895860649304896,
+          1.41824877922347
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 3.802227365303917,
+          "F25F6845": -1.5350987734791595,
+          "FA9D7E4D": -3.220041948332689,
+          "FC5405C7": -2.478540497228617,
+          "F599EF80": -2.7803394263152423
+        }
+      },
+      "primary_eye_support_1": {
+        "examples": 55,
+        "people": 5,
+        "mean_person_median_gain_deg": 2.8167719670030014,
+        "person_bootstrap_95_deg": [
+          -1.4851215481184006,
+          7.889021665472647
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 12.335793506978355,
+          "F25F6845": 4.385868637020522,
+          "FA9D7E4D": 2.150003122624259,
+          "FC5405C7": -1.948140830592349,
+          "F599EF80": -2.839664601015782
+        }
+      },
+      "primary_eye_support_2": {
+        "examples": 506,
+        "people": 5,
+        "mean_person_median_gain_deg": -2.7072011373602174,
+        "person_bootstrap_95_deg": [
+          -4.818485487181231,
+          -0.25281664782240937
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -4.805774778358977,
+          "F25F6845": -4.192619785618739,
+          "FA9D7E4D": 1.636763941855662,
+          "FC5405C7": -1.0302460178943011,
+          "F599EF80": -5.144129046784732
+        }
+      },
+      "weak": {
+        "examples": 240,
+        "people": 5,
+        "mean_person_median_gain_deg": -0.6671852549851266,
+        "person_bootstrap_95_deg": [
+          -4.6840374482293194,
+          2.751051735272429
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 1.1901132695963241,
+          "F25F6845": 0.933366595929602,
+          "FA9D7E4D": 4.883371259329964,
+          "FC5405C7": -1.8282216975573498,
+          "F599EF80": -8.514555702224174
+        }
+      },
+      "medium": {
+        "examples": 291,
+        "people": 5,
+        "mean_person_median_gain_deg": -3.071031549560097,
+        "person_bootstrap_95_deg": [
+          -5.664681872327587,
+          -1.2896862937887552
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": -1.1247144261667827,
+          "F25F6845": -8.187910061542214,
+          "FA9D7E4D": -2.6349647508445138,
+          "FC5405C7": -0.8962507639774926,
+          "F599EF80": -2.5113177452694813
+        }
+      },
+      "strong": {
+        "examples": 269,
+        "people": 5,
+        "mean_person_median_gain_deg": -1.2618693693308676,
+        "person_bootstrap_95_deg": [
+          -2.7248625796159116,
+          0.10999196839162088
+        ],
+        "person_median_gain_deg": {
+          "FFFE3A23": 0.7884304246898104,
+          "F25F6845": 0.07131465271876003,
+          "FA9D7E4D": -1.3461186839100785,
+          "FC5405C7": -1.8866460848300868,
+          "F599EF80": -3.9363271553227435
+        }
+      }
+    }
+  }
+}

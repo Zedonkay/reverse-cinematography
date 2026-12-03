@@ -1,0 +1,481 @@
+{
+  "split": "val",
+  "metrics": {
+    "smoothing_deg": 3,
+    "peak_prominence": 0.1,
+    "match_deg": 17,
+    "min_source_fraction": 0.03,
+    "min_width_directions": 4
+  },
+  "coverage": {
+    "portraits": 3,
+    "excluded_portraits": [],
+    "people": 1,
+    "excluded_people": [],
+    "unique_successful_geometry": 1,
+    "baseline_exclusions": [],
+    "eye_attempts": 6,
+    "passing_eye_attempts": 3
+  },
+  "samples": [
+    {
+      "direction_deg": 22.858549061644972,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.6786183082945197,
+      "condition": "frozen-split",
+      "seed": "fixed",
+      "id": "person-c--val-hard",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 1.5139587806021642,
+      "reference_visible": true,
+      "degenerate": false,
+      "condition": "geometry-only",
+      "seed": "fixed",
+      "id": "person-c--val-hard",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 22.867626986284264,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.6087718161225788,
+      "condition": "face-only",
+      "seed": 0,
+      "id": "person-c--val-hard",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 22.385340626826135,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.6073786408279956,
+      "condition": "face-cornea",
+      "seed": 0,
+      "id": "person-c--val-hard",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 35.02726799793759,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.6302025243632695,
+      "condition": "cornea-only",
+      "seed": 0,
+      "id": "person-c--val-hard",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "detections": 1,
+      "matches": 0,
+      "matched_angle_deg": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 42.72638332138578,
+      "map_loss": 0.6809842316329787,
+      "condition": "frozen-split",
+      "seed": "fixed",
+      "id": "person-c--val-mixed",
+      "identity": "person-c",
+      "family": "val-multi"
+    },
+    {
+      "weighted_recall": 1.0,
+      "recall": 1.0,
+      "precision": 0.2857142857142857,
+      "detections": 7,
+      "matches": 2,
+      "matched_angle_deg": 1.72290829944267,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 42.72638332138578,
+      "condition": "geometry-only",
+      "seed": "fixed",
+      "id": "person-c--val-mixed",
+      "identity": "person-c",
+      "family": "val-multi"
+    },
+    {
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "detections": 1,
+      "matches": 0,
+      "matched_angle_deg": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 42.72638332138578,
+      "map_loss": 0.6112904411064917,
+      "condition": "face-only",
+      "seed": 0,
+      "id": "person-c--val-mixed",
+      "identity": "person-c",
+      "family": "val-multi"
+    },
+    {
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "detections": 1,
+      "matches": 0,
+      "matched_angle_deg": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 42.72638332138578,
+      "map_loss": 0.6098824428616592,
+      "condition": "face-cornea",
+      "seed": 0,
+      "id": "person-c--val-mixed",
+      "identity": "person-c",
+      "family": "val-multi"
+    },
+    {
+      "weighted_recall": 0.78125,
+      "recall": 0.5,
+      "precision": 1.0,
+      "detections": 1,
+      "matches": 1,
+      "matched_angle_deg": 1.1698855573902247,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 42.72638332138578,
+      "map_loss": 0.6330368741733093,
+      "condition": "cornea-only",
+      "seed": 0,
+      "id": "person-c--val-mixed",
+      "identity": "person-c",
+      "family": "val-multi"
+    },
+    {
+      "direction_deg": 22.858549061644972,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.6813281251705664,
+      "condition": "frozen-split",
+      "seed": "fixed",
+      "id": "person-c--val-wide",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 1.5296110869389579,
+      "reference_visible": true,
+      "degenerate": false,
+      "condition": "geometry-only",
+      "seed": "fixed",
+      "id": "person-c--val-wide",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 22.867626986284264,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.6116932842828435,
+      "condition": "face-only",
+      "seed": 0,
+      "id": "person-c--val-wide",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 22.42506082484636,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.6103111314619425,
+      "condition": "face-cornea",
+      "seed": 0,
+      "id": "person-c--val-wide",
+      "identity": "person-c",
+      "family": "val-single"
+    },
+    {
+      "direction_deg": 35.02595726929733,
+      "reference_visible": true,
+      "degenerate": false,
+      "map_loss": 0.633550008866173,
+      "condition": "cornea-only",
+      "seed": 0,
+      "id": "person-c--val-wide",
+      "identity": "person-c",
+      "family": "val-single"
+    }
+  ],
+  "paired": [
+    {
+      "id": "person-c--val-hard",
+      "identity": "person-c",
+      "family": "val-single",
+      "seed": 0,
+      "reference_visible": true,
+      "secondary_ratio": null,
+      "minimum_separation_deg": null,
+      "direction_deg": -0.48228635945812925,
+      "map_loss": -0.00139317529458316
+    },
+    {
+      "id": "person-c--val-mixed",
+      "identity": "person-c",
+      "family": "val-multi",
+      "seed": 0,
+      "reference_visible": null,
+      "secondary_ratio": 0.28,
+      "minimum_separation_deg": 42.72638332138578,
+      "weighted_recall": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "map_loss": -0.001407998244832509
+    },
+    {
+      "id": "person-c--val-wide",
+      "identity": "person-c",
+      "family": "val-single",
+      "seed": 0,
+      "reference_visible": true,
+      "secondary_ratio": null,
+      "minimum_separation_deg": null,
+      "direction_deg": -0.44256616143790595,
+      "map_loss": -0.0013821528209010392
+    }
+  ],
+  "summary": {
+    "frozen-split / fixed": {
+      "direction_deg": {
+        "mean": 22.858549061644972,
+        "n": 2
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.680310221699355,
+        "n": 3
+      },
+      "pooled_precision": 0.0,
+      "zero_detections": 0
+    },
+    "geometry-only / fixed": {
+      "direction_deg": {
+        "mean": 1.5217849337705611,
+        "n": 2
+      },
+      "weighted_recall": {
+        "mean": 1.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 1.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.2857142857142857,
+        "n": 1
+      },
+      "matched_angle_deg": {
+        "mean": 1.72290829944267,
+        "n": 1
+      },
+      "pooled_precision": 0.2857142857142857,
+      "zero_detections": 0
+    },
+    "face-only / 0": {
+      "direction_deg": {
+        "mean": 22.867626986284264,
+        "n": 2
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.6105851805039714,
+        "n": 3
+      },
+      "pooled_precision": 0.0,
+      "zero_detections": 0
+    },
+    "face-cornea / 0": {
+      "direction_deg": {
+        "mean": 22.405200725836245,
+        "n": 2
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.6091907383838658,
+        "n": 3
+      },
+      "pooled_precision": 0.0,
+      "zero_detections": 0
+    },
+    "cornea-only / 0": {
+      "direction_deg": {
+        "mean": 35.02661263361746,
+        "n": 2
+      },
+      "weighted_recall": {
+        "mean": 0.78125,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.5,
+        "n": 1
+      },
+      "precision": {
+        "mean": 1.0,
+        "n": 1
+      },
+      "matched_angle_deg": {
+        "mean": 1.1698855573902247,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": 0.6322631358009173,
+        "n": 3
+      },
+      "pooled_precision": 1.0,
+      "zero_detections": 0
+    }
+  },
+  "paired_by_seed": {
+    "0": {
+      "direction_deg": {
+        "mean": -0.4624262604480176,
+        "n": 2
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0013944421201055694,
+        "n": 3
+      }
+    }
+  },
+  "paired_grouped_95_percent": {},
+  "paired_by_identity": {
+    "person-c / 0": {
+      "direction_deg": {
+        "mean": -0.4624262604480176,
+        "n": 2
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.0013944421201055694,
+        "n": 3
+      }
+    }
+  },
+  "paired_by_family": {
+    "val-single / 0": {
+      "direction_deg": {
+        "mean": -0.4624262604480176,
+        "n": 2
+      },
+      "map_loss": {
+        "mean": -0.0013876640577420996,
+        "n": 2
+      }
+    },
+    "val-multi / 0": {
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.001407998244832509,
+        "n": 1
+      }
+    }
+  },
+  "paired_by_visibility": {
+    "True / 0": {
+      "direction_deg": {
+        "mean": -0.4624262604480176,
+        "n": 2
+      },
+      "map_loss": {
+        "mean": -0.0013876640577420996,
+        "n": 2
+      }
+    },
+    "None / 0": {
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 1
+      },
+      "map_loss": {
+        "mean": -0.001407998244832509,
+        "n": 1
+      }
+    }
+  }
+}

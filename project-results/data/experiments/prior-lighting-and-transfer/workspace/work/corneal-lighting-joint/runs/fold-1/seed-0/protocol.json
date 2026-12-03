@@ -1,0 +1,24 @@
+{
+  "code": "91ab4970bedeeb97267c02d3c12bfae7ec24e703d7594e992041b3c3d297c82f",
+  "lighting_runner": "25b3fe0b72255e5559e44ed1a59c275773172ee4cc8edfc8adfd036b4e525e62",
+  "effective_batch": 256,
+  "microbatch": 32,
+  "epochs": 48,
+  "training_population": 65916,
+  "updates_per_epoch": 257,
+  "updates_per_model": 12336,
+  "seed": 0,
+  "trials": "5015793b0c4c4e9e356a37dc79066f1ac45ab02e9a66643f159f1530edac8b20",
+  "stereo": "d5db0c364e5d432b2e1db637e6120824ac11e4676a6f70545e4c4429db2476c8",
+  "modes": [
+    "portrait",
+    "images",
+    "portrait-all"
+  ],
+  "targets": [
+    "RGB radiance on rig lamp directions",
+    "key and fill directions",
+    "key width"
+  ],
+  "selection": "Development RGB map relative L1 plus 0.25 times localization loss"
+}

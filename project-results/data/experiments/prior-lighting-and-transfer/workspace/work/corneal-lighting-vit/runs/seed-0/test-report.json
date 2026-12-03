@@ -1,0 +1,360 @@
+{
+  "protocol": {
+    "code": "bfd8606f6ef9f3de28e5e2f52b4c59d7222ef14cd2fed6907b70fcc6b5ea9411",
+    "data": "dd6ebbcbd87f05a83e96107d81094b00b43cae666a81f12689dd168e682dd470",
+    "seed": 0,
+    "epochs": 24,
+    "batch": 256,
+    "updates_per_model": 1152,
+    "models": {
+      "frozen-head-portrait": [
+        "frozen-head",
+        "portrait"
+      ],
+      "frozen-head-eyes": [
+        "frozen-head",
+        "eyes"
+      ],
+      "frozen-head-both": [
+        "frozen-head",
+        "both"
+      ],
+      "direct-vit-portrait": [
+        "direct-vit",
+        "portrait"
+      ],
+      "direct-vit-eyes": [
+        "direct-vit",
+        "eyes"
+      ],
+      "direct-vit-both": [
+        "direct-vit",
+        "both"
+      ]
+    },
+    "validation_selection": "relative RGB light-field error + key angular MAE / 40 - both-source recovery",
+    "lighting_target": "149-direction RGB radiance, key/fill direction, fill presence, key width",
+    "scope": {
+      "train": 12288,
+      "val": 1860,
+      "test": 1782
+    }
+  },
+  "selected_epochs": {
+    "frozen-head-portrait": 19,
+    "frozen-head-eyes": 14,
+    "frozen-head-both": 22,
+    "direct-vit-portrait": 14,
+    "direct-vit-eyes": 6,
+    "direct-vit-both": 4
+  },
+  "test": {
+    "frozen-head-portrait": {
+      "radiance_relative_l1": 0.8240395784378052,
+      "sh_normalized_rmse": 0.44774603843688965,
+      "key_direction_mae_deg": 26.849311733938453,
+      "key_width_mae_deg": 10.043796697182382,
+      "both_sources": 0.0,
+      "false_alarm": 0.10437710437710437,
+      "validation_cutoff": 1.8125,
+      "selection": 1.4952723717862666
+    },
+    "frozen-head-eyes": {
+      "radiance_relative_l1": 0.9040073752403259,
+      "sh_normalized_rmse": 0.5047643184661865,
+      "key_direction_mae_deg": 40.679102977455074,
+      "key_width_mae_deg": 10.794692345737225,
+      "both_sources": 0.0,
+      "false_alarm": 0.0,
+      "validation_cutoff": 1.125,
+      "selection": 1.9209849496767029
+    },
+    "frozen-head-both": {
+      "radiance_relative_l1": 0.8869231343269348,
+      "sh_normalized_rmse": 0.3600010275840759,
+      "key_direction_mae_deg": 23.867023709203334,
+      "key_width_mae_deg": 8.9563400379769,
+      "both_sources": 0.011784511784511785,
+      "false_alarm": 0.17845117845117844,
+      "validation_cutoff": 1.1015625,
+      "selection": 1.4718142152725064
+    },
+    "direct-vit-portrait": {
+      "radiance_relative_l1": 0.8958116769790649,
+      "sh_normalized_rmse": 0.3360235393047333,
+      "key_direction_mae_deg": 18.967321762388213,
+      "key_width_mae_deg": 12.29563487452945,
+      "both_sources": 0.011784511784511785,
+      "false_alarm": 0.006734006734006734,
+      "validation_cutoff": 2.40625,
+      "selection": 1.3582102092542585
+    },
+    "direct-vit-eyes": {
+      "radiance_relative_l1": 0.8375950455665588,
+      "sh_normalized_rmse": 0.49791595339775085,
+      "key_direction_mae_deg": 34.418982398252616,
+      "key_width_mae_deg": 10.146339670177385,
+      "both_sources": 0.0,
+      "false_alarm": 0.0,
+      "validation_cutoff": 1.2421875,
+      "selection": 1.6980696055228743
+    },
+    "direct-vit-both": {
+      "radiance_relative_l1": 0.830470621585846,
+      "sh_normalized_rmse": 0.48449575901031494,
+      "key_direction_mae_deg": 29.711316817194284,
+      "key_width_mae_deg": 10.578040074722562,
+      "both_sources": 0.003367003367003367,
+      "false_alarm": 0.1414141414141414,
+      "validation_cutoff": 1.15625,
+      "selection": 1.5698865386486995
+    }
+  },
+  "positive_gain_favors_first_model": {
+    "frozen-head-both vs frozen-head-portrait": {
+      "radiance_relative_l1": {
+        "gain": -0.0628836428042079,
+        "panorama_bootstrap_ci95": [
+          -0.07018139748624738,
+          -0.05568859149337271
+        ],
+        "by_person": {
+          "038": -0.06403510482519265,
+          "042": -0.0617244006344327
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 2.9822880247351162,
+        "panorama_bootstrap_ci95": [
+          2.0042518323614598,
+          3.9207447357637153
+        ],
+        "by_person": {
+          "038": 3.6112274865836413,
+          "042": 2.349098971928155
+        }
+      },
+      "both_sources": {
+        "gain": 0.011784511784511785,
+        "panorama_bootstrap_ci95": [
+          0.003401072293324109,
+          0.0218157650099764
+        ],
+        "by_person": {
+          "038": 0.006711409395973154,
+          "042": 0.016891891891891893
+        }
+      }
+    },
+    "direct-vit-both vs direct-vit-portrait": {
+      "radiance_relative_l1": {
+        "gain": 0.06534108561364355,
+        "panorama_bootstrap_ci95": [
+          0.05769726272890043,
+          0.07250839793420764
+        ],
+        "by_person": {
+          "038": 0.07835761299335983,
+          "042": 0.05223660872460486
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": -10.74399505480607,
+        "panorama_bootstrap_ci95": [
+          -11.90589647556994,
+          -9.664650231436394
+        ],
+        "by_person": {
+          "038": -16.125391054826736,
+          "042": -5.326238271001486
+        }
+      },
+      "both_sources": {
+        "gain": -0.008417508417508417,
+        "panorama_bootstrap_ci95": [
+          -0.015993265993265993,
+          -0.0008590329755684229
+        ],
+        "by_person": {
+          "038": 0.0,
+          "042": -0.016891891891891893
+        }
+      }
+    },
+    "frozen-head-both vs frozen-head-eyes": {
+      "radiance_relative_l1": {
+        "gain": 0.017084242435282997,
+        "panorama_bootstrap_ci95": [
+          0.0026193857744783193,
+          0.030846775110962905
+        ],
+        "by_person": {
+          "038": -0.05604872847563468,
+          "042": 0.09071135504154472
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 16.812079268251736,
+        "panorama_bootstrap_ci95": [
+          14.871986355829076,
+          18.88388943772976
+        ],
+        "by_person": {
+          "038": 11.901993222787649,
+          "042": 21.75534157077977
+        }
+      },
+      "both_sources": {
+        "gain": 0.011784511784511785,
+        "panorama_bootstrap_ci95": [
+          0.003401072293324109,
+          0.0218157650099764
+        ],
+        "by_person": {
+          "038": 0.006711409395973154,
+          "042": 0.016891891891891893
+        }
+      }
+    },
+    "direct-vit-both vs direct-vit-eyes": {
+      "radiance_relative_l1": {
+        "gain": 0.00712444894977424,
+        "panorama_bootstrap_ci95": [
+          0.004733540956847003,
+          0.009545084995572314
+        ],
+        "by_person": {
+          "038": 0.003007744649379312,
+          "042": 0.01126896881976643
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 4.707665581058329,
+        "panorama_bootstrap_ci95": [
+          3.146891890960495,
+          6.247027021530254
+        ],
+        "by_person": {
+          "038": 3.384589133142966,
+          "042": 6.03968173470285
+        }
+      },
+      "both_sources": {
+        "gain": 0.003367003367003367,
+        "panorama_bootstrap_ci95": [
+          0.0,
+          0.007758620689655172
+        ],
+        "by_person": {
+          "038": 0.0016778523489932886,
+          "042": 0.005067567567567568
+        }
+      }
+    },
+    "direct-vit-portrait vs frozen-head-portrait": {
+      "radiance_relative_l1": {
+        "gain": -0.07177220570920693,
+        "panorama_bootstrap_ci95": [
+          -0.08040724605247897,
+          -0.06291943745619323
+        ],
+        "by_person": {
+          "038": -0.09159075080415013,
+          "042": -0.0518197515257844
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 7.8819899715502375,
+        "panorama_bootstrap_ci95": [
+          6.6307420325849415,
+          9.140882414946752
+        ],
+        "by_person": {
+          "038": 13.486874855974449,
+          "042": 2.239234243312348
+        }
+      },
+      "both_sources": {
+        "gain": 0.011784511784511785,
+        "panorama_bootstrap_ci95": [
+          0.005681818181818182,
+          0.018518518518518517
+        ],
+        "by_person": {
+          "038": 0.0016778523489932886,
+          "042": 0.02195945945945946
+        }
+      }
+    },
+    "direct-vit-eyes vs frozen-head-eyes": {
+      "radiance_relative_l1": {
+        "gain": 0.06641231619415326,
+        "panorama_bootstrap_ci95": [
+          0.05139627806836887,
+          0.08111528604395844
+        ],
+        "by_person": {
+          "038": -0.008254506110611645,
+          "042": 0.14158364405503143
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": 6.260120579202457,
+        "panorama_bootstrap_ci95": [
+          4.497449632385677,
+          8.055539458656668
+        ],
+        "by_person": {
+          "038": 2.2676604042087622,
+          "042": 10.279556836459623
+        }
+      },
+      "both_sources": {
+        "gain": 0.0,
+        "panorama_bootstrap_ci95": [
+          0.0,
+          0.0
+        ],
+        "by_person": {
+          "038": 0.0,
+          "042": 0.0
+        }
+      }
+    },
+    "direct-vit-both vs frozen-head-both": {
+      "radiance_relative_l1": {
+        "gain": 0.0564525227086445,
+        "panorama_bootstrap_ci95": [
+          0.048616276652569394,
+          0.06414514497455694
+        ],
+        "by_person": {
+          "038": 0.05080196701440235,
+          "042": 0.06214125783325316
+        }
+      },
+      "key_direction_mae_deg": {
+        "gain": -5.844293107990949,
+        "panorama_bootstrap_ci95": [
+          -6.86174605340453,
+          -4.858316549346677
+        ],
+        "by_person": {
+          "038": -6.249743685435923,
+          "042": -5.436102999617295
+        }
+      },
+      "both_sources": {
+        "gain": -0.008417508417508417,
+        "panorama_bootstrap_ci95": [
+          -0.018732291062424702,
+          0.0008307036744852714
+        ],
+        "by_person": {
+          "038": -0.0050335570469798654,
+          "042": -0.011824324324324325
+        }
+      }
+    }
+  }
+}

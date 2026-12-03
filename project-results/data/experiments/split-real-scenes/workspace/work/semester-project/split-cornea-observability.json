@@ -1,0 +1,1004 @@
+{
+  "portrait_count": 99,
+  "two_passing_eyes": 66,
+  "peak_in_selected_eye": 34,
+  "peak_in_either_eye": 38,
+  "median_selected_area": 0.3356001860375038,
+  "median_union_area": 0.44455561411284905,
+  "mean_geometry_error_deg_by_peak_support": {
+    "inside": 35.87179680702712,
+    "outside": 65.69186240768447
+  },
+  "samples": [
+    {
+      "id": "I-7378",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.2141549684797707,
+      "union_area": 0.323015380952013,
+      "geometry_error_deg": 24.262435819486566
+    },
+    {
+      "id": "I-7379",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.25308735221432926,
+      "union_area": 0.3314144605234877,
+      "geometry_error_deg": 16.18839187517199
+    },
+    {
+      "id": "I-7390",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.3827242164428115,
+      "union_area": 0.4868917303297005,
+      "geometry_error_deg": 20.21149853694769
+    },
+    {
+      "id": "I-7392",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.27833056111243204,
+      "union_area": 0.37729991886412634,
+      "geometry_error_deg": 23.862704118467384
+    },
+    {
+      "id": "I-7402",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": true,
+      "selected_area": 0.27034144569855595,
+      "union_area": 0.4096864145446447,
+      "geometry_error_deg": 111.98593866093528
+    },
+    {
+      "id": "I-7412",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2391673638802996,
+      "union_area": 0.2391673638802996,
+      "geometry_error_deg": 59.13203176805925
+    },
+    {
+      "id": "I-7413",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2325846535953153,
+      "union_area": 0.3340655370585485,
+      "geometry_error_deg": 104.07022907080656
+    },
+    {
+      "id": "I-7422",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.23743221002271456,
+      "union_area": 0.33897661282682984,
+      "geometry_error_deg": 81.59415888927867
+    },
+    {
+      "id": "I-7426",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2709841067400442,
+      "union_area": 0.2709841067400442,
+      "geometry_error_deg": 52.72177184810861
+    },
+    {
+      "id": "I-7434",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.31711274801338885,
+      "union_area": 0.31711274801338885,
+      "geometry_error_deg": 83.3358853492862
+    },
+    {
+      "id": "I-7437",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2233066472739844,
+      "union_area": 0.3176664540817459,
+      "geometry_error_deg": 62.13930224741809
+    },
+    {
+      "id": "I-7443",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.24086578693669194,
+      "union_area": 0.3479202234293823,
+      "geometry_error_deg": 11.26375967232453
+    },
+    {
+      "id": "I-7446",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.34851515656861787,
+      "union_area": 0.4715355723371674,
+      "geometry_error_deg": 58.127464399444875
+    },
+    {
+      "id": "I-7448",
+      "group": "indoor-white-atrium-and-gallery",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.30719085509479455,
+      "union_area": 0.46953085245160875,
+      "geometry_error_deg": 84.00419897337218
+    },
+    {
+      "id": "I-7454",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": true,
+      "selected_area": 0.4544734031303264,
+      "union_area": 0.5783484655817039,
+      "geometry_error_deg": 43.813447130405265
+    },
+    {
+      "id": "I-7459",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.3366002018596103,
+      "union_area": 0.3366002018596103,
+      "geometry_error_deg": 30.031394127409342
+    },
+    {
+      "id": "I-7461",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.44455561411284905,
+      "union_area": 0.44455561411284905,
+      "geometry_error_deg": 23.548448563142312
+    },
+    {
+      "id": "I-7470",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.5000996593544729,
+      "union_area": 0.567956637634377,
+      "geometry_error_deg": 27.13822087186423
+    },
+    {
+      "id": "I-7472",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.3701358202960509,
+      "union_area": 0.3992437533442041,
+      "geometry_error_deg": 42.59568735129649
+    },
+    {
+      "id": "I-7473",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": true,
+      "selected_area": 0.5670332477381096,
+      "union_area": 0.6859527579227949,
+      "geometry_error_deg": 15.03921890177701
+    },
+    {
+      "id": "I-7478",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.5122651507008209,
+      "union_area": 0.5202250415052447,
+      "geometry_error_deg": 35.06002412500029
+    },
+    {
+      "id": "I-7483",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.542295457870244,
+      "union_area": 0.542295457870244,
+      "geometry_error_deg": 10.661030830443092
+    },
+    {
+      "id": "I-7486",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.4079361065771874,
+      "union_area": 0.610388325258789,
+      "geometry_error_deg": 34.98092120978875
+    },
+    {
+      "id": "I-7487",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.3315931334441683,
+      "union_area": 0.4433573919915795,
+      "geometry_error_deg": 39.81974829040939
+    },
+    {
+      "id": "I-7491",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.27447324147653684,
+      "union_area": 0.3264614556268298,
+      "geometry_error_deg": 85.46585461174976
+    },
+    {
+      "id": "I-7495",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.46808772112225266,
+      "union_area": 0.46808772112225266,
+      "geometry_error_deg": 78.83399454595978
+    },
+    {
+      "id": "I-7496",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.3383695916224759,
+      "union_area": 0.43610353969664467,
+      "geometry_error_deg": 55.32840318779239
+    },
+    {
+      "id": "I-7497",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.38012228712864093,
+      "union_area": 0.5696810372520279,
+      "geometry_error_deg": 34.49159699913541
+    },
+    {
+      "id": "I-7500",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.27321074198901873,
+      "union_area": 0.27321074198901873,
+      "geometry_error_deg": 98.4542998212965
+    },
+    {
+      "id": "I-7505",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.5949421641559959,
+      "union_area": 0.6734942716795645,
+      "geometry_error_deg": 62.099020050179504
+    },
+    {
+      "id": "I-7699",
+      "group": "indoor-small-classroom",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.5475809802216265,
+      "union_area": 0.5475809802216265,
+      "geometry_error_deg": 118.35359292160113
+    },
+    {
+      "id": "I-7700",
+      "group": "indoor-small-classroom",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.3300146400167446,
+      "union_area": 0.3300146400167446,
+      "geometry_error_deg": 92.24841197606477
+    },
+    {
+      "id": "I-7703",
+      "group": "indoor-small-classroom",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.4169606090523457,
+      "union_area": 0.4169606090523457,
+      "geometry_error_deg": 13.21983069555472
+    },
+    {
+      "id": "I-7711",
+      "group": "indoor-small-classroom",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.48288597280848466,
+      "union_area": 0.6238510200366159,
+      "geometry_error_deg": 5.863113096799364
+    },
+    {
+      "id": "I-7713",
+      "group": "indoor-small-classroom",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.458063391334197,
+      "union_area": 0.458063391334197,
+      "geometry_error_deg": 86.73236907133243
+    },
+    {
+      "id": "I-7719",
+      "group": "indoor-small-classroom",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.5478791515157186,
+      "union_area": 0.5478791515157186,
+      "geometry_error_deg": 120.40826823861325
+    },
+    {
+      "id": "I-7731",
+      "group": "indoor-small-classroom",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.46384840124035615,
+      "union_area": 0.46384840124035615,
+      "geometry_error_deg": 16.33193433614584
+    },
+    {
+      "id": "I-7739",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.5819493235999774,
+      "union_area": 0.7486979263032096,
+      "geometry_error_deg": 51.46167246542131
+    },
+    {
+      "id": "I-7740",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.40758839318347895,
+      "union_area": 0.5705164744400266,
+      "geometry_error_deg": 23.73748575305664
+    },
+    {
+      "id": "I-7750",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.5561533404711038,
+      "union_area": 0.6005396083771962,
+      "geometry_error_deg": 33.10850289121556
+    },
+    {
+      "id": "I-7756",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.4693750593189063,
+      "union_area": 0.5250566098748699,
+      "geometry_error_deg": 101.17498330362783
+    },
+    {
+      "id": "I-7765",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": true,
+      "selected_area": 0.3868363464371097,
+      "union_area": 0.45529680427907737,
+      "geometry_error_deg": 109.61281548201504
+    },
+    {
+      "id": "I-7768",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.37275591891212717,
+      "union_area": 0.46724152461501245,
+      "geometry_error_deg": 109.57570059865421
+    },
+    {
+      "id": "I-7773",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.45630088385918705,
+      "union_area": 0.45630088385918705,
+      "geometry_error_deg": 57.33055015915751
+    },
+    {
+      "id": "I-7778",
+      "group": "indoor-tiered-lecture-room",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.3282738830860522,
+      "union_area": 0.3771481149874098,
+      "geometry_error_deg": 89.61920348498617
+    },
+    {
+      "id": "I-7891",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.4244185665010178,
+      "union_area": 0.5687528972573673,
+      "geometry_error_deg": 65.09595038296953
+    },
+    {
+      "id": "I-7893",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.47838579937505027,
+      "union_area": 0.5905666832056052,
+      "geometry_error_deg": 20.538471839367396
+    },
+    {
+      "id": "I-7910",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.29473838564717947,
+      "union_area": 0.4736935522540305,
+      "geometry_error_deg": 19.531270655209706
+    },
+    {
+      "id": "I-7911",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.39558782241466167,
+      "union_area": 0.39558782241466167,
+      "geometry_error_deg": 6.1075383709575455
+    },
+    {
+      "id": "I-7926",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.6127538417969504,
+      "union_area": 0.6457050314773218,
+      "geometry_error_deg": 34.80796473504542
+    },
+    {
+      "id": "I-7930",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.4668023624410915,
+      "union_area": 0.4668023624410915,
+      "geometry_error_deg": 49.1334423276261
+    },
+    {
+      "id": "I-7931",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2697134112270323,
+      "union_area": 0.2697134112270323,
+      "geometry_error_deg": 104.48471049825554
+    },
+    {
+      "id": "I-7934",
+      "group": "indoor-metal-lined-corridor",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.4337802083841872,
+      "union_area": 0.6932439404972364,
+      "geometry_error_deg": 54.47742943037229
+    },
+    {
+      "id": "I-7973",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.527308553335276,
+      "union_area": 0.527308553335276,
+      "geometry_error_deg": 144.7431471803199
+    },
+    {
+      "id": "I-7975",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.3236106709642283,
+      "union_area": 0.4997691120655824,
+      "geometry_error_deg": 46.74571118899989
+    },
+    {
+      "id": "I-7983",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.30661811315289006,
+      "union_area": 0.4692516365543314,
+      "geometry_error_deg": 110.91488833402349
+    },
+    {
+      "id": "I-7985",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2634158086716114,
+      "union_area": 0.40427031503826233,
+      "geometry_error_deg": 85.27195366768834
+    },
+    {
+      "id": "I-7986",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2905129276321603,
+      "union_area": 0.4201159319573565,
+      "geometry_error_deg": 71.7219980981011
+    },
+    {
+      "id": "I-8004",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2743043529215198,
+      "union_area": 0.3947113732252163,
+      "geometry_error_deg": 16.853488656916245
+    },
+    {
+      "id": "I-8006",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.27524641400769717,
+      "union_area": 0.27524641400769717,
+      "geometry_error_deg": 52.81405723654452
+    },
+    {
+      "id": "I-8022",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.3356001860375038,
+      "union_area": 0.4779429173114602,
+      "geometry_error_deg": 111.68334760714312
+    },
+    {
+      "id": "I-8030",
+      "group": "indoor-glass-lobby",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.21768634431381145,
+      "union_area": 0.41370054065507483,
+      "geometry_error_deg": 14.752238915919149
+    },
+    {
+      "id": "O-7262",
+      "group": "outdoor-rounded-building-plaza",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.27531988998477674,
+      "union_area": 0.27531988998477674,
+      "geometry_error_deg": 58.18922289269557
+    },
+    {
+      "id": "O-7271",
+      "group": "outdoor-rounded-building-plaza",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.36755145865189065,
+      "union_area": 0.4332889331923619,
+      "geometry_error_deg": 18.190672846417645
+    },
+    {
+      "id": "O-7340",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.6136665172901546,
+      "union_area": 0.6136665172901546,
+      "geometry_error_deg": 57.55161703884788
+    },
+    {
+      "id": "O-7343",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.4239194493821264,
+      "union_area": 0.581469745521161,
+      "geometry_error_deg": 67.50684970491913
+    },
+    {
+      "id": "O-7351",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.4453381533227374,
+      "union_area": 0.4453381533227374,
+      "geometry_error_deg": 48.79258953322611
+    },
+    {
+      "id": "O-7359",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.4363465717167511,
+      "union_area": 0.535723984070694,
+      "geometry_error_deg": 19.642214758299584
+    },
+    {
+      "id": "O-7368",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.41935172374941543,
+      "union_area": 0.41935172374941543,
+      "geometry_error_deg": 36.02546739729314
+    },
+    {
+      "id": "O-7531",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.266084494735908,
+      "union_area": 0.38500144940699477,
+      "geometry_error_deg": 103.15391592291427
+    },
+    {
+      "id": "O-7537",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.26970272528565753,
+      "union_area": 0.37250116634110114,
+      "geometry_error_deg": 16.548463228944087
+    },
+    {
+      "id": "O-7543",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.30806139182173764,
+      "union_area": 0.45513970340081367,
+      "geometry_error_deg": 61.16092838606006
+    },
+    {
+      "id": "O-7544",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.335968505569523,
+      "union_area": 0.5090559619629272,
+      "geometry_error_deg": 20.04698231642098
+    },
+    {
+      "id": "O-7545",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.4376462575539339,
+      "union_area": 0.5882725966286249,
+      "geometry_error_deg": 33.03608001750884
+    },
+    {
+      "id": "O-7552",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.332465991202411,
+      "union_area": 0.43897334521999354,
+      "geometry_error_deg": 38.675567258659505
+    },
+    {
+      "id": "O-7554",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.29954151628460923,
+      "union_area": 0.46494067694755026,
+      "geometry_error_deg": 84.89259975622782
+    },
+    {
+      "id": "O-7559",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2267673996231505,
+      "union_area": 0.4185344896791774,
+      "geometry_error_deg": 102.84371811749132
+    },
+    {
+      "id": "O-7574",
+      "group": "outdoor-open-plaza",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.2506893025297905,
+      "union_area": 0.2506893025297905,
+      "geometry_error_deg": 15.498183898714101
+    },
+    {
+      "id": "O-7603",
+      "group": "outdoor-open-plaza",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2176320935773877,
+      "union_area": 0.3173540338841275,
+      "geometry_error_deg": 57.819888227600664
+    },
+    {
+      "id": "O-7618",
+      "group": "outdoor-open-plaza",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.10319321446010897,
+      "union_area": 0.10319321446010897,
+      "geometry_error_deg": 152.18455712323944
+    },
+    {
+      "id": "O-7660",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.5048989222662487,
+      "union_area": 0.5048989222662487,
+      "geometry_error_deg": 30.921936624001873
+    },
+    {
+      "id": "O-7661",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.5150284099661084,
+      "union_area": 0.5510016169101177,
+      "geometry_error_deg": 29.666221802162976
+    },
+    {
+      "id": "O-7662",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.432555073079627,
+      "union_area": 0.6142541657263328,
+      "geometry_error_deg": 70.17562720310168
+    },
+    {
+      "id": "O-7667",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.3860742911480202,
+      "union_area": 0.6510300311683148,
+      "geometry_error_deg": 58.60759516424449
+    },
+    {
+      "id": "O-7671",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.5021412697584148,
+      "union_area": 0.5832418982323047,
+      "geometry_error_deg": 10.49983499412018
+    },
+    {
+      "id": "O-7672",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.29943673097727097,
+      "union_area": 0.4767034433525743,
+      "geometry_error_deg": 29.030419504393873
+    },
+    {
+      "id": "O-7684",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.47685124199156853,
+      "union_area": 0.5249192344312915,
+      "geometry_error_deg": 47.12588884067739
+    },
+    {
+      "id": "O-7695",
+      "group": "outdoor-tree-lined-courtyard",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.2533789959873674,
+      "union_area": 0.2533789959873674,
+      "geometry_error_deg": 103.20462529226432
+    },
+    {
+      "id": "O-7844",
+      "group": "outdoor-rounded-building-plaza",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.24589081910094054,
+      "union_area": 0.24589081910094054,
+      "geometry_error_deg": 10.989335742789411
+    },
+    {
+      "id": "O-9010",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.1779903736370122,
+      "union_area": 0.29179447185334234,
+      "geometry_error_deg": 54.80599174025809
+    },
+    {
+      "id": "O-9011",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.13358187941574498,
+      "union_area": 0.13358187941574498,
+      "geometry_error_deg": 30.752595047666357
+    },
+    {
+      "id": "O-9015",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 1,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.22217469764872158,
+      "union_area": 0.22217469764872158,
+      "geometry_error_deg": 94.82478607301569
+    },
+    {
+      "id": "O-9017",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.131024917447088,
+      "union_area": 0.131024917447088,
+      "geometry_error_deg": 2.2479068580851616
+    },
+    {
+      "id": "O-9020",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.1817564562944508,
+      "union_area": 0.27582246019097345,
+      "geometry_error_deg": 73.31526551438581
+    },
+    {
+      "id": "O-9031",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.15333405251283724,
+      "union_area": 0.2503285734972264,
+      "geometry_error_deg": 62.79526730401332
+    },
+    {
+      "id": "O-9042",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.12780264967312563,
+      "union_area": 0.199934837301153,
+      "geometry_error_deg": 58.09001408544809
+    },
+    {
+      "id": "O-9051",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 2,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.16649977951712547,
+      "union_area": 0.22296666449901759,
+      "geometry_error_deg": 63.85742648303356
+    },
+    {
+      "id": "O-9052",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 1,
+      "peak_in_selected": false,
+      "peak_in_either": false,
+      "selected_area": 0.1745522275869753,
+      "union_area": 0.1745522275869753,
+      "geometry_error_deg": 44.20772612814418
+    },
+    {
+      "id": "O-9053",
+      "group": "outdoor-low-resolution",
+      "passing_eyes": 2,
+      "peak_in_selected": true,
+      "peak_in_either": true,
+      "selected_area": 0.19089872314272238,
+      "union_area": 0.31175959961091526,
+      "geometry_error_deg": 74.0170396646633
+    }
+  ]
+}

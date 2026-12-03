@@ -1,0 +1,17 @@
+{
+  "task": "direct",
+  "mode": "combined",
+  "regime": "scratch",
+  "batch": 256,
+  "micro": 48,
+  "checkpoint": null,
+  "phases": [
+    [
+      "scratch",
+      300,
+      0.00025
+    ]
+  ],
+  "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+  "code": "7dfdf447e39ff38eaf559bcd6e8331f342dd5d6f5674e8b78204562cf72382cd"
+}
