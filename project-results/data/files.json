@@ -5,6 +5,11 @@
     "sha256": "4117d109552daba8a2169ca441c3a3680f2b6705272380129303b07627e5b898"
   },
   {
+    "file": "data/becominglit/raw-camera-control.json",
+    "bytes": 2570,
+    "sha256": "a71ba168b636d10a5d5d6f03410ee503599e73034b7486fb0cd8fa0599d1cca9"
+  },
+  {
     "file": "data/experiments/auxiliary-and-implementation/datasets/reverse-cinematography-controlled-20261123/film/maps/metrics.json",
     "bytes": 61123,
     "sha256": "4fb75aee6ed3417e5ff8ca21f88d60202bb7d2fcbb9f20e5a544fa91f25cfd59"
@@ -1040,6 +1045,11 @@
     "sha256": "d9e3520b2edbf83ba036e02a8888274202701cc4bedb6740453aba72a827c034"
   },
   {
+    "file": "data/faceolat/training-full/limbus-prior-control.json.gz",
+    "bytes": 46629,
+    "sha256": "182f882e1c90e60c21fa615657812da71a53a3eafa1f5dbed799f4e102822166"
+  },
+  {
     "file": "data/faceolat/training-full/mixed/runs/frozen/combined/history.json",
     "bytes": 3377,
     "sha256": "b148ff4a24cb67ce9d701181337b4f0ea26fc48623b796cea762672c3fc4764c"
@@ -1225,9 +1235,19 @@
     "sha256": "9a8d3d3d109c44362b94a689f5c67796443d3ee5caf6636cc5cc87b6137e98e0"
   },
   {
+    "file": "data/faceolat/training-full/optical-limbus-prior.json.gz",
+    "bytes": 73957,
+    "sha256": "d9742ce2045fc2184acdaa312920388c75bf626ac54fbc845916481e29c03ab6"
+  },
+  {
     "file": "data/faceolat/training-full/paired-lighting-gains.json",
     "bytes": 472598,
     "sha256": "13e8ad239f36881dc0d28e6cdd0a466d1d236505bab1b8a36f24390d311e4f3e"
+  },
+  {
+    "file": "data/faceolat/training-full/raw-camera-control.json.gz",
+    "bytes": 155557,
+    "sha256": "4f9464ee5a6b2b42d706cda8860b56d28e118fbf6c634e2b098b0aa0560435d5"
   },
   {
     "file": "data/faceolat/training-hdr/complete.json",
@@ -1603,6 +1623,11 @@
     "file": "data/faceolat/training-hdr/hdr/scores.json.gz",
     "bytes": 3499842,
     "sha256": "d6457129fb487c4f0892adf2840668cac0ad8fdd439811bd140f84cdedf58a64"
+  },
+  {
+    "file": "data/faceolat/training-hdr/hdr-represented-energy-quartiles.json",
+    "bytes": 7662,
+    "sha256": "ec312c27a8d19e1ed28233a1939c3effa1165d56dabc37e94b14cea936de0c87"
   },
   {
     "file": "data/faceolat/training-hdr/matrix.json",
@@ -10956,8 +10981,8 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 5247340,
-    "sha256": "f265e6ba74f738f6aef4ae46630454df0a25686c7665e8caa2faf906419bfd70"
+    "bytes": 5246503,
+    "sha256": "377d46d51b8952c6d55da02d9b720a4d037a6608cbc9543ffcd111bcf4283125"
   },
   {
     "file": "report/demo-index.tex",
@@ -11146,8 +11171,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 69278,
-    "sha256": "b7e85d5f1051f8cf5003cb91e79cbaa1760ec39bdca70455f04e55d9be6e4998"
+    "bytes": 68566,
+    "sha256": "6566a99ac827711c335b5339b6e4ebf4498221ad555849b255c9638c9bd40d06"
   },
   {
     "file": "report/references.bib",

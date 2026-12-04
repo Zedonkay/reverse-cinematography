@@ -1,0 +1,113 @@
+{
+  "reference_sha256": "4117d109552daba8a2169ca441c3a3680f2b6705272380129303b07627e5b898",
+  "matched_exposures": 20,
+  "people": 5,
+  "person_weighted_mean_error_deg": {
+    "portrait": 18.314306309671924,
+    "corneal_fusion": 22.10757712169291,
+    "raw_fusion": 15.137086874668299
+  },
+  "raw_improved_vs_portrait_people": 5,
+  "scores": [
+    {
+      "exposure": 1,
+      "person": "T519DBCC",
+      "raw_fusion_error_deg": 20.400276547858496
+    },
+    {
+      "exposure": 2,
+      "person": "T519DBCC",
+      "raw_fusion_error_deg": 5.961174860039087
+    },
+    {
+      "exposure": 3,
+      "person": "T519DBCC",
+      "raw_fusion_error_deg": 10.134614091990668
+    },
+    {
+      "exposure": 4,
+      "person": "T519DBCC",
+      "raw_fusion_error_deg": 26.22104354707495
+    },
+    {
+      "exposure": 5,
+      "person": "T30C29CB",
+      "raw_fusion_error_deg": 7.233914081172498
+    },
+    {
+      "exposure": 6,
+      "person": "T30C29CB",
+      "raw_fusion_error_deg": 16.710481670083038
+    },
+    {
+      "exposure": 7,
+      "person": "T30C29CB",
+      "raw_fusion_error_deg": 3.1433234117984292
+    },
+    {
+      "exposure": 8,
+      "person": "T30C29CB",
+      "raw_fusion_error_deg": 21.35960723494159
+    },
+    {
+      "exposure": 9,
+      "person": "TD3B6633",
+      "raw_fusion_error_deg": 14.9697120063326
+    },
+    {
+      "exposure": 10,
+      "person": "TD3B6633",
+      "raw_fusion_error_deg": 20.804503148898995
+    },
+    {
+      "exposure": 11,
+      "person": "TD3B6633",
+      "raw_fusion_error_deg": 17.87848661924679
+    },
+    {
+      "exposure": 12,
+      "person": "TD3B6633",
+      "raw_fusion_error_deg": 25.366221925565366
+    },
+    {
+      "exposure": 13,
+      "person": "TE3ABE07",
+      "raw_fusion_error_deg": 7.542189821369961
+    },
+    {
+      "exposure": 14,
+      "person": "TE3ABE07",
+      "raw_fusion_error_deg": 17.144190270611325
+    },
+    {
+      "exposure": 15,
+      "person": "TE3ABE07",
+      "raw_fusion_error_deg": 7.926423514510533
+    },
+    {
+      "exposure": 16,
+      "person": "TE3ABE07",
+      "raw_fusion_error_deg": 19.005972214338716
+    },
+    {
+      "exposure": 17,
+      "person": "T5313958",
+      "raw_fusion_error_deg": 13.77391834454009
+    },
+    {
+      "exposure": 18,
+      "person": "T5313958",
+      "raw_fusion_error_deg": 17.963594995550423
+    },
+    {
+      "exposure": 19,
+      "person": "T5313958",
+      "raw_fusion_error_deg": 11.434804592348295
+    },
+    {
+      "exposure": 20,
+      "person": "T5313958",
+      "raw_fusion_error_deg": 17.76728459509412
+    }
+  ]
+}

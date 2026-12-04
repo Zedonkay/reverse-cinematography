@@ -86,6 +86,146 @@ def report_scores():
     return status
 
 
+def paired_control_scores(rows, errors, scopes, results):
+    assert set(errors) == {'portrait', 'raw_fusion', 'corneal_fusion'}
+    assert all(len(values) == len(rows) and all(0 <= value <= 180 for value in values) for values in errors.values())
+    assert scopes.keys() == results.keys()
+    for name, indices in scopes.items():
+        result = results[name]
+        for arm, values in errors.items():
+            assert math.isclose(result['median_error_deg'][arm], median(values[i] for i in indices))
+        for key, saved in result['paired_gain_deg'].items():
+            alternative, original = key.split('_vs_')
+            by_person = {}
+            for i in indices:
+                by_person.setdefault(rows[i]['person'], []).append(errors[original][i] - errors[alternative][i])
+            gains = {person: median(values) for person, values in by_person.items()}
+            assert gains == saved['person_median_gain_deg']
+            assert saved['people'] == len(gains) and saved['examples'] == len(indices)
+            assert saved['people_improved'] == sum(gain > 0 for gain in gains.values())
+            assert math.isclose(saved['mean_person_median_gain_deg'], mean(gains.values()), abs_tol=1e-12)
+
+
+def representation_controls():
+    root = DATA / 'faceolat/training-full'
+    raw = root / 'raw-camera-control.json.gz'
+    if not raw.is_file():
+        return
+    control = read(checked(raw))
+    reference = checked(root / 'direct/scores.json.gz')
+    digest = sha256(reference.read_bytes()).hexdigest()
+    assert control['reference_sha256'] == digest
+    baseline = read(reference)
+    rows = baseline['rows']
+    errors = {
+        'portrait': baseline['scores_by_arm']['frozen/portrait']['error_deg'],
+        'corneal_fusion': baseline['scores_by_arm']['frozen/combined']['error_deg'],
+        'raw_fusion': control['raw_fusion_error_deg'],
+    }
+    primary = [i for i, row in enumerate(rows) if row['primary']]
+    scopes = {'primary': primary, 'alternate': [i for i, row in enumerate(rows) if not row['primary']],
+              'primary_confirmation': [i for i in primary if rows[i]['confirmation']]}
+    paired_control_scores(rows, errors, scopes, control['results'])
+
+    repeats = root / 'representation-seeds.json.gz'
+    if repeats.is_file():
+        repeated = read(checked(repeats))
+        assert repeated['reference_sha256'] == digest
+        for seed, record in repeated['seeds'].items():
+            assert all(protocol['seed'] == int(seed) for protocol in record['protocols'].values())
+            paired_control_scores(rows, record['scores_deg'], scopes, record['results'])
+
+    sector = root / 'camera-lamp-sector-holdout.json.gz'
+    if sector.is_file():
+        holdout = read(checked(sector))
+        assert holdout['reference_sha256'] == digest
+        lamps = set(holdout['protocol']['withheld_lamps'])
+        subset = [rows[i] for i in primary]
+        masks = {'held_out_lamps': [i for i, row in enumerate(subset) if row['lamp'] in lamps],
+                 'seen_lamps': [i for i, row in enumerate(subset) if row['lamp'] not in lamps]}
+        paired_control_scores(subset, holdout['scores_deg'], masks, holdout['results'])
+
+    shuffle = root / 'angular-shuffle-control.json.gz'
+    if shuffle.is_file():
+        shuffled = read(checked(shuffle))
+        assert shuffled['reference_sha256'] == digest
+        values = shuffled['shuffled_fusion_error_deg']
+        assert len(values) == len(primary) and all(0 <= value <= 180 for value in values)
+        assert math.isclose(shuffled['median_shuffled_fusion_error_deg'], median(values))
+
+
+def sensitivity_controls():
+    calibration = DATA / 'faceolat/training-full/limbus-prior-control.json.gz'
+    if calibration.is_file():
+        result = read(checked(calibration))
+        source = checked(DATA / 'faceolat/training-full/direct/scores.json.gz')
+        assert result['reference_sha256'] == sha256(source.read_bytes()).hexdigest()
+        reference = read(source)
+        indices = [i for i, row in enumerate(reference['rows']) if row['primary']]
+        prior = result['limbus_prior_error_deg']
+        assert len(indices) == len(prior) == result['attempted']
+        assert sum(error is not None for error in prior) == result['scored']
+        assert all(error is None or 0 <= error <= 180 for error in prior)
+        portrait = reference['scores_by_arm']['frozen/portrait']['error_deg']
+        corneal = reference['scores_by_arm']['frozen/combined']['error_deg']
+        estimates = {'portrait': [portrait[i] for i in indices],
+                     'calibrated': [corneal[i] for i in indices],
+                     'limbus_prior_with_fallback': [portrait[i] if e is None else e
+                                                    for i, e in zip(indices, prior, strict=True)]}
+        for label, values in estimates.items():
+            assert math.isclose(result['median_deg'][label], median(values))
+
+    optical = DATA / 'faceolat/training-full/optical-limbus-prior.json.gz'
+    if optical.is_file():
+        result = read(checked(optical))
+        source = checked(DATA / 'faceolat/training-full/direct/scores.json.gz')
+        assert result['reference_sha256'] == sha256(source.read_bytes()).hexdigest()
+        rows = read(source)['rows']
+        scores = result['scores']
+        assert result['attempted_eye_exposures'] == 2 * sum(row['primary'] for row in rows)
+        assert result['scored_eye_glints'] == len(scores) == len({(s['case_index'], s['eye']) for s in scores})
+        assert all(s['eye'] in (0, 1) and 0 <= s['case_index'] < len(rows) and rows[s['case_index']]['primary']
+                   for s in scores)
+        for label in ('limbus_prior', 'calibrated'):
+            assert math.isclose(result[f'{label}_median_deg'], median(s[f'{label}_deg'] for s in scores))
+
+    hdr = DATA / 'faceolat/training-hdr/hdr-represented-energy-quartiles.json'
+    if hdr.is_file():
+        result = read(checked(hdr))
+        source = checked(DATA / 'faceolat/training-hdr/hdr/scores.json.gz')
+        assert result['reference_sha256'] == sha256(source.read_bytes()).hexdigest()
+        rows = read(source)['rows']
+        assert result['examples'] == len(rows)
+        assert result['people'] == len({row['person'] for row in rows})
+        boundaries = (-math.inf, *result['cutpoints'], math.inf)
+        for quartile, (lo, hi) in enumerate(zip(boundaries, boundaries[1:]), 1):
+            values = [row['represented_energy'] for row in rows if lo <= row['represented_energy'] < hi]
+            for regime in ('frozen', 'scratch'):
+                saved = result['results'][regime][f'quartile_{quartile}']
+                assert saved['examples'] == len(values)
+                assert math.isclose(saved['median_represented_fraction'], median(values))
+
+    raw_transfer = DATA / 'becominglit/raw-camera-control.json'
+    if raw_transfer.is_file():
+        result = read(checked(raw_transfer))
+        source = checked(DATA / 'becominglit/paired-transfer.json')
+        assert result['reference_sha256'] == sha256(source.read_bytes()).hexdigest()
+        reference = read(source)
+        rows = reference['exposures']
+        records = result['scores']
+        assert len(records) == len(rows) == result['matched_exposures']
+        raw_by_person = {}
+        for row, record in zip(rows, records, strict=True):
+            assert row['exposure'] == record['exposure'] and row['person'] == record['person']
+            raw_by_person.setdefault(row['person'], []).append(record['raw_fusion_error_deg'])
+        estimates = result['person_weighted_mean_error_deg']
+        baseline = reference['summary']['training-full/frozen']['subject_weighted_mean_deg']
+        assert len(raw_by_person) == result['people']
+        assert math.isclose(estimates['raw_fusion'], mean(mean(values) for values in raw_by_person.values()))
+        assert math.isclose(estimates['portrait'], baseline['portrait'])
+        assert math.isclose(estimates['corneal_fusion'], baseline['combined'])
+
+
 def demo_assets(status):
     manifest = read(DEMO / 'predictions.json')
     film = manifest['stills']
@@ -281,6 +421,8 @@ def report_edition(status):
 
 if __name__ == '__main__':
     info = report_scores()
+    representation_controls()
+    sensitivity_controls()
     demo_assets(info)
     eyenerf_assets()
     report_edition(info)

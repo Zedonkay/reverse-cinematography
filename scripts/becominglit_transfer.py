@@ -159,7 +159,7 @@ def qualify(root):
                'screened':screening,'included':included,'excluded_frames':rejected})
 
 
-def model_inputs(rgb, row, K, ccm):
+def model_inputs(rgb, row, K, ccm, *, camera_space=False):
     # The BecomingLit loader linearizes RGB before applying the released camera color matrix.
     lut = srgb_to_linear(np.linspace(0.,1.,256,dtype=np.float32))
     def linear(values):
@@ -174,10 +174,17 @@ def model_inputs(rgb, row, K, ccm):
         view = stereo.trace(raw+offset,K,center,np.asarray(eye['outward']))
         if len(view.indices)<MIN_RAYS:
             raise ValueError('Tracking warp left insufficient native rays')
-        values = linear(sample_pixels(rgb, raw[view.indices], offset))
-        coordinates = stereo.spherical_coordinates(view.directions*AXES)
-        project, _ = stereo.raster_weights(coordinates,(SIZE,SIZE),(np.pi,np.pi/2),wrap=True)
-        charts.append((project@values).reshape(SIZE,SIZE,3))
+        pixels = raw[view.indices]
+        values = linear(sample_pixels(rgb, pixels, offset))
+        if camera_space:
+            x, y = (pixels - pixels.min(axis=0)).T
+            lens = np.zeros((y.max() + 1, x.max() + 1, 3), np.float32)
+            lens[y, x] = values
+            charts.append(letterbox(lens))
+        else:
+            coordinates = stereo.spherical_coordinates(view.directions*AXES)
+            project, _ = stereo.raster_weights(coordinates,(SIZE,SIZE),(np.pi,np.pi/2),wrap=True)
+            charts.append((project@values).reshape(SIZE,SIZE,3))
         centers.append(center)
         native_counts.append(len(values))
     rgb = torch.from_numpy(np.stack(charts)).cuda()[:,None]

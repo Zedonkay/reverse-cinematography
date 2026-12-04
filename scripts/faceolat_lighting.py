@@ -322,7 +322,7 @@ def report(data, ids, estimates, directory):
                                         for cam in cameras}, 'unresolved': int(unresolved.sum())})
 
 
-def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume=False):
+def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume=False, seed=607):
     directory = data.experiment/data.task/'runs'/regime/mode
     if (directory/'test-report.json').exists():
         return
@@ -333,6 +333,8 @@ def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume
     spec = {'task': data.task, 'mode': mode, 'regime': regime, 'batch': BATCH, 'micro': micro,
             'checkpoint': None if scratch else REVISION, 'phases': [list(p) for p in phases],
             'plan': read_json(data.plan/'provenance.json')['signature'], 'code': file_hash(__file__)}
+    if seed != 607:
+        spec['seed'] = seed
     if resume_at_new_micro:
         protocol = read_json(directory/'protocol.json')
         ignored = {'code', 'micro'}
@@ -342,7 +344,7 @@ def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume
             raise ValueError('The existing run has no resumable checkpoint')
     else:
         lock(directory/'protocol.json', spec)
-    torch.manual_seed(607)
+    torch.manual_seed(seed)
     model = Estimator(scratch).cuda()
     batch = Batches(data, mode, not scratch)
     first_eye = int(batch.views[0] == 0)
@@ -388,7 +390,7 @@ def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume
             model.load_state_dict(torch.load(directory/'best-base.pt', weights_only=True, map_location='cpu'))
         for epoch in range(done, epochs):
             start = monotonic()
-            rng = np.random.default_rng([607, epoch])
+            rng = np.random.default_rng([seed, epoch])
             order = rng.permutation(train_ids)
             if scratch:
                 opt.param_groups[0]['lr'] = float(lr*((epoch+1)/5 if epoch < 5 else .01+.99*(1+np.cos(np.pi*(epoch-5)/(epochs-5)))/2))
