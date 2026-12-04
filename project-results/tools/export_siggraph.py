@@ -11,6 +11,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 from build_archive import OUT, ROOT, manifest
+from degradation_table import OUTPUT as DEGRADATION_TABLE, SOURCE as DEGRADATION_SOURCE, render_table
 
 REPORT = OUT / 'report'
 ARCHIVE = OUT / 'figures'
@@ -33,6 +34,8 @@ EYENERF_FIGURES = {
     'film-comparison.png': 'film-comparison.png',
     'film-sequence-comparison.png': 'film-sequence/comparison.png',
 }
+APPENDIX_PAGE_LIMIT = 8
+APPENDIX_HEADING = re.compile(r'^\s*A\s+Lighting Arm Tables\b', re.M)
 
 
 def report_verifier():
@@ -126,6 +129,7 @@ def rebuild_portable(expected):
     sequence = json.loads((EYENERF / 'film-sequence/index.json').read_text())
     for name, source in EYENERF_FIGURES.items():
         copy2(EYENERF / source, REPORT / 'figures' / name)
+    DEGRADATION_TABLE.write_text(render_table(json.loads(DEGRADATION_SOURCE.read_text())))
     sources = sorted(str(path.relative_to(REPORT)) for path in REPORT.rglob('*')
                      if path.is_file() and path not in {edition, dest})
     with TemporaryDirectory(prefix='rc-portable-siggraph-') as temp:
@@ -146,9 +150,13 @@ def rebuild_portable(expected):
         words = ' '.join(pdf_text.split())
         demos = status['demos']
         evidence = (f'{completed} of {planned} lighting arms', f'{demos["direction_models"]} direction checkpoints',
-                    f'{demos["hdr_models"]} HDR checkpoints', 'Three-input comparison')
+                    f'{demos["hdr_models"]} HDR checkpoints', 'Three-input comparison', 'Where performance degrades most')
         if any(item not in words for item in evidence):
             raise ValueError(f'Report evidence does not match the portable archive: {evidence}')
+        pages = int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1))
+        starts = [page for page, text in enumerate(pdf_text.split('\f'), 1) if APPENDIX_HEADING.search(text)]
+        if len(starts) != 1 or not 1 <= pages - starts[0] + 1 <= APPENDIX_PAGE_LIMIT:
+            raise ValueError(f'Appendix must occupy at most {APPENDIX_PAGE_LIMIT} pages. Start {starts}, total {pages}.')
         staged = dest.with_suffix('.tmp')
         copy2(pdf, staged)
         staged.replace(dest)
@@ -157,10 +165,12 @@ def rebuild_portable(expected):
                         hdr_checkpoints=demos['hdr_models'],
                         eyenerf_sequence_frames=len(sequence['shot']['frames']),
                         eyenerf_sequence_budgets=sorted(map(int, sequence['fits'])),
-                        pages=int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)), source_files=sources)
+                        pages=pages, appendix_start_page=starts[0], appendix_pages=pages - starts[0] + 1,
+                        source_files=sources)
         edition.write_text(json.dumps(metadata, indent=2) + '\n')
     manifest()
-    print(f'Rebuilt {metadata["pages"]} portable pages with {completed}/{planned} scored arms.')
+    print(f'Rebuilt {pages} portable pages, including {metadata["appendix_pages"]} appendix pages, '
+          f'with {completed}/{planned} scored arms.')
 
 if __name__ == '__main__':
     arg = argparse.ArgumentParser()

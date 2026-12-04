@@ -16,6 +16,12 @@ The eyes-only arms see two independent corneal RGB reconstructions. Frozen DINOv
 
 Lower is better. The matched direction and HDR models use the same 7,118 exposures. Map and relighting-probe rankings depend on the training regime and metric. The BecomingLit comparison uses the same 20 exposures from five people. The qualitative film gallery includes all six lighting combinations where corneal fits are usable, covering 19 of 24 stills. [Complete three-input metrics](data/three-input-comparison.json) · [Film gallery](demos/index.html) · [Older eyes-only scores](data/experiments/eyes-only-follow-up.json)
 
+## Where performance degrades most
+
+- **Eyes only under camera shift.** On Cam08, the largest measured single-lamp view-shift split, eyes only added 48.63° of error for frozen DINOv3 and 41.41° for standalone DeiT (16 people and 3,760 exposures). The largest frozen fusion degradation across those cameras was 2.62° on Cam39, with a 95% interval of −3.85° to 9.19°. [Paired camera effects](data/faceolat/training-full/paired-lighting-gains.json)
+- **Eyes only with no observed added lamp.** On primary-camera mixed exposures, when neither eye had an observed ray within 12° of the added lamp, the eyes-only error increased by 40.60° frozen and 44.89° standalone. With both eyes supporting it, the penalties were 5.53° and 16.92°. These are means of paired person-level medians. [Paired support effects](data/faceolat/training-full/paired-lighting-gains.json)
+- **Another rig and real film.** On BecomingLit, standalone eyes only reached 78.76° versus 37.26° for portraits on the same 20 exposures. Four EyeNeRF center views had both a zero 8-bit RGB 99th percentile and zero displayed depth: the primary *Get Out* and the backups for *Casablanca*, *Moonlight*, and *Vivre sa vie*. The *Godfather* backup has the same RGB percentile and two displayed depth pixels. These film observations describe output support. [Cross-rig scores](data/becominglit/paired-transfer.json) · [EyeNeRF film index](eyenerf/film/index.json)
+
 ## RQ1 When the two recovered eyes help direction
 
 - **Measured single lamp.** The expanded frozen portrait model reached 13.34° median primary-view error. Adding the independently extracted left and right RGB recovered views reduced this to 9.48°. Mean person-weighted paired gain was 4.76° [3.09°, 6.81°] with improvement in 19 of 21 test identities. In 16 test identities new to the expanded cohort the gain was 4.98° [2.92°, 7.50°], with 14 improving. [Paired expanded results](data/faceolat/training-full/paired-lighting-gains.json)
@@ -38,7 +44,7 @@ Lower is better. The matched direction and HDR models use the same 7,118 exposur
 ## RQ4 What transfers to real captures and film
 
 - **BecomingLit.** The expanded frozen pair, reused without retraining, scored 18.31° portrait-only and 22.11° with both recovered eyes on the same 20 qualified exposures from five people. One person improved. The first-cohort frozen pair also regressed. The earlier scratch pair improved for all five people and had greater absolute error than the expanded frozen pair. [Paired predictions, labels and quality](data/becominglit/paired-transfer.json)
-- **Film.** The galleries compare predictions for 24 stills from 12 titles, with 19 eligible for two-eye scene inputs. There are measured-direction and mixed SH heads, matched brightest-direction heads, eleven predicted HDR arms, and seven procedural or physical scene recovery options. The new *In the Mood for Love* and *Apocalypse Now* frames are included. Film lights and scene depth are unmeasured. [Portable gallery](demos/index.html) · [Output data](demos/predictions.json)
+- **Film.** The galleries compare predictions for 24 stills from 12 titles, with 19 eligible for two-eye scene inputs. There are 60 measured, mixed, and matched direction checkpoints, 12 predicted HDR checkpoints, and seven procedural or physical scene recovery options. The new *In the Mood for Love* and *Apocalypse Now* frames are included. Film lights and scene depth are unmeasured. [Portable gallery](demos/index.html) · [Output data](demos/predictions.json)
 
 ## RQ5 Can corneal reflections support novel-view scene rendering?
 

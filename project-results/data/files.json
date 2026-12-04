@@ -10956,18 +10956,18 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 5102494,
-    "sha256": "9fb764c70b6e2cd22af3f25dc29a40166950068fbb97ac353d616c832daf0715"
+    "bytes": 3993095,
+    "sha256": "0dee3c4b178cfeb73f74976d46fcdd175a143d53e2dbabd19a3bd6f0161b1271"
   },
   {
     "file": "report/demo-index.tex",
-    "bytes": 3885,
-    "sha256": "f242610321f8a3a8ddbcf7e1434027873735e06124f7138a581b5a1e5b3fb108"
+    "bytes": 2488,
+    "sha256": "dc936eff1ced275df147b5e223badf79993fdf2c43e8c5307b7e52fcc60e9591"
   },
   {
     "file": "report/edition.json",
-    "bytes": 1460,
-    "sha256": "4fe5f315956bd0dc6ce9a303b0a3d10c3045cac0e0766df0cfb0e11fc0b2f7e4"
+    "bytes": 1545,
+    "sha256": "e2670cb67d82cb3b3a474e317547b9149fdd42680df68e597f162e76e64dea79"
   },
   {
     "file": "report/extended-methods.tex",
@@ -10976,8 +10976,8 @@
   },
   {
     "file": "report/extended-results.tex",
-    "bytes": 16887,
-    "sha256": "0cf003f542eefb4cf7d31d126fb2cb2b2d2a119ed391e4e9e9a0cb37676c2701"
+    "bytes": 17092,
+    "sha256": "2208ba461b4acff60f0779d75cfe835bc32a493e5403b86cf765ebfb21ea5766"
   },
   {
     "file": "report/figures/camera.png",
@@ -11076,8 +11076,13 @@
   },
   {
     "file": "report/figures.tex",
-    "bytes": 10212,
-    "sha256": "e36f9b084e9ab37d9b3de4f7c165653c53f21ca8f1e967ecdd71d36441e95b4e"
+    "bytes": 3978,
+    "sha256": "52d6f696608e351a0ae851862ac074e8dbcf7bd05da477c203872c7a73f1ebeb"
+  },
+  {
+    "file": "report/generated/degradation.tex",
+    "bytes": 1384,
+    "sha256": "c3640185294b4f4cf804d07dd1cd1f6d7eb7a2edb103e72499d5c9dcff289a1e"
   },
   {
     "file": "report/generated/extended-tables.tex",
@@ -11106,8 +11111,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 35197,
-    "sha256": "3a577fe401cc03e8f306bdf4f3c7d045061f372e83b98b0ef20d131965a16f47"
+    "bytes": 36700,
+    "sha256": "db0425d3368c6b65e373b8fde902761172b5cb9aaab47bf929ccf83ca2eff6ec"
   },
   {
     "file": "report/references.bib",

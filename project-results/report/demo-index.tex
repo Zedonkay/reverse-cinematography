@@ -1,15 +1,24 @@
-\paragraph{Optical recovery and resolution.} The native RGB and rectified stereo examples give the measured channel before learning. The 4K POLAR lamp sweep illustrates moving catchlights, while the matched-resolution plots show detection and angular sensitivity. The EyeNeRF correspondence result includes both independent and epipolar views with explicit support. The licensed original capture material remains in the workstation collection. Figure~\ref{fig:optics} shows the optical model. Figures~\ref{fig:sampling} and~\ref{fig:eyecoverage} show numeric measurements common to both editions.
+\paragraph{Lighting and stereo.} The gallery shows portrait-only, eyes-only, and fused direction and relative HDR outputs for both training regimes. HDR previews share a selected exposure and provide footprint alpha. The stereo outputs include inferred depth and valid support. Figure~\ref{fig:films} shows the two revised film selections.
 
-\paragraph{External capture qualification.} The 20-frame BecomingLit evaluation is shown as paired model errors and preserved as five anonymized person-level traces in the results directory. The original camera and aperture-tracking check, including the rejected two-lamp pilot, is available locally. The paired figures and summary preserve the same error and support measurements without reproducing the capture frames.
+\paragraph{EyeNeRF.} Figures~\ref{fig:eyenerf-replay}, \ref{fig:eyenerf-film}, and~\ref{fig:eyenerf-sequence} show the released-capture replay, individual film fits, and the matched one-frame and fifteen-frame pilot. The portable still index includes all three virtual RGB and depth views where a fit was possible. The original capture media remain in the credited workstation collection.
 
-\paragraph{Film and scene outputs.} For each still, the gallery offers the measured-direct heads, mixed SH heads and matched brightest-direction heads wherever inputs exist. The side-by-side view combines portrait-only, eyes-only, and fused direction and HDR outputs for both training regimes on the same still. The dense task provides $128\times64$ relative linear RGB and footprint alpha, with exposure previews at $-4$, $-2$, 0, $+2$ and $+4$ stops. The scene output has a midpoint view, inferred depth and its valid support. The portable edition includes derived HDR and depth arrays. Original source stills, recovered eye RGB and model color views appear in the workstation edition. Figures~\ref{fig:filmgrid1} and~\ref{fig:filmgrid2} index every film selection and preserve visibly missing scene outputs. The earlier atlas adds gaze, lighting, and scene-context overlays.
-
-\paragraph{EyeNeRF reconstruction.} Figures~\ref{fig:eyenerf-replay} and~\ref{fig:eyenerf-film} illustrate the multi-frame replay and the single-exposure film fits. Figure~\ref{fig:eyenerf-sequence} compares one frame and 15 frames from a continuous shot. The EyeNeRF archive provides all three virtual RGB and depth views for each eligible still, plus the 24-still eligibility and coverage index. The film gallery's earlier stereo depth exports retain their original support definition.
-
-\paragraph{Reproducing the figures and reading the result scope.}
+\paragraph{Data and reproductions.}
 \ifarchiveedition
-The \local{../README.md}{archive guide} maps each plot to its exact data. Open the \local{../demos/index.html}{portable film gallery}, \local{../demos/predictions.json}{film predictions},
-\local{../eyenerf/film/index.json}{EyeNeRF stills}, \local{../eyenerf/film-sequence/index.json}{matched shot results}, \local{../data/three-input-comparison.json}{three-input results}, \local{../data/becominglit/paired-transfer.json}{external paired scores}, or the \local{../data/experiments/catalog.json}{historical experiments catalog}. The \local{../data/faceolat/run-index.json}{lighting run index} records protocols, trajectories, and held-out reports. The archive stores named prediction scopes with no measured film light or scene labels.
+The \local{../README.md}{archive guide} links the \local{../demos/index.html}{film gallery}, \local{../data/three-input-comparison.json}{three-input results}, \local{../eyenerf/film/index.json}{EyeNeRF stills}, and \local{../eyenerf/film-sequence/index.json}{matched shot results}. The \local{../data/faceolat/run-index.json}{lighting run index} records protocols, validation trajectories, and held-out reports. The \local{../data/becominglit/paired-transfer.json}{external paired scores} and \local{../data/experiments/catalog.json}{earlier experiments} are available in the same archive.
 \else
-The \local{../corneal-imaging-scientific-report.pdf}{companion experiment record} includes the original implementation runbook and data provenance. Open the \local{../../film-stills/faceolat-demo/index.html}{film direction gallery}, \local{../../film-stills/faceolat-demo/hdr/index.html}{HDR gallery and OpenEXR files}, \local{../../film-stills/faceolat-demo/scene/index.html}{scene and depth gallery}, \local{../../film-stills/atlas/index.html}{gaze and film atlas}, or the \local{../../semester-project/talk-assets/polar-catchlight-sweep.mp4}{native catchlight sweep video}. The project archive stores the same plotted measurements alongside the reproducing script.
+The \local{../corneal-imaging-scientific-report.pdf}{companion experiment record} describes the original implementation and data provenance. Explore the \local{../../film-stills/faceolat-demo/index.html}{film lighting gallery}, \local{../../film-stills/faceolat-demo/scene/index.html}{scene and depth gallery}, and \local{../../film-stills/atlas/index.html}{film atlas}.
 \fi
+
+\begin{figure}[H]
+\centering
+\ifarchiveedition
+\includegraphics[width=.67\linewidth,keepaspectratio]{figures/film-same-exposure-hdr.png}
+\caption{Relative HDR on two film stills at one preview exposure. Within each film, rows are the two training regimes and columns are portrait only, eyes only, and fusion. The stills have no surveyed lighting.}
+\Description{Twelve film lighting predictions, arranged by still, training regime, and input.}
+\else
+\includegraphics[width=.67\linewidth,keepaspectratio]{figures/film-hdr.png}
+\caption{Qualitative HDR outputs on two credited film stills at one preview exposure.}
+\Description{Film lighting predictions on two stills at a common preview exposure.}
+\fi
+\label{fig:films}
+\end{figure}

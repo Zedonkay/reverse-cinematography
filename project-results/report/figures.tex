@@ -1,4 +1,4 @@
-\section{Figures}
+\section{Selected Figures}
 \label{app:figures}
 
 \newcommand{\appendixfigure}[4]{%
@@ -11,105 +11,52 @@
   \end{figure}}
 \newcommand{\plot}[2]{\includegraphics[width=#2\linewidth,keepaspectratio]{figures/#1}}
 
-\ifarchiveedition
-\appendixfigure{fig:optics}{\plot{catadioptric-rays.png}{.67}}{
-Optical geometry used for the per-eye reconstruction. A camera ray reflects at the fitted corneal cap. The workstation edition also presents the original measured apertures and recovered scene RGB.}{
-Diagram of an incident ray, a measured reflection point, and a calibrated corneal surface normal.}
-\else
-\appendixfigure{fig:optics}{
-  \begin{minipage}[c]{.37\linewidth}\centering\plot{catadioptric-rays.png}{1}\end{minipage}\hfill
-  \begin{minipage}[c]{.58\linewidth}\centering\plot{recovered-stereo-example.png}{1}\end{minipage}
-}{Native corneal imaging. Left, a camera ray reflects from an ellipsoidal cap. Right, two measured EyeNeRF apertures, independent recovered color, and the corresponding epipolar charts.}{
-An optical ray drawing and three paired rows showing the measured eyes, angular RGB views, and epipolar alignment.}
-\fi
-\appendixfigure{fig:sampling}{\plot{sampling.png}{.70}}{Resolution ablations. The upper row keeps the POLAR glint detector fixed as the source raster shrinks. The lower row measures one-pixel angular sensitivity on EyeNeRF at each linear sampling scale.}{
-The glint count declines with resolution, while ray sensitivity in degrees per pixel increases.}
+\appendixfigure{fig:optics}{\plot{catadioptric-rays.png}{.54}}{
+A camera ray intersects the fitted corneal surface. The local normal determines the reflected scene direction.}{
+Diagram of an incident ray, a reflection point, and a calibrated corneal surface normal.}
+\appendixfigure{fig:sampling}{\plot{sampling.png}{.60}}{
+POLAR glint detections drop at low resolution, while one-pixel angular sensitivity increases on EyeNeRF captures. The two rows use different measurements and datasets.}{
+Glint counts and angular perturbations over four linear sampling scales.}
 
 \clearpage
-\appendixfigure{fig:eyecoverage}{\plot{eyenerf-coverage.png}{.91}}{
-Measured EyeNeRF sample counts and shared stereo coverage across 55 staged images. Top, original traced samples in each eye. Bottom, shared chart support in the fixed-depth and optical epipolar coordinates. The two rows show different measured quantities.}{
-Per-capture plots of eye sample counts and stereo overlap with one common capture index.}
-
-\clearpage
-\appendixfigure{fig:people}{
-  \plot{camera.png}{.88}\par\medskip
-  \plot{people.png}{.90}
-}{Variation in legacy FaceOLAT direction gain. Above, dots and bars show mean person-level effects and 95\% intervals. Below, the measured direct effect for each identity appears in a common order. Positive values favor adding both independent corneal RGB views. The alternate-camera aggregate includes 20 people.}{
-Forest plots compare the primary camera with alternate cameras, and identity-level plots show some large gains and losses.}
-
-\clearpage
-\appendixfigure{fig:matched}{\plot{matched.png}{.94}}{Matched FaceOLAT--Laval metrics. Rows are direction angle, RGB map error, and rendered-probe error. Columns are frozen and standalone. Dots and intervals show paired identity-level gains against the relevant portrait baseline. Positive values favor adding the supplied eye input.}{
-Largest gains appear in peak direction for independent fusion. Map effects are mixed and probe errors worsen in several frozen arms.}
-
-\clearpage
-\appendixfigure{fig:convergence}{\plot{training.png}{.72}}{Validation convergence under the full matched training budgets. Rows show direction angle and HDR loss. Columns show the 120-epoch frozen and 300-epoch standalone regimes. Dots mark the selected validation checkpoints.}{
-Training histories with early best epochs and higher late validation error, especially for peak direction.}
-\ifarchiveedition
-\appendixfigure{fig:heldouthdr}{\plot{held-out-model-hdr.png}{.92}}{
-Six model outputs from one shared HDR test case. Rows compare frozen DINOv3 and standalone DeiT. Columns show portrait only, eyes only, and their fusion. All use the same exposure, camera, footprint and preview transfer function. Gray is outside the common evaluation footprint. The complete study also scores a reference map under this same mask.}{
-Six matched relative HDR maps with identical exposure and mask.}
-\else
-\appendixfigure{fig:heldouthdr}{\plot{benchmark-hdr.png}{.79}}{Example from the shared HDR test set. The reference and three predictions use the same exposure, camera, footprint, and preview transfer function. Gray is outside the common evaluation footprint. The example is the first test exposure exported by each run.}{
-Laval reference beside portrait-only, independent-eye fusion, and epipolar-eye fusion predictions on one matched example.}
-\fi
-
-\clearpage
-\appendixfigure{fig:external}{\plot{external.png}{.94}}{Measured cross-rig transfer to BecomingLit. Thin lines show portrait-only, eyes-only, and fusion errors for each person on the same exposures. The dark line is the five-person mean.}{
-Four panels show the first and expanded cohorts for frozen DINOv3 and standalone DeiT.}
-\appendixfigure{fig:weak}{\plot{weakfill.png}{.92}}{Unknown-source recovery for the three scored extended POLAR folds. Strict recovery localizes both true lights within 15\degmark{} at a descriptively matched 10\% false-alarm rate.}{
-Grouped bars report held-out joint source recovery by fold and input.}
-
-\clearpage
-\appendixfigure{fig:stereo}{\plot{stereo.png}{.91}}{Direct measured binocular correspondence on POLAR. Markers compare direction-only ranking with epipolar shortlisting followed by direction ranking.}{
-Per-person top-three matching rates with the method based on the predicted epipolar curves.}
+\appendixfigure{fig:stereo}{\plot{stereo.png}{.68}}{
+Measured POLAR binocular correspondence. Markers compare direction ranking with epipolar shortlisting followed by direction ranking.}{
+Per-person top-three correspondence rates with and without the epipolar shortlist.}
 \ifarchiveedition
 \newcommand{\DepthExhibit}{depth-ambiguity.png}
 \else
 \newcommand{\DepthExhibit}{paired-depth-example.png}
 \fi
-\appendixfigure{fig:depth}{\plot{\DepthExhibit}{.47}}{A controlled depth ambiguity pair. The left-eye rasters are identical by construction. Differences in right-eye disparity reveal the change in depth.}{
-A grid shows near and far cases with identical left views and different right views.}
+\appendixfigure{fig:depth}{\plot{\DepthExhibit}{.39}}{
+A controlled depth ambiguity pair. The left-eye rasters are identical by construction. Right-eye disparity changes with depth.}{
+Near and far cases with identical left views and different right views.}
 
 \clearpage
+\appendixfigure{fig:matched}{\plot{matched.png}{.64}}{
+Matched FaceOLAT--Laval effects. Rows are direction error, RGB map error, and rendered-probe error. Columns are frozen and standalone. Positive gains favor the supplied eye input over the corresponding portrait baseline.}{
+Paired effects and intervals for the same matched HDR exposures. Direction and probe rankings differ.}
 \ifarchiveedition
-\appendixfigure{fig:films}{\plot{film-same-exposure-hdr.png}{1}}{
-Relative HDR predictions on the two revised film selections. Each still has a frozen DINOv3 row and a standalone DeiT row. Columns compare portrait only, eyes only, and their fusion at identical preview exposure.}{
-Twelve RGB environment predictions on two stills.}
+\appendixfigure{fig:heldouthdr}{\plot{held-out-model-hdr.png}{.70}}{
+Six predictions for one held-out HDR exposure. Rows are frozen and standalone. Columns are portrait only, eyes only, and fusion. All use the same exposure and footprint.}{
+Six relative HDR estimates for one exposure, with gray outside the evaluation footprint.}
 \else
-\appendixfigure{fig:films}{\plot{replacement-stills.png}{1}}{Film stills and reconstructed eye RGB. \emph{In the Mood for Love} is credited to Janus Films and \emph{Apocalypse Now} to FilmGrab. Separated left and right charts show observed angular samples with a common two-stop display lift.}{
-Portrait crops for both films next to the measured angular RGB for both eyes.}
-\appendixfigure{fig:filmhdr}{\plot{film-hdr.png}{1}}{Relative HDR film estimates at the same preview exposure. Columns compare three frozen inputs. The scenes have no surveyed lighting.}{
-Six displayed panorama estimates organized by two movies and three image configurations.}
+\appendixfigure{fig:heldouthdr}{\plot{benchmark-hdr.png}{.68}}{
+Held-out Laval reference and model predictions under the same exposure, footprint, and preview transfer function.}{
+Laval reference and predictions under a common mask.}
 \fi
 
 \clearpage
-\ifarchiveedition
-\appendixfigure{fig:filmscene}{\plot{film-scene-depth-modes.png}{1}}{
-Alternative depth estimates for the selected \emph{Apocalypse Now} frame. The procedural and physical models make different predictions with different support on the same input. Color is a display encoding of estimated depth. The per-model arrays preserve values and masks.}{
-Six model-depth previews for the same film still.}
-\else
-\appendixfigure{fig:filmscene}{\plot{apocalypse-scene.jpg}{.97}}{Scene demonstration on the replacement \emph{Apocalypse Now} frame. The procedural models and noncentral sweep produce qualitative scene outputs. The film gallery exposes predicted midpoint RGB, depth, and support for the eligible models.}{
-Film portrait above estimated scene and depth panels.}
-\fi
+\appendixfigure{fig:external}{\plot{external.png}{.76}}{
+Cross-rig transfer to BecomingLit. Thin lines trace each person on the same exposures. The dark line is the five-person mean.}{
+The four panels show the first and expanded cohorts in both training regimes.}
+\appendixfigure{fig:eyenerf-film}{\plot{film-comparison.png}{.68}}{
+Single-exposure EyeNeRF center views. Top: original scene RGB. Bottom: estimated depth at accumulated opacity of at least 0.5. Yellow is nearer within a still. Gray indicates pixels outside the display mask.}{
+Joan of Arc and In the Mood for Love have empty depth panels. Apocalypse Now shows a sparse patch.}
 
 \clearpage
-\appendixfigure{fig:filmgrid1}{\plot{film-catalog-1.png}{.97}}{
-Film catalog, first twelve selections in alphabetical order. Each tile shows the frozen independent-fusion HDR prediction at the common preview exposure and the depth prediction from all-view inputs, where available. The gallery exposes alternative checkpoints and original figure credits.}{
-Twelve prediction tiles containing HDR and depth images or labels for unavailable inputs.}
-
-\clearpage
-\appendixfigure{fig:filmgrid2}{\plot{film-catalog-2.png}{.97}}{
-Film catalog, remaining twelve selections, with the same model and preview rules as in Figure~\ref{fig:filmgrid1}. Unavailable views remain visible so capture coverage can be compared across the full corpus.}{
-Twelve additional prediction tiles with the same layout and unavailable labels as the first sheet.}
-
-\clearpage
-\appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.99}}{Novel-view scene reconstruction from corneal reflections with EyeNeRF. Three virtual cameras render RGB and estimated depth from one field fitted to 10 released photos. Depth values are in the model's scene coordinates. The renders have no independent matched scene reference.}{
-The top row shows three slightly shifted RGB views with similar coarse structures. The bottom row shows the field's estimated depth from the same poses.}
-
-\clearpage
-\appendixfigure{fig:eyenerf-film}{\plot{film-comparison.png}{.99}}{Center views from single-exposure binocular EyeNeRF fits. Each column uses the primary still from one film. The top row shows unaltered scene RGB. The bottom row shows relative estimated depth where accumulated opacity reaches 0.5. Yellow is nearer within a still. Gray marks areas outside the display mask.}{
-Joan of Arc shows coarse RGB and empty depth, Apocalypse Now has a sparse depth patch, and In the Mood for Love has a nearly black color render and empty depth.}
-
-\clearpage
-\appendixfigure{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}{.99}}{Matched center-view comparison for a single shot from \emph{The Seashell and the Clergyman} \citep{dulac1928seashell}. Columns compare one frame and 15 frames at two training budgets. The top row shows unaltered RGB. The bottom row uses a shared depth scale in scene coordinates and an accumulated opacity threshold of 0.5. Light gray indicates pixels outside the display mask. The broad yellow area in the longer sequence fit is estimated very close to the virtual camera.}{
-Four blurry RGB views above four depth previews. The 15-frame fits have larger displayed depth regions at both budgets. The longer fit puts most displayed depth close to the camera.}
+\appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.66}}{
+EyeNeRF replay on ten released frames. Rows show scene RGB and estimated depth in model coordinates. Columns are three virtual viewpoints of the same fitted field.}{
+A blurry scene with similar coarse structure across three virtual camera poses.}
+\appendixfigure{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}{.80}}{
+Matched center views from a shot in \emph{The Seashell and the Clergyman} \citep{dulac1928seashell}. Columns compare one frame and 15 frames at 800 and 2,400 steps. Depth uses one scale and an opacity threshold of 0.5. The longer sequence fit puts most displayed depth very close to the virtual camera.}{
+Four RGB renders above four depth previews. The 15-frame fits cover more of the image at both budgets.}

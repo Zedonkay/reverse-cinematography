@@ -6,7 +6,7 @@
   "direction_checkpoints": 60,
   "eyenerf_film_fits": 18,
   "eyenerf_film_titles": 12,
-  "pages": 28,
+  "pages": 16,
   "source_files": [
     "ACM-README",
     "ACM-Reference-Format.bst",
@@ -37,6 +37,7 @@
     "figures/stereo.png",
     "figures/training.png",
     "figures/weakfill.png",
+    "generated/degradation.tex",
     "generated/extended-tables.tex",
     "generated/film-table.tex",
     "generated/status.tex",
@@ -50,5 +51,7 @@
   "eyenerf_sequence_budgets": [
     800,
     2400
-  ]
+  ],
+  "appendix_start_page": 10,
+  "appendix_pages": 7
 }

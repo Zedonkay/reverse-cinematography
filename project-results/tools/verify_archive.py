@@ -10,6 +10,8 @@ import math
 import re
 import subprocess
 
+from degradation_table import OUTPUT as DEGRADATION_TABLE, SOURCE as DEGRADATION_SOURCE, render_table
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 DEMO = ROOT / 'demos'
@@ -223,12 +225,22 @@ def report_edition(status):
     info = subprocess.run(['/usr/bin/pdfinfo', str(pdf)], check=True, capture_output=True, text=True).stdout
     extracted = subprocess.run(['/usr/bin/pdftotext', '-raw', str(pdf), '-'], check=True,
                                capture_output=True, text=True).stdout
-    assert int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)) == record['pages'] >= 20
+    pages = int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1))
+    assert pages == record['pages']
     text = ' '.join(extracted.split())
     assert f'{runs["scored"]} of {runs["planned"]} lighting arms' in text
     assert '60 direction checkpoints' in text and '12 HDR checkpoints' in text
     assert 'Three-input comparison' in text
-    assert 'Complete film demonstration roster' in text
+    assert 'complete film demonstration roster' in text.lower()
+    if 'appendix_pages' in record:
+        starts = [page for page, content in enumerate(extracted.split('\f'), 1)
+                  if re.search(r'^\s*A\s+Lighting Arm Tables\b', content, re.M)]
+        assert starts == [record['appendix_start_page']]
+        assert 1 <= record['appendix_pages'] == pages - starts[0] + 1 <= 8
+        assert checked(DEGRADATION_TABLE).read_text() == render_table(read(DEGRADATION_SOURCE))
+        assert 'Where performance degrades most' in text
+    else:
+        assert pages >= 20
     if 'eyenerf_film_fits' in record:
         assert 'RQ5 Novel-view scene rendering from corneal reflections' in text
         assert f"rendered {record['eyenerf_film_fits']} of the {record['stills']} stills" in text
