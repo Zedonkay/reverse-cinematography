@@ -1,7 +1,7 @@
 {
   "handoff_zip": "presentation-assets/reverse-cinematography-presentation-handoff.zip",
   "handoff_root": "reverse-cinematography-presentation-handoff/",
-  "count": 74,
+  "count": 75,
   "images": [
     {
       "blob": "/_blob/02569012877d2413ca0783cc35ba8f43",
@@ -100,11 +100,20 @@
       ]
     },
     {
-      "blob": "/_blob/413cf9795424216d72a92654608d919c",
-      "handoff_path": "stills/a-clockwork-orange--primary/still.jpg",
+      "blob": "/_blob/33eb938534f24db001df2a067ea6cfbd",
+      "handoff_path": null,
       "used_in": [
-        "slides/ef-excluded.html"
-      ]
+        "slides/eyenerf-sequence.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/3fdf1a90c5e269f78749fd97c5be87fe",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
       "blob": "/_blob/431105e6fbb423466975bb20029e97ab",
@@ -118,13 +127,6 @@
       "handoff_path": "figures/capture-6-full.png",
       "used_in": [
         "slides/eyenerf-replay.html"
-      ]
-    },
-    {
-      "blob": "/_blob/492b004897600f8cb03f036572685eee",
-      "handoff_path": "stills/the-godfather--primary/still.jpg",
-      "used_in": [
-        "slides/ef-excluded.html"
       ]
     },
     {
@@ -212,13 +214,6 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/67a9f0bc7202c2f5d703e281357fe897",
-      "handoff_path": "stills/apocalypse-now--backup/still.jpg",
-      "used_in": [
-        "slides/ef-excluded.html"
-      ]
-    },
-    {
       "blob": "/_blob/6b848b621ec1d6bb22ece16936e5fa54",
       "handoff_path": null,
       "used_in": [
@@ -252,6 +247,14 @@
       "handoff_path": null,
       "used_in": [
         "slides/hook.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/767c13ac8226f08a864b0e9d2b8be887",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
@@ -318,13 +321,6 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/8cef6f803726b3fac25c034222cac776",
-      "handoff_path": "stills/in-the-mood-for-love--backup/still.jpg",
-      "used_in": [
-        "slides/ef-excluded.html"
-      ]
-    },
-    {
       "blob": "/_blob/9141c88ac788a5b57743f0e76da5d189",
       "handoff_path": null,
       "used_in": [
@@ -378,17 +374,18 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
+      "blob": "/_blob/a08a5e227a13122d0544390c9e3c4a7d",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
       "blob": "/_blob/a44cbda63ae20cca8852250975393618",
       "handoff_path": "stills/apocalypse-now--primary/still.jpg",
       "used_in": [
         "slides/film-geometry.html"
-      ]
-    },
-    {
-      "blob": "/_blob/a5afcc8d7c03f87c95a002b50888360f",
-      "handoff_path": "stills/battleship-potemkin--backup/still.jpg",
-      "used_in": [
-        "slides/ef-excluded.html"
       ]
     },
     {
@@ -403,6 +400,14 @@
       "handoff_path": null,
       "used_in": [
         "slides/photo-thin-film.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/af1e492b50bea53e99c5b949a13a929a",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
@@ -448,6 +453,7 @@
       "blob": "/_blob/d009c249a6ed9c3a43ebb2ffb5bf41e1",
       "handoff_path": null,
       "used_in": [
+        "slides/film-inputs.html",
         "slides/r5.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
@@ -536,6 +542,14 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
+      "blob": "/_blob/ee5aba7879004f5b659b41005eade61b",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
       "blob": "/_blob/ee7ec230466514bed0f80e540b91811f",
       "handoff_path": null,
       "used_in": [
@@ -544,18 +558,19 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/efbbc914434a23b3fb8c307472672c5a",
-      "handoff_path": "stills/persona--primary/still.jpg",
-      "used_in": [
-        "slides/ef-excluded.html"
-      ]
-    },
-    {
       "blob": "/_blob/f87c8de08e97cbdab3694ee794e6906b",
       "handoff_path": "stills/apocalypse-now--primary/direction-overlay.png",
       "used_in": [
         "slides/film-apocalypse.html"
       ]
+    },
+    {
+      "blob": "/_blob/fa0e85361ad8330413727eb9fb25ede3",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
     }
   ]
 }

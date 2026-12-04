@@ -1,64 +1,38 @@
-<section id="design" data-transition="fade">
+<section id="design" data-transition="fade" style="gap:36px;">
 <div class="head">
 <p class="eyebrow">Experimental design · the comparison</p>
 <h2>Same people, same exposures; only the input changes</h2>
 </div>
-<div style="display:flex; flex-direction:column; gap:24px;">
-<div class="pipe in" style="--i:0">
-<p class="pipe-label" style="width:250px;">Baseline</p>
-<p class="chip">Portrait</p>
-<x-shape kind="arrow-right" class="arrowx"></x-shape>
-<p class="chip model">Encoder + head A</p>
-<x-shape kind="arrow-right" class="arrowx"></x-shape>
-<p class="chip">Error A</p>
+<div class="rows">
+<div class="in" style="--i:0; display:grid; grid-template-columns:250px 820px 1fr; gap:40px; padding:18px 0; border-top:2px solid #131C26; align-items:center;">
+<h3 style="font-size:34px;">Baseline</h3>
+<div class="pipe"><p class="chip" style="font-size:24px; padding:12px 18px;">Portrait</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip model" style="font-size:24px; padding:12px 18px;">Model A</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip" style="font-size:24px; padding:12px 18px;">Error A</p></div>
+<p class="small">The full portrait, padded to model size.</p>
 </div>
-<div class="pipe in" style="--i:1">
-<p class="pipe-label" style="width:250px;">Eyes only</p>
-<p class="chip eye">Left view</p>
-<p class="chip eye">Right view</p>
-<x-shape kind="arrow-right" class="arrowx"></x-shape>
-<p class="chip model">Encoder + head E</p>
-<x-shape kind="arrow-right" class="arrowx"></x-shape>
-<p class="chip">Error E</p>
+<div class="in" style="--i:1; display:grid; grid-template-columns:250px 820px 1fr; gap:40px; padding:18px 0; border-top:1px solid #D6D0C4; align-items:center;">
+<h3 style="font-size:34px; color:#2E6DB4;">Eyes only</h3>
+<div class="pipe"><p class="chip eye" style="font-size:24px; padding:12px 18px;">Left view</p><p class="chip eye" style="font-size:24px; padding:12px 18px;">Right view</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip model" style="font-size:24px; padding:12px 18px;">Model E</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip" style="font-size:24px; padding:12px 18px;">Error E</p></div>
+<p class="small">Two <b>separate</b> RGB views, traced from eye pixels through the fitted cornea. No portrait.</p>
 </div>
-<div class="pipe in" style="--i:2">
-<p class="pipe-label" style="width:250px;">Baseline + eyes</p>
-<p class="chip">Portrait</p>
-<p class="chip eye">Left view</p>
-<p class="chip eye">Right view</p>
-<x-shape kind="arrow-right" class="arrowx"></x-shape>
-<p class="chip model">Encoder + head B</p>
-<x-shape kind="arrow-right" class="arrowx"></x-shape>
-<p class="chip">Error B</p>
+<div class="in" style="--i:2; display:grid; grid-template-columns:250px 820px 1fr; gap:40px; padding:18px 0; border-top:1px solid #D6D0C4; align-items:center;">
+<h3 style="font-size:34px;">Baseline + eyes</h3>
+<div class="pipe"><p class="chip" style="font-size:24px; padding:12px 18px;">Portrait</p><p class="chip eye" style="font-size:24px; padding:12px 18px;">Left view</p><p class="chip eye" style="font-size:24px; padding:12px 18px;">Right view</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip model" style="font-size:24px; padding:12px 18px;">Model B</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip" style="font-size:24px; padding:12px 18px;">Error B</p></div>
+<p class="small">The <b>same two views</b> plus the full portrait.</p>
 </div>
-<p class="txt in" style="--i:3">Each arm trains separately. <b>Two encoders:</b> frozen DINOv3 (only the head trains), and a <b>standalone DeiT-Tiny</b> trained end to end from scratch. Paired gain = A − B, same exposure, per person, over <b>21 held-out test people</b>.</p>
+<p class="txt in" style="--i:3; padding-top:18px; border-top:1px solid #D6D0C4;">Each model trains separately. <b>Paired gain = A − B</b> on the same exposure, per person, over <b>21 held-out test people</b>.</p>
 </div>
 <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px;">
-<div class="card on in" style="--i:4">
-<div style="display:flex; gap:28px; align-items:center;">
-<svg aria-label="Two separate eye panoramas side by side, each in its own frame" width="250" height="110" viewBox="0 0 250 110" xmlns="http://www.w3.org/2000/svg">
-<rect x="4" y="10" width="112" height="90" rx="6" fill="#E4ECF5" stroke="#2E6DB4" stroke-width="4"/>
-<rect x="134" y="10" width="112" height="90" rx="6" fill="#E4ECF5" stroke="#2E6DB4" stroke-width="4"/>
-<circle cx="40" cy="40" r="11" fill="#C9731F"/><circle cx="182" cy="46" r="11" fill="#C9731F"/>
-</svg>
-<h3>Independent</h3>
+<div class="card in" style="--i:4; border-top:6px solid #131C26; gap:10px; padding:26px 32px;">
+<p class="callout-label" style="color:#131C26;">Regime 1</p>
+<h3 style="font-size:36px;">Frozen DINOv3 ViT-B/16</h3>
+<p class="txt">The released encoder stays <b>frozen</b>; only a task head trains, separately for each task and input.</p>
 </div>
-<p class="txt">Each eye stays in its own camera-frame angular chart. Nothing is warped or matched.</p>
-</div>
-<div class="card in" style="--i:5">
-<div style="display:flex; gap:28px; align-items:center;">
-<svg aria-label="Two eye charts warped into one shared frame with horizontal epipolar lines" width="250" height="110" viewBox="0 0 250 110" xmlns="http://www.w3.org/2000/svg">
-<rect x="20" y="10" width="210" height="90" rx="6" fill="#FBFAF7" stroke="#3D4652" stroke-width="4"/>
-<line x1="20" y1="35" x2="230" y2="35" stroke="#8A8F96" stroke-width="3" stroke-dasharray="8 6"/>
-<line x1="20" y1="58" x2="230" y2="58" stroke="#8A8F96" stroke-width="3" stroke-dasharray="8 6"/>
-<line x1="20" y1="81" x2="230" y2="81" stroke="#8A8F96" stroke-width="3" stroke-dasharray="8 6"/>
-<circle cx="90" cy="58" r="11" fill="#C9731F"/><circle cx="160" cy="58" r="11" fill="#2E6DB4"/>
-</svg>
-<h3>Geometrically aligned</h3>
-</div>
-<p class="txt">Both eyes warped into one shared frame: fixed depth (1 m), epipolar, or matched correspondence.</p>
+<div class="card in" style="--i:5; border-top:6px solid #2E6DB4; gap:10px; padding:26px 32px;">
+<p class="callout-label">Regime 2</p>
+<h3 style="font-size:36px;">Standalone DeiT-Ti/16</h3>
+<p class="txt">No DINOv3: a small model trained <b>end to end</b> from scratch, one for each input.</p>
 </div>
 </div>
-<p class="source">Source: final report §2.1–2.3; data/faceolat/run-index.json</p>
-<aside>[9:45–11:15 · 1 min 30 s] The core design trains three separate arms: baseline (portrait only), eyes only (the two recovered views), and baseline + eyes (portrait plus both views). The headline is the paired comparison of baseline against baseline + eyes; eyes only is the control for what the views carry by themselves. In the frozen regime each task has nine arms: the portrait baseline, then an eyes-only and a fused arm for each of the four binocular representations (report §2.3). All arms use the same frozen DINOv3 ViT-B/16 encoder and the same LightMatch-style head design, but each arm trains its own head; the fusion head receives patch tokens from the portrait and both recovered corneal images. Same exposures, same held-out people; the only change is the input. For each test exposure we subtract errors, take each person’s median difference, then average across people, so every person counts equally. Split: 99 train, 14 development, 21 test identities, with all camera views of a person in one partition. Two ways to feed the eyes: independent views, each in its own frame, or aligned views warped into a shared stereo frame (fixed depth at 1 m, the epipolar geometry of Nishino &amp; Nayar, or patch-matched correspondence). Preview: independent wins for lighting; alignment does not help our objectives. Caveats to say aloud: each high-resolution arm is one training run, so the intervals reflect variation across people, not across random seeds. Also, adding eyes changes several things at once (native detail, token count, coverage mask), so a gain is not purely “angular information”. Second regime, shown on the slide as the second encoder: no DINOv3 at all, just a simple end-to-end model. The same input comparison (baseline vs baseline + independent eyes) is repeated with a standalone model, a randomly initialized DeiT-Tiny encoder and its lighting head trained together end to end (report §2.3, paper.tex lines 74–77; training code scripts/faceolat_lighting.py lines 290–346). Source: report §2.1–2.3; run ledger data/faceolat/run-index.json. Transition: “What data do we run this on?”</aside>
+<p class="source">Source: final report §2 (Methods); main @ 7a8ee54, project-results/report/paper.tex; data/faceolat/run-index.json</p>
+<aside>[7:35–9:35 · 2 min] Three separately trained models, one per input. Baseline (portrait only): the full portrait, padded to model size (336×336). Eyes only: two separate RGB images, one per eye, each recovered by tracing the original eye pixels through the fitted ellipsoidal camera–cornea model and rasterizing them in camera-frame angular coordinates; this model sees neither the portrait nor the original eye crops. It is the control for what the views carry by themselves. Baseline + eyes: exactly those two views plus the full portrait. Black pixels outside recovered support are zero-filled before normalization. The headline is the paired comparison of baseline against baseline + eyes. Same exposures, same held-out people; the only change is the input. For each test exposure we subtract errors, take each person’s median difference, then average across people, so every person counts equally. Split: 99 train, 14 development, 21 test identities, with all camera views of a person in one partition. Two training regimes, given equal weight. Frozen: the released self-supervised DINOv3 ViT-B/16 reads each active view and never updates; a separate head is trained for each task and input (a LightMatch-style head with 512-d projection, 8 learned queries, 2 attention blocks and 9 SH outputs for the measured and mixed tasks; a two-layer width-160 transformer decoder over 49 pooled tokens per view for matched direction and HDR). Standalone: no DINOv3 at all, a randomly initialized DeiT-Ti/16 trained end to end with the same task readout, a separate model per input, 300-epoch AdamW (19,200 optimizer updates per matched fit); validation picks checkpoints before test scoring. Within a regime only the input changes; between regimes backbone size, initialization and optimization all differ, so compare inputs within a regime. If asked about stereo: the frozen sweep also feeds the eyes in a geometrically aligned form, both eyes warped into one shared frame (fixed depth at 1 m, the epipolar geometry of Nishino &amp; Nayar, or patch-matched correspondence), giving nine frozen arms per task vs three standalone; the benchmark shows the independent views, and alignment does not help our objectives (explicit-stereo results in Section 3). Caveats to say aloud: each high-resolution arm is one training run, so the intervals reflect variation across people, not across random seeds. Adding eyes changes several things at once (native detail, token count, coverage mask), so a gain is not purely “angular information”. Source: report §2.1–2.3, paper.tex lines 57, 74–77 and 80–82 on main; run ledger data/faceolat/run-index.json; training code scripts/faceolat_lighting.py lines 290–346. Transition: “That is how we test lighting. To rebuild the scene itself, we use a second method: EyeNeRF.”</aside>
 </section>

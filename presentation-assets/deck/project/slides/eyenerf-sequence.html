@@ -1,0 +1,24 @@
+<section id="eyenerf-sequence" data-transition="fade" style="gap:36px;">
+<div class="head">
+<p class="eyebrow">Results · RQ5 · same-shot film sequence</p>
+<h2>One frame vs. 15 frames from the same shot</h2>
+</div>
+<div style="display:flex; gap:48px; align-items:flex-start;">
+<img class="fig fadein" style="--i:0; width:1180px; height:467px;" src="/_blob/33eb938534f24db001df2a067ea6cfbd" alt="EyeNeRF center virtual views for The Seashell and the Clergyman. Columns, left to right: one frame at 800 steps, 15 frames at 800 steps, one frame at 2,400 steps, 15 frames at 2,400 steps. Top row: scene RGB at original brightness, all blurry. Bottom row: masked estimated depth on one shared scale in scene coordinates, 22.9, 61.6, 20.9 and 68.6 percent displayed depth; the 15-frame 2,400-step depth is mostly the nearest value.">
+<div class="col" style="width:436px; gap:20px;">
+<p class="small in" style="--i:1; font-weight:600; color:#131C26;">Displayed center-view depth (opacity ≥ 0.5)</p>
+<div class="stat in" style="--i:2; padding-top:14px;">
+<p class="stat-label">800 steps · 1 → 15 frames</p>
+<p class="big" style="font-size:52px;">22.9% <span class="arrow">→</span> 61.6%</p>
+</div>
+<div class="stat next in" style="--i:3; padding-top:14px;">
+<p class="stat-label">2,400 steps · 1 → 15 frames</p>
+<p class="big" style="font-size:52px;">20.9% <span class="arrow">→</span> 68.6%</p>
+</div>
+<p class="small in" style="--i:4;">Middle frame vs. all 15 frames of one three-second shot; 512 sampled rays per step; same virtual camera.</p>
+</div>
+</div>
+<div class="callout tight in" style="--i:5;"><p class="txt"><b>Takeaway:</b> The sequence displays depth over more of the image, but the longer fit concentrates most of that depth near the virtual camera.</p></div>
+<p class="source">Film: <i>The Seashell and the Clergyman</i> (Germaine Dulac, 1928), via Wikimedia Commons · figure: handoff film-sequence/comparison.png</p>
+<aside>[21:25–22:15 · 50 s] The paper's capture needs head motion; one film still gives two corneas at one instant. So we took one continuous close-up from The Seashell and the Clergyman (Germaine Dulac, 1928): a three-second shot starting at 37:58, sampled at 5 Hz, 15 frames, all with usable masks for both eyes. We compared training on the middle frame alone with training on all 15 frames, at 800 and at 2,400 steps. Everything else is matched: native crop, approximate intrinsics, seed, 512 sampled rays per step, and the same virtual camera. Read the figure: columns are one frame then 15 frames at 800 steps, then one frame then 15 frames at 2,400 steps; top row is scene RGB at original brightness, bottom row is estimated depth on one shared scale. The metric is displayed center-view depth: the share of center-view pixels with accumulated opacity at least 0.5. At 800 steps it rose from 22.9% to 61.6%; at 2,400 steps from 20.9% to 68.6%. Now the catch, in the yellow panel: at 2,400 steps, 92.2% of the sequence fit's displayed depth fell within 0.02 scene units of the virtual camera, so most of the extra "depth" is a near-camera layer, not scene structure. The RGB remained blurry in every column. And the shot has no measured reference depth, so none of this is a depth accuracy score. Takeaway: the sequence displays depth over more of the image, but the longer fit concentrates most of that depth near the virtual camera. Camera stability is judged from the shot itself; the eye midpoint moves up to 30.3 native pixels. Source: report §2 (matched film-sequence pilot) and §3 RQ5; project-results/eyenerf/film-sequence/index.json on main (depth_visible_fraction 0.2286, 0.6158, 0.2089, 0.6855; fraction_of_supported_depth_below_near_threshold 0.9216 at 2,400-step sequence). Credit: https://commons.wikimedia.org/wiki/File:The_Seashell_and_the_Clergyman_(1928).webm. Transition: “So what can we say about the question we started with?”</aside>
+</section>

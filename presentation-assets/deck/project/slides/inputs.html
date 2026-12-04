@@ -1,0 +1,37 @@
+<section id="inputs" data-transition="fade" style="gap:36px;">
+<div class="head">
+<p class="eyebrow">Experimental design · methods</p>
+<h2>What each input receives, and the two ways we train</h2>
+</div>
+<div class="rows">
+<div class="in" style="--i:0; display:grid; grid-template-columns:240px 420px 1fr; gap:48px; padding:16px 0; border-top:2px solid #131C26; align-items:center;">
+<h3 style="font-size:34px;">Portrait only</h3>
+<div class="pipe"><p class="chip" style="font-size:24px; padding:12px 20px;">Portrait</p></div>
+<p class="small">The full portrait, padded to model size. No eye reconstructions.</p>
+</div>
+<div class="in" style="--i:1; display:grid; grid-template-columns:240px 420px 1fr; gap:48px; padding:16px 0; border-top:1px solid #D6D0C4; align-items:center;">
+<h3 style="font-size:34px; color:#2E6DB4;">Eyes only</h3>
+<div class="pipe"><p class="chip eye" style="font-size:24px; padding:12px 20px;">Left view</p><p class="chip eye" style="font-size:24px; padding:12px 20px;">Right view</p></div>
+<p class="small">Two <b>separate</b> RGB views, each reconstructed by tracing native eye pixels through the fitted camera–cornea model. No portrait, no eye crops.</p>
+</div>
+<div class="in" style="--i:2; display:grid; grid-template-columns:240px 420px 1fr; gap:48px; padding:16px 0; border-top:1px solid #D6D0C4; align-items:center;">
+<h3 style="font-size:34px;">Fusion</h3>
+<div class="pipe"><p class="chip" style="font-size:24px; padding:12px 20px;">Portrait</p><p class="chip eye" style="font-size:24px; padding:12px 20px;">Left</p><p class="chip eye" style="font-size:24px; padding:12px 20px;">Right</p></div>
+<p class="small">Those <b>same two views</b> plus the full portrait.</p>
+</div>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:40px;">
+<div class="card in" style="--i:3; border-top:6px solid #131C26; gap:12px;">
+<p class="callout-label" style="color:#131C26;">Regime 1</p>
+<h3>Frozen DINOv3 ViT-B/16</h3>
+<p class="txt">The released encoder stays <b>frozen</b> and reads every view. Only a task head trains, <b>separately for each task and input</b>.</p>
+</div>
+<div class="card in" style="--i:4; border-top:6px solid #2E6DB4; gap:12px;">
+<p class="callout-label">Regime 2</p>
+<h3>Standalone DeiT-Ti/16</h3>
+<p class="txt">Randomly initialized. Encoder and task readout train <b>end to end</b>, one model <b>for each input</b>.</p>
+</div>
+</div>
+<p class="source">Source: final report §2 (Methods); main @ 7a8ee54, project-results/report/paper.tex</p>
+<aside>[8:45–9:35 · 50 s] Say exactly what each model sees. Portrait only: the full portrait, padded to model size (336×336). Eyes only: two separate RGB images, one per eye, each recovered by tracing the original eye pixels through the fitted ellipsoidal camera–cornea model and rasterizing them in camera-frame angular coordinates; the eyes-only model gets those two reconstructions as separate inputs and does not see the full portrait or the original eye crops. Fusion: exactly those two views plus the full portrait. Black pixels outside recovered support are zero-filled before normalization. Two training regimes, given equal weight. Frozen: the released self-supervised DINOv3 ViT-B/16 reads each active view and never updates; a separate head is trained for each task and input (a LightMatch-style head with 512-d projection, 8 learned queries, 2 attention blocks and 9 SH outputs for the measured and mixed tasks; a two-layer width-160 transformer decoder over 49 pooled tokens per view for matched direction and HDR). Standalone: a randomly initialized DeiT-Ti/16 trained end to end with the same task readout, a separate model per input, 300-epoch AdamW (19,200 optimizer updates per matched fit); validation picks checkpoints before test scoring. Within a regime only the input changes; between regimes backbone size, initialization and optimization all differ, so compare inputs within a regime. The frozen sweep also has eyes-only and fusion arms for three aligned binocular representations (nine frozen arms per task vs three standalone); the benchmark shows the independent views. Source: report §2, paper.tex lines 57 and 80–82 on main. Transition: “That is how we test lighting. To rebuild the scene itself, we use a second method: EyeNeRF.”</aside>
+</section>
