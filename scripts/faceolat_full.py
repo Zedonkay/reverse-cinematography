@@ -343,7 +343,7 @@ def run(root, experiment, workers=4, decoders=3):
             cache = experiment/task/'features'
             if cache.is_dir():
                 shutil.rmtree(cache)
-        for arm in ('portrait', 'combined'):
+        for arm in lighting.STANDALONE_ARMS:
             with gpu_lane():
                 lighting.train(data, 'scratch', arm, 48)
             summarize(experiment, root)

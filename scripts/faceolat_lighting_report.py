@@ -63,7 +63,7 @@ def camera_offsets(rows, snapshot):
     return np.asarray([result[r['person'], r['camera']] for r in rows])
 
 
-def summarize(experiment, data):
+def summarize(experiment, data, *, output=None):
     result = {}
     for task in ('direct', 'mixed'):
         runs = experiment/task/'runs'
@@ -100,7 +100,7 @@ def summarize(experiment, data):
                 gain = baseline - np.asarray([r['error_deg'] for r in other])
                 arms[path.parent.name] = {name: person_effect(rows, gain, mask) for name, mask in predicates.items()}
             result[f'{task}/{regime}'] = arms
-    write_json(experiment/'paired-lighting-gains.json', result)
+    write_json(output or experiment/'paired-lighting-gains.json', result)
 
 
 def glint_observations(path):

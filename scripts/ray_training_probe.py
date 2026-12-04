@@ -94,9 +94,10 @@ def split(labels, setting, people):
 
 
 def batch(face, eyes, target, indices, device):
-    face_batch = torch.from_numpy(face[indices]).to(device).permute(0, 3, 1, 2).float().div_(255)
+    face_batch = (torch.from_numpy(face[indices]).to(device).permute(0, 3, 1, 2).float().div_(255)
+                  if face is not None else None)
     eye_batch = (torch.from_numpy(eyes[indices]).to(device).permute(0, 3, 1, 2).float().div_(255)
-                 if eyes is not None else face_batch.new_zeros((len(indices), 6, rl.GRID, rl.GRID)))
+                 if eyes is not None else torch.zeros((len(indices), 6, rl.GRID, rl.GRID), device=device))
     return face_batch, eye_batch, torch.from_numpy(target[indices]).to(device)
 
 

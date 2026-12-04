@@ -1,5 +1,6 @@
 const picker = Object.fromEntries(
-  ['shot', 'direction', 'hdr', 'scene', 'exposure'].map(id => [id, document.getElementById(id)])
+  ['shot', 'lightingInput', 'direction', 'hdr', 'scene', 'exposure']
+    .map(id => [id, document.getElementById(id)])
 );
 const byId = id => document.getElementById(id);
 
@@ -18,6 +19,17 @@ function addDownload(element, words, path, label) {
   a.textContent = label;
   a.download = '';
   element.replaceChildren(document.createTextNode(words), a);
+}
+
+function lightingOptions(predictions) {
+  const labels = {portrait: 'Portrait only', eyes: 'Eyes only', combined: 'Portrait + eyes'};
+  const selectedInput = picker.lightingInput.value;
+  return Object.keys(predictions).flatMap(key => {
+    const arm = key.split('/').at(-1);
+    const input = arm.split('-').at(-1);
+    if (selectedInput !== 'all' && selectedInput !== input) return [];
+    return [[key, labels[input] ? `${labels[input]} · ${key}` : key]];
+  });
 }
 
 function draw() {
@@ -65,10 +77,12 @@ function changeStill() {
     ? ` · Native eye samples ${still.native_samples.map(n => n.toLocaleString()).join(' / ')}`
     : ' · Two-eye inputs unavailable';
   byId('credit').replaceChildren(credit, document.createTextNode(samples));
-  const modern = Object.keys(still.directions).map(k => [k, k]);
-  const earlier = Object.keys(still.earlier_directions).map(k => [k, `Archived · ${k}`]);
+  const modern = lightingOptions(still.directions);
+  const earlier = picker.lightingInput.value === 'all'
+    ? Object.keys(still.earlier_directions).map(k => [k, `Archived · ${k}`])
+    : [];
   setOptions(picker.direction, [...modern, ...earlier], 'training-full/direct/frozen/combined');
-  setOptions(picker.hdr, Object.keys(still.hdr).map(k => [k, k]), 'frozen/combined');
+  setOptions(picker.hdr, lightingOptions(still.hdr), 'frozen/combined');
   setOptions(picker.scene, Object.keys(still.scene).map(k => [k, k]), 'all');
   draw();
 }
@@ -78,5 +92,6 @@ const shots = Object.entries(archive.stills).sort((a,b) =>
 );
 setOptions(picker.shot, shots.map(([k, v]) => [k, `${v.title} (${v.year}) · ${v.role}`]));
 picker.shot.addEventListener('change', changeStill);
+picker.lightingInput.addEventListener('change', changeStill);
 for (const key of ['direction', 'hdr', 'scene', 'exposure']) picker[key].addEventListener('change', draw);
 changeStill();

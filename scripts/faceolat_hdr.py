@@ -20,11 +20,12 @@ from reverse_cinematography.sphere import RGB
 from scripts import faceolat_hdr_data as data
 from scripts.faceolat_basis import ROOT, SIZE
 from scripts.faceolat_compute import gpu_lane
-from scripts.faceolat_lighting import ARMS, REVISION, backbone, display_rgb, normalize, patch_features
+from scripts.faceolat_lighting import ARMS, REVISION, STANDALONE_ARMS, backbone, display_rgb, normalize, patch_features
 
 RUN = Path('work/faceolat/training-hdr')
 DEMO = Path('work/film-stills/faceolat-demo/hdr')
-ARMS_TO_RUN = tuple(('frozen', mode) for mode in ARMS) + (('scratch', 'portrait'), ('scratch', 'combined'))
+ARMS_TO_RUN = tuple(('frozen', mode) for mode in ARMS) + tuple(('scratch', mode) for mode in STANDALONE_ARMS)
+PUBLISHED_CACHE_CODE = 'bcc9f62af3529dc647b7650ae55d9a8a73808de995ab7a3f168ada83b6a00dfe'
 TASKS = ('hdr', 'direction')
 PATCH, POOL, WIDTH = 8, 7, 160
 COMPRESS = 8.
@@ -141,6 +142,13 @@ def cache_features(plan, cache, runs):
     pixels = {view for regime, mode in runs if regime == 'scratch' for view in ARMS[mode]}
     spec = {'code': file_hash(__file__), 'examples': read_json(plan/'provenance.json')['signature'],
             'pool': POOL, 'views': sorted(models), 'pixels': sorted(pixels), 'backbone': REVISION}
+    if cache.is_dir():
+        prior = read_json(cache/'provenance.json')['inputs']
+        if prior == {**spec, 'code': PUBLISHED_CACHE_CODE}:
+            required = {f'{v}.npy' for v in models} | {f'{v}-rgb.npy' for v in pixels}
+            if not all((cache/name).is_file() for name in required):
+                raise FileNotFoundError(f'Incomplete published feature cache in {cache}')
+            return
     with product(cache, spec) as stage:
         if stage is None:
             return
@@ -325,7 +333,7 @@ def paired_gain(base, alternative, keys):
             'by_camera': {k: paired(v) for k, v in per_camera.items()}}
 
 
-def compare(root, runs):
+def compare(root, runs, *, output=None):
     summary = {}
     tasks = {}
     base = root/'runs'
@@ -340,8 +348,8 @@ def compare(root, runs):
             reference = base/task/regime/'portrait'/'scores.json'
             if reference.is_file() and target.is_file():
                 summary.setdefault(task, {}).setdefault(regime, {})[mode] = paired_gain(reference, target, keys)
-    write_json(root/'paired-comparisons.json', {'input_gains_over_portrait': summary,
-                                              'direction_head_gain_over_hdr_peak': tasks})
+    write_json(output or root/'paired-comparisons.json', {'input_gains_over_portrait': summary,
+                                                        'direction_head_gain_over_hdr_peak': tasks})
 
 
 def matrix(root, runs, smoke):

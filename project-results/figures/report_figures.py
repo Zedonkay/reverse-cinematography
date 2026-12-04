@@ -88,10 +88,11 @@ def film_catalog(ordered):
 
 def representative(film):
     examples = [film[k] for k in ('in-the-mood-for-love--primary', 'apocalypse-now--primary')]
-    fig, axes = plt.subplots(2, 3, figsize=(7.65, 4.05))
+    inputs = (('frozen/portrait', 'Portrait only'), ('frozen/eyes', 'Eyes only'),
+              ('frozen/combined', 'Independent fusion'), ('frozen/epipolar-combined', 'Epipolar fusion'))
+    fig, axes = plt.subplots(2, len(inputs), figsize=(10.0, 4.05))
     for i, (row, shot) in enumerate(zip(axes, examples, strict=True)):
-        for j, (ax, mode, label) in enumerate(zip(row, ('frozen/portrait', 'frozen/combined', 'frozen/epipolar-combined'),
-                                                  ('Portrait only', 'Independent fusion', 'Epipolar fusion'), strict=True)):
+        for j, (ax, (mode, label)) in enumerate(zip(row, inputs, strict=True)):
             preview(ax, hdr(shot, mode), label if i == 0 else '')
             if j == 0:
                 ax.text(-.03, .5, shot['title'], transform=ax.transAxes, ha='right', va='center',

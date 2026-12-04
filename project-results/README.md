@@ -61,6 +61,8 @@ The plot script uses the included data only. Scores, plotted coordinates and int
 
 ## Full local reports and demonstrations
 
+The eyes-only follow-up holds the test exposures fixed across portrait only, reconstructed eyes only, and fusion. Its [workstation runner](../scripts/faceolat_parity.py) refreshes the per-arm scores, BecomingLit transfer test, and direction and HDR film galleries as checkpoints score.
+
 The SIGGRAPH paper includes the research questions, complete scored-run tables, dataset and training protocols, detailed findings, limitations, and a roster of all 24 film stills. RQ5 presents novel-view scene reconstruction with EyeNeRF on a released sequence and a single-exposure film adaptation. The archive edition uses measured or predicted outputs for the figures. To rebuild its PDF, run `latexmk -pdf -outdir=/tmp/corneal-imaging-siggraph paper.tex` from `report/` with a TeX installation that includes the ACM class dependencies.
 
 The workstation assembles its full media and report sources under the ignored `project-results/local/` directory. This contains the complete scientific report (PDF and Word), the full-media SIGGRAPH paper and editable LaTeX source, the film atlas and the direction, HDR and scene galleries, the POLAR catchlight figure and video, and the licensed optics and capture diagnostics used in the report. It also holds the full held-out reference HDR example, including its source-based reference array.

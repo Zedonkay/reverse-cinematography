@@ -94,28 +94,31 @@ def clean(value, people=None):
     return value
 
 
-def preserve_result(source, target, *, people=None, compression_threshold=512_000):
+def preserve_result(source, target, *, people=None, compression_threshold=512_000, archive=OUT):
     result = clean(read(source), people)
     if source.stat().st_size > compression_threshold:
         target = target.with_suffix(target.suffix + '.gz')
     write(target, result, compact=target.suffix == '.gz')
-    return str(target.relative_to(OUT))
+    return str(target.relative_to(archive))
 
 
-def faceolat(people):
+def faceolat(people, *, source_root=F, archive=OUT, include_standalone_eyes=False):
     run_index = []
+    data_root = archive/'data'
+    standalone = ['portrait', 'eyes', 'combined'] if include_standalone_eyes else ['portrait', 'combined']
     for cohort, tasks in COHORTS.items():
-        src = F / cohort
-        dest = DATA / 'faceolat' / cohort
-        for name in ['matrix.json', 'complete.json', 'paired-lighting-gains.json', 'paired-comparisons.json']:
-            if (src / name).is_file():
-                preserve_result(src / name, dest / name, people=people)
+        src = source_root / cohort
+        dest = data_root / 'faceolat' / cohort
+        if not include_standalone_eyes:
+            for name in ('matrix.json', 'complete.json', 'paired-lighting-gains.json', 'paired-comparisons.json'):
+                if (src / name).is_file():
+                    preserve_result(src / name, dest / name, people=people, archive=archive)
         for task in tasks:
             source = src / 'runs' / task if cohort == 'training-hdr' else src / task / 'runs'
             out = dest / task
             score_records = {}
             row_metadata = None
-            for regime, arms in [('frozen', FROZEN), ('scratch', ['portrait', 'combined'])]:
+            for regime, arms in [('frozen', FROZEN), ('scratch', standalone)]:
                 for arm in arms:
                     folder = source / regime / arm
                     run = out / 'runs' / regime / arm
@@ -126,7 +129,7 @@ def faceolat(people):
                         path = folder / artifact
                         if path.is_file():
                             key = artifact.removesuffix('.json').replace('-', '_')
-                            entry[key] = preserve_result(path, run / artifact, people=people)
+                            entry[key] = preserve_result(path, run / artifact, people=people, archive=archive)
                             if artifact == 'history.json':
                                 entry['saved_epochs'] = len(read(path))
                     run_index.append(entry)
@@ -141,9 +144,10 @@ def faceolat(people):
                     metrics = [k for k in SCORE_FIELDS if k in raw[0]]
                     score_records[f'{regime}/{arm}'] = {k: [row[k] for row in raw] for k in metrics}
             write(out / 'scores.json.gz', {'rows': row_metadata, 'scores_by_arm': score_records}, compact=True)
-    if len(run_index) != 66:
-        raise ValueError('Expected 66 planned FaceOLAT runs')
-    write(DATA / 'faceolat/run-index.json', run_index)
+    planned = sum(map(len, COHORTS.values())) * (len(FROZEN) + len(standalone))
+    if len(run_index) != planned:
+        raise ValueError(f'Expected {planned} planned FaceOLAT runs')
+    write(data_root / 'faceolat/run-index.json', run_index)
     return run_index
 
 
@@ -195,7 +199,9 @@ def figure_inputs():
     write(FIG / 'camera-and-people.json', read(DATA / 'faceolat/training-full/paired-lighting-gains.json'))
     write(FIG / 'matched-scores.json', read(DATA / 'faceolat/training-hdr/paired-comparisons.json'))
     curves = {f'{task}/{regime}/{arm}': read(DATA / f'faceolat/training-hdr/{task}/runs/{regime}/{arm}/history.json')
-              for task in ('direction', 'hdr') for regime in ('frozen', 'scratch') for arm in ('portrait', 'combined')}
+              for task in ('direction', 'hdr') for regime in ('frozen', 'scratch')
+              for arm in ('portrait', 'eyes', 'combined')
+              if (DATA / f'faceolat/training-hdr/{task}/runs/{regime}/{arm}/history.json').is_file()}
     write(FIG / 'training.json', curves)
     weak = read(W / 'corneal-paper-scale/reports/weak-fill-seed-0.json')
     write(FIG / 'weak-fill.json', weak)
@@ -213,7 +219,7 @@ def native_maps():
 
     hdrs = {}
     source = F / 'training-hdr/runs/hdr/frozen'
-    for arm in ('portrait', 'combined', 'epipolar-combined'):
+    for arm in ('portrait', 'eyes', 'combined', 'epipolar-combined'):
         path = source / arm / 'held-out-example.npz'
         with np.load(path) as a:
             values = {k: a[k].tolist() for k in ('estimate', 'fov', 'native_fov')}

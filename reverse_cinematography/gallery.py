@@ -72,8 +72,10 @@ def gallery(root, roster, output, run=None, seed=0, device="cpu", transfer_proto
                 status = "Usable corneal fit"
                 maps = {"Corneal reprojection": obs["cornea"], "Visibility": np.repeat(obs["valid"][..., None], 3, -1)}
                 if run:
-                    for condition, caption in (("face-only", "Face only"), ("face-cornea", "Face + cornea")):
-                        maps[caption] = infer(heads[(condition, seed)], obs, condition, device)
+                    for condition, caption in (("face-only", "Face only"), ("cornea-only", "Cornea only"),
+                                               ("face-cornea", "Face + cornea")):
+                        if (condition, seed) in heads:
+                            maps[caption] = infer(heads[(condition, seed)], obs, condition, device)
                 else:
                     maps["Frozen SPLiT"] = obs["face"]
                     if alpha is not None:
