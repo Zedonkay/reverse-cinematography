@@ -15,6 +15,7 @@ This archive collects the evidence for when recovered corneal RGB helps predict 
 | Inspect earlier experiments | [Experiment catalog](data/experiments/catalog.json) and [archived result records](data/experiments/) |
 | Compare film models on the same still | [Portable gallery](demos/index.html) and [per-still predictions](demos/predictions.json) |
 | Inspect EyeNeRF reconstruction on a released sequence and film stills | [EyeNeRF RGB and estimated depth](eyenerf/README.md) |
+| Update the private class slideshow | [Prepared asset bundle](../presentation-assets/reverse-cinematography-presentation-handoff.zip) and [editing prompt](../docs/SLIDESHOW_EDIT_PROMPT.md) |
 | Rebuild a figure | [Figure source index](#figure-source-index) and [plotting script](figures/reproduce.py) |
 
 Open the film gallery from a local checkout. The direction selector exposes every available checkpoint for each still and the earlier direction estimates. The HDR selector includes exposure previews and downloadable relative RGB with footprint alpha. The scene selector provides numeric depth and its support mask. Source credits link to the still providers. The saved estimates are qualitative. The gallery includes a source-credit link in place of the original film frame.
