@@ -21,15 +21,15 @@
 <div class="col" style="width:832px; gap:28px;">
 <div class="card in" style="--i:1">
 <h3>Each film fit</h3>
-<p class="txt">Two corneal masks from <b>one exposure</b>, <b>approximate</b> camera intrinsics, <b>800 training steps</b> (41–512 sampled rays per step).</p>
+<p class="txt">Two corneal masks from <b>one exposure</b>, <b>approximate</b> camera intrinsics, <b>800 training steps</b> (41–512 sampled rays per step). Next: the <b>5 fits</b> with visible RGB or depth structure.</p>
 </div>
 <div class="callout in" style="--i:2">
 <p class="callout-label">Reading the panels</p>
-<p class="txt">The <b>opacity threshold</b> (accumulated opacity ≥ 0.5) decides which depth pixels are displayed. RGB renders keep their original brightness.</p>
+<p class="txt">Coverage is the share of center-view pixels the model renders with <b>accumulated opacity ≥ 0.5</b>, its own display rule. RGB renders keep their original brightness.</p>
 </div>
 <p class="txt in" style="--i:3"><span class="warn">No reference:</span> the film stills have no measured lighting or scene depth, so every fit is qualitative.</p>
 </div>
 </div>
 <p class="source">Source: presentation handoff index.json and film-roster.csv; EyeNeRF after Alzayer et al., CVPR 2024</p>
-<aside>[Appendix B · before the 18 film fits · optional] Unlike the paper, which fits a sequence with head movement, each film fit sees one exposure: two native corneal masks, approximate intrinsics, an 800-step budget and 41–512 sampled rays per step. 18 of the 24 roster stills were fitted, spanning all 12 films; the next 18 slides show every completed fit in roster order, primary and backup separately, followed by the six exclusions. 13 of the 18 center views display no depth at all; the largest displayed area is 8.2% for Apocalypse Now primary. The opacity threshold is a display rule: depth is drawn only where accumulated opacity is at least 0.5, so a blank depth panel means nothing passed the gate, not that the scene is empty. Two diagnostics, backup only: a 6,000-step follow-up on Apocalypse Now shows 3.4% displayed depth (less than the 800-step fit), and the In the Mood for Love iris-texture check leaves zero displayed depth in both runs. Film has no measured lighting or depth, so these are qualitative. Source: handoff README evidence notes; index.json (stills_total 24, rendered 18, center_views_with_zero_depth 13, max_center_depth_fraction 0.0820).</aside>
+<aside>[Appendix B · before the retained film fits · optional] Unlike the paper replay, where head motion supplies many reflected viewpoints, each film fit sees one exposure: two native corneal masks, approximate intrinsics, an 800-step budget and 41–512 sampled rays per step. 18 of the 24 roster stills were fitted, spanning all 12 films. 13 of the 18 center views display no depth at all; the largest displayed area is 8.2% on Apocalypse Now primary. Coverage comes from the model's opacity display rule: depth is drawn only where accumulated opacity is at least 0.5, so a blank depth panel means nothing passed that gate, not that the scene is empty. The next three slides show only the 5 fits whose center RGB or depth has visible structure at original brightness (Joan of Arc primary, Vivre sa vie primary, Persona backup, Come and See primary, Apocalypse Now primary); the other 13 renders were near-black or flat and are not shown, but they remain in these counts. Then the six exclusions. Diagnostics, backup only: a 6,000-step Apocalypse Now follow-up shows 3.4% displayed depth, and the In the Mood for Love iris-texture check leaves zero displayed depth. Source: handoff README; index.json (stills_total 24, rendered 18, center_views_with_zero_depth 13, max_center_depth_fraction 0.0820).</aside>
 </section>

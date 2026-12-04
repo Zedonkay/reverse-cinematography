@@ -139,3 +139,11 @@ h3 { font-size: 40px; font-weight: 600; line-height: 1.15; }
 .ex-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 600; line-height: 1.2; color: #131C26; }
 .ex-reason { font-size: 24px; line-height: 1.3; color: #3D4652; }
 .ex-credit { font-size: 24px; line-height: 1.3; color: #2E6DB4; }
+
+/* curated EyeNeRF film rows */
+.fr-rows { display: flex; flex-direction: column; gap: 28px; }
+.fr-row { display: flex; flex-direction: column; gap: 10px; }
+.fr-head { display: flex; justify-content: space-between; align-items: baseline; gap: 32px; padding-top: 10px; border-top: 2px solid #131C26; }
+.fr-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 32px; font-weight: 600; line-height: 1.2; color: #131C26; }
+.fr-credit { font-size: 24px; line-height: 1.3; color: #2E6DB4; }
+.fr-body { display: flex; gap: 32px; align-items: flex-start; }

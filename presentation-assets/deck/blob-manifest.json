@@ -1,13 +1,13 @@
 {
   "handoff_zip": "presentation-assets/reverse-cinematography-presentation-handoff.zip",
   "handoff_root": "reverse-cinematography-presentation-handoff/",
-  "count": 139,
+  "count": 68,
   "images": [
     {
       "blob": "/_blob/02569012877d2413ca0783cc35ba8f43",
       "handoff_path": "stills/vivre-sa-vie--primary/eyenerf/view-2-depth.png",
       "used_in": [
-        "slides/ef-vivre-sa-vie--primary.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -19,24 +19,10 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/0409a7ea07055a0d54044cfc85b01aa0",
-      "handoff_path": "stills/vivre-sa-vie--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-vivre-sa-vie--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/04ef134bac62cc9485aae1da2f22aacc",
-      "handoff_path": "stills/casablanca--primary/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-casablanca--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/077665a457e4b3a1b2c5dbb0ad429e35",
       "handoff_path": "stills/come-and-see--primary/image-left-recovered.png",
       "used_in": [
-        "slides/ef-come-and-see--primary.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
@@ -51,28 +37,14 @@
       "blob": "/_blob/08b693febdf837508d361cccd2516635",
       "handoff_path": "stills/apocalypse-now--primary/image-left-recovered.png",
       "used_in": [
-        "slides/ef-apocalypse-now--primary.html"
+        "slides/ef-fits-3.html"
       ]
     },
     {
       "blob": "/_blob/0911f744f6c4611e55e81732df223474",
       "handoff_path": "stills/apocalypse-now--primary/image-right-recovered.png",
       "used_in": [
-        "slides/ef-apocalypse-now--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/0c0555d38080ab0915a28aad7db36f4a",
-      "handoff_path": "stills/casablanca--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-casablanca--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/11998fa750356c0c52231dfc843264e1",
-      "handoff_path": "stills/moonlight--primary/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-moonlight--primary.html"
+        "slides/ef-fits-3.html"
       ]
     },
     {
@@ -84,55 +56,10 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/15a346294ea2c4be15299aecc40f6a2d",
-      "handoff_path": "stills/in-the-mood-for-love--primary/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-in-the-mood-for-love--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/173ecdbb4d5f4510e4aa1f857dfbc417",
-      "handoff_path": "stills/persona--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-persona--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/17f0e8093580cade994aaa958de4983b",
-      "handoff_path": "stills/moonlight--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-moonlight--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/1a10400e3cea5f6db613e643f26643ec",
-      "handoff_path": "stills/moonlight--backup/eyenerf/view-3-rgb.png",
-      "used_in": [
-        "slides/ef-get-out--primary.html",
-        "slides/ef-moonlight--backup.html",
-        "slides/ef-the-godfather--backup.html",
-        "slides/ef-vivre-sa-vie--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/1c724374b9ba3b8f5b0d6107813735eb",
       "handoff_path": "stills/the-passion-of-joan-of-arc--primary/annotated-still.jpg",
       "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/211752a0c3a15fa5e09bb2cf69eb1484",
-      "handoff_path": "stills/moonlight--primary/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-moonlight--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/21f60bb24d06916e507bebb32b77ea11",
-      "handoff_path": "stills/in-the-mood-for-love--primary/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-in-the-mood-for-love--primary.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -144,20 +71,6 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/2398b58a73260e72d043161e8be610af",
-      "handoff_path": "stills/come-and-see--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-come-and-see--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/24ae261679a572db3ede4e2d12309a7e",
-      "handoff_path": "stills/the-passion-of-joan-of-arc--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/26aa95dd59e826682f0cd4d07421c9c4",
       "handoff_path": "stills/apocalypse-now--primary/project-stereo-depth.png",
       "used_in": [
@@ -165,66 +78,17 @@
       ]
     },
     {
-      "blob": "/_blob/2781cb1ef2af26e8c6f587bfb4f20550",
-      "handoff_path": "stills/get-out--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-get-out--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/2a28e64296cd47790121eeb553923027",
-      "handoff_path": "stills/in-the-mood-for-love--primary/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-in-the-mood-for-love--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/304b342d91f55f4809786d22a67a4193",
       "handoff_path": "stills/persona--backup/eyenerf/view-2-rgb.png",
       "used_in": [
-        "slides/ef-persona--backup.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
       "blob": "/_blob/306db0809640f6c1532feb5f2c444f61",
       "handoff_path": "stills/vivre-sa-vie--primary/image-right-recovered.png",
       "used_in": [
-        "slides/ef-vivre-sa-vie--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/33488444b5db48d2780486adb637d375",
-      "handoff_path": "stills/casablanca--primary/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-casablanca--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/36da77cc98453fc6fa1efb59a6c0a405",
-      "handoff_path": "stills/casablanca--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-casablanca--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/37712cb674bc541604fd1142160c46ca",
-      "handoff_path": "stills/vivre-sa-vie--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-vivre-sa-vie--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/3a2d56d2a6d558f4c5a993a385e637d3",
-      "handoff_path": "stills/come-and-see--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-come-and-see--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/3c71ff0b451405b2f0e7afa6c242a72a",
-      "handoff_path": "stills/get-out--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-get-out--backup.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -238,14 +102,7 @@
       "blob": "/_blob/431105e6fbb423466975bb20029e97ab",
       "handoff_path": "stills/the-passion-of-joan-of-arc--primary/image-left-recovered.png",
       "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/432ba804351fd743973129f755f6dba5",
-      "handoff_path": "stills/moonlight--primary/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-moonlight--primary.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -263,17 +120,10 @@
       ]
     },
     {
-      "blob": "/_blob/49875c273a018c5311092ebd2945dc4d",
-      "handoff_path": "stills/casablanca--backup/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-casablanca--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/49f69b5e412f46073492174bf12533f8",
       "handoff_path": "stills/apocalypse-now--primary/eyenerf/view-2-rgb.png",
       "used_in": [
-        "slides/ef-apocalypse-now--primary.html"
+        "slides/ef-fits-3.html"
       ]
     },
     {
@@ -301,13 +151,6 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/51869369141068e30ac167e4cc3ccfc1",
-      "handoff_path": "stills/the-passion-of-joan-of-arc--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/55ebe95d881ecb597101286044a7e905",
       "handoff_path": null,
       "used_in": [
@@ -316,31 +159,10 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/562ae1587f689ab692c11c8842fc632f",
-      "handoff_path": "stills/moonlight--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-moonlight--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/562d935842089cc4fc1d0aa75028c1be",
-      "handoff_path": "stills/the-godfather--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-the-godfather--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/5a02ef661c78c357587154ee8bd28ed3",
-      "handoff_path": "stills/battleship-potemkin--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-battleship-potemkin--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/5a941a7fb349dd27a6b9a8647c1ec886",
       "handoff_path": "stills/come-and-see--primary/eyenerf/view-2-depth.png",
       "used_in": [
-        "slides/ef-come-and-see--primary.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
@@ -351,24 +173,10 @@
       ]
     },
     {
-      "blob": "/_blob/5bffb487e522cb2824f36a4e044ca6bc",
-      "handoff_path": "stills/get-out--primary/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-get-out--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/5c39c2f9b94be262b4e6cb6dd4b786a5",
-      "handoff_path": "stills/the-godfather--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-the-godfather--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/605e134257cf17454f8111f3e39d9dd2",
       "handoff_path": "stills/come-and-see--primary/annotated-still.jpg",
       "used_in": [
-        "slides/ef-come-and-see--primary.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
@@ -380,26 +188,12 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/62f53edc73a9be1e7a11c9ebc9a9f6d9",
-      "handoff_path": "stills/get-out--primary/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-get-out--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/63d111f512320a8bd41d1b535e658fd0",
       "handoff_path": null,
       "used_in": [
         "slides/film-apocalypse.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
-    },
-    {
-      "blob": "/_blob/64fcfc4be8bbd0ee166e6d2d10b25f07",
-      "handoff_path": "stills/come-and-see--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-come-and-see--primary.html"
-      ]
     },
     {
       "blob": "/_blob/67a9f0bc7202c2f5d703e281357fe897",
@@ -409,40 +203,12 @@
       ]
     },
     {
-      "blob": "/_blob/689c6568970a392bb4bee944ca75d539",
-      "handoff_path": "stills/come-and-see--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-come-and-see--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/6ab1b3440419d48d581743585161d0ef",
-      "handoff_path": "stills/a-clockwork-orange--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-a-clockwork-orange--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/6b847ace75680850ed8e0e41b244a7c2",
-      "handoff_path": "stills/casablanca--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-casablanca--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/6b848b621ec1d6bb22ece16936e5fa54",
       "handoff_path": null,
       "used_in": [
         "slides/r5.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
-    },
-    {
-      "blob": "/_blob/6d89149cc886ced1e3359997cbe73a08",
-      "handoff_path": "stills/get-out--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-get-out--backup.html"
-      ]
     },
     {
       "blob": "/_blob/6e9ff5a7691d2dd2fb2fee7a8b8a5e6d",
@@ -462,7 +228,7 @@
       "blob": "/_blob/725142edf572ecca04454f413ba5196a",
       "handoff_path": "stills/persona--backup/image-right-recovered.png",
       "used_in": [
-        "slides/ef-persona--backup.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
@@ -474,33 +240,12 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/76f0f0f5435b9aae537556849710d402",
-      "handoff_path": "stills/the-passion-of-joan-of-arc--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/76f541cb73a54c2cd5841423955a2e3e",
       "handoff_path": null,
       "used_in": [
         "slides/r2.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
-    },
-    {
-      "blob": "/_blob/77b21ab4f5ca1533660a166e89da28d9",
-      "handoff_path": "stills/get-out--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-get-out--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/77d8114eaa79f216cc543247df28adb8",
-      "handoff_path": "stills/battleship-potemkin--primary/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-battleship-potemkin--primary.html"
-      ]
     },
     {
       "blob": "/_blob/7821348cf98e1dd8cc6c0d9cf03cda81",
@@ -511,40 +256,12 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/79b11d73f4ea283d9e06ddb1f9d27034",
-      "handoff_path": "stills/in-the-mood-for-love--primary/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-in-the-mood-for-love--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/7a27873fc85f061359213149e97063df",
-      "handoff_path": "stills/the-godfather--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-the-godfather--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/7b1903984d6d8dbc0f51d0c5b93588a6",
-      "handoff_path": "stills/the-godfather--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-the-godfather--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/7cb96d8a9b434dfef4b013da76f057df",
       "handoff_path": null,
       "used_in": [
         "slides/film-come-and-see.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
-    },
-    {
-      "blob": "/_blob/800b7c474d550951269f60adfa6d0da4",
-      "handoff_path": "stills/apocalypse-now--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-apocalypse-now--primary.html"
-      ]
     },
     {
       "blob": "/_blob/818be54639ae8a14caf521cbb9667218",
@@ -558,14 +275,7 @@
       "blob": "/_blob/833fcf2c2dac57d189afb95d0d81e318",
       "handoff_path": "stills/persona--backup/image-left-recovered.png",
       "used_in": [
-        "slides/ef-persona--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/8505c0f7db95eb145d0346544ffc86fd",
-      "handoff_path": "stills/get-out--primary/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-get-out--primary.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
@@ -580,21 +290,7 @@
       "blob": "/_blob/8a6d9a3a83deeaba09bc7616102efb21",
       "handoff_path": "stills/vivre-sa-vie--primary/eyenerf/view-2-rgb.png",
       "used_in": [
-        "slides/ef-vivre-sa-vie--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/8ac72e86d1adb9507b9c63a9bf3c3715",
-      "handoff_path": "stills/the-godfather--backup/eyenerf/view-2-depth.png",
-      "used_in": [
-        "slides/ef-the-godfather--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/8b4bd0cb00ea1cb932474377fbd8aed5",
-      "handoff_path": "stills/moonlight--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-moonlight--backup.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -621,24 +317,10 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/918d74489c881e6fa592ac5c8f7c03d6",
-      "handoff_path": "stills/come-and-see--backup/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-come-and-see--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/92af755efb229c6eef84b844f70dca27",
       "handoff_path": "stills/apocalypse-now--primary/eyenerf/view-2-depth.png",
       "used_in": [
-        "slides/ef-apocalypse-now--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/9344c2634f9c7631cc77f7f5720b70bc",
-      "handoff_path": "stills/moonlight--primary/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-moonlight--primary.html"
+        "slides/ef-fits-3.html"
       ]
     },
     {
@@ -650,24 +332,10 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/96e88f44cfb6f427c8e0d2e5506fa7ef",
-      "handoff_path": "stills/casablanca--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-casablanca--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/970c579568e9057124a30afcd2132e85",
       "handoff_path": "stills/the-passion-of-joan-of-arc--primary/image-right-recovered.png",
       "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/994894e68e7c6ed7a1d0b815aecde7d2",
-      "handoff_path": "stills/vivre-sa-vie--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-vivre-sa-vie--backup.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -686,13 +354,6 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/9edb5682999f10fcf84819df2a4e7f12",
-      "handoff_path": "stills/a-clockwork-orange--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-a-clockwork-orange--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/a44cbda63ae20cca8852250975393618",
       "handoff_path": "stills/apocalypse-now--primary/still.jpg",
       "used_in": [
@@ -707,24 +368,10 @@
       ]
     },
     {
-      "blob": "/_blob/a7a484e008378a86b5709ee19a7d1d15",
-      "handoff_path": "stills/a-clockwork-orange--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-a-clockwork-orange--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/a8090f69cadfe5915dc574c976de4961",
       "handoff_path": "stills/the-passion-of-joan-of-arc--primary/eyenerf/view-2-rgb.png",
       "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/a85804ac87643bcb4dce056c0991779d",
-      "handoff_path": "stills/vivre-sa-vie--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-vivre-sa-vie--backup.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -734,13 +381,6 @@
         "slides/photo-thin-film.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
-    },
-    {
-      "blob": "/_blob/b0c0e8bdf18fa5e4daa4c53afc4e1cee",
-      "handoff_path": "stills/vivre-sa-vie--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-vivre-sa-vie--backup.html"
-      ]
     },
     {
       "blob": "/_blob/b12fb0637ff82ad5bea8683dd8e469ab",
@@ -758,45 +398,10 @@
       ]
     },
     {
-      "blob": "/_blob/b619d5a0723bed67d6030cf11b07e7d2",
-      "handoff_path": "stills/the-passion-of-joan-of-arc--backup/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/bcc89d8c08c2d46451c3705c43d52ae0",
-      "handoff_path": "stills/battleship-potemkin--primary/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-battleship-potemkin--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/bd35b6fde22053d66918b82c4c050388",
-      "handoff_path": "stills/come-and-see--primary/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-come-and-see--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/c112c170e9aba6a428b4e6064e0a9331",
-      "handoff_path": "stills/the-passion-of-joan-of-arc--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/c74ff734badcbd65086f13bce1fea4a5",
       "handoff_path": "stills/persona--backup/annotated-still.jpg",
       "used_in": [
-        "slides/ef-persona--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/c761ff4a51e698b1b315ef0c1d1fbcd7",
-      "handoff_path": "stills/casablanca--backup/image-left-recovered.png",
-      "used_in": [
-        "slides/ef-casablanca--backup.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
@@ -808,17 +413,10 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/d311dcdc3eeb8e365b652f84cc1a8d44",
-      "handoff_path": "stills/a-clockwork-orange--backup/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-a-clockwork-orange--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/d59e3c94f0d97b204885e9c23de1895a",
       "handoff_path": "stills/vivre-sa-vie--primary/image-left-recovered.png",
       "used_in": [
-        "slides/ef-vivre-sa-vie--primary.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -838,52 +436,12 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/dbdbd736215f15546b4d92a206c0295e",
-      "handoff_path": "stills/a-clockwork-orange--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-a-clockwork-orange--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/df91f068c00a50b59190e2f9a1bd83fe",
-      "handoff_path": "stills/battleship-potemkin--primary/eyenerf/view-2-depth.png",
-      "used_in": [
-        "slides/ef-a-clockwork-orange--backup.html",
-        "slides/ef-battleship-potemkin--primary.html",
-        "slides/ef-casablanca--backup.html",
-        "slides/ef-casablanca--primary.html",
-        "slides/ef-come-and-see--backup.html",
-        "slides/ef-get-out--backup.html",
-        "slides/ef-get-out--primary.html",
-        "slides/ef-in-the-mood-for-love--primary.html",
-        "slides/ef-moonlight--backup.html",
-        "slides/ef-moonlight--primary.html",
-        "slides/ef-the-passion-of-joan-of-arc--backup.html",
-        "slides/ef-the-passion-of-joan-of-arc--primary.html",
-        "slides/ef-vivre-sa-vie--backup.html"
-      ]
-    },
-    {
       "blob": "/_blob/dfa8c799799d87cf13c4b262be39a95b",
       "handoff_path": null,
       "used_in": [
         "slides/gallery-3.html"
       ],
       "note": "not from the handoff zip (asset already in the deck before this edit)"
-    },
-    {
-      "blob": "/_blob/e05d73dda1ee2a9980afccc72ed001e6",
-      "handoff_path": "stills/moonlight--backup/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-moonlight--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/e156ef5e530eefd437adc5e855d4bff2",
-      "handoff_path": "stills/battleship-potemkin--primary/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-battleship-potemkin--primary.html"
-      ]
     },
     {
       "blob": "/_blob/e15d5ac3e417f9e5be6860b9d638e9bc",
@@ -894,59 +452,17 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/e1d2eb9181370c4a2b253a8751fb9b2f",
-      "handoff_path": "stills/the-passion-of-joan-of-arc--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-the-passion-of-joan-of-arc--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/e1dbe062ec2a16125eaf5bb69212edc0",
       "handoff_path": "stills/apocalypse-now--primary/annotated-still.jpg",
       "used_in": [
-        "slides/ef-apocalypse-now--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/e25ab292950f9be57ed2dcebfce9671b",
-      "handoff_path": "stills/get-out--backup/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-get-out--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/e36abdf1c952c0f5cc7ce1061e98940b",
-      "handoff_path": "stills/get-out--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-get-out--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/e4e7d9744a52ebdf74b0c9eff75b0cf0",
-      "handoff_path": "stills/casablanca--primary/eyenerf/view-2-rgb.png",
-      "used_in": [
-        "slides/ef-casablanca--primary.html"
-      ]
-    },
-    {
-      "blob": "/_blob/e595de40f6ca19acf3d9da79e970a4e6",
-      "handoff_path": "stills/moonlight--backup/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-moonlight--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/e5e4e3d7c7552ee459fa8ee2d121f8bc",
-      "handoff_path": "stills/casablanca--primary/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-casablanca--primary.html"
+        "slides/ef-fits-3.html"
       ]
     },
     {
       "blob": "/_blob/e838e4efed2e6f0c7513bb74fae06e68",
       "handoff_path": "stills/vivre-sa-vie--primary/annotated-still.jpg",
       "used_in": [
-        "slides/ef-vivre-sa-vie--primary.html"
+        "slides/ef-fits-1.html"
       ]
     },
     {
@@ -960,7 +476,7 @@
       "blob": "/_blob/eb7e88a47b7312026fd4b0e17bc84a49",
       "handoff_path": "stills/come-and-see--primary/image-right-recovered.png",
       "used_in": [
-        "slides/ef-come-and-see--primary.html"
+        "slides/ef-fits-2.html"
       ]
     },
     {
@@ -980,13 +496,6 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
-      "blob": "/_blob/ef9db196b90e902662acdbcd992aa920",
-      "handoff_path": "stills/battleship-potemkin--primary/annotated-still.jpg",
-      "used_in": [
-        "slides/ef-battleship-potemkin--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/efbbc914434a23b3fb8c307472672c5a",
       "handoff_path": "stills/persona--primary/still.jpg",
       "used_in": [
@@ -994,31 +503,10 @@
       ]
     },
     {
-      "blob": "/_blob/f75129baf10668d0b31f88539985a19a",
-      "handoff_path": "stills/in-the-mood-for-love--primary/eye-region-detail.png",
-      "used_in": [
-        "slides/ef-in-the-mood-for-love--primary.html"
-      ]
-    },
-    {
       "blob": "/_blob/f87c8de08e97cbdab3694ee794e6906b",
       "handoff_path": "stills/apocalypse-now--primary/direction-overlay.png",
       "used_in": [
         "slides/film-apocalypse.html"
-      ]
-    },
-    {
-      "blob": "/_blob/f95045140f4d58040fc1ddb214afc23f",
-      "handoff_path": "stills/come-and-see--backup/image-right-recovered.png",
-      "used_in": [
-        "slides/ef-come-and-see--backup.html"
-      ]
-    },
-    {
-      "blob": "/_blob/fdac19cb29774a04e1d650e1e3c037b7",
-      "handoff_path": "stills/persona--backup/eyenerf/view-2-depth.png",
-      "used_in": [
-        "slides/ef-persona--backup.html"
       ]
     }
   ]

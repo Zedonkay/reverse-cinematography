@@ -1,6 +1,6 @@
 <section id="eyenerf-method" data-transition="fade">
 <div class="head">
-<p class="eyebrow">Corneal optics · from eyes to a 3D scene</p>
+<p class="eyebrow">RQ5 · Novel-view scene reconstruction from corneal reflections</p>
 <h2>EyeNeRF: many eye reflections, one scene</h2>
 </div>
 <div class="cols" style="gap:64px;">
@@ -8,6 +8,7 @@
 <div class="step in" style="--i:0"><p class="num">1</p><p class="txt">A <b>fixed camera</b> photographs a <b>moving person</b>. Each head pose turns the two corneas into new mirrors on the same room.</p></div>
 <div class="step in" style="--i:1"><p class="num">2</p><p class="txt">Camera rays through the masked cornea pixels <b>reflect off the fitted corneas</b> into the scene, as on the earlier ray slide.</p></div>
 <div class="step in" style="--i:2"><p class="num">3</p><p class="txt">EyeNeRF <b>jointly optimizes</b> a scene radiance field, the corneal poses, and a <b>separate iris texture</b> with radial regularization, so the iris is not painted into the scene.</p></div>
+<div class="callout tight in" style="--i:3"><p class="callout-label">Where the viewpoints come from</p><p class="txt">Head motion supplies many reflected viewpoints. Each film fit in Appendix B has only <b>two corneas from one exposure</b>.</p></div>
 </div>
 <div class="diagram fadein" style="--i:1; width:880px; height:600px;">
 <svg aria-label="A fixed camera on the left sees an eye at three head positions; camera rays reflect off each cornea into a shared scene volume on the right, which holds the radiance field." style="position:absolute; left:0; top:0;" width="880" height="600" viewBox="0 0 880 600" xmlns="http://www.w3.org/2000/svg">
@@ -40,5 +41,5 @@
 </div>
 </div>
 <p class="source">Method: Alzayer et al., <i>Seeing the World through Your Eyes</i>, CVPR 2024 (world-from-eyes.github.io). Diagram drawn for this talk.</p>
-<aside>[After the recovered-views slide · about 1 min] New method slide; this adds time to the talk, so trim elsewhere if needed. Our lighting models read each eye as a 2D angular image. EyeNeRF, from Alzayer et al., Seeing the World through Your Eyes (CVPR 2024), goes further and reconstructs a 3D scene. (1) The camera stays fixed while the person moves their head, so across photos the corneas act as mirrors at different positions and angles, which gives parallax on the same room. (2) For each masked cornea pixel, a camera ray reflects off the fitted corneal surface, exactly the mirror law from two slides back, and the reflected ray is traced into the scene. (3) Three things are optimized jointly: the scene radiance field, refinements of the corneal poses, and a separate iris texture with a radial regularizer, because the iris shows through the cornea and would otherwise be baked into the scene. Diagram is schematic, drawn for this talk. Source: paper project page https://world-from-eyes.github.io/ ; our report and handoff README. Transition: “Here is our replay of the paper's own capture.”</aside>
+<aside>[6:20–7:20 · 1 min] RQ5: can corneal reflections support novel-view scene reconstruction? Our lighting models read each eye as a 2D angular image. EyeNeRF, from Alzayer et al., Seeing the World through Your Eyes (CVPR 2024), reconstructs a 3D scene instead. (1) The camera stays fixed while the person moves their head. Head motion is what supplies multiple reflected viewpoints: across photos the corneas act as mirrors at different positions and angles, giving parallax on the same room. (2) For each masked cornea pixel, a camera ray reflects off the fitted corneal surface (the mirror law from the ray slide) and is traced into the scene. (3) Three things are optimized jointly: the scene radiance field, refinements of the corneal poses, and a separate iris texture with a radial regularizer, because the iris shows through the cornea and would otherwise be baked into the scene. Contrast to flag now: each film fit in Appendix B has only two corneas from one exposure, so it gets two viewpoints, not many. Diagram is schematic, drawn for this talk. Source: https://world-from-eyes.github.io/ ; report §3 RQ5. Transition: “Here is our replay of the paper's own capture.”</aside>
 </section>
