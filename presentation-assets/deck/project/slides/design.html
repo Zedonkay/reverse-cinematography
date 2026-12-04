@@ -7,17 +7,17 @@
 <div class="in" style="--i:0; display:grid; grid-template-columns:250px 820px 1fr; gap:40px; padding:18px 0; border-top:2px solid #131C26; align-items:center;">
 <h3 style="font-size:34px;">Baseline</h3>
 <div class="pipe"><p class="chip" style="font-size:24px; padding:12px 18px;">Portrait</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip model" style="font-size:24px; padding:12px 18px;">Model A</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip" style="font-size:24px; padding:12px 18px;">Error A</p></div>
-<p class="small">The full portrait, padded to model size.</p>
+<p class="txt" style="font-size:26px;">Portrait only</p>
 </div>
 <div class="in" style="--i:1; display:grid; grid-template-columns:250px 820px 1fr; gap:40px; padding:18px 0; border-top:1px solid #D6D0C4; align-items:center;">
 <h3 style="font-size:34px; color:#2E6DB4;">Eyes only</h3>
 <div class="pipe"><p class="chip eye" style="font-size:24px; padding:12px 18px;">Left view</p><p class="chip eye" style="font-size:24px; padding:12px 18px;">Right view</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip model" style="font-size:24px; padding:12px 18px;">Model E</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip" style="font-size:24px; padding:12px 18px;">Error E</p></div>
-<p class="small">Two <b>separate</b> RGB views, traced from eye pixels through the fitted cornea. No portrait.</p>
+<p class="txt" style="font-size:26px;">Both eye views, no portrait</p>
 </div>
 <div class="in" style="--i:2; display:grid; grid-template-columns:250px 820px 1fr; gap:40px; padding:18px 0; border-top:1px solid #D6D0C4; align-items:center;">
 <h3 style="font-size:34px;">Baseline + eyes</h3>
 <div class="pipe"><p class="chip" style="font-size:24px; padding:12px 18px;">Portrait</p><p class="chip eye" style="font-size:24px; padding:12px 18px;">Left view</p><p class="chip eye" style="font-size:24px; padding:12px 18px;">Right view</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip model" style="font-size:24px; padding:12px 18px;">Model B</p><x-shape kind="arrow-right" class="arrowx" style="flex:none;"></x-shape><p class="chip" style="font-size:24px; padding:12px 18px;">Error B</p></div>
-<p class="small">The <b>same two views</b> plus the full portrait.</p>
+<p class="txt" style="font-size:26px;">Portrait + both eye views</p>
 </div>
 <p class="txt in" style="--i:3; padding-top:18px; border-top:1px solid #D6D0C4;">Each model trains separately. <b>Paired gain = A − B</b> on the same exposure, per person, over <b>21 held-out test people</b>.</p>
 </div>
