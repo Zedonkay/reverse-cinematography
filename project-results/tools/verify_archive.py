@@ -218,6 +218,8 @@ def report_edition(status):
         assert record['eyenerf_film_titles'] == len({row['title'] for row in fits})
         for name in ('capture-6-full.png', 'film-comparison.png'):
             assert checked(folder / 'figures' / name).read_bytes() == checked(eye / name).read_bytes()
+        for name, source in record.get('eyenerf_film_panels', {}).items():
+            assert checked(folder / 'figures' / name).read_bytes() == checked(eye / source).read_bytes()
     pdf_name = 'corneal-imaging-siggraph-report.pdf'
     expected = set(record['source_files']) | {metadata.name, pdf_name}
     assert expected == {str(p.relative_to(folder)) for p in folder.rglob('*') if p.is_file()}

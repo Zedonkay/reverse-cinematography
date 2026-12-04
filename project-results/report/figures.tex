@@ -10,6 +10,18 @@
     \Description{#4}
   \end{figure}}
 \newcommand{\plot}[2]{\includegraphics[width=#2\linewidth,keepaspectratio]{figures/#1}}
+\newcommand{\filmexample}[3]{%
+  \begin{minipage}[t]{#1\linewidth}
+    \centering\small\textit{#2}\par\smallskip
+    #3
+  \end{minipage}}
+\newcommand{\filmoutput}[3]{%
+  \begin{minipage}[t]{#1\linewidth}
+    \centering
+    \setlength{\fboxsep}{0pt}
+    \colorbox{gray!12}{\includegraphics[width=\linewidth]{figures/#2.png}}\par
+    \scriptsize #3
+  \end{minipage}}
 
 \appendixfigure{fig:optics}{\plot{catadioptric-rays.png}{.54}}{
 A camera ray intersects the fitted corneal surface. The local normal determines the reflected scene direction.}{
@@ -49,9 +61,18 @@ Laval reference and predictions under a common mask.}
 \appendixfigure{fig:external}{\plot{external.png}{.76}}{
 Cross-rig transfer to BecomingLit. Thin lines trace each person on the same exposures. The dark line is the five-person mean.}{
 The four panels show the first and expanded cohorts in both training regimes.}
-\appendixfigure{fig:eyenerf-film}{\plot{film-comparison.png}{.68}}{
-Single-exposure EyeNeRF center views. Top: original scene RGB. Bottom: estimated depth at accumulated opacity of at least 0.5. Yellow is nearer within a still. Gray indicates pixels outside the display mask.}{
-Joan of Arc and In the Mood for Love have empty depth panels. Apocalypse Now shows a sparse patch.}
+\appendixfigure{fig:eyenerf-film}{%
+  \filmexample{.185}{Joan of Arc}{\filmoutput{1}{joan-of-arc-center-rgb}{RGB}}\quad
+  \filmexample{.385}{Vivre sa vie}{%
+    \filmoutput{.48}{vivre-sa-vie-center-rgb}{RGB}\hfill
+    \filmoutput{.48}{vivre-sa-vie-center-depth}{Depth (3.26\%)}}\quad
+  \filmexample{.185}{Persona (backup)}{\filmoutput{1}{persona-center-rgb}{RGB}}\par\bigskip
+  \filmexample{.185}{Come and See}{\filmoutput{1}{come-and-see-center-depth}{Depth (1.57\%)}}\quad
+  \filmexample{.385}{Apocalypse Now}{%
+    \filmoutput{.48}{apocalypse-now-center-rgb}{RGB}\hfill
+    \filmoutput{.48}{apocalypse-now-center-depth}{Depth (8.20\%)}}}{
+Selected EyeNeRF center views from five single-exposure film fits. RGB keeps its original brightness. Depth labels give the image area with positive depth and opacity of at least 0.5. Light gray marks pixels outside that support, and yellow is nearer on each still's own scale. All frames are primary selections unless labeled otherwise. The full archive contains all 18 fits.}{
+Four RGB and three depth images group into five films. Joan of Arc and Persona show only RGB, Come and See shows only depth, and Vivre sa vie and Apocalypse Now show both.}
 
 \clearpage
 \appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.66}}{

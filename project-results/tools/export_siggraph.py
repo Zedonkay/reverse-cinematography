@@ -34,6 +34,15 @@ EYENERF_FIGURES = {
     'film-comparison.png': 'film-comparison.png',
     'film-sequence-comparison.png': 'film-sequence/comparison.png',
 }
+SELECTED_FILM_PANELS = {
+    'joan-of-arc-center-rgb.png': 'film/the-passion-of-joan-of-arc--primary/view-2-rgb.png',
+    'vivre-sa-vie-center-rgb.png': 'film/vivre-sa-vie--primary/view-2-rgb.png',
+    'vivre-sa-vie-center-depth.png': 'film/vivre-sa-vie--primary/view-2-depth.png',
+    'persona-center-rgb.png': 'film/persona--backup/view-2-rgb.png',
+    'come-and-see-center-depth.png': 'film/come-and-see--primary/view-2-depth.png',
+    'apocalypse-now-center-rgb.png': 'film/apocalypse-now--primary/view-2-rgb.png',
+    'apocalypse-now-center-depth.png': 'film/apocalypse-now--primary/view-2-depth.png',
+}
 APPENDIX_PAGE_LIMIT = 8
 APPENDIX_HEADING = re.compile(r'^\s*A\s+Lighting Arm Tables\b', re.M)
 
@@ -127,7 +136,7 @@ def rebuild_portable(expected):
     edition = REPORT / 'edition.json'
     metadata = json.loads(edition.read_text())
     sequence = json.loads((EYENERF / 'film-sequence/index.json').read_text())
-    for name, source in EYENERF_FIGURES.items():
+    for name, source in (EYENERF_FIGURES | SELECTED_FILM_PANELS).items():
         copy2(EYENERF / source, REPORT / 'figures' / name)
     DEGRADATION_TABLE.write_text(render_table(json.loads(DEGRADATION_SOURCE.read_text())))
     sources = sorted(str(path.relative_to(REPORT)) for path in REPORT.rglob('*')
@@ -163,6 +172,7 @@ def rebuild_portable(expected):
         metadata.update(completed_lighting_runs=completed, planned_lighting_runs=planned,
                         stills=demos['stills'], direction_checkpoints=demos['direction_models'],
                         hdr_checkpoints=demos['hdr_models'],
+                        eyenerf_film_panels=SELECTED_FILM_PANELS,
                         eyenerf_sequence_frames=len(sequence['shot']['frames']),
                         eyenerf_sequence_budgets=sorted(map(int, sequence['fits'])),
                         pages=pages, appendix_start_page=starts[0], appendix_pages=pages - starts[0] + 1,

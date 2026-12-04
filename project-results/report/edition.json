@@ -18,9 +18,12 @@
     "extended-methods.tex",
     "extended-results.tex",
     "figures.tex",
+    "figures/apocalypse-now-center-depth.png",
+    "figures/apocalypse-now-center-rgb.png",
     "figures/camera.png",
     "figures/capture-6-full.png",
     "figures/catadioptric-rays.png",
+    "figures/come-and-see-center-depth.png",
     "figures/depth-ambiguity.png",
     "figures/external.png",
     "figures/eyenerf-coverage.png",
@@ -31,11 +34,15 @@
     "figures/film-scene-depth-modes.png",
     "figures/film-sequence-comparison.png",
     "figures/held-out-model-hdr.png",
+    "figures/joan-of-arc-center-rgb.png",
     "figures/matched.png",
     "figures/people.png",
+    "figures/persona-center-rgb.png",
     "figures/sampling.png",
     "figures/stereo.png",
     "figures/training.png",
+    "figures/vivre-sa-vie-center-depth.png",
+    "figures/vivre-sa-vie-center-rgb.png",
     "figures/weakfill.png",
     "generated/degradation.tex",
     "generated/extended-tables.tex",
@@ -53,5 +60,14 @@
     2400
   ],
   "appendix_start_page": 10,
-  "appendix_pages": 7
+  "appendix_pages": 7,
+  "eyenerf_film_panels": {
+    "joan-of-arc-center-rgb.png": "film/the-passion-of-joan-of-arc--primary/view-2-rgb.png",
+    "vivre-sa-vie-center-rgb.png": "film/vivre-sa-vie--primary/view-2-rgb.png",
+    "vivre-sa-vie-center-depth.png": "film/vivre-sa-vie--primary/view-2-depth.png",
+    "persona-center-rgb.png": "film/persona--backup/view-2-rgb.png",
+    "come-and-see-center-depth.png": "film/come-and-see--primary/view-2-depth.png",
+    "apocalypse-now-center-rgb.png": "film/apocalypse-now--primary/view-2-rgb.png",
+    "apocalypse-now-center-depth.png": "film/apocalypse-now--primary/view-2-depth.png"
+  }
 }

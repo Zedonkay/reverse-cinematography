@@ -10956,18 +10956,18 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 3993095,
-    "sha256": "0dee3c4b178cfeb73f74976d46fcdd175a143d53e2dbabd19a3bd6f0161b1271"
+    "bytes": 3918681,
+    "sha256": "ff30de5d8b0979834b689c66f72574563aaa36d45268567319830b77997e5100"
   },
   {
     "file": "report/demo-index.tex",
-    "bytes": 2488,
-    "sha256": "dc936eff1ced275df147b5e223badf79993fdf2c43e8c5307b7e52fcc60e9591"
+    "bytes": 2544,
+    "sha256": "ef984e729dd41d04012b998dd0b63f4c16679755a5980f214638ff8763471f66"
   },
   {
     "file": "report/edition.json",
-    "bytes": 1545,
-    "sha256": "e2670cb67d82cb3b3a474e317547b9149fdd42680df68e597f162e76e64dea79"
+    "bytes": 2463,
+    "sha256": "f263a8331b60fe5acf87819b58b51157181294ec139c607ae558edafe590f29a"
   },
   {
     "file": "report/extended-methods.tex",
@@ -10978,6 +10978,16 @@
     "file": "report/extended-results.tex",
     "bytes": 17092,
     "sha256": "2208ba461b4acff60f0779d75cfe835bc32a493e5403b86cf765ebfb21ea5766"
+  },
+  {
+    "file": "report/figures/apocalypse-now-center-depth.png",
+    "bytes": 11141,
+    "sha256": "92e9b7624868b7f72240b98c39242f60fa9b3fd1b4b410840a9c65b7852f6434"
+  },
+  {
+    "file": "report/figures/apocalypse-now-center-rgb.png",
+    "bytes": 37666,
+    "sha256": "397f79217db09368c29bb027b4d53f98ffb19740398e4d27ba0ab16bc8c21247"
   },
   {
     "file": "report/figures/camera.png",
@@ -10993,6 +11003,11 @@
     "file": "report/figures/catadioptric-rays.png",
     "bytes": 75574,
     "sha256": "1ea7a71692f7cbd849df1c220a56638b2a211e5758b62110b75c90532960dc3e"
+  },
+  {
+    "file": "report/figures/come-and-see-center-depth.png",
+    "bytes": 5994,
+    "sha256": "0f054cb25fb21866145dffc22444d7a0089ced1543dfa2ccd39245bc1e5b50ac"
   },
   {
     "file": "report/figures/depth-ambiguity.png",
@@ -11045,6 +11060,11 @@
     "sha256": "4e736b886edb6c2fe6062b7f64b9a5a5a55a2fe185cbb45fccc316a171e0c686"
   },
   {
+    "file": "report/figures/joan-of-arc-center-rgb.png",
+    "bytes": 32620,
+    "sha256": "cd9413d654cf8ac0d6d486b6da7b2c055cf13ea859716e05ab6d161d6f2d9e32"
+  },
+  {
     "file": "report/figures/matched.png",
     "bytes": 221052,
     "sha256": "16931c471602809c3aa6a0b29cbc670937c37661a08c65fe47377f5e85cd99d1"
@@ -11053,6 +11073,11 @@
     "file": "report/figures/people.png",
     "bytes": 96756,
     "sha256": "9b8f93fc0b5f3d717793292745577529c34ac64ede8a48d26252ca424098eab2"
+  },
+  {
+    "file": "report/figures/persona-center-rgb.png",
+    "bytes": 30774,
+    "sha256": "8c3fd728983b27f449d4b5a04d27e39aa1ad83704c21ddf28af7a0569b21ca1b"
   },
   {
     "file": "report/figures/sampling.png",
@@ -11070,14 +11095,24 @@
     "sha256": "f5493c66a0e44a4edbd969b2aa2dac4137fa1b6d0a73d12063bae97617d9a9ed"
   },
   {
+    "file": "report/figures/vivre-sa-vie-center-depth.png",
+    "bytes": 6707,
+    "sha256": "29231432c5a528d0c69cf503284591cb21bc0ea73e2a1f0ab84e8bb1846f49d8"
+  },
+  {
+    "file": "report/figures/vivre-sa-vie-center-rgb.png",
+    "bytes": 14056,
+    "sha256": "8d82291420c119ee5968a14e8a9d1ca476d95c9d47ee118fe322e11d0048996c"
+  },
+  {
     "file": "report/figures/weakfill.png",
     "bytes": 43824,
     "sha256": "b93035b553c1cb1304d6ed91dc3d8cfdb3d631d2255ffddb78302125969af483"
   },
   {
     "file": "report/figures.tex",
-    "bytes": 3978,
-    "sha256": "52d6f696608e351a0ae851862ac074e8dbcf7bd05da477c203872c7a73f1ebeb"
+    "bytes": 5159,
+    "sha256": "81a336838f65f4d774431771f40f44443bd132f85bf8e2a2731d9cb514937d79"
   },
   {
     "file": "report/generated/degradation.tex",
@@ -11111,8 +11146,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 36700,
-    "sha256": "db0425d3368c6b65e373b8fde902761172b5cb9aaab47bf929ccf83ca2eff6ec"
+    "bytes": 36999,
+    "sha256": "895ccc56dd0db652b1f570350dd672d4eb28b7683338cd9d5fc68b41ed1a7bcb"
   },
   {
     "file": "report/references.bib",
