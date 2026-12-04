@@ -1,5 +1,7 @@
 # EyeNeRF scene reconstruction
 
+The report presents this work as RQ5, novel-view scene rendering from corneal reflections. [Expanded SIGGRAPH report](../report/corneal-imaging-siggraph-report.pdf) · [Film comparison figure](film-comparison.png)
+
 ## Multi-frame replay on the authors’ data
 
 The authors’ EyeNeRF implementation ran for 30,000 steps with 4,096 rays per step on their released capture 6. The fit used 10 photos and 20 masked observations. The RGB renders show coarse structure with substantial blur and streaking. Reference scene RGB and depth are unavailable for this capture, and the released train and test manifests contain the same observations. [Full RGB and estimated depth](capture-6-full.png) · [Matched 1,200-step pose and iris-texture pilots](capture-6-ablations.png) · [Run metadata](capture-6.json) · [Reproduction runbook](../../docs/EYENERF_REPRODUCTION.md)
@@ -18,3 +20,5 @@ Thirteen of the 18 center views have zero displayed depth pixels. The largest ce
 - [Complete private slideshow handoff with prepared panels](../../presentation-assets/reverse-cinematography-presentation-handoff.zip) · [Slideshow editing prompt](../../docs/SLIDESHOW_EDIT_PROMPT.md)
 - [Original stills and recovered corneal RGB views for the class presentation](../../presentation-assets/reverse-cinematography-film-slide-assets.zip)
 - [Existing film light-direction and HDR gallery](../demos/index.html)
+
+Regenerate the report's film comparison with `python3 project-results/eyenerf/render_film_comparison.py` from the repository root.

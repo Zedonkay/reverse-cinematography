@@ -191,7 +191,7 @@ def copy_reference_assets(target):
     shutil.copyfile(RESULTS / "report/figures/catadioptric-rays.png", figures / "catadioptric-rays.png")
     for name in ("camera", "depth-ambiguity", "external", "held-out-model-hdr", "matched", "people", "sampling", "stereo"):
         shutil.copyfile(RESULTS / "figures" / f"{name}.png", figures / f"{name}.png")
-    for name in ("capture-6-full.png", "capture-6-ablations.png", "capture-6.json"):
+    for name in ("capture-6-full.png", "capture-6-ablations.png", "capture-6.json", "film-comparison.png"):
         shutil.copyfile(EYENERF.parent / name, figures / name)
 
 

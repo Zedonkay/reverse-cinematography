@@ -26,6 +26,11 @@ The strongest tested benefit is single-lamp direction in calibrated, near-fronta
 - **BecomingLit.** The expanded frozen pair, reused without retraining, scored 18.31° portrait-only and 22.11° with both recovered eyes on the same 20 qualified exposures from five people. One person improved. The first-cohort frozen pair also regressed. The earlier scratch pair improved for all five people and had greater absolute error than the expanded frozen pair. [Paired predictions, labels and quality](data/becominglit/paired-transfer.json)
 - **Film.** The galleries compare predictions for 24 stills from 12 titles, with 19 eligible for two-eye scene inputs. There are measured-direction and mixed SH heads, matched brightest-direction heads, eleven predicted HDR arms, and seven procedural or physical scene recovery options. The new *In the Mood for Love* and *Apocalypse Now* frames are included. Film lights and scene depth are unmeasured. [Portable gallery](demos/index.html) · [Output data](demos/predictions.json)
 
+## RQ5 Can corneal reflections support novel-view scene rendering?
+
+- **Multi-frame replay.** EyeNeRF jointly fits a scene radiance field, eye poses, and a separate iris texture from reflected rays. Our 30,000-step replay on the authors’ capture 6 used 10 photos and 20 masked eye observations. Three virtual camera poses rendered coarse scene structure with substantial blur and streaking. This release repeats the observations in both split manifests and provides no independent reference scene RGB or depth for this capture. [Replay figure](eyenerf/capture-6-full.png) · [Run metadata](eyenerf/capture-6.json)
+- **Single-exposure film adaptation.** We rendered 18 of 24 stills across all 12 titles. Thirteen of 18 center views had zero positive depth pixels at accumulated opacity of at least 0.5. *Apocalypse Now* had the greatest displayed center coverage at 8.2%, which fell to 3.4% in its 6,000-step follow-up. These runs use approximate film intrinsics and two corneas from one exposure. Opacity is a model output, and the stills have no measured reference depth. [Film comparison](eyenerf/film-comparison.png) · [Full still index](eyenerf/film/index.json)
+
 ## Earlier experiments and controls
 
 | Study | Finding and evidence |

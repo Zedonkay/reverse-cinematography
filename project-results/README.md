@@ -55,12 +55,13 @@ The plot script uses the included data only. Scores, plotted coordinates and int
 | [Depth ambiguity](figures/depth-ambiguity.png) | [First pair of synthetic test inputs, masks and metric depth](data/figure_inputs/depth-ambiguity-test-pair.json.gz) |
 | [Held-out model HDR maps](figures/held-out-model-hdr.png) | [Three model estimates and their evaluation masks](data/figure_inputs/held-out-model-radiance.json.gz) |
 | [Native EyeNeRF coverage](figures/eyenerf-coverage.png) | [Recorded capture coverage](data/figure_inputs/eyenerf-stereo-coverage.json) and [native resolution summary](data/figure_inputs/sampling.json) |
+| EyeNeRF novel views from a [released sequence](eyenerf/capture-6-full.png) and [single film stills](eyenerf/film-comparison.png) | [Capture replay settings](eyenerf/capture-6.json) and [per-still renders](eyenerf/film/index.json) |
 | Film directions, [same-exposure HDR](figures/film-same-exposure-hdr.png) and [scene prediction](figures/film-scene-depth-modes.png) | [Prediction index and per-still assets](demos/) |
 | Film contact sheets for all 24 stills ([part 1](figures/film-catalog-1.png), [part 2](figures/film-catalog-2.png)) | [HDR assets](demos/hdr/) and [depth and support assets](demos/scene/) |
 
 ## Full local reports and demonstrations
 
-The SIGGRAPH paper includes the research questions, complete scored-run tables, dataset and training protocols, detailed findings, limitations, and a roster of all 24 film stills. The archive edition uses measured or predicted outputs for the figures. To rebuild its PDF, run `latexmk -pdf -outdir=/tmp/corneal-imaging-siggraph paper.tex` from `report/` with a TeX installation that includes the ACM class dependencies.
+The SIGGRAPH paper includes the research questions, complete scored-run tables, dataset and training protocols, detailed findings, limitations, and a roster of all 24 film stills. RQ5 presents novel-view scene reconstruction with EyeNeRF on a released sequence and a single-exposure film adaptation. The archive edition uses measured or predicted outputs for the figures. To rebuild its PDF, run `latexmk -pdf -outdir=/tmp/corneal-imaging-siggraph paper.tex` from `report/` with a TeX installation that includes the ACM class dependencies.
 
 The workstation assembles its full media and report sources under the ignored `project-results/local/` directory. This contains the complete scientific report (PDF and Word), the full-media SIGGRAPH paper and editable LaTeX source, the film atlas and the direction, HDR and scene galleries, the POLAR catchlight figure and video, and the licensed optics and capture diagnostics used in the report. It also holds the full held-out reference HDR example, including its source-based reference array.
 

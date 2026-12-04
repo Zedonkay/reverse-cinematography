@@ -26,6 +26,8 @@ NUMERIC = ('camera.png', 'people.png', 'matched.png', 'training.png', 'external.
            'weakfill.png', 'stereo.png', 'sampling.png', 'eyenerf-coverage.png',
            'held-out-model-hdr.png', 'film-catalog-1.png', 'film-catalog-2.png',
            'film-same-exposure-hdr.png', 'film-scene-depth-modes.png')
+EYENERF = OUT / 'eyenerf'
+EYENERF_FIGURES = ('capture-6-full.png', 'film-comparison.png')
 
 
 def report_verifier():
@@ -40,7 +42,14 @@ def export(expected):
     completed = status['lighting_runs']['scored']
     if completed != expected:
         raise ValueError(f'Expected {expected} completed runs in the archive, found {completed}.')
+    eye_index = json.loads((EYENERF / 'film/index.json').read_text())
+    eye_fits = [row for row in eye_index['stills'].values() if row['status'] == 'rendered']
+    for name in EYENERF_FIGURES:
+        copy2(EYENERF / name, CANON / 'figures' / name)
     subprocess.run([sys.executable, str(CANON / 'build.py')], check=True, cwd=ROOT)
+    planned = status['lighting_runs']['planned']
+    if f'{completed} of {planned} lighting arms' not in (CANON / 'generated/status.tex').read_text():
+        raise ValueError('The workstation report counted a different set of lighting arms than the archive.')
     QA.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix='compile-', dir=QA) as tmp:
         stage = Path(tmp)
@@ -54,6 +63,8 @@ def export(expected):
             copy2(CANON / 'generated' / name, stage / 'generated' / name)
         for name in NUMERIC:
             copy2(ARCHIVE / name, stage / 'figures' / name)
+        for name in EYENERF_FIGURES:
+            copy2(EYENERF / name, stage / 'figures' / name)
         copy2(CANON / 'figures/catadioptric-rays.png', stage / 'figures/catadioptric-rays.png')
         (stage / 'archive-edition.tex').write_text('\\archiveeditiontrue\n')
         with (QA / 'last-build.log').open('w') as log:
@@ -74,9 +85,11 @@ def export(expected):
         metadata = {
             'edition': 'Archive edition with portable model-output and quantitative figures',
             'completed_lighting_runs': completed,
-            'planned_lighting_runs': status['lighting_runs']['planned'],
+            'planned_lighting_runs': planned,
             'stills': status['demos']['stills'],
             'direction_checkpoints': status['demos']['direction_models'],
+            'eyenerf_film_fits': len(eye_fits),
+            'eyenerf_film_titles': len({row['title'] for row in eye_fits}),
             'pages': pages,
             'source_files': [str(p.relative_to(stage)) for p in source_paths],
         }

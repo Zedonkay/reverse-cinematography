@@ -101,3 +101,11 @@ Twelve prediction tiles containing HDR and depth images or labels for unavailabl
 \appendixfigure{fig:filmgrid2}{\plot{film-catalog-2.png}{.97}}{
 Film catalog, remaining twelve selections, with the same model and preview rules as in Figure~\ref{fig:filmgrid1}. Unavailable views remain visible so capture coverage can be compared across the full corpus.}{
 Twelve additional prediction tiles with the same layout and unavailable labels as the first sheet.}
+
+\clearpage
+\appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.99}}{Novel-view scene reconstruction from corneal reflections with EyeNeRF. Three virtual cameras render RGB and estimated depth from one field fitted to 10 released photos. Depth values are in the model's scene coordinates. The renders have no independent matched scene reference.}{
+The top row shows three slightly shifted RGB views with similar coarse structures. The bottom row shows the field's estimated depth from the same poses.}
+
+\clearpage
+\appendixfigure{fig:eyenerf-film}{\plot{film-comparison.png}{.99}}{Center views from single-exposure binocular EyeNeRF fits. Each column uses the primary still from one film. The top row shows unaltered scene RGB. The bottom row shows relative estimated depth where accumulated opacity reaches 0.5. Yellow is nearer within a still. Gray marks areas outside the display mask.}{
+Joan of Arc shows coarse RGB and empty depth, Apocalypse Now has a sparse depth patch, and In the Mood for Love has a nearly black color render and empty depth.}

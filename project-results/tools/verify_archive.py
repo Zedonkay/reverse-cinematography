@@ -151,6 +151,14 @@ def report_edition(status):
     assert record['planned_lighting_runs'] == runs['planned'] == 66
     assert record['stills'] == status['demos']['stills'] == 24
     assert record['direction_checkpoints'] == status['demos']['direction_models']
+    if 'eyenerf_film_fits' in record:
+        eye = ROOT / 'eyenerf'
+        index = read(eye / 'film/index.json')
+        fits = [row for row in index['stills'].values() if row['status'] == 'rendered']
+        assert record['eyenerf_film_fits'] == len(fits)
+        assert record['eyenerf_film_titles'] == len({row['title'] for row in fits})
+        for name in ('capture-6-full.png', 'film-comparison.png'):
+            assert checked(folder / 'figures' / name).read_bytes() == checked(eye / name).read_bytes()
     pdf_name = 'corneal-imaging-siggraph-report.pdf'
     expected = set(record['source_files']) | {metadata.name, pdf_name}
     assert expected == {str(p.relative_to(folder)) for p in folder.rglob('*') if p.is_file()}
@@ -161,6 +169,10 @@ def report_edition(status):
     assert int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)) == record['pages'] >= 20
     assert f'{runs["scored"]} of 66 lighting arms' in extracted
     assert 'Complete film demonstration roster' in extracted
+    if 'eyenerf_film_fits' in record:
+        text = ' '.join(extracted.split())
+        assert 'RQ5 Novel-view scene rendering from corneal reflections' in text
+        assert f"rendered {record['eyenerf_film_fits']} of the {record['stills']} stills" in text
 
 
 if __name__ == '__main__':

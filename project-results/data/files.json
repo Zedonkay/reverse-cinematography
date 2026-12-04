@@ -9601,23 +9601,23 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 2338668,
-    "sha256": "367aebca32df01859827413254ab10d165263f968c0b344e1447b00a6ab534c9"
+    "bytes": 4286748,
+    "sha256": "0772c8a290262d5ae8747b807f5e75d43397fa30767a7e845a9072fe7666d942"
   },
   {
     "file": "report/demo-index.tex",
-    "bytes": 3073,
-    "sha256": "0f5a751b482d3f50ca7f0c142b57a06cf0ebf816254e9067701a53e7cbf2fa0f"
+    "bytes": 3532,
+    "sha256": "1c12163fafb5fc01a12704d473135e61f4e743ffbcab64ee729a2a444d133d26"
   },
   {
     "file": "report/edition.json",
-    "bytes": 1144,
-    "sha256": "314cf8b5743ed23a338b8f8722640b1ddc73dc04a2c1b9b736fd0d90585b1444"
+    "bytes": 1269,
+    "sha256": "b111325b30f23ff44e9b7f469320f863a5efc6b2e759c83fe00400df47008484"
   },
   {
     "file": "report/extended-methods.tex",
-    "bytes": 4845,
-    "sha256": "91d0d947ca16c064a538901fb6fb539859fb9879e623b848f1aa9f51f64a3cb9"
+    "bytes": 4820,
+    "sha256": "46b0d0785750187ff3d3cf1de711c61fe49c54fe4df4d8e9aaeb9cafbc47f859"
   },
   {
     "file": "report/extended-results.tex",
@@ -9628,6 +9628,11 @@
     "file": "report/figures/camera.png",
     "bytes": 86011,
     "sha256": "32bb04d8d088af9c41c3df54350fdfcfed95e0567def601b4359f5ca29814ff8"
+  },
+  {
+    "file": "report/figures/capture-6-full.png",
+    "bytes": 1210724,
+    "sha256": "8cfee6dab1ed56d35550f2d35a7c6b5598ecb0ca6df4b3e4171ebdd2c6e561cf"
   },
   {
     "file": "report/figures/catadioptric-rays.png",
@@ -9658,6 +9663,11 @@
     "file": "report/figures/film-catalog-2.png",
     "bytes": 235577,
     "sha256": "92510307c96dd9ffb2384740c2e7e2586e3b6e56dfe4dca531649afde243b599"
+  },
+  {
+    "file": "report/figures/film-comparison.png",
+    "bytes": 202515,
+    "sha256": "f25608677b78b3645ffb748b5c55dd734cca678c3d9cacdc2a69d9f6a74e1faf"
   },
   {
     "file": "report/figures/film-same-exposure-hdr.png",
@@ -9706,8 +9716,8 @@
   },
   {
     "file": "report/figures.tex",
-    "bytes": 8444,
-    "sha256": "d548b783792f8aff35c97a9240e78c2ee3203634bb92356a6470baeb3902a6fc"
+    "bytes": 9508,
+    "sha256": "3c7a03ede97c4f618e5c5e2590927c2eea83ff30c03ec1cd85d358d5696e8723"
   },
   {
     "file": "report/generated/extended-tables.tex",
@@ -9721,8 +9731,8 @@
   },
   {
     "file": "report/generated/status.tex",
-    "bytes": 545,
-    "sha256": "e66df6ba0c192ef94cde89dc649f3ddaf43f1096bf402bee7c8645ccdcabb90f"
+    "bytes": 546,
+    "sha256": "a99a33127a1f64508675dc8717ec6a5386a9bb57dd7c15e1a451f2a85b9d588b"
   },
   {
     "file": "report/generated/tables.tex",
@@ -9731,8 +9741,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 29261,
-    "sha256": "42b56cfa4e4557ec6999341e2e8d50d94ffab99aabf9b3e6e784800f47c31333"
+    "bytes": 32321,
+    "sha256": "d28454e96e5f9bb45e37a18538b9b2d8c8f90f00493fbb7efbeab9ef74a0250d"
   },
   {
     "file": "report/references.bib",
