@@ -1,7 +1,7 @@
 {
   "handoff_zip": "presentation-assets/reverse-cinematography-presentation-handoff.zip",
   "handoff_root": "reverse-cinematography-presentation-handoff/",
-  "count": 68,
+  "count": 74,
   "images": [
     {
       "blob": "/_blob/02569012877d2413ca0783cc35ba8f43",
@@ -76,6 +76,14 @@
       "used_in": [
         "slides/film-geometry.html"
       ]
+    },
+    {
+      "blob": "/_blob/26e00bbbba29a19bd4f195b01aa313a1",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-properties.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 12; copied from the 'Corneal Imaging System' paper-presentation deck"
     },
     {
       "blob": "/_blob/304b342d91f55f4809786d22a67a4193",
@@ -164,6 +172,14 @@
       "used_in": [
         "slides/ef-fits-2.html"
       ]
+    },
+    {
+      "blob": "/_blob/5ba7699455f6dca9ba5f92613bbca43d",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-system.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 1; copied from the 'Corneal Imaging System' paper-presentation deck"
     },
     {
       "blob": "/_blob/5be05ac0ecb66fd14584c447d76f1b80",
@@ -339,6 +355,14 @@
       ]
     },
     {
+      "blob": "/_blob/9a781db6b89739720c5e2c2a28b11798",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-world.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 19; copied from the 'Corneal Imaging System' paper-presentation deck"
+    },
+    {
       "blob": "/_blob/9c6e3131a47c42274fe297509f808194",
       "handoff_path": "stills/come-and-see--primary/direction-overlay.png",
       "used_in": [
@@ -383,6 +407,14 @@
       "note": "not from the handoff zip (asset already in the deck before this edit)"
     },
     {
+      "blob": "/_blob/afbbfdf0721d85b4b94145db11cd94f5",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-cornea.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 3; copied from the 'Corneal Imaging System' paper-presentation deck"
+    },
+    {
       "blob": "/_blob/b12fb0637ff82ad5bea8683dd8e469ab",
       "handoff_path": null,
       "used_in": [
@@ -396,6 +428,14 @@
       "used_in": [
         "slides/film-geometry.html"
       ]
+    },
+    {
+      "blob": "/_blob/c72b07699581e0ca8b6e24f64dde0d0b",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-world.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 14; copied from the 'Corneal Imaging System' paper-presentation deck"
     },
     {
       "blob": "/_blob/c74ff734badcbd65086f13bce1fea4a5",
@@ -457,6 +497,14 @@
       "used_in": [
         "slides/ef-fits-3.html"
       ]
+    },
+    {
+      "blob": "/_blob/e3da9179c9258138372ab71ba6e7904e",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-world.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 17; copied from the 'Corneal Imaging System' paper-presentation deck"
     },
     {
       "blob": "/_blob/e838e4efed2e6f0c7513bb74fae06e68",

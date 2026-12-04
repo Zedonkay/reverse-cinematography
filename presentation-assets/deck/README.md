@@ -1,6 +1,6 @@
 # Reverse Cinematography slide deck (source)
 
-Source of the Claude slide-deck artifact (39 slides, 1920×1080).
+Source of the Claude slide-deck artifact (43 slides, 1920×1080).
 
 - `project/deck.json` – slide order, sections, format
 - `project/deck.css` – shared styles (beige #F5F3EE, navy #131C26, blue #2E6DB4; Source Serif 4 / Inter)
