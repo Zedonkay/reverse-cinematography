@@ -28,9 +28,11 @@ def publish(refresh, require_complete_report):
     if require_complete_report:
         status = json.loads((BUNDLE / 'data/status.json').read_text())
         report = json.loads((BUNDLE / 'report/edition.json').read_text())
-        if (status['lighting_runs']['scored'] != 66 or report['completed_lighting_runs'] != 66
-                or status['demos']['direction_models'] != 55 or report['direction_checkpoints'] != 55):
-            raise ValueError('Publish requires all 66 scored lighting arms and all 55 direction checkpoints in the gallery.')
+        runs = status['lighting_runs']
+        directions = status['demos']['direction_models']
+        if (runs['scored'] != runs['planned'] or report['completed_lighting_runs'] != runs['planned']
+                or directions != report['direction_checkpoints']):
+            raise ValueError('Publish requires the complete scored matrix and matching report and direction gallery.')
     subprocess.run([sys.executable, str(BUNDLE / 'tools/verify_archive.py')], check=True)
     current = remote_head()
     if refresh:

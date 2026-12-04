@@ -14,6 +14,17 @@ svg, img { display: block; max-width: 100%; margin: 13px auto 0; }
 img { background: #17222d; }
 #hdrImage { width: 100%; }
 #depthImage { width: 72%; image-rendering: pixelated; }
+.comparison { background: white; border: 1px solid #ccd6df; border-radius: 7px; padding: 17px; margin: 22px 0; }
+.comparison-controls { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 12px; }
+.comparison-controls div:first-child { flex: 0 1 360px; }
+.panels { margin-top: 12px; }
+.comparison-scroll { overflow-x: auto; }
+.comparison table { width: 100%; min-width: 650px; border-collapse: collapse; table-layout: fixed; }
+.comparison th, .comparison td { padding: 10px; text-align: left; border-bottom: 1px solid #ccd6df; vertical-align: top; }
+.comparison th:first-child { width: 17%; }
+.comparison p { margin: 4px 0; }
+.comparison-angle { font-variant-numeric: tabular-nums; }
+.comparison img { width: 100%; aspect-ratio: 2; margin: 8px 0 0; }
 [hidden] { display: none; }
 svg line, svg rect { fill: none; stroke: #8ca0b3; }
 svg circle { fill: #b94c29; }

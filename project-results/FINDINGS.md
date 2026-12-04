@@ -2,12 +2,26 @@
 
 The strongest tested benefit is single-lamp direction in calibrated, near-frontal FaceOLAT portraits. Two recovered eye charts improved the frozen model across most new identities. The same model's advantage weakened at other camera positions and reversed on a small independent capture rig. In the matched HDR benchmark, better peak direction and better relighting predictions were separate outcomes.
 
+## Same exposures, three inputs
+
+The eyes-only arms see two independent corneal RGB reconstructions. Frozen DINOv3 trains a separate task head for each input, and standalone DeiT trains a separate model end to end for each input. All 72 FaceOLAT lighting arms have held-out results. Following the input order portrait only, eyes only, and portrait plus eyes:
+
+| Test | Frozen DINOv3 | Standalone DeiT |
+| --- | ---: | ---: |
+| Expanded measured lamp, primary-camera median | 13.34° / 18.75° / 9.48° | 14.19° / 24.24° / 15.06° |
+| Expanded mixed lighting, primary-camera median | 17.23° / 31.25° / 14.99° | 17.40° / 44.57° / 19.92° |
+| Matched direction, pooled mean | 47.71° / 45.14° / 44.59° | 49.46° / 48.42° / 46.21° |
+| Matched HDR decoded peak, pooled mean | 44.13° / 55.87° / 42.16° | 48.11° / 52.70° / 43.51° |
+| Expanded BecomingLit, person-weighted mean | 18.31° / 42.44° / 22.11° | 37.26° / 78.76° / 39.08° |
+
+Lower is better. The matched direction and HDR models use the same 7,118 exposures. Map and relighting-probe rankings depend on the training regime and metric. The BecomingLit comparison uses the same 20 exposures from five people. The qualitative film gallery includes all six lighting combinations where corneal fits are usable, covering 19 of 24 stills. [Complete three-input metrics](data/three-input-comparison.json) · [Film gallery](demos/index.html) · [Older eyes-only scores](data/experiments/eyes-only-follow-up.json)
+
 ## RQ1 When the two recovered eyes help direction
 
 - **Measured single lamp.** The expanded frozen portrait model reached 13.34° median primary-view error. Adding the independently extracted left and right RGB recovered views reduced this to 9.48°. Mean person-weighted paired gain was 4.76° [3.09°, 6.81°] with improvement in 19 of 21 test identities. In 16 test identities new to the expanded cohort the gain was 4.98° [2.92°, 7.50°], with 14 improving. [Paired expanded results](data/faceolat/training-full/paired-lighting-gains.json)
 - **Camera variation.** The pooled alternate-camera gain was 0.61° [−0.74°, 1.96°]. The separate estimates were −0.28° on Cam08, +2.40° on Cam38 and −2.62° on Cam39. Paired subjects and camera records allow the subgroup comparisons to be reproduced. [Per-exposure direct errors](data/faceolat/training-full/direct/scores.json.gz)
 - **Mixed ambient and added lamp.** For independent fusion, frozen pooled primary error went from 17.23° to 14.99°. The paired gain was 3.13° [0.82°, 5.92°]. The 16-person confirmation result was smaller and its interval included zero. The scratch fusion pair was worse on the primary view, 19.92° versus 17.40°. Fixed-depth frozen fusion had the lowest pooled mixed primary median at 14.37°. [Per-exposure mixed errors](data/faceolat/training-full/mixed/scores.json.gz)
-- **Training length.** The matched tasks used 120 epochs frozen and 300 standalone with an effective batch of 256. The scratch fusion matched direction checkpoint selected on validation was epoch 21 and the matched HDR checkpoint was epoch 96. Late training increased direction validation error. The run index records the evidence cutoff for the last expanded standalone direct arm. [Validation curves](data/figure_inputs/training.json) · [Run ledger](data/faceolat/run-index.json)
+- **Training length.** The matched tasks used 120 epochs frozen and 300 standalone with an effective batch of 256. The scratch fusion matched direction checkpoint selected on validation was epoch 21 and the matched HDR checkpoint was epoch 96. Late training increased direction validation error. The standalone eyes-only schedule reached 300 epochs on all six tasks. [Validation curves](data/figure_inputs/training.json) · [Run ledger](data/faceolat/run-index.json)
 
 ## RQ2 Does the gain extend to dense HDR
 

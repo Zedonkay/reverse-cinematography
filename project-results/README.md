@@ -1,6 +1,6 @@
 # Reverse Cinematography Project Results
 
-This archive collects the evidence for when recovered corneal RGB helps predict lighting and scene structure. It includes the reported findings, the complete 66-arm FaceOLAT run inventory, saved test errors and training histories, portable model-output demos on 24 film stills, and the data and Python code behind the quantitative figures.
+This archive collects the evidence for when recovered corneal RGB helps predict lighting and scene structure. It includes the reported findings, the complete 72-arm FaceOLAT run inventory, saved test errors and training histories, portable model-output demos on 24 film stills, and the data and Python code behind the quantitative figures.
 
 [Expanded SIGGRAPH report](report/corneal-imaging-siggraph-report.pdf) · [Evidence cutoff and run status](data/status.json) · [Scientific findings](FINDINGS.md) · [Film gallery](demos/index.html) · [File manifest](data/files.json)
 
@@ -9,16 +9,17 @@ This archive collects the evidence for when recovered corneal RGB helps predict 
 | Need | Destination |
 | --- | --- |
 | Read or edit the full paper | [SIGGRAPH report](report/corneal-imaging-siggraph-report.pdf) and [LaTeX source](report/paper.tex) |
+| Compare portrait, recovered eyes, and fusion in both regimes | [Three-input score table](data/three-input-comparison.json) and [report results](report/corneal-imaging-siggraph-report.pdf) |
 | Compare all FaceOLAT arms | [Run index](data/faceolat/run-index.json) and [per-arm scores, protocols, and histories](data/faceolat/) |
 | Recompute paired test results | [First and expanded direct and mixed runs](data/faceolat/), [matched direction and HDR](data/faceolat/training-hdr/), [score file format](#data-formats) |
 | Check the clean external transfer | [BecomingLit paired output for 20 exposures](data/becominglit/paired-transfer.json) |
-| Inspect earlier experiments | [Experiment catalog](data/experiments/catalog.json) and [archived result records](data/experiments/) |
+| Inspect earlier experiments | [Experiment catalog](data/experiments/catalog.json) and [archived result records](data/experiments/) and [eyes-only follow-up](data/experiments/eyes-only-follow-up.json) |
 | Compare film models on the same still | [Portable gallery](demos/index.html) and [per-still predictions](demos/predictions.json) |
 | Inspect EyeNeRF reconstruction on a released sequence and film stills | [EyeNeRF RGB and estimated depth](eyenerf/README.md) |
 | Update the private class slideshow | [Prepared asset bundle](../presentation-assets/reverse-cinematography-presentation-handoff.zip) and [editing prompt](../docs/SLIDESHOW_EDIT_PROMPT.md) |
 | Rebuild a figure | [Figure source index](#figure-source-index) and [plotting script](figures/reproduce.py) |
 
-Open the film gallery from a local checkout. The direction selector exposes every available checkpoint for each still and the earlier direction estimates. The HDR selector includes exposure previews and downloadable relative RGB with footprint alpha. The scene selector provides numeric depth and its support mask. Source credits link to the still providers. The saved estimates are qualitative. The gallery includes a source-credit link in place of the original film frame.
+Open the film gallery from a local checkout. The side-by-side view pairs portrait-only, eyes-only, and fused direction and HDR results by still in two rows, frozen DINOv3 and standalone DeiT. It retains portrait-only direction estimates on the five stills with no qualified binocular fit. HDR maps use the shared optical footprint and are available on the 19 qualified stills. The direction selector exposes every available checkpoint for each still and the earlier direction estimates. The HDR selector includes exposure previews and downloadable relative RGB with footprint alpha. The scene selector provides numeric depth and its support mask. Source credits link to the still providers. The saved estimates are qualitative. The gallery includes a source-credit link in place of the original film frame.
 
 ## Data formats
 
@@ -53,7 +54,7 @@ The plot script uses the included data only. Scores, plotted coordinates and int
 | [Native sampling and glint detection](figures/sampling.png) | [POLAR counts and EyeNeRF angular sensitivity](data/figure_inputs/sampling.json) |
 | [Stereo matching](figures/stereo.png) | [POLAR correspondences, search ranks and camera measurements](data/figure_inputs/stereo.json) |
 | [Depth ambiguity](figures/depth-ambiguity.png) | [First pair of synthetic test inputs, masks and metric depth](data/figure_inputs/depth-ambiguity-test-pair.json.gz) |
-| [Held-out model HDR maps](figures/held-out-model-hdr.png) | [Three model estimates and their evaluation masks](data/figure_inputs/held-out-model-radiance.json.gz) |
+| [Held-out model HDR maps](figures/held-out-model-hdr.png) | [Six model estimates and their common evaluation footprint](data/figure_inputs/held-out-model-radiance.json.gz) |
 | [Native EyeNeRF coverage](figures/eyenerf-coverage.png) | [Recorded capture coverage](data/figure_inputs/eyenerf-stereo-coverage.json) and [native resolution summary](data/figure_inputs/sampling.json) |
 | EyeNeRF novel views from a [released sequence](eyenerf/capture-6-full.png) and [single film stills](eyenerf/film-comparison.png) | [Capture replay settings](eyenerf/capture-6.json) and [per-still renders](eyenerf/film/index.json) |
 | Film directions, [same-exposure HDR](figures/film-same-exposure-hdr.png) and [scene prediction](figures/film-scene-depth-modes.png) | [Prediction index and per-still assets](demos/) |
@@ -61,7 +62,7 @@ The plot script uses the included data only. Scores, plotted coordinates and int
 
 ## Full local reports and demonstrations
 
-The eyes-only follow-up holds the test exposures fixed across portrait only, reconstructed eyes only, and fusion. Its [workstation runner](../scripts/faceolat_parity.py) refreshes the per-arm scores, BecomingLit transfer test, and direction and HDR film galleries as checkpoints score.
+The eyes-only follow-up holds the test exposures fixed across portrait only, two independently reconstructed corneal RGB views only, and their fusion. The released gallery has 60 direction checkpoints, 12 HDR checkpoints, 1,190 direction estimates, and 228 HDR maps across 24 film stills. Its [workstation runner](../scripts/faceolat_parity.py) refreshes the per-arm scores, BecomingLit transfer test, and direction and HDR film galleries as checkpoints score.
 
 The SIGGRAPH paper includes the research questions, complete scored-run tables, dataset and training protocols, detailed findings, limitations, and a roster of all 24 film stills. RQ5 presents novel-view scene reconstruction with EyeNeRF on a released sequence and a single-exposure film adaptation. The archive edition uses measured or predicted outputs for the figures. To rebuild its PDF, run `latexmk -pdf -outdir=/tmp/corneal-imaging-siggraph paper.tex` from `report/` with a TeX installation that includes the ACM class dependencies.
 
@@ -75,4 +76,4 @@ To refresh the archive from the original workstation environment:
 work/real-data-pilot/env/bin/python project-results/tools/build_archive.py --local
 ```
 
-The command is run from the repository root. It refreshes scores, demos, plots and hashes. After all 66 held-out evaluations and all 55 direction-checkpoint demos are present, `python project-results/tools/export_siggraph.py --expected 66` refreshes the two SIGGRAPH editions. Git history identifies the cutoff of each pushed snapshot.
+Run the command above from the repository root to rebuild the base snapshot from workstation artifacts. To promote the completed parity runs, use `python project-results/tools/update_eyes_only.py PATH_TO_FOLLOW_UP` on the follow-up output directory, regenerate the portable figures and copy the updated report figures into `report/figures/`. Run `python project-results/tools/export_siggraph.py --portable --expected 72` to rebuild the checked-in edition and manifest, and `python project-results/tools/verify_archive.py` to verify the archive. Git history identifies each snapshot.

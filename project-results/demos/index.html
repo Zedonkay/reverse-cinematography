@@ -18,14 +18,35 @@
 <section class="selector">
   <label for="shot">Film still</label>
   <select id="shot"></select>
-  <label for="lightingInput">Lighting model input</label>
+  <p id="credit"></p>
+</section>
+<section class="comparison" aria-labelledby="comparisonTitle">
+  <h2 id="comparisonTitle">Compare all three lighting inputs</h2>
+  <div class="comparison-controls">
+    <div><label for="directionTask">Direction checkpoint task</label><select id="directionTask"></select></div>
+    <div><label for="exposure">HDR display exposure</label>
+      <select id="exposure">
+        <option value="-4">−4 stops</option><option value="-2">−2 stops</option>
+        <option value="+0" selected>0 stops</option><option value="+2">+2 stops</option><option value="+4">+4 stops</option>
+      </select>
+    </div>
+  </div>
+  <div class="comparison-scroll" tabindex="0" aria-label="Side-by-side comparison">
+    <table>
+      <thead><tr><th scope="col">Training regime</th><th scope="col">Portrait only</th>
+        <th scope="col">Reconstructed eyes only</th><th scope="col">Portrait + eyes</th></tr></thead>
+      <tbody id="comparisonRows"></tbody>
+    </table>
+  </div>
+</section>
+<section class="selector">
+  <label for="lightingInput">Filter individual lighting checkpoints by input</label>
   <select id="lightingInput">
     <option value="all">All inputs</option>
     <option value="portrait">Portrait only</option>
     <option value="eyes">Reconstructed eyes only</option>
     <option value="combined">Portrait + reconstructed eyes</option>
   </select>
-  <p id="credit"></p>
 </section>
 <div class="panels">
   <section>
@@ -44,11 +65,6 @@
     <h2>HDR lighting</h2>
     <label for="hdr">Checkpoint</label>
     <select id="hdr"></select>
-    <label for="exposure">Display exposure</label>
-    <select id="exposure">
-      <option value="-4">−4 stops</option><option value="-2">−2 stops</option>
-      <option value="+0" selected>0 stops</option><option value="+2">+2 stops</option><option value="+4">+4 stops</option>
-    </select>
     <img id="hdrImage" alt="Spherical camera-frame HDR model prediction">
     <p id="hdrInfo" class="result" aria-live="polite"></p>
   </section>

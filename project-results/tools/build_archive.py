@@ -237,7 +237,8 @@ def manifest():
     for path in sorted(OUT.rglob('*')):
         rel = path.relative_to(OUT)
         if (not path.is_file() or 'local' in rel.parts or '__pycache__' in rel.parts
-                or rel.as_posix() == 'data/files.json' or rel.parts[0] not in ('figures', 'demos', 'data', 'report')):
+                or rel.as_posix() == 'data/files.json'
+                or rel.parts[0] not in ('figures', 'demos', 'data', 'report', 'eyenerf')):
             continue
         records.append({'file': str(rel), 'bytes': path.stat().st_size, 'sha256': sha256(path.read_bytes()).hexdigest()})
     write(DATA / 'files.json', records)

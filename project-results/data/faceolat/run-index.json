@@ -113,6 +113,17 @@
     "cohort": "training-v1",
     "task": "direct",
     "regime": "scratch",
+    "arm": "eyes",
+    "status": "scored",
+    "protocol": "data/faceolat/training-v1/direct/runs/scratch/eyes/protocol.json",
+    "history": "data/faceolat/training-v1/direct/runs/scratch/eyes/history.json",
+    "saved_epochs": 300,
+    "test_report": "data/faceolat/training-v1/direct/runs/scratch/eyes/test-report.json"
+  },
+  {
+    "cohort": "training-v1",
+    "task": "direct",
+    "regime": "scratch",
     "arm": "combined",
     "status": "scored",
     "protocol": "data/faceolat/training-v1/direct/runs/scratch/combined/protocol.json",
@@ -229,6 +240,17 @@
     "history": "data/faceolat/training-v1/mixed/runs/scratch/portrait/history.json",
     "saved_epochs": 300,
     "test_report": "data/faceolat/training-v1/mixed/runs/scratch/portrait/test-report.json"
+  },
+  {
+    "cohort": "training-v1",
+    "task": "mixed",
+    "regime": "scratch",
+    "arm": "eyes",
+    "status": "scored",
+    "protocol": "data/faceolat/training-v1/mixed/runs/scratch/eyes/protocol.json",
+    "history": "data/faceolat/training-v1/mixed/runs/scratch/eyes/history.json",
+    "saved_epochs": 300,
+    "test_report": "data/faceolat/training-v1/mixed/runs/scratch/eyes/test-report.json"
   },
   {
     "cohort": "training-v1",
@@ -355,6 +377,17 @@
     "cohort": "training-full",
     "task": "direct",
     "regime": "scratch",
+    "arm": "eyes",
+    "status": "scored",
+    "protocol": "data/faceolat/training-full/direct/runs/scratch/eyes/protocol.json",
+    "history": "data/faceolat/training-full/direct/runs/scratch/eyes/history.json",
+    "saved_epochs": 300,
+    "test_report": "data/faceolat/training-full/direct/runs/scratch/eyes/test-report.json"
+  },
+  {
+    "cohort": "training-full",
+    "task": "direct",
+    "regime": "scratch",
     "arm": "combined",
     "status": "scored",
     "protocol": "data/faceolat/training-full/direct/runs/scratch/combined/protocol.json",
@@ -471,6 +504,17 @@
     "history": "data/faceolat/training-full/mixed/runs/scratch/portrait/history.json",
     "saved_epochs": 300,
     "test_report": "data/faceolat/training-full/mixed/runs/scratch/portrait/test-report.json"
+  },
+  {
+    "cohort": "training-full",
+    "task": "mixed",
+    "regime": "scratch",
+    "arm": "eyes",
+    "status": "scored",
+    "protocol": "data/faceolat/training-full/mixed/runs/scratch/eyes/protocol.json",
+    "history": "data/faceolat/training-full/mixed/runs/scratch/eyes/history.json",
+    "saved_epochs": 300,
+    "test_report": "data/faceolat/training-full/mixed/runs/scratch/eyes/test-report.json"
   },
   {
     "cohort": "training-full",
@@ -597,6 +641,17 @@
     "cohort": "training-hdr",
     "task": "direction",
     "regime": "scratch",
+    "arm": "eyes",
+    "status": "scored",
+    "protocol": "data/faceolat/training-hdr/direction/runs/scratch/eyes/protocol.json",
+    "history": "data/faceolat/training-hdr/direction/runs/scratch/eyes/history.json",
+    "saved_epochs": 300,
+    "test_report": "data/faceolat/training-hdr/direction/runs/scratch/eyes/test-report.json"
+  },
+  {
+    "cohort": "training-hdr",
+    "task": "direction",
+    "regime": "scratch",
     "arm": "combined",
     "status": "scored",
     "protocol": "data/faceolat/training-hdr/direction/runs/scratch/combined/protocol.json",
@@ -713,6 +768,17 @@
     "history": "data/faceolat/training-hdr/hdr/runs/scratch/portrait/history.json",
     "saved_epochs": 300,
     "test_report": "data/faceolat/training-hdr/hdr/runs/scratch/portrait/test-report.json"
+  },
+  {
+    "cohort": "training-hdr",
+    "task": "hdr",
+    "regime": "scratch",
+    "arm": "eyes",
+    "status": "scored",
+    "protocol": "data/faceolat/training-hdr/hdr/runs/scratch/eyes/protocol.json",
+    "history": "data/faceolat/training-hdr/hdr/runs/scratch/eyes/history.json",
+    "saved_epochs": 300,
+    "test_report": "data/faceolat/training-hdr/hdr/runs/scratch/eyes/test-report.json"
   },
   {
     "cohort": "training-hdr",

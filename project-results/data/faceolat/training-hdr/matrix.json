@@ -244,8 +244,26 @@
       "task": "hdr",
       "architecture": "deit-tiny-16",
       "training_regime": "scratch",
+      "imaging_system": "eyes",
+      "output": "runs/hdr/scratch/eyes",
+      "effective_batch": 256,
+      "epochs": 300
+    },
+    {
+      "task": "hdr",
+      "architecture": "deit-tiny-16",
+      "training_regime": "scratch",
       "imaging_system": "combined",
       "output": "runs/hdr/scratch/combined",
+      "effective_batch": 256,
+      "epochs": 300
+    },
+    {
+      "task": "direction",
+      "architecture": "deit-tiny-16",
+      "training_regime": "scratch",
+      "imaging_system": "eyes",
+      "output": "runs/direction/scratch/eyes",
       "effective_batch": 256,
       "epochs": 300
     },

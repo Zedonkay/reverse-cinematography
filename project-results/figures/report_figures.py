@@ -88,16 +88,21 @@ def film_catalog(ordered):
 
 def representative(film):
     examples = [film[k] for k in ('in-the-mood-for-love--primary', 'apocalypse-now--primary')]
-    inputs = (('frozen/portrait', 'Portrait only'), ('frozen/eyes', 'Eyes only'),
-              ('frozen/combined', 'Independent fusion'), ('frozen/epipolar-combined', 'Epipolar fusion'))
-    fig, axes = plt.subplots(2, len(inputs), figsize=(10.0, 4.05))
-    for i, (row, shot) in enumerate(zip(axes, examples, strict=True)):
-        for j, (ax, (mode, label)) in enumerate(zip(row, inputs, strict=True)):
-            preview(ax, hdr(shot, mode), label if i == 0 else '')
-            if j == 0:
-                ax.text(-.03, .5, shot['title'], transform=ax.transAxes, ha='right', va='center',
-                        fontsize=9, rotation=90, color=BG)
-    fig.subplots_adjust(left=.08, right=.99, top=.93, bottom=.04, hspace=.15, wspace=.13)
+    inputs = (('portrait', 'Portrait only'), ('eyes', 'Eyes only'), ('combined', 'Portrait + eyes'))
+    regimes = (('frozen', 'Frozen DINOv3'), ('scratch', 'Standalone DeiT'))
+    fig, axes = plt.subplots(4, 3, figsize=(9.35, 7.35))
+    for i, shot in enumerate(examples):
+        for j, (regime, title) in enumerate(regimes):
+            for k, (mode, label) in enumerate(inputs):
+                ax = axes[2 * i + j, k]
+                preview(ax, hdr(shot, f'{regime}/{mode}'), label if i == j == 0 else '')
+                if k == 0:
+                    ax.text(-.04, .5, title, transform=ax.transAxes, ha='right', va='center',
+                            fontsize=9, color=BG)
+        axes[2 * i, 1].text(.5, 1.36 if i == 0 else 1.11, shot['title'],
+                            transform=axes[2 * i, 1].transAxes, ha='center', va='bottom',
+                            fontsize=11, fontweight='semibold', color=BG)
+    fig.subplots_adjust(left=.14, right=.99, top=.88, bottom=.025, hspace=.30, wspace=.12)
     save(fig, 'film-same-exposure-hdr')
 
     fig, axes = plt.subplots(2, 3, figsize=(7.65, 4.8))

@@ -46,16 +46,16 @@ Largest gains appear in peak direction for independent fusion. Map effects are m
 Training histories with early best epochs and higher late validation error, especially for peak direction.}
 \ifarchiveedition
 \appendixfigure{fig:heldouthdr}{\plot{held-out-model-hdr.png}{.92}}{
-Three model outputs from one shared HDR test case. All use the same exposure, camera, footprint and preview transfer function. Gray is outside the common evaluation footprint. The complete study also scores a reference map under this same mask.}{
-Predicted HDR from a portrait-only model, independent recovered eyes with the portrait, and epipolar eyes with the portrait.}
+Six model outputs from one shared HDR test case. Rows compare frozen DINOv3 and standalone DeiT. Columns show portrait only, eyes only, and their fusion. All use the same exposure, camera, footprint and preview transfer function. Gray is outside the common evaluation footprint. The complete study also scores a reference map under this same mask.}{
+Six matched relative HDR maps with identical exposure and mask.}
 \else
 \appendixfigure{fig:heldouthdr}{\plot{benchmark-hdr.png}{.79}}{Example from the shared HDR test set. The reference and three predictions use the same exposure, camera, footprint, and preview transfer function. Gray is outside the common evaluation footprint. The example is the first test exposure exported by each run.}{
 Laval reference beside portrait-only, independent-eye fusion, and epipolar-eye fusion predictions on one matched example.}
 \fi
 
 \clearpage
-\appendixfigure{fig:external}{\plot{external.png}{.94}}{Measured cross-rig transfer to BecomingLit. Thin lines join portrait and fusion errors for each person on exactly the same evaluated exposure set. The dark line is the five-person mean.}{
-Three paired panels show gains for earlier scratch fusion and predominantly losses for frozen fusion.}
+\appendixfigure{fig:external}{\plot{external.png}{.94}}{Measured cross-rig transfer to BecomingLit. Thin lines show portrait-only, eyes-only, and fusion errors for each person on the same exposures. The dark line is the five-person mean.}{
+Four panels show the first and expanded cohorts for frozen DINOv3 and standalone DeiT.}
 \appendixfigure{fig:weak}{\plot{weakfill.png}{.92}}{Unknown-source recovery for the three scored extended POLAR folds. Strict recovery localizes both true lights within 15\degmark{} at a descriptively matched 10\% false-alarm rate.}{
 Grouped bars report held-out joint source recovery by fold and input.}
 
@@ -73,8 +73,8 @@ A grid shows near and far cases with identical left views and different right vi
 \clearpage
 \ifarchiveedition
 \appendixfigure{fig:films}{\plot{film-same-exposure-hdr.png}{1}}{
-Relative HDR predictions on the two revised film selections. Rows are \emph{In the Mood for Love} and \emph{Apocalypse Now}. Columns compare the frozen portrait, independent-eye fusion and epipolar-eye fusion models at identical preview exposure.}{
-Six RGB environment predictions, comparing the same three model inputs on two stills.}
+Relative HDR predictions on the two revised film selections. Each still has a frozen DINOv3 row and a standalone DeiT row. Columns compare portrait only, eyes only, and their fusion at identical preview exposure.}{
+Twelve RGB environment predictions on two stills.}
 \else
 \appendixfigure{fig:films}{\plot{replacement-stills.png}{1}}{Film stills and reconstructed eye RGB. \emph{In the Mood for Love} is credited to Janus Films and \emph{Apocalypse Now} to FilmGrab. Separated left and right charts show observed angular samples with a common two-stop display lift.}{
 Portrait crops for both films next to the measured angular RGB for both eyes.}

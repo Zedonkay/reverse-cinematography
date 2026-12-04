@@ -35,7 +35,18 @@ def checked(path):
 def report_scores():
     index = read(DATA / 'faceolat/run-index.json')
     status = read(DATA / 'status.json')
-    assert len(index) == status['lighting_runs']['planned'] == 66
+    assert len(index) == status['lighting_runs']['planned'] == status['lighting_runs']['scored'] == 72
+    assert Counter((r['cohort'], r['task']) for r in index) == {
+        ('training-v1', 'direct'): 12, ('training-v1', 'mixed'): 12,
+        ('training-full', 'direct'): 12, ('training-full', 'mixed'): 12,
+        ('training-hdr', 'direction'): 12, ('training-hdr', 'hdr'): 12,
+    }
+    eyes_only = [r for r in index if (r['regime'], r['arm']) == ('scratch', 'eyes')]
+    assert len(eyes_only) == 6
+    for run in eyes_only:
+        assert run['status'] == 'scored' and run['saved_epochs'] == 300
+        history = read(checked(ROOT / run['history']))
+        assert len(history) == history[-1]['epoch'] == 300
     assert Counter(r['status'] for r in index)['scored'] == status['lighting_runs']['scored']
     base = DATA / 'faceolat'
     for folder in sorted(base.glob('*/*/scores.json.gz')):
@@ -61,13 +72,34 @@ def report_scores():
     assert len(transfer['exposures']) == 20
     assert len({row['person'] for row in transfer['exposures']}) == 5
     assert all('frame' not in row and 'capture_sha256' not in row for row in transfer['exposures'])
+    table = read(checked(DATA / 'three-input-comparison.json'))
+    assert table['inputs'] == ['portrait', 'eyes', 'combined']
+    assert table['regimes'] == ['frozen', 'scratch'] and len(table['metrics']) == 12
+    for row in table['metrics']:
+        for regime in table['regimes']:
+            assert set(row['values'][regime]) == set(table['inputs'])
+            assert all(math.isfinite(value) for value in row['values'][regime].values())
+    example = read(checked(DATA / 'figure_inputs/held-out-model-radiance.json.gz'))
+    assert set(example) == {f'{regime}/{arm}' for regime in table['regimes'] for arm in table['inputs']}
     return status
 
 
 def demo_assets(status):
     manifest = read(DEMO / 'predictions.json')
     film = manifest['stills']
-    assert len(film) == status['demos']['stills']
+    assert len(film) == status['demos']['stills'] == 24
+    assert len(manifest['models']) == status['demos']['direction_models'] == 60
+    hdr = {mode for row in film.values() for mode in row['hdr']}
+    assert len(hdr) == status['demos']['hdr_models'] == 12
+    tasks = {key.rsplit('/', 2)[0] for key in manifest['models']}
+    for regime in ('frozen', 'scratch'):
+        for arm in ('portrait', 'eyes', 'combined'):
+            mode = f'{regime}/{arm}'
+            eligible = 24 if arm == 'portrait' else 19
+            assert sum(mode in row['hdr'] for row in film.values()) == 19
+            for task in tasks:
+                key = f'{task}/{mode}'
+                assert sum(key in row['directions'] for row in film.values()) == eligible
     assert sum(len(row['directions']) for row in film.values()) == status['demos']['direction_predictions']
     assert sum(len(row['hdr']) for row in film.values()) == status['demos']['hdr_maps']
     assert sum(len(row['scene']) for row in film.values()) == status['demos']['scene_maps']
@@ -148,9 +180,10 @@ def report_edition(status):
     record = read(metadata)
     runs = status['lighting_runs']
     assert record['completed_lighting_runs'] == runs['scored']
-    assert record['planned_lighting_runs'] == runs['planned'] == 66
+    assert record['planned_lighting_runs'] == runs['planned'] == 72
     assert record['stills'] == status['demos']['stills'] == 24
-    assert record['direction_checkpoints'] == status['demos']['direction_models']
+    assert record['direction_checkpoints'] == status['demos']['direction_models'] == 60
+    assert record['hdr_checkpoints'] == status['demos']['hdr_models'] == 12
     if 'eyenerf_film_fits' in record:
         eye = ROOT / 'eyenerf'
         index = read(eye / 'film/index.json')
@@ -167,10 +200,12 @@ def report_edition(status):
     extracted = subprocess.run(['/usr/bin/pdftotext', '-raw', str(pdf), '-'], check=True,
                                capture_output=True, text=True).stdout
     assert int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)) == record['pages'] >= 20
-    assert f'{runs["scored"]} of 66 lighting arms' in extracted
-    assert 'Complete film demonstration roster' in extracted
+    text = ' '.join(extracted.split())
+    assert f'{runs["scored"]} of {runs["planned"]} lighting arms' in text
+    assert '60 direction checkpoints' in text and '12 HDR checkpoints' in text
+    assert 'Three-input comparison' in text
+    assert 'Complete film demonstration roster' in text
     if 'eyenerf_film_fits' in record:
-        text = ' '.join(extracted.split())
         assert 'RQ5 Novel-view scene rendering from corneal reflections' in text
         assert f"rendered {record['eyenerf_film_fits']} of the {record['stills']} stills" in text
 

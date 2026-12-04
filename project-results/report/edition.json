@@ -1,12 +1,12 @@
 {
   "edition": "Archive edition with portable model-output and quantitative figures",
-  "completed_lighting_runs": 66,
-  "planned_lighting_runs": 66,
+  "completed_lighting_runs": 72,
+  "planned_lighting_runs": 72,
   "stills": 24,
-  "direction_checkpoints": 55,
+  "direction_checkpoints": 60,
   "eyenerf_film_fits": 18,
   "eyenerf_film_titles": 12,
-  "pages": 25,
+  "pages": 26,
   "source_files": [
     "ACM-README",
     "ACM-Reference-Format.bst",
@@ -17,6 +17,7 @@
     "demo-index.tex",
     "extended-methods.tex",
     "extended-results.tex",
+    "figures.tex",
     "figures/camera.png",
     "figures/capture-6-full.png",
     "figures/catadioptric-rays.png",
@@ -35,12 +36,13 @@
     "figures/stereo.png",
     "figures/training.png",
     "figures/weakfill.png",
-    "figures.tex",
     "generated/extended-tables.tex",
     "generated/film-table.tex",
     "generated/status.tex",
     "generated/tables.tex",
+    "generated/three-inputs.tex",
     "paper.tex",
     "references.bib"
-  ]
+  ],
+  "hdr_checkpoints": 12
 }

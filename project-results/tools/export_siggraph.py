@@ -3,6 +3,7 @@
 import argparse
 import importlib.util
 import json
+import re
 from pathlib import Path
 from shutil import copy2
 import subprocess
@@ -102,10 +103,57 @@ def export(expected):
         destination.parent.mkdir(parents=True, exist_ok=True)
         copy2(source, destination)
     manifest()
-    print(f'Archive edition ready at {dest}. A verified build records {completed}/66 scored runs.')
+    print(f'Archive edition ready at {dest}. A verified build records {completed}/{planned} scored runs.')
 
+
+def rebuild_portable(expected):
+    """Compile the editable archive edition without the workstation media tree."""
+    status = json.loads((OUT / 'data/status.json').read_text())
+    completed = status['lighting_runs']['scored']
+    planned = status['lighting_runs']['planned']
+    if (completed, planned) != (expected, expected):
+        raise ValueError(f'Expected {expected}/{expected} scored arms; found {completed}/{planned}.')
+    dest = REPORT / PDF_NAME
+    edition = REPORT / 'edition.json'
+    metadata = json.loads(edition.read_text())
+    sources = sorted(str(path.relative_to(REPORT)) for path in REPORT.rglob('*')
+                     if path.is_file() and path not in {edition, dest})
+    with TemporaryDirectory(prefix='rc-portable-siggraph-') as temp:
+        command = ['/usr/bin/latexmk', '-pdf', '-interaction=nonstopmode', '-halt-on-error',
+                   '-file-line-error', f'-outdir={temp}', 'paper.tex']
+        result = subprocess.run(command, cwd=REPORT, stdout=subprocess.PIPE,
+                                stderr=subprocess.STDOUT, text=True)
+        if result.returncode:
+            raise RuntimeError(result.stdout)
+        log = (Path(temp) / 'paper.log').read_text()
+        problems = [line for line in log.splitlines()
+                    if re.search(r'Overfull |undefined (references|citations)|LaTeX Warning: (Reference|Citation)', line)]
+        if problems:
+            raise ValueError('Portable report layout or references need attention:\n' + '\n'.join(problems))
+        pdf = Path(temp) / 'paper.pdf'
+        info = subprocess.check_output(['/usr/bin/pdfinfo', str(pdf)], text=True)
+        pdf_text = subprocess.check_output(['/usr/bin/pdftotext', '-raw', str(pdf), '-'], text=True)
+        words = ' '.join(pdf_text.split())
+        demos = status['demos']
+        evidence = (f'{completed} of {planned} lighting arms', f'{demos["direction_models"]} direction checkpoints',
+                    f'{demos["hdr_models"]} HDR checkpoints', 'Three-input comparison')
+        if any(item not in words for item in evidence):
+            raise ValueError(f'Report evidence does not match the portable archive: {evidence}')
+        staged = dest.with_suffix('.tmp')
+        copy2(pdf, staged)
+        staged.replace(dest)
+        metadata.update(completed_lighting_runs=completed, planned_lighting_runs=planned,
+                        stills=demos['stills'], direction_checkpoints=demos['direction_models'],
+                        hdr_checkpoints=demos['hdr_models'],
+                        pages=int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)), source_files=sources)
+        edition.write_text(json.dumps(metadata, indent=2) + '\n')
+    manifest()
+    print(f'Rebuilt {metadata["pages"]} portable pages with {completed}/{planned} scored arms.')
 
 if __name__ == '__main__':
     arg = argparse.ArgumentParser()
     arg.add_argument('--expected', type=int, required=True)
-    export(arg.parse_args().expected)
+    arg.add_argument('--portable', action='store_true', help='Compile the checked-in editable sources.')
+    args = arg.parse_args()
+    build = rebuild_portable if args.portable else export
+    build(args.expected)

@@ -261,19 +261,24 @@ def depth_pair():
 
 def model_hdr():
     samples = read(DATA / 'held-out-model-radiance.json.gz')
-    inputs = [(mode, label) for mode, label in (('portrait', 'Portrait only'), ('eyes', 'Eyes only'),
-                                                ('combined', 'Independent fusion'),
-                                                ('epipolar-combined', 'Epipolar fusion')) if mode in samples]
-    fig, axes = plt.subplots(1, len(inputs), figsize=(2.67 * len(inputs), 2.25), squeeze=False)
-    for ax, (mode, label) in zip(axes[0], inputs, strict=True):
-        sample = samples[mode]
-        raw = np.asarray(sample['estimate']) * .18
-        alpha = np.asarray(sample['fov'])[..., None]
-        tone = np.clip((raw / (1 + raw)) ** (1 / 2.2), 0., 1.)
-        ax.imshow(tone * alpha + (1-alpha)*.94, interpolation='nearest')
-        ax.set(title=label)
-        ax.set_axis_off()
-    fig.subplots_adjust(left=.015, right=.987, top=.88, bottom=.045, wspace=.15)
+    inputs = (('portrait', 'Portrait only'), ('eyes', 'Eyes only'), ('combined', 'Portrait + eyes'))
+    regimes = (('frozen', 'Frozen DINOv3'), ('scratch', 'Standalone DeiT'))
+    fig, axes = plt.subplots(2, 3, figsize=(9.8, 4.3))
+    for i, (regime, title) in enumerate(regimes):
+        for j, (mode, label) in enumerate(inputs):
+            ax = axes[i, j]
+            sample = samples[f'{regime}/{mode}']
+            raw = np.asarray(sample['estimate']) * .18
+            alpha = np.asarray(sample['fov'])[..., None]
+            tone = np.clip((raw / (1 + raw)) ** (1 / 2.2), 0., 1.)
+            ax.imshow(tone * alpha + (1 - alpha) * .94, interpolation='nearest')
+            if i == 0:
+                ax.set(title=label)
+            if j == 0:
+                ax.text(-.07, .5, title, transform=ax.transAxes, ha='right', va='center',
+                        rotation=90, fontsize=10)
+            ax.set_axis_off()
+    fig.subplots_adjust(left=.08, right=.987, top=.91, bottom=.04, wspace=.12, hspace=.13)
     save(fig, 'held-out-model-hdr')
 
 
