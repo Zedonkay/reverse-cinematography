@@ -2,6 +2,8 @@
 
 Source of the Claude slide-deck artifact (44 slides, 1920×1080).
 
+The [project presentation PDF](../ishayu-slides.pdf) contains the project talk, film appendices, Questions, and closing slide. The full deck source also contains the separate photography competition slides.
+
 - `project/deck.json` – slide order, sections, format
 - `project/deck.css` – shared styles (beige #F5F3EE, navy #131C26, blue #2E6DB4; Source Serif 4 / Inter)
 - `project/slides/<id>.html` – one slide per file, speaker notes in `<aside>`
