@@ -43,7 +43,8 @@ SELECTED_FILM_PANELS = {
     'apocalypse-now-center-rgb.png': 'film/apocalypse-now--primary/view-2-rgb.png',
     'apocalypse-now-center-depth.png': 'film/apocalypse-now--primary/view-2-depth.png',
 }
-APPENDIX_PAGE_LIMIT = 8
+MAIN_PAGES = 8
+APPENDIX_PAGES = 8
 APPENDIX_HEADING = re.compile(r'^\s*A\s+Lighting Arm Tables\b', re.M)
 
 
@@ -159,13 +160,20 @@ def rebuild_portable(expected):
         words = ' '.join(pdf_text.split())
         demos = status['demos']
         evidence = (f'{completed} of {planned} lighting arms', f'{demos["direction_models"]} direction checkpoints',
-                    f'{demos["hdr_models"]} HDR checkpoints', 'Three-input comparison', 'Where performance degrades most')
+                    f'{demos["hdr_models"]} HDR checkpoints', 'Three-input comparison', 'Where performance degrades most',
+                    'Supporting Experiments')
         if any(item not in words for item in evidence):
             raise ValueError(f'Report evidence does not match the portable archive: {evidence}')
         pages = int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1))
-        starts = [page for page, text in enumerate(pdf_text.split('\f'), 1) if APPENDIX_HEADING.search(text)]
-        if len(starts) != 1 or not 1 <= pages - starts[0] + 1 <= APPENDIX_PAGE_LIMIT:
-            raise ValueError(f'Appendix must occupy at most {APPENDIX_PAGE_LIMIT} pages. Start {starts}, total {pages}.')
+        page_text = pdf_text.split('\f')
+        starts = [page for page, text in enumerate(page_text, 1) if APPENDIX_HEADING.search(text)]
+        if starts != [MAIN_PAGES + 1] or pages != MAIN_PAGES + APPENDIX_PAGES:
+            raise ValueError(f'Expected {MAIN_PAGES} main and {APPENDIX_PAGES} appendix pages. '
+                             f'Appendix starts on {starts}, total {pages}.')
+        main = ' '.join(' '.join(page_text[:MAIN_PAGES]).split())
+        for heading in ('Limitations', 'Vary corneal pixel density on the same exposures.', 'References'):
+            if heading not in main:
+                raise ValueError(f'Main report is missing {heading!r}.')
         staged = dest.with_suffix('.tmp')
         copy2(pdf, staged)
         staged.replace(dest)
@@ -175,11 +183,11 @@ def rebuild_portable(expected):
                         eyenerf_film_panels=SELECTED_FILM_PANELS,
                         eyenerf_sequence_frames=len(sequence['shot']['frames']),
                         eyenerf_sequence_budgets=sorted(map(int, sequence['fits'])),
-                        pages=pages, appendix_start_page=starts[0], appendix_pages=pages - starts[0] + 1,
+                        pages=pages, main_pages=MAIN_PAGES, appendix_start_page=starts[0], appendix_pages=APPENDIX_PAGES,
                         source_files=sources)
         edition.write_text(json.dumps(metadata, indent=2) + '\n')
     manifest()
-    print(f'Rebuilt {pages} portable pages, including {metadata["appendix_pages"]} appendix pages, '
+    print(f'Rebuilt {metadata["main_pages"]} main and {metadata["appendix_pages"]} appendix pages '
           f'with {completed}/{planned} scored arms.')
 
 if __name__ == '__main__':

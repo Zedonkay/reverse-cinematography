@@ -10956,18 +10956,18 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 3918681,
-    "sha256": "ff30de5d8b0979834b689c66f72574563aaa36d45268567319830b77997e5100"
+    "bytes": 3994429,
+    "sha256": "c1c279d902a277277d5cad8533311b07d8d99ae2a9ac4e812dcf35216ee12b08"
   },
   {
     "file": "report/demo-index.tex",
-    "bytes": 2544,
-    "sha256": "ef984e729dd41d04012b998dd0b63f4c16679755a5980f214638ff8763471f66"
+    "bytes": 3786,
+    "sha256": "1fb781512b47ff41105efab64cfb1a2d89444edcea99bab2486088f31b785638"
   },
   {
     "file": "report/edition.json",
-    "bytes": 2463,
-    "sha256": "f263a8331b60fe5acf87819b58b51157181294ec139c607ae558edafe590f29a"
+    "bytes": 2481,
+    "sha256": "03e949b8789b4912f9e6d147113d26435dc945e8e5621001116b44cf6affaf76"
   },
   {
     "file": "report/extended-methods.tex",
@@ -11111,8 +11111,8 @@
   },
   {
     "file": "report/figures.tex",
-    "bytes": 5159,
-    "sha256": "81a336838f65f4d774431771f40f44443bd132f85bf8e2a2731d9cb514937d79"
+    "bytes": 3328,
+    "sha256": "a04ce5ddb366188eb8ba7807a8d85bb34739639653b5ad9bc4b5db75200bf8dd"
   },
   {
     "file": "report/generated/degradation.tex",
@@ -11146,8 +11146,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 36999,
-    "sha256": "895ccc56dd0db652b1f570350dd672d4eb28b7683338cd9d5fc68b41ed1a7bcb"
+    "bytes": 46681,
+    "sha256": "3df0442bb533e5eef9b0a805f6e66f8f56f33637f9b2adbe7ad3dcd5068ef730"
   },
   {
     "file": "report/references.bib",

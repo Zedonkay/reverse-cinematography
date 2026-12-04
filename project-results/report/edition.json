@@ -59,8 +59,8 @@
     800,
     2400
   ],
-  "appendix_start_page": 10,
-  "appendix_pages": 7,
+  "appendix_start_page": 9,
+  "appendix_pages": 8,
   "eyenerf_film_panels": {
     "joan-of-arc-center-rgb.png": "film/the-passion-of-joan-of-arc--primary/view-2-rgb.png",
     "vivre-sa-vie-center-rgb.png": "film/vivre-sa-vie--primary/view-2-rgb.png",
@@ -69,5 +69,6 @@
     "come-and-see-center-depth.png": "film/come-and-see--primary/view-2-depth.png",
     "apocalypse-now-center-rgb.png": "film/apocalypse-now--primary/view-2-rgb.png",
     "apocalypse-now-center-depth.png": "film/apocalypse-now--primary/view-2-depth.png"
-  }
+  },
+  "main_pages": 8
 }

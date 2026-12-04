@@ -1,37 +1,24 @@
 \section{Selected Figures}
 \label{app:figures}
 
-\newcommand{\appendixfigure}[4]{%
-  \begin{figure}[H]
-    \centering
-    #2
-    \caption{#3}
-    \label{#1}
-    \Description{#4}
-  \end{figure}}
-\newcommand{\plot}[2]{\includegraphics[width=#2\linewidth,keepaspectratio]{figures/#1}}
-\newcommand{\filmexample}[3]{%
-  \begin{minipage}[t]{#1\linewidth}
-    \centering\small\textit{#2}\par\smallskip
-    #3
-  \end{minipage}}
-\newcommand{\filmoutput}[3]{%
-  \begin{minipage}[t]{#1\linewidth}
-    \centering
-    \setlength{\fboxsep}{0pt}
-    \colorbox{gray!12}{\includegraphics[width=\linewidth]{figures/#2.png}}\par
-    \scriptsize #3
-  \end{minipage}}
+\begin{figure}[H]
+  \begin{minipage}[t]{.43\linewidth}
+    \vspace{0pt}\centering
+    \plot{catadioptric-rays.png}{1}
+    \caption{A camera ray intersects the fitted corneal surface. The local normal determines the reflected scene direction.}
+    \label{fig:optics}
+    \Description{Diagram of an incident ray, a reflection point, and a calibrated corneal surface normal.}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{.53\linewidth}
+    \vspace{0pt}\centering
+    \plot{sampling.png}{1}
+    \caption{POLAR glint detections drop at low resolution. EyeNeRF ray directions become more sensitive to one-pixel perturbations. The rows use different measurements and datasets.}
+    \label{fig:sampling}
+    \Description{Glint counts and angular perturbations over four linear sampling scales.}
+  \end{minipage}
+\end{figure}
 
-\appendixfigure{fig:optics}{\plot{catadioptric-rays.png}{.54}}{
-A camera ray intersects the fitted corneal surface. The local normal determines the reflected scene direction.}{
-Diagram of an incident ray, a reflection point, and a calibrated corneal surface normal.}
-\appendixfigure{fig:sampling}{\plot{sampling.png}{.60}}{
-POLAR glint detections drop at low resolution, while one-pixel angular sensitivity increases on EyeNeRF captures. The two rows use different measurements and datasets.}{
-Glint counts and angular perturbations over four linear sampling scales.}
-
-\clearpage
-\appendixfigure{fig:stereo}{\plot{stereo.png}{.68}}{
+\appendixfigure{fig:stereo}{\plot{stereo.png}{.66}}{
 Measured POLAR binocular correspondence. Markers compare direction ranking with epipolar shortlisting followed by direction ranking.}{
 Per-person top-three correspondence rates with and without the epipolar shortlist.}
 \ifarchiveedition
@@ -39,45 +26,28 @@ Per-person top-three correspondence rates with and without the epipolar shortlis
 \else
 \newcommand{\DepthExhibit}{paired-depth-example.png}
 \fi
-\appendixfigure{fig:depth}{\plot{\DepthExhibit}{.39}}{
+\appendixfigure{fig:depth}{\plot{\DepthExhibit}{.34}}{
 A controlled depth ambiguity pair. The left-eye rasters are identical by construction. Right-eye disparity changes with depth.}{
 Near and far cases with identical left views and different right views.}
 
 \clearpage
-\appendixfigure{fig:matched}{\plot{matched.png}{.64}}{
+\appendixfigure{fig:matched}{\plot{matched.png}{.57}}{
 Matched FaceOLAT--Laval effects. Rows are direction error, RGB map error, and rendered-probe error. Columns are frozen and standalone. Positive gains favor the supplied eye input over the corresponding portrait baseline.}{
 Paired effects and intervals for the same matched HDR exposures. Direction and probe rankings differ.}
 \ifarchiveedition
-\appendixfigure{fig:heldouthdr}{\plot{held-out-model-hdr.png}{.70}}{
+\appendixfigure{fig:heldouthdr}{\plot{held-out-model-hdr.png}{.62}}{
 Six predictions for one held-out HDR exposure. Rows are frozen and standalone. Columns are portrait only, eyes only, and fusion. All use the same exposure and footprint.}{
 Six relative HDR estimates for one exposure, with gray outside the evaluation footprint.}
 \else
-\appendixfigure{fig:heldouthdr}{\plot{benchmark-hdr.png}{.68}}{
+\appendixfigure{fig:heldouthdr}{\plot{benchmark-hdr.png}{.62}}{
 Held-out Laval reference and model predictions under the same exposure, footprint, and preview transfer function.}{
 Laval reference and predictions under a common mask.}
 \fi
 
 \clearpage
-\appendixfigure{fig:external}{\plot{external.png}{.76}}{
-Cross-rig transfer to BecomingLit. Thin lines trace each person on the same exposures. The dark line is the five-person mean.}{
-The four panels show the first and expanded cohorts in both training regimes.}
-\appendixfigure{fig:eyenerf-film}{%
-  \filmexample{.185}{Joan of Arc}{\filmoutput{1}{joan-of-arc-center-rgb}{RGB}}\quad
-  \filmexample{.385}{Vivre sa vie}{%
-    \filmoutput{.48}{vivre-sa-vie-center-rgb}{RGB}\hfill
-    \filmoutput{.48}{vivre-sa-vie-center-depth}{Depth (3.26\%)}}\quad
-  \filmexample{.185}{Persona (backup)}{\filmoutput{1}{persona-center-rgb}{RGB}}\par\bigskip
-  \filmexample{.185}{Come and See}{\filmoutput{1}{come-and-see-center-depth}{Depth (1.57\%)}}\quad
-  \filmexample{.385}{Apocalypse Now}{%
-    \filmoutput{.48}{apocalypse-now-center-rgb}{RGB}\hfill
-    \filmoutput{.48}{apocalypse-now-center-depth}{Depth (8.20\%)}}}{
-Selected EyeNeRF center views from five single-exposure film fits. RGB keeps its original brightness. Depth labels give the image area with positive depth and opacity of at least 0.5. Light gray marks pixels outside that support, and yellow is nearer on each still's own scale. All frames are primary selections unless labeled otherwise. The full archive contains all 18 fits.}{
-Four RGB and three depth images group into five films. Joan of Arc and Persona show only RGB, Come and See shows only depth, and Vivre sa vie and Apocalypse Now show both.}
-
-\clearpage
-\appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.66}}{
+\appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.52}}{
 EyeNeRF replay on ten released frames. Rows show scene RGB and estimated depth in model coordinates. Columns are three virtual viewpoints of the same fitted field.}{
 A blurry scene with similar coarse structure across three virtual camera poses.}
-\appendixfigure{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}{.80}}{
+\appendixfigure{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}{.72}}{
 Matched center views from a shot in \emph{The Seashell and the Clergyman} \citep{dulac1928seashell}. Columns compare one frame and 15 frames at 800 and 2,400 steps. Depth uses one scale and an opacity threshold of 0.5. The longer sequence fit puts most displayed depth very close to the virtual camera.}{
 Four RGB renders above four depth previews. The 15-frame fits cover more of the image at both budgets.}
