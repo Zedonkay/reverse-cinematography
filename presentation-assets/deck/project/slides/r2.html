@@ -1,22 +1,62 @@
 <section id="r2" data-transition="fade">
 <div class="head">
 <p class="eyebrow">Results · RQ2 · direction vs HDR</p>
-<h2>Finding the brightest direction is not reproducing the light</h2>
+<h2>The eyes find the brightest light, not the whole light</h2>
 </div>
-<div class="cols" style="gap:56px;">
-<div class="col" style="width:680px; gap:28px;">
-<div class="stat in" style="--i:0">
-<p class="big">47.71° <span class="arrow">→</span> 44.59°</p>
-<p class="stat-label"><b>Mean direction error</b> on the same 7,118 matched exposures, frozen independent fusion</p>
+<div class="cols" style="gap:48px; align-items:flex-start;">
+<div class="col" style="width:856px; gap:0;">
+<div class="in" style="--i:0; display:grid; grid-template-columns:150px 1fr; gap:28px; align-items:center; padding:0 0 22px;">
+<svg aria-label="An environment circle with an arrow from the centre to one bright sun" width="150" height="130" viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg">
+<circle cx="70" cy="70" r="54" fill="#FBFAF7" stroke="#D6D0C4" stroke-width="3"/>
+<g stroke="#C9731F" stroke-width="4" stroke-linecap="round"><line x1="112" y1="14" x2="112" y2="4"/><line x1="128" y1="30" x2="138" y2="30"/><line x1="123" y1="19" x2="130" y2="12"/><line x1="123" y1="41" x2="130" y2="48"/><line x1="101" y1="19" x2="94" y2="12"/></g>
+<circle cx="112" cy="30" r="12" fill="#C9731F"/>
+<line x1="70" y1="70" x2="99" y2="41" stroke="#2E6DB4" stroke-width="5" stroke-linecap="round"/>
+<polygon points="104,36 90,40 100,50" fill="#2E6DB4"/>
+<circle cx="70" cy="70" r="6" fill="#131C26"/>
+</svg>
+<div style="display:flex; flex-direction:column; gap:8px;">
+<h3 style="font-size:34px;">1 · Where is the brightest light?</h3>
+<p class="txt" style="font-size:26px;">Mean direction error <b>47.71° → 44.59°</b>, gain 2.80°, 14 of 21 people. Standalone model: same story.</p>
+<p class="small"><span class="hl">● Eyes reliably help</span></p>
 </div>
-<div class="callout in" style="--i:1">
-<p class="callout-label">Same inputs, HDR metrics</p>
-<p class="txt">Epipolar fusion: map error <b>0.5793 → 0.5666</b> (lower; interval includes 0), probe error <b>0.4733 → 0.5101</b> (worse).</p>
 </div>
-<p class="small in" style="--i:2"><span class="hl">Blue</span>: interval above 0. <span class="warn">Orange</span>: below 0. Gray: includes 0. Indep. = independent views.</p>
+<div class="in" style="--i:1; display:grid; grid-template-columns:150px 1fr; gap:28px; align-items:center; padding:22px 0; border-top:2px solid #E2DDD3;">
+<svg aria-label="Two probe spheres, one dull and one shiny, rendered under the predicted light" width="150" height="130" viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="r2d" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#FBFAF7"/><stop offset="1" stop-color="#8A8F96"/></radialGradient>
+<radialGradient id="r2g" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#E4ECF5"/><stop offset="1" stop-color="#2B3440"/></radialGradient>
+</defs>
+<rect x="4" y="6" width="142" height="32" rx="5" fill="#E4ECF5" stroke="#2E6DB4" stroke-width="2"/>
+<rect x="14" y="14" width="30" height="16" rx="3" fill="#C9731F" opacity="0.8"/><rect x="62" y="12" width="60" height="20" rx="3" fill="#FBFAF7"/>
+<circle cx="42" cy="88" r="30" fill="url(#r2d)"/>
+<circle cx="108" cy="88" r="30" fill="url(#r2g)"/>
+<ellipse cx="98" cy="76" rx="8" ry="5" fill="#FFFFFF"/>
+</svg>
+<div style="display:flex; flex-direction:column; gap:8px;">
+<h3 style="font-size:34px;">2 · What does the whole light look like?</h3>
+<p class="txt" style="font-size:26px;">Full HDR map, and test spheres rendered under it. Epipolar fusion: map <b style="white-space:nowrap;">0.5793 → 0.5666</b>, probes <b style="white-space:nowrap;">0.4733 → 0.5101</b>.</p>
+<p class="small"><span style="color:#3D4652; font-weight:600;">● Map: can’t tell</span> &nbsp; <span class="warn">● Probes: worse (2 of 21 improve)</span></p>
 </div>
-<img class="fig fadein" style="--i:1; width:830px; height:610px;" src="/_blob/76f541cb73a54c2cd5841423955a2e3e" alt="Grid of paired gains with 95 percent intervals. Rows: direction head angle, HDR map log RGB error, relighting probe log error. Columns: frozen DINOv3 and standalone DeiT. Independent fusion helps direction in both columns. Frozen map gains include zero; frozen epipolar probe error worsens. Standalone map error worsens and its probe gain includes zero.">
+</div>
+<div class="in" style="--i:2; display:grid; grid-template-columns:150px 1fr; gap:28px; align-items:center; padding:22px 0 0; border-top:2px solid #E2DDD3;">
+<svg aria-label="An eye with one sharp highlight, seeing only part of the surrounding sphere" width="150" height="130" viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg">
+<path d="M 18 75 A 60 60 0 0 1 132 75" fill="none" stroke="#2E6DB4" stroke-width="4"/>
+<path d="M 132 75 A 60 60 0 0 1 18 75" fill="none" stroke="#D6D0C4" stroke-width="4" stroke-dasharray="7 7"/>
+<path d="M 40 75 Q 75 47 110 75 Q 75 103 40 75 Z" fill="#FBFAF7" stroke="#131C26" stroke-width="3"/>
+<circle cx="75" cy="75" r="14" fill="#8A5216"/><circle cx="75" cy="75" r="6" fill="#131C26"/>
+<circle cx="80" cy="70" r="3.5" fill="#FFFFFF"/>
+</svg>
+<div style="display:flex; flex-direction:column; gap:8px;">
+<h3 style="font-size:34px;">Why: the cornea is a tiny, sharp mirror</h3>
+<p class="txt" style="font-size:26px;">A highlight pins down <b>where</b> the brightest source is, not its energy, colour or soft light, and the eye sees only about 40% of the sphere.</p>
+</div>
+</div>
+</div>
+<div style="display:flex; flex-direction:column; gap:16px; width:756px;">
+<img class="fig fadein" style="--i:1; width:756px; height:555px;" src="/_blob/76f541cb73a54c2cd5841423955a2e3e" alt="Grid of paired gains with 95 percent intervals. Rows: direction head angle, HDR map log RGB error, relighting probe log error. Columns: frozen DINOv3 and standalone DeiT. Independent fusion helps direction in both columns. Frozen map gains include zero; frozen epipolar probe error worsens. Standalone map error worsens and its probe gain includes zero.">
+<p class="small in" style="--i:3;"><b>How to read:</b> rows = metric, columns = training regime; each dot is a paired gain. <span class="hl">Blue</span> helped, <span class="warn">orange</span> hurt, gray: can’t tell.</p>
+</div>
 </div>
 <p class="source">Source: final report Fig. 5, Tables 3 and 6; data/figure_inputs/matched-scores.json (chart redrawn)</p>
-<aside>[16:35–19:20 · 2 min 45 s] Same 7,118 matched FaceOLAT–Laval exposures for every arm, so data is held fixed. Direction: frozen independent fusion lowered mean error from 47.71° to 44.59°; paired gain 2.80° [0.67°, 4.91°], 14 of 21 people. Standalone DeiT: 49.46° → 46.21°, gain 3.03° [1.30°, 4.79°]. Warn the room: these ~45° numbers are means for the brightest direction in a whole HDR environment, a much harder target than one lamp, so don’t compare them with 9.48°. Now the HDR rows. Frozen epipolar fusion had the best frozen map error, 0.5666 vs 0.5793 for portrait, but its interval includes zero (gain 0.0107 [−0.0017, 0.0247]), and its relighting probe error got worse, 0.4733 → 0.5101 (gain −0.0388 [−0.0505, −0.0240], only 2 of 21 improved). Standalone independent fusion went the other way: map error worse, 0.5585 → 0.5924, while the peak direction decoded from its HDR output improved 4.33° [2.82°, 5.68°] for 19 of 21 people. Takeaway: a sharp reflection can pin down where the brightest light is without constraining total energy, colour, or broad sources. Report each endpoint separately. Caveat: HDR targets are relative and scored only inside the eye footprint, median 49.7% of the sphere geometrically and 40.6% actually observed. Rows are metrics, columns are training regimes; only the arms named on the slide are shown (the archived figure has all eight frozen arms). Source: report Fig. 5 (matched.png), Table 3 (tab:matched), Table 6 (tab:matchedeffects); data/figure_inputs/matched-scores.json. Transition: “So does building in the stereo geometry between the two eyes help?”</aside>
+<aside>[16:35–19:20 · 2 min 45 s] Walk the slide top to bottom: two questions, then why. Lighting here is a full HDR environment (Laval), not one lamp. Same 7,118 matched FaceOLAT–Laval exposures for every arm, so data is held fixed. Direction: frozen independent fusion lowered mean error from 47.71° to 44.59°; paired gain 2.80° [0.67°, 4.91°], 14 of 21 people. Standalone DeiT: 49.46° → 46.21°, gain 3.03° [1.30°, 4.79°]. Warn the room: these ~45° numbers are means for the brightest direction in a whole HDR environment, a much harder target than one lamp, so don’t compare them with 9.48°. Now the HDR rows. Frozen epipolar fusion had the best frozen map error, 0.5666 vs 0.5793 for portrait, but its interval includes zero (gain 0.0107 [−0.0017, 0.0247]), and its relighting probe error got worse, 0.4733 → 0.5101 (gain −0.0388 [−0.0505, −0.0240], only 2 of 21 improved). Standalone independent fusion went the other way: map error worse, 0.5585 → 0.5924, while the peak direction decoded from its HDR output improved 4.33° [2.82°, 5.68°] for 19 of 21 people. Takeaway: a sharp reflection can pin down where the brightest light is without constraining total energy, colour, or broad sources. Report each endpoint separately. Caveat: HDR targets are relative and scored only inside the eye footprint, median 49.7% of the sphere geometrically and 40.6% actually observed. Rows are metrics, columns are training regimes; only the arms named on the slide are shown (the archived figure has all eight frozen arms). Source: report Fig. 5 (matched.png), Table 3 (tab:matched), Table 6 (tab:matchedeffects); data/figure_inputs/matched-scores.json. Transition: “So does building in the stereo geometry between the two eyes help?”</aside>
 </section>
