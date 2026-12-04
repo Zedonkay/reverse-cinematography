@@ -1,7 +1,7 @@
 {
   "handoff_zip": "presentation-assets/reverse-cinematography-presentation-handoff.zip",
   "handoff_root": "reverse-cinematography-presentation-handoff/",
-  "count": 75,
+  "count": 74,
   "images": [
     {
       "blob": "/_blob/02569012877d2413ca0783cc35ba8f43",
@@ -76,14 +76,6 @@
       "used_in": [
         "slides/film-geometry.html"
       ]
-    },
-    {
-      "blob": "/_blob/26e00bbbba29a19bd4f195b01aa313a1",
-      "handoff_path": null,
-      "used_in": [
-        "slides/ci-properties.html"
-      ],
-      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 12; copied from the 'Corneal Imaging System' paper-presentation deck"
     },
     {
       "blob": "/_blob/304b342d91f55f4809786d22a67a4193",
