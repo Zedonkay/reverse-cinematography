@@ -1,53 +1,53 @@
 \section{Selected Figures}
 \label{app:figures}
 
-\begin{figure}[H]
-  \begin{minipage}[t]{.43\linewidth}
-    \vspace{0pt}\centering
-    \plot{catadioptric-rays.png}{1}
-    \caption{A camera ray intersects the fitted corneal surface. The local normal determines the reflected scene direction.}
-    \label{fig:optics}
-    \Description{Diagram of an incident ray, a reflection point, and a calibrated corneal surface normal.}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{.53\linewidth}
-    \vspace{0pt}\centering
-    \plot{sampling.png}{1}
-    \caption{POLAR glint detections drop at low resolution. EyeNeRF ray directions become more sensitive to one-pixel perturbations. The rows use different measurements and datasets.}
-    \label{fig:sampling}
-    \Description{Glint counts and angular perturbations over four linear sampling scales.}
-  \end{minipage}
-\end{figure}
-
-\appendixfigure{fig:stereo}{\plot{stereo.png}{.66}}{
-Measured POLAR binocular correspondence. Markers compare direction ranking with epipolar shortlisting followed by direction ranking.}{
-Per-person top-three correspondence rates with and without the epipolar shortlist.}
 \ifarchiveedition
 \newcommand{\DepthExhibit}{depth-ambiguity.png}
 \else
 \newcommand{\DepthExhibit}{paired-depth-example.png}
 \fi
-\appendixfigure{fig:depth}{\plot{\DepthExhibit}{.34}}{
-A controlled depth ambiguity pair. The left-eye rasters are identical by construction. Right-eye disparity changes with depth.}{
-Near and far cases with identical left views and different right views.}
+\begin{figure}[H]
+  \begin{minipage}[t]{.54\linewidth}
+    \vspace{0pt}\centering
+    \plot{stereo.png}{1}
+    \caption{Measured POLAR binocular correspondence. Markers compare direction ranking with epipolar shortlisting followed by direction ranking.}
+    \label{fig:stereo}
+    \Description{Per-person top-three correspondence rates with and without the epipolar shortlist.}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{.39\linewidth}
+    \vspace{0pt}\centering
+    \plot{\DepthExhibit}{.92}
+    \caption{Controlled depth ambiguity. The left-eye rasters are identical by construction. Right-eye disparity changes with depth.}
+    \label{fig:depth}
+    \Description{Near and far cases with identical left views and different right views.}
+  \end{minipage}
+\end{figure}
+\appendixfigure{fig:eyenerf-optical-coverage}{\plot{eyenerf-coverage.png}{.55}}{
+Optical coverage across the 55 staged EyeNeRF photographs. The upper plot counts native accepted samples in each eye. The lower plot shows shared support on the epipolar and fixed-depth rasters.}{
+Both native sample count and jointly observed raster area vary considerably by capture.}
 
 \clearpage
-\appendixfigure{fig:matched}{\plot{matched.png}{.57}}{
+\appendixfigure{fig:matched}{\plot{matched.png}{.62}}{
 Matched FaceOLAT--Laval effects. Rows are direction error, RGB map error, and rendered-probe error. Columns are frozen and standalone. Positive gains favor the supplied eye input over the corresponding portrait baseline.}{
 Paired effects and intervals for the same matched HDR exposures. Direction and probe rankings differ.}
+
 \ifarchiveedition
-\appendixfigure{fig:heldouthdr}{\plot{held-out-model-hdr.png}{.62}}{
+\appendixfigure{fig:heldouthdr}{\plot{held-out-model-hdr.png}{.53}}{
 Six predictions for one held-out HDR exposure. Rows are frozen and standalone. Columns are portrait only, eyes only, and fusion. All use the same exposure and footprint.}{
 Six relative HDR estimates for one exposure, with gray outside the evaluation footprint.}
 \else
-\appendixfigure{fig:heldouthdr}{\plot{benchmark-hdr.png}{.62}}{
+\appendixfigure{fig:heldouthdr}{\plot{benchmark-hdr.png}{.53}}{
 Held-out Laval reference and model predictions under the same exposure, footprint, and preview transfer function.}{
 Laval reference and predictions under a common mask.}
 \fi
 
 \clearpage
-\appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.52}}{
+\appendixfigure{fig:eyenerf-replay}{\plot{capture-6-full.png}{.48}}{
 EyeNeRF replay on ten released frames. Rows show scene RGB and estimated depth in model coordinates. Columns are three virtual viewpoints of the same fitted field.}{
 A blurry scene with similar coarse structure across three virtual camera poses.}
-\appendixfigure{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}{.72}}{
-Matched center views from a shot in \emph{The Seashell and the Clergyman} \citep{dulac1928seashell}. Columns compare one frame and 15 frames at 800 and 2,400 steps. Depth uses one scale and an opacity threshold of 0.5. The longer sequence fit puts most displayed depth very close to the virtual camera.}{
+\appendixfigure{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}{.59}}{
+Matched center views from a shot in \emph{The Seashell and the Clergyman}. Columns compare one frame and 15 frames at 800 and 2,400 steps. Depth uses one scale and an opacity threshold of 0.5. The longer sequence fit puts most displayed depth very close to the virtual camera.}{
 Four RGB renders above four depth previews. The 15-frame fits cover more of the image at both budgets.}
+\appendixfigure{fig:stereo-film}{\plot{film-scene-depth-modes.png}{.48}}{
+Qualitative midpoint depth from the film stereo demonstrations. Five learned input modes and the physical sweep display their own estimates and support. The still has no measured scene depth.}{
+Six depth previews show different support and structure for one film exposure.}

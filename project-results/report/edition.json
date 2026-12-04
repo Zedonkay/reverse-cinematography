@@ -6,7 +6,7 @@
   "direction_checkpoints": 60,
   "eyenerf_film_fits": 18,
   "eyenerf_film_titles": 12,
-  "pages": 16,
+  "pages": 20,
   "source_files": [
     "ACM-README",
     "ACM-Reference-Format.bst",
@@ -51,7 +51,8 @@
     "generated/tables.tex",
     "generated/three-inputs.tex",
     "paper.tex",
-    "references.bib"
+    "references.bib",
+    "related-work.tex"
   ],
   "hdr_checkpoints": 12,
   "eyenerf_sequence_frames": 15,
@@ -59,8 +60,8 @@
     800,
     2400
   ],
-  "appendix_start_page": 9,
-  "appendix_pages": 8,
+  "appendix_start_page": 11,
+  "appendix_pages": 10,
   "eyenerf_film_panels": {
     "joan-of-arc-center-rgb.png": "film/the-passion-of-joan-of-arc--primary/view-2-rgb.png",
     "vivre-sa-vie-center-rgb.png": "film/vivre-sa-vie--primary/view-2-rgb.png",
@@ -70,5 +71,6 @@
     "apocalypse-now-center-rgb.png": "film/apocalypse-now--primary/view-2-rgb.png",
     "apocalypse-now-center-depth.png": "film/apocalypse-now--primary/view-2-depth.png"
   },
-  "main_pages": 8
+  "main_pages": 9,
+  "reference_pages": 1
 }

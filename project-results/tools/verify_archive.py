@@ -238,14 +238,27 @@ def report_edition(status):
         starts = [page for page, content in enumerate(extracted.split('\f'), 1)
                   if re.search(r'^\s*A\s+Lighting Arm Tables\b', content, re.M)]
         assert starts == [record['appendix_start_page']]
-        assert 1 <= record['appendix_pages'] == pages - starts[0] + 1 <= 8
-        if 'main_pages' in record:
+        assert record['appendix_pages'] == pages - starts[0] + 1
+        if 'reference_pages' in record:
+            assert record['main_pages'] in (9, 10) and record['reference_pages'] == 1
+            reference_page = record['main_pages'] + 1
+            assert starts == [reference_page + record['reference_pages']]
+            assert pages == 20
+            sections = extracted.split('\f')
+            assert re.search(r'^\s*References\s*$', sections[reference_page - 1], re.M)
+            main = ' '.join(' '.join(sections[:record['main_pages']]).split())
+            assert all(heading in main for heading in
+                       ('Limitations', 'Vary corneal pixel density on the same exposures.'))
+            assert 'Related Work' in text and 'Supporting Experiments' in text
+        elif 'main_pages' in record:
             assert record['main_pages'] == starts[0] - 1 == 8
             assert record['appendix_pages'] == 8
             main = ' '.join(' '.join(extracted.split('\f')[:record['main_pages']]).split())
             assert all(heading in main for heading in
                        ('Limitations', 'Vary corneal pixel density on the same exposures.', 'References'))
             assert 'Supporting Experiments' in text
+        else:
+            assert 1 <= record['appendix_pages'] <= 8
         assert checked(DEGRADATION_TABLE).read_text() == render_table(read(DEGRADATION_SOURCE))
         assert 'Where performance degrades most' in text
     else:

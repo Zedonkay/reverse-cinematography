@@ -10956,8 +10956,8 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 3994429,
-    "sha256": "c1c279d902a277277d5cad8533311b07d8d99ae2a9ac4e812dcf35216ee12b08"
+    "bytes": 4617050,
+    "sha256": "12db2dbf20af30c5a622e7e1a09be9dc671b56442a8101c1d8a3a88deae17419"
   },
   {
     "file": "report/demo-index.tex",
@@ -10966,18 +10966,18 @@
   },
   {
     "file": "report/edition.json",
-    "bytes": 2481,
-    "sha256": "03e949b8789b4912f9e6d147113d26435dc945e8e5621001116b44cf6affaf76"
+    "bytes": 2531,
+    "sha256": "c2fa016124822aff91dbdbb75c4d768f5703ec731444829a44f1f5354362568e"
   },
   {
     "file": "report/extended-methods.tex",
-    "bytes": 4820,
-    "sha256": "46b0d0785750187ff3d3cf1de711c61fe49c54fe4df4d8e9aaeb9cafbc47f859"
+    "bytes": 3240,
+    "sha256": "1ab3e4ce97d2a48b6afdd4e5fc9d1ed562fde88b5acc8235d86e4ba25805fd83"
   },
   {
     "file": "report/extended-results.tex",
-    "bytes": 17092,
-    "sha256": "2208ba461b4acff60f0779d75cfe835bc32a493e5403b86cf765ebfb21ea5766"
+    "bytes": 2618,
+    "sha256": "8e083a14dbae4c5184ac0464b6e99cc2bcf6017b2ac05f2568e7348163bdfcf2"
   },
   {
     "file": "report/figures/apocalypse-now-center-depth.png",
@@ -11111,8 +11111,8 @@
   },
   {
     "file": "report/figures.tex",
-    "bytes": 3328,
-    "sha256": "a04ce5ddb366188eb8ba7807a8d85bb34739639653b5ad9bc4b5db75200bf8dd"
+    "bytes": 3442,
+    "sha256": "ffffaf97fb0d9ae908243c27e6b2741f12147a70c51702784ecc968393c5d63a"
   },
   {
     "file": "report/generated/degradation.tex",
@@ -11146,12 +11146,17 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 46681,
-    "sha256": "3df0442bb533e5eef9b0a805f6e66f8f56f33637f9b2adbe7ad3dcd5068ef730"
+    "bytes": 66227,
+    "sha256": "106b3b7700f6bad9ad74aafea06c1629d9ccda005bc9b4ea69a2f155aae75119"
   },
   {
     "file": "report/references.bib",
-    "bytes": 5390,
-    "sha256": "0880cb1f408c96b9ff757b36c8ce4ffc0836b63c5f25ae68f9f6076fde4838ed"
+    "bytes": 17113,
+    "sha256": "80b0c963ffc40c50ed10651bc0f070d166065361314391e4c8de018dc334d9e6"
+  },
+  {
+    "file": "report/related-work.tex",
+    "bytes": 13154,
+    "sha256": "2383051bf9a06ff57925c649e7c924d97b899d43be7ba160c2ca93cecfdb452e"
   }
 ]
