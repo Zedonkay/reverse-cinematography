@@ -264,7 +264,8 @@ def report_edition(status):
     else:
         assert pages >= 20
     if 'eyenerf_film_fits' in record:
-        assert 'RQ5 Novel-view scene rendering from corneal reflections' in text
+        assert any(heading in text for heading in ('Sub-RQ 4. Scene reconstruction',
+                                                  'RQ5 Novel-view scene rendering from corneal reflections'))
         assert f"rendered {record['eyenerf_film_fits']} of the {record['stills']} stills" in text
     if 'eyenerf_sequence_frames' in record:
         sequence = eyenerf_sequence_assets()

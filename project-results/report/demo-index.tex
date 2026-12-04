@@ -1,12 +1,3 @@
-\newcommand{\appendixfigure}[4]{%
-  \begin{figure}[H]
-    \centering
-    #2
-    \caption{#3}
-    \label{#1}
-    \Description{#4}
-  \end{figure}}
-\newcommand{\plot}[2]{\includegraphics[width=#2\linewidth,keepaspectratio]{figures/#1}}
 \newcommand{\filmexample}[3]{%
   \begin{minipage}[t]{#1\linewidth}
     \centering\small\textit{#2}\par\smallskip
@@ -20,38 +11,44 @@
     \scriptsize #3
   \end{minipage}}
 
-\paragraph{Film outputs.} The lighting gallery includes all available input combinations at a common preview exposure, with footprint alpha and stereo support. The EyeNeRF index retains all three RGB and depth views per fit. Figures~\ref{fig:films} and~\ref{fig:eyenerf-film} show selected examples. Figures~\ref{fig:eyenerf-replay} and~\ref{fig:eyenerf-sequence} show the released-capture replay and the matched film shot.
-
-\paragraph{Data and reproductions.}
+\paragraph{Archive links.}
 \ifarchiveedition
-The \local{../README.md}{archive guide} links the \local{../demos/index.html}{film gallery}, \local{../eyenerf/film/index.json}{EyeNeRF stills}, and \local{../eyenerf/film-sequence/index.json}{matched shot results}. The \local{../data/faceolat/run-index.json}{run index} records protocols, validation curves, and held-out scores. Original capture media remain in the credited workstation collection.
+The \local{../README.md}{archive guide} links the \local{../demos/index.html}{film gallery}, \local{../eyenerf/film/index.json}{EyeNeRF stills}, and \local{../eyenerf/film-sequence/index.json}{matched shot results}. The \local{../data/faceolat/run-index.json}{run index} records protocols and held-out scores.
 \else
-The \local{../corneal-imaging-scientific-report.pdf}{companion experiment record} describes the original implementation and data provenance. Explore the \local{../../film-stills/faceolat-demo/index.html}{film lighting gallery}, \local{../../film-stills/faceolat-demo/scene/index.html}{scene and depth gallery}, and \local{../../film-stills/atlas/index.html}{film atlas}.
+See the \local{../corneal-imaging-scientific-report.pdf}{companion experiment record}, \local{../../film-stills/faceolat-demo/index.html}{film lighting gallery}, and \local{../../film-stills/faceolat-demo/scene/index.html}{scene gallery}.
 \fi
-
-\appendixfigure{fig:eyenerf-film}{%
-  \filmexample{.185}{Joan of Arc}{\filmoutput{1}{joan-of-arc-center-rgb}{RGB}}\quad
-  \filmexample{.385}{Vivre sa vie}{%
-    \filmoutput{.48}{vivre-sa-vie-center-rgb}{RGB}\hfill
-    \filmoutput{.48}{vivre-sa-vie-center-depth}{Depth (3.26\%)}}\quad
-  \filmexample{.185}{Persona (backup)}{\filmoutput{1}{persona-center-rgb}{RGB}}\par\medskip
-  \filmexample{.185}{Come and See}{\filmoutput{1}{come-and-see-center-depth}{Depth (1.57\%)}}\quad
-  \filmexample{.385}{Apocalypse Now}{%
-    \filmoutput{.48}{apocalypse-now-center-rgb}{RGB}\hfill
-    \filmoutput{.48}{apocalypse-now-center-depth}{Depth (8.20\%)}}}{
-Selected EyeNeRF center views from five single-exposure film fits. RGB keeps its original brightness. Depth labels give the image area with positive depth and opacity of at least 0.5. Light gray marks pixels outside that support, and yellow is nearer on each still's own scale. All frames are primary selections unless labeled otherwise. The full archive contains all 18 fits.}{
-Four RGB and three depth images group into five films. Joan of Arc and Persona show only RGB, Come and See shows only depth, and Vivre sa vie and Apocalypse Now show both.}
+Figures~\ref{fig:films} and \ref{fig:eyenerf-film} show the relative HDR and selected EyeNeRF outputs. The complete film gallery has the per-checkpoint predictions and all three EyeNeRF views for each fit.
 
 \begin{figure}[H]
-\centering
-\ifarchiveedition
-\includegraphics[width=.45\linewidth,keepaspectratio]{figures/film-same-exposure-hdr.png}
-\caption{Relative HDR on two film stills at one preview exposure. Within each film, rows are the two training regimes and columns are portrait only, eyes only, and fusion. The stills have no surveyed lighting.}
-\Description{Twelve film lighting predictions, arranged by still, training regime, and input.}
-\else
-\includegraphics[width=.45\linewidth,keepaspectratio]{figures/film-hdr.png}
-\caption{Qualitative HDR outputs on two credited film stills at one preview exposure.}
-\Description{Film lighting predictions on two stills at a common preview exposure.}
-\fi
-\label{fig:films}
+  \ReportPanel[\textbf{Panel selection.} These examples retain the RGB or depth views with visible structure on the shared center camera. Thirteen of the 18 completed still fits have no displayed center-view depth. The next page records coverage across the full film roster.]%
+  {fig:eyenerf-film}{%
+    \filmexample{.238}{Joan of Arc}{\filmoutput{1}{joan-of-arc-center-rgb}{RGB}}\hfill
+    \filmexample{.49}{Vivre sa vie}{%
+      \filmoutput{.48}{vivre-sa-vie-center-rgb}{RGB}\hfill
+      \filmoutput{.48}{vivre-sa-vie-center-depth}{Depth (3.26\%)}}\hfill
+    \filmexample{.238}{Persona backup}{\filmoutput{1}{persona-center-rgb}{RGB}}\par\medskip
+    \filmexample{.238}{Come and See}{\filmoutput{1}{come-and-see-center-depth}{Depth (1.57\%)}}\quad
+    \filmexample{.49}{Apocalypse Now}{%
+      \filmoutput{.48}{apocalypse-now-center-rgb}{RGB}\hfill
+      \filmoutput{.48}{apocalypse-now-center-depth}{Depth (8.20\%)}}}{
+    Selected EyeNeRF center views from five single-exposure fits. Depth labels count positive depth at opacity of at least 0.5. Light gray marks unsupported pixels, and yellow is nearer on each still's own scale. All frames are primary unless labeled.}{
+    Four RGB and three depth images are grouped by film.}\hfill
+  \ifarchiveedition
+  \ReportPanel{fig:films}{\plot{film-same-exposure-hdr.png}}{
+    Relative HDR on two film stills at one preview exposure. Within each film the rows are the two training regimes, and columns show portrait only, eyes only, and fusion. Film lighting is unmeasured.}{
+    Twelve film lighting predictions arranged by still, regime, and input.}
+  \else
+  \ReportPanel{fig:films}{\plot{film-hdr.png}}{
+    Qualitative HDR outputs on two credited film stills at one preview exposure.}{
+    Film lighting predictions on two stills at a common preview exposure.}
+  \fi
+\end{figure}
+
+\begin{figure}[H]
+  \ReportPanel{fig:film-catalog-first}{\includegraphics[width=\linewidth,height=.34\textheight,keepaspectratio]{figures/film-catalog-1.png}}{
+    Film output availability, first 12 frames. Each entry shows a fused relative HDR map and a learned depth preview from the all-input model where available.}{
+    Paired light and depth previews with unavailable outputs indicated.}\hfill
+  \ReportPanel{fig:film-catalog-second}{\includegraphics[width=\linewidth,height=.34\textheight,keepaspectratio]{figures/film-catalog-2.png}}{
+    Film output availability, remaining 12 frames. The per-exposure panels are qualitative. The following roster records exact model counts and ray samples.}{
+    The second half of the film roster with corresponding light and depth previews.}
 \end{figure}

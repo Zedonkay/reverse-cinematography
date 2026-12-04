@@ -10956,13 +10956,13 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 4617050,
-    "sha256": "12db2dbf20af30c5a622e7e1a09be9dc671b56442a8101c1d8a3a88deae17419"
+    "bytes": 5247340,
+    "sha256": "f265e6ba74f738f6aef4ae46630454df0a25686c7665e8caa2faf906419bfd70"
   },
   {
     "file": "report/demo-index.tex",
-    "bytes": 3786,
-    "sha256": "1fb781512b47ff41105efab64cfb1a2d89444edcea99bab2486088f31b785638"
+    "bytes": 3830,
+    "sha256": "7bd8a797d19bf78a397631e41d492d56d4b8195fcd32236ce4535d29c72a4930"
   },
   {
     "file": "report/edition.json",
@@ -10971,13 +10971,13 @@
   },
   {
     "file": "report/extended-methods.tex",
-    "bytes": 3240,
-    "sha256": "1ab3e4ce97d2a48b6afdd4e5fc9d1ed562fde88b5acc8235d86e4ba25805fd83"
+    "bytes": 3199,
+    "sha256": "ef403baba5cf90768634051be1f7312d14024156f2c600e675a3fb9e7ea3c068"
   },
   {
     "file": "report/extended-results.tex",
-    "bytes": 2618,
-    "sha256": "8e083a14dbae4c5184ac0464b6e99cc2bcf6017b2ac05f2568e7348163bdfcf2"
+    "bytes": 2497,
+    "sha256": "c7ce773f3374340be61abf286e2c6dec4c0f94da1b31558e4d52a8ee837b2e4f"
   },
   {
     "file": "report/figures/apocalypse-now-center-depth.png",
@@ -11111,8 +11111,8 @@
   },
   {
     "file": "report/figures.tex",
-    "bytes": 3442,
-    "sha256": "ffffaf97fb0d9ae908243c27e6b2741f12147a70c51702784ecc968393c5d63a"
+    "bytes": 9078,
+    "sha256": "f4b76e09d5635599af744d4ee61406721d62f283ce72f9ace303c95e9e451706"
   },
   {
     "file": "report/generated/degradation.tex",
@@ -11121,8 +11121,8 @@
   },
   {
     "file": "report/generated/extended-tables.tex",
-    "bytes": 6830,
-    "sha256": "3b8de1e7f5a830795407d2aeab90e0ab35950ff5a088d1eeb5d3ea0f8fea8b73"
+    "bytes": 7020,
+    "sha256": "29d21c5a876ff25bc530ac51ed76df994648c73f9879a017ce8881e713357488"
   },
   {
     "file": "report/generated/film-table.tex",
@@ -11146,8 +11146,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 66227,
-    "sha256": "106b3b7700f6bad9ad74aafea06c1629d9ccda005bc9b4ea69a2f155aae75119"
+    "bytes": 69278,
+    "sha256": "b7e85d5f1051f8cf5003cb91e79cbaa1760ec39bdca70455f04e55d9be6e4998"
   },
   {
     "file": "report/references.bib",

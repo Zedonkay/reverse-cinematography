@@ -7,7 +7,19 @@
 \usepackage{placeins}
 \usepackage{tabularx}
 \newcommand{\degmark}{\ensuremath{{}^{\circ}}}
-\newcommand{\ResearchQuestion}[1]{\textbf{RQ#1}}
+\newcommand{\SubRQ}[1]{Sub-RQ~#1}
+\newcommand{\plot}[1]{\includegraphics[width=\linewidth,keepaspectratio]{figures/#1}}
+\newcommand{\ReportPanel}[5][]{%
+  \begin{minipage}[t]{.488\linewidth}
+    \vspace{0pt}\centering
+    #3\par
+    \caption{#4}
+    \label{#2}
+    \Description{#5}
+    \if\relax\detokenize{#1}\relax\else
+      \smallskip\raggedright\small #1\par
+    \fi
+  \end{minipage}}
 \newcommand{\local}[2]{\href{run:#1}{#2}}
 \newif\ifarchiveedition
 \InputIfFileExists{archive-edition.tex}{}{}
@@ -31,18 +43,18 @@ We ask when explicit corneal reconstruction adds information beyond the full por
 \label{sec:intro}
 Portrait lighting can often be inferred from shading on the face. A corneal reflection supplies a second measurement of the same surrounding illumination. Each visible cornea acts as a curved mirror, with many reflected directions observable in a small patch of the original photograph. \citet{nishino2006corneal} show how to calibrate this catadioptric system from a limbus and back-project an environment image, and how two eyes constrain scene correspondence.
 
+\noindent\textbf{Research question (RQ).} \textit{When do the two recovered corneal images add to what the portrait gives?} Four sub-questions define the comparisons.
+
+\begin{description}
+\item[\textbf{\SubRQ{1}}] \textbf{Lamp direction.} Do recovered views improve lamp direction on held-out people, other camera views, and added-light conditions?
+\item[\textbf{\SubRQ{2}}] \textbf{Dense HDR.} Do gains in peak direction extend to full HDR maps and relighting probes?
+\item[\textbf{\SubRQ{3}}] \textbf{Explicit stereo.} Does modeling the geometry between the two eyes improve prediction, correspondence, or depth?
+\item[\textbf{\SubRQ{4}}] \textbf{Scene reconstruction.} What new views can be recovered from many head poses or a single two-eye exposure?
+\end{description}
+
+\noindent\textbf{Transfer test.} We apply the FaceOLAT checkpoints without refitting to independently measured BecomingLit captures and inspect their film outputs qualitatively. The main benchmark uses measured FaceOLAT responses and verified Laval HDR environments. Earlier calibration, weak-source, and equal-shading experiments test mechanisms behind the main effects.
+
 The question matters because detectable information and predictive utility are different empirical quantities. A high-contrast catchlight may carry directional evidence when alternative environments produce nearly identical diffuse shading. Its use in an estimator also depends on sampling, visibility, geometric registration, and the model's response to the data distribution. A source direction can improve without a corresponding improvement in relighting. Separating these outcomes is particularly important for HDR estimation, where diffuse shading, localized specular structure, and radiance across many directions must be estimated simultaneously \citep{fei2024split}.
-
-The central question is when explicitly recovering two corneal images adds to the evidence already present in the portrait. We study four aspects of that question.
-
-\begin{enumerate}
-\item \ResearchQuestion{1} \textit{When do the two recovered images improve lamp direction?} Does the gain recur across held-out identities, new views, and added-light conditions?
-\item \ResearchQuestion{2} \textit{Does the gain extend to dense HDR?} With exposure, camera, and evaluation footprint held fixed, how do peak direction, map error, and relighting-probe error change?
-\item \ResearchQuestion{3} \textit{What does explicit stereo add?} Does aligning or matching the eyes improve learned lighting estimates, observed binocular correspondence, or measured depth in simulation?
-\item \ResearchQuestion{5} \textit{Can corneal reflections support novel-view scene rendering?} What does a multi-frame neural radiance field recover, and how does its displayed depth vary between a single frame and a continuous shot?
-\end{enumerate}
-
-\ResearchQuestion{4} is a transfer check across settings. We apply the same FaceOLAT checkpoints to independently measured BecomingLit captures and use film to inspect their outputs qualitatively. The main benchmark uses measured FaceOLAT responses and verified Laval HDR environments. Earlier calibration, weak-source, and equal-shading experiments test mechanisms behind the main effects.
 
 \section{Methodology}
 \label{sec:methods}
@@ -57,34 +69,35 @@ For each accepted original camera pixel, we intersect its calibrated ray with th
 \[
 \boldsymbol{\omega}=\mathbf{d}-2(\mathbf{d}\cdot\mathbf{n})\mathbf{n}.
 \]
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=.96\columnwidth]{figures/catadioptric-rays.png}
-  \caption{Corneal back-tracing. A camera ray intersects the fitted corneal cap. The reflected direction follows from the local surface normal.}
-  \label{fig:optics}
-  \Description{Cross section with camera, limbus, incident ray, local normal, and reflected scene ray.}
-\end{figure}
+\begin{figure*}[t]
+  \ReportPanel{fig:optics}{\plot{catadioptric-rays.png}}{
+  Corneal back-tracing. A camera ray intersects the fitted corneal cap. The reflected direction follows from the local surface normal.}{
+  Cross section with camera, limbus, incident ray, local normal, and reflected scene ray.}\hfill
+  \ReportPanel{fig:sampling}{\plot{sampling.png}}{
+  Native sampling controls. The upper plot shows POLAR glint detections after downsampling. The lower plot shows angular changes when individual eye pixels are perturbed in EyeNeRF captures. The rows use different datasets and endpoints.}{
+  Glint counts fall and sensitivity to one-pixel localization error increases as sampling decreases.}
+\end{figure*}
 We retain original RGB, source coordinates, surface location, and observed support. We rasterize the measurements in camera-frame angular coordinates. The FaceOLAT source raster is $2160\times4096$, with several thousand native samples per eye in initial qualified takes. Independent master products can retain a $1024\times512$ spherical raster. The main models read $336\times336$ charts derived from native samples and a padded portrait of the same model size. Black pixels outside recovered support are zero-filled before normalization. Figures~\ref{fig:optics} and~\ref{fig:sampling} show the optical geometry and the effects of reducing native sampling.
 
-For \ResearchQuestion{1}--\ResearchQuestion{3}, the same accepted samples supply four binocular representations. \emph{Independent} views are single-eye camera-frame RGB panoramas. \emph{Fixed-depth} views share a central stereo plane at 1~m with the fitted limbus centers as viewpoints. \emph{Epipolar} views use the two limbus centers and an anchor corneal point to index the common plane of Equation~20 of \citet{nishino2006corneal}. \emph{Correspondence} registers the right chart to the left using masked patch similarity along shared rows with forward--reverse agreement within one cell. We determine this registration on the common fully lit reference. Correspondence and the epipolar coordinate warp are separate interventions. For triangulation, we use the two noncentral reflected rays and record their closest-approach midpoint and separation.
+For \SubRQ{1}--\SubRQ{3}, the same accepted samples supply four binocular representations. \emph{Independent} views are single-eye camera-frame RGB panoramas. \emph{Fixed-depth} views share a central stereo plane at 1~m with the fitted limbus centers as viewpoints. \emph{Epipolar} views use the two limbus centers and an anchor corneal point to index the common plane of Equation~20 of \citet{nishino2006corneal}. \emph{Correspondence} registers the right chart to the left using masked patch similarity along shared rows with forward--reverse agreement within one cell. We determine this registration on the common fully lit reference. Correspondence and the epipolar coordinate warp are separate interventions. For triangulation, we use the two noncentral reflected rays and record their closest-approach midpoint and separation.
 
 \subsection{Datasets, tasks, and evaluation controls}
 
 \paragraph{FaceOLAT and Laval.} FaceOLAT provides the physical portrait and eye responses to individual lamps \citep{rao2025faceolat}. The expanded protocol used 186 eligible takes across 134 available people: 99 train, 14 development, and 21 test. All views of a person stay in one partition. Held-out evaluation uses a primary near-frontal camera and qualified alternate cameras. Sixteen test people were absent from the first study. The extended direct task has 43,710 captures, including 17,155 test captures, of which 4,935 are from the primary camera. We verified 2,438 HDR panoramas (2,233 indoor, 205 outdoor) before projecting their illumination onto the FaceOLAT stage \citep{lavalhdr}. Source variants and rotations stay together at partitioning.
 
-\paragraph{Two direction tasks for \ResearchQuestion{1}.} The measured direct task estimates a real lamp from one frame. We train against nine luminance spherical-harmonic (SH) coefficients and decode direction from the first-order terms. The mixed on/off task linearly sums measured lamp responses to render two exposures of a shared ambient environment, with a controlled lamp contribution added to one. The two inputs share exposure normalization. The learned head predicts both sets of SH coefficients and differences the first-order terms to isolate the added lamp. We score the realized rig light direction, based on the actual applied weights. The verified expanded mixed test contains 2,782 pairs across cameras, including 800 primary-camera pairs.
+\paragraph{Two direction tasks for \SubRQ{1}.} The measured direct task estimates a real lamp from one frame. We train against nine luminance spherical-harmonic (SH) coefficients and decode direction from the first-order terms. The mixed on/off task linearly sums measured lamp responses to render two exposures of a shared ambient environment, with a controlled lamp contribution added to one. The two inputs share exposure normalization. The learned head predicts both sets of SH coefficients and differences the first-order terms to isolate the added lamp. We score the realized rig light direction, based on the actual applied weights. The verified expanded mixed test contains 2,782 pairs across cameras, including 800 primary-camera pairs.
 
-\paragraph{Matched direction and dense HDR for \ResearchQuestion{2}.} Exactly the same single composites and splits supply both tasks: 16,384 training rows, 1,024 validation rows, and 7,118 test rows. Each exposure uses RGB rig weights integrated from a Laval panorama. The direction task predicts the unit direction of the brightest in-footprint cell by minimizing a cosine loss. The dense task predicts a $128\times64$ relative RGB radiance map in camera coordinates. We train on $\log(1+8L)$ for linear radiance $L$. The dense objective combines the solid-angle-weighted RGB map MAE, a bank of 40 diffuse and 40 concentrated specular probe errors with weight 0.25, and absolute log-luminance-energy error with weight 0.08. We also score the peak direction decoded from the predicted HDR map.
+\paragraph{Matched direction and dense HDR for \SubRQ{2}.} Exactly the same single composites and splits supply both tasks: 16,384 training rows, 1,024 validation rows, and 7,118 test rows. Each exposure uses RGB rig weights integrated from a Laval panorama. The direction task predicts the unit direction of the brightest in-footprint cell by minimizing a cosine loss. The dense task predicts a $128\times64$ relative RGB radiance map in camera coordinates. We train on $\log(1+8L)$ for linear radiance $L$. The dense objective combines the solid-angle-weighted RGB map MAE, a bank of 40 diffuse and 40 concentrated specular probe errors with weight 0.25, and absolute log-luminance-energy error with weight 0.08. We also score the peak direction decoded from the predicted HDR map.
 
 The expected visible footprint follows the limbus-limited construction of \citet{nishino2006corneal}. We union both geometric footprints, use partial area coverage per cell, and apply the same mask to every input arm, including portrait only. A secondary map score measures directions supported by actual native samples. Median coverage was 49.7\% of spherical area under the geometric mask and 40.6\% under native measured support. The optical footprint is separate from the fraction of source radiance projected into the image-generating basis. The median represented energy was 72.6\% after omitting reserved or unavailable rig directions.
 
-\paragraph{Measured stereo and controlled depth for \ResearchQuestion{3}.} A separate POLAR audit compares raw image rows, direction-only matching, and epipolar shortlisting using same-lamp catchlights in both eyes \citep{polar2026}. Synthetic paired observations place a textured plane near 0.45 or 1.35~m and maintain exactly the same reconstructed left-eye RGB and support. The two-eye test evaluates whether the change in right-eye parallax reveals the depth difference. A larger procedural test varies shapes, pose, texture, iris contamination, and camera error, with metric depth and novel-view reference RGB. EyeNeRF observations provide real examples of extracted color and sparse matching under approximate geometry \citep{alzayer2024eyenerf}.
+\paragraph{Measured stereo and controlled depth for \SubRQ{3}.} A separate POLAR audit compares raw image rows, direction-only matching, and epipolar shortlisting using same-lamp catchlights in both eyes \citep{polar2026}. Synthetic paired observations place a textured plane near 0.45 or 1.35~m and maintain exactly the same reconstructed left-eye RGB and support. The two-eye test evaluates whether the change in right-eye parallax reveals the depth difference. A larger procedural test varies shapes, pose, texture, iris contamination, and camera error, with metric depth and novel-view reference RGB. EyeNeRF observations provide real examples of extracted color and sparse matching under approximate geometry \citep{alzayer2024eyenerf}.
 
-\paragraph{Independent transfer for \ResearchQuestion{4}.} BecomingLit provides camera calibration, surveyed LED positions, and fully lit images between single-light frames \citep{schmidt2025becominglit}. We selected five eyewear-free people in one near-frontal view and scored 20 native $2200\times3208$ captures, two exposures per person at each of two opposed LEDs. Tracking references establish the eye poses independently of scored lamp labels. Our image qualification used aperture ratio at least 0.54, eye drift at most 3 pixels, correlation at least 0.35, and at least 250 traceable samples per eye. The qualified observations supplied 3,036--5,230 samples per eye. We ran existing FaceOLAT checkpoints without fitting any model on BecomingLit. In film we use approximate optics to visualize recovered RGB, relative HDR, and scene outputs. Film stills supply no independent lighting or depth measurements.
-
-\paragraph{Corneal radiance fields for \ResearchQuestion{5}.} We replay the authors' EyeNeRF implementation \citep{alzayer2024eyenerf}. A stationary camera records a moving subject, so reflections leave the corneas from changing positions. The model traces rays through masked native eye pixels, reflects them off the corneal surface, and fits a scene radiance field jointly with corneal pose refinement and a separate iris texture. A radial regularizer constrains the iris texture. The released capture~6 has 10 photographs and 20 masked eye observations. We use a native-resolution centered crop, 30,000 steps and 4,096 rays per step. The film adaptation independently fits each eligible still using both corneas in one exposure, fitted ellipses, approximate intrinsics, and 800 steps. Each film fit uses 41--512 sampled rays per step after optical filtering and mask erosion. Three virtual cameras render scene RGB and estimated depth for each fit. The film depth display retains positive estimates where accumulated opacity reaches 0.5.
+\paragraph{Corneal radiance fields for \SubRQ{4}.} We replay the authors' EyeNeRF implementation \citep{alzayer2024eyenerf}. A stationary camera records a moving subject, so reflections leave the corneas from changing positions. The model traces rays through masked native eye pixels, reflects them off the corneal surface, and fits a scene radiance field jointly with corneal pose refinement and a separate iris texture. A radial regularizer constrains the iris texture. The released capture~6 has 10 photographs and 20 masked eye observations. We use a native-resolution centered crop, 30,000 steps and 4,096 rays per step. The film adaptation independently fits each eligible still using both corneas in one exposure, fitted ellipses, approximate intrinsics, and 800 steps. Each film fit uses 41--512 sampled rays per step after optical filtering and mask erosion. Three virtual cameras render scene RGB and estimated depth for each fit. The film depth display retains positive estimates where accumulated opacity reaches 0.5.
 
 \paragraph{Matched film-sequence pilot.} We sample 15 frames at 5~Hz from a three-second close-up starting at 37:58 in \emph{The Seashell and the Clergyman}. All 15 frames have usable masks for both eyes. The midpoint of the fitted eye centers moves up to 30.3 native pixels from its first-frame position. We compare training on the middle frame with training on all 15 frames, at 800 and 2,400 steps. The arms share the native crop, approximate intrinsics, initialization seed, 512 sampled rays per step, and virtual cameras. Camera stability is judged from the shot.
+
+\paragraph{Transfer test.} BecomingLit provides camera calibration, surveyed LED positions, and fully lit images between single-light frames \citep{schmidt2025becominglit}. We selected five eyewear-free people in one near-frontal view and scored 20 native $2200\times3208$ captures, two exposures per person at each of two opposed LEDs. Tracking references establish the eye poses independently of scored lamp labels. Our image qualification used aperture ratio at least 0.54, eye drift at most 3 pixels, correlation at least 0.35, and at least 250 traceable samples per eye. The qualified observations supplied 3,036--5,230 samples per eye. We ran existing FaceOLAT checkpoints without fitting any model on BecomingLit. In film we use approximate optics to visualize recovered RGB, relative HDR, and scene outputs. Film stills supply no independent lighting or depth measurements.
 
 \subsection{Architecture, optimization, and statistics}
 The frozen model reads each active view with the same released self-supervised DINOv3 ViT-B/16 \citep{simeoni2025dinov3}. The measured and mixed tasks use a LightMatch-style head with a 512-dimensional projection, eight learned queries, two attention blocks, and nine SH outputs \citep{chen2026lightmatch}. The matched direction and HDR tasks share a two-layer, width-160 transformer decoder. It receives 49 pooled tokens per view. Direction regression averages the readout tokens and normalizes a three-vector. Dense prediction assigns an $8\times8$ RGB output patch to each of 128 learned queries. The standalone models train a random-init DeiT-Ti/16 end to end with the same task readout \citep{touvron2021deit}. Within each regime, the model and protocol are fixed as the input views change. Between regimes, backbone size and optimization differ along with initialization.
@@ -95,20 +108,21 @@ For measured and mixed tasks we report the pooled primary-camera median alongsid
 
 A set of supporting interventions separates the main input comparison from tests of the underlying optical signal. These vary calibration, source layout, native sampling, or pixel ordering while holding other inputs fixed. Appendix~\ref{app:support} gives their protocols and results.
 
-\paragraph{Physical checks (\ResearchQuestion{3}).} We evaluate ray--surface intersections against an independent numerical reference and hold the native pixels fixed while varying calibration or projection. The POLAR 4K sweep moves a lamp over seven indexed positions. We also deliberately reduce input resolution before applying the same detector. On the higher-density EyeNeRF frames, we perturb pixel localization at four sampling scales, and compare segmentation against supplied iris masks. The real stereo audit measures shared support and matches on 55 EyeNeRF photographs. A separate 625-pixel published-box reproduction uses approximate intrinsics and hand-marked corners. Its alignment can be checked in native printed pixels, while its metric depth is sensitive to the estimated focal length.
+\paragraph{Physical checks (\SubRQ{3}).} We evaluate ray--surface intersections against an independent numerical reference and hold the native pixels fixed while varying calibration or projection. The POLAR 4K sweep moves a lamp over seven indexed positions. We also deliberately reduce input resolution before applying the same detector. On the higher-density EyeNeRF frames, we perturb pixel localization at four sampling scales, and compare segmentation against supplied iris masks. The real stereo audit measures shared support and matches on 55 EyeNeRF photographs. A separate 625-pixel published-box reproduction uses approximate intrinsics and hand-marked corners. Its alignment can be checked in native printed pixels, while its metric depth is sensitive to the estimated focal length.
 
 \section{Results}
 \label{sec:results}
 
-\subsection{RQ1 When recovered RGB helps localize a lamp}
+\subsection{\SubRQ{1}. Lamp direction}
 For primary-view single-lamp direction, portrait only, eyes only, and fusion scored 13.34\degmark{}, 18.75\degmark{}, and 9.48\degmark{} with frozen DINOv3, and 14.19\degmark{}, 24.24\degmark{}, and 15.06\degmark{} with standalone DeiT (Table~\ref{tab:three-inputs}). Across 21 people the paired gain was 4.76\degmark{} and 19 improved (Table~\ref{tab:cohort}). In the 16-person confirmation subset the gain was 4.98\degmark{} with 14 improvements. The benefit was smaller on alternate views, at 0.61\degmark{} across 20 people. Cam38 retained a mean gain of 2.40\degmark{} while Cam08 and Cam39 averaged $-0.28$\degmark{} and $-2.62$\degmark{}, respectively (Figure~\ref{fig:camera}). Table~\ref{tab:degradation} compares the losses by camera and observed lamp support.
 
 \begin{figure*}[t]
-  \centering
-  \includegraphics[width=.62\linewidth]{figures/camera.png}
-  \caption{Paired frozen fusion gain by FaceOLAT camera. Positive values favor adding recovered eyes. Intervals are computed by resampling test people.}
-  \label{fig:camera}
-  \Description{Measured and added lamp gains are highest in the primary view and smaller or negative on most alternate cameras.}
+  \ReportPanel{fig:camera}{\plot{camera.png}}{
+  Paired frozen fusion gain by FaceOLAT camera. Positive values favor adding recovered eyes. Intervals are computed by resampling test people.}{
+  Measured and added lamp gains are highest in the primary view and smaller or negative on most alternate cameras.}\hfill
+  \ReportPanel{fig:people}{\plot{people.png}}{
+  Person-level paired gain on the expanded measured-lamp task. The same people are ordered by their primary-camera gains in both panels. Rows without an alternate-camera estimate remain empty.}{
+  Most subjects improve with independent frozen fusion in the primary view, while alternate-view gains vary more substantially.}
 \end{figure*}
 
 \begin{table}[t]
@@ -127,27 +141,20 @@ For primary-view single-lamp direction, portrait only, eyes only, and fusion sco
   \end{tabular}
 \end{table}
 
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=\columnwidth]{figures/people.png}
-  \caption{Person-level paired gain on the expanded measured-lamp task. The same people are ordered by their primary-camera gains in both panels. Rows without an alternate-camera estimate remain empty.}
-  \label{fig:people}
-  \Description{Most subjects improve with independent frozen fusion in the primary view, while alternate-view gains vary more substantially.}
-\end{figure}
 Figure~\ref{fig:people} shows how the response changes within the same people across views.
 
 On the mixed on/off task, frozen independent fusion reduced the primary-view median from 17.23\degmark{} to 14.99\degmark{}, with a paired person gain of 3.13\degmark{} [0.82\degmark{}, 5.92\degmark{}]. In confirmation identities alone the mean gain was 1.34\degmark{} [$-0.16$\degmark{}, 2.91\degmark{}], while their alternate-camera gain was $-3.05$\degmark{} [$-4.20$\degmark{}, $-1.91$\degmark{}]. Eyes only scored 31.25\degmark{} in the frozen regime. Standalone portrait, eyes only, and fusion scored 17.40\degmark{}, 44.57\degmark{}, and 19.92\degmark{}. Eyes only had the largest median error and fusion surpassed portrait only in the frozen regime on both expanded primary-camera tasks.
 
 Under measured lamps, the frozen fused model improved every identity on the subset where both recovered eyes had a native ray within 12\degmark{} of the lamp. It also improved many people in the subset where neither eye met that support criterion. The support label uses the known lamp direction and characterizes the experiment retrospectively. The result motivates controls that distinguish angular signal from the other information supplied by eye crops and their masks.
 
-\subsection{RQ2 Direction gains and dense HDR fidelity}
+\subsection{\SubRQ{2}. Dense HDR}
 On the same 7,118 matched composites, the dedicated frozen direction head scored 47.71\degmark{}, 45.14\degmark{}, and 44.59\degmark{} for portrait only, eyes only, and fusion. Standalone scored 49.46\degmark{}, 48.42\degmark{}, and 46.21\degmark{} in the same order. The paired gain of 2.80\degmark{} [0.67\degmark{}, 4.91\degmark{}] favored 14 of 21 people. The corresponding standalone paired fusion gain was 3.03\degmark{} [1.30\degmark{}, 4.79\degmark{}], with 15 people improving. For both fused models, the brightest direction decoded from the dense output was also more accurate than the matched separate direction head: 42.16\degmark{} for frozen fusion and 43.51\degmark{} for standalone fusion.
 
 Frozen epipolar fusion obtained the lowest frozen in-view log-map MAE (0.5666 versus 0.5793 for portrait). The paired gain was 0.0107 [$-0.0017$, 0.0247], with 13 of 21 people improving. Its probe error increased from 0.4733 to 0.5101. Only two people improved on that metric, with a paired gain of $-0.0388$ [$-0.0505$, $-0.0240$]. Standalone independent fusion increased map error (0.5585 to 0.5924) while improving the HDR peak by 4.33\degmark{} [2.82\degmark{}, 5.68\degmark{}] in the paired analysis, favoring 19 of 21 people. The eyes-only HDR peak error was 55.87\degmark{} frozen and 52.70\degmark{} standalone. Across the three main inputs, frozen fusion had the lowest frozen map MAE (0.5720), frozen portrait had the lowest frozen probe MAE (0.4733), standalone portrait had the lowest standalone map MAE (0.5585), and standalone fusion had the lowest standalone probe MAE (0.4815). Table~\ref{tab:three-inputs} and Figure~\ref{fig:matched} give the task-specific outcomes. Figure~\ref{fig:heldouthdr} compares all six predictions on one held-out HDR exposure.
 
 For both training regimes, the validation-optimal checkpoint often appeared well before the end of the 120- or 300-epoch schedule. In standalone fusion, the selected matched direction epoch was 21 and the selected HDR epoch was 96. Each full matching fusion run consumed about seven cumulative hours of epoch time on one RTX 4090. Later training increased validation direction error in both regimes. The \href{https://github.com/Zedonkay/reverse-cinematography/blob/main/project-results/figures/training.png}{archived validation curves} give the fixed-budget trajectories.
 
-\subsection{RQ3 What epipolar alignment and matching add}
+\subsection{\SubRQ{3}. Explicit stereo}
 The frozen independent fusion arm led on measured primary-camera lamps (9.48\degmark{}). The fixed-depth, epipolar, and correspondence fusion arms scored 14.32\degmark{}, 14.45\degmark{}, and 15.58\degmark{}, respectively. In the mixed task fixed-depth fusion reached 14.37\degmark{} compared with 14.99\degmark{} for independent fusion. The HDR map and probe rankings likewise differed. Alignment and automatic matching were most directly supported by geometric correspondence measurements.
 
 On 288 binocular POLAR same-lamp glint pairs, median localization miss fell from 2.20 native pixels with raw image rows to 0.70 pixels with the paper's curves. A two-pixel epipolar shortlist retained 83.2\% of correct correspondences with a median 27.3\% of candidates. Combining the shortlist with direction ranking raised the top-three rate from 76.7\% to 82.6\%. Six people improved and four worsened. A lamp-split gate had +7.7 percentage points of subject-weighted gain with an interval of [$-2.9$, +21.1] points (Figure~\ref{fig:stereo}).
@@ -158,14 +165,8 @@ A true noncentral matcher given the two candidate depths correctly ordered all 4
 
 \subsection{Optical sampling and calibration stress tests}
 \label{sec:optics-results}
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=\columnwidth]{figures/sampling.png}
-  \caption{Native sampling controls. The upper plot shows POLAR glint detections after downsampling. The lower plot shows angular changes when individual eye pixels are perturbed in EyeNeRF captures. The rows use different datasets and endpoints.}
-  \label{fig:sampling}
-  \Description{Glint counts fall and sensitivity to one-pixel localization error increases as sampling decreases.}
-\end{figure}
-\paragraph{Changing resolution and pose (\ResearchQuestion{3}).} At native and half resolution the fixed POLAR sweep detector retained 14 of 14 observations. At one-quarter scale it retained eight, and at one-eighth it retained zero. The same pair of reflections traveled roughly 79 original pixels across lamps at $-54$\degmark{} through $54$\degmark{}. A different 4K reserved-lamp test retained 33, 34, 33, and 17 detections out of 148 opportunities at native through one-eighth scales. For 13 glints observed at both scales, one-eighth sampling increased angular error from 4.9\degmark{} to 6.9\degmark{}. The two scale studies use different cohorts, resolutions, and detection settings.
+
+\paragraph{Changing resolution and pose (\SubRQ{3}).} At native and half resolution the fixed POLAR sweep detector retained 14 of 14 observations. At one-quarter scale it retained eight, and at one-eighth it retained zero. The same pair of reflections traveled roughly 79 original pixels across lamps at $-54$\degmark{} through $54$\degmark{}. A different 4K reserved-lamp test retained 33, 34, 33, and 17 detections out of 148 opportunities at native through one-eighth scales. For 13 glints observed at both scales, one-eighth sampling increased angular error from 4.9\degmark{} to 6.9\degmark{}. The two scale studies use different cohorts, resolutions, and detection settings.
 
 In a ten-person POLAR experiment with 336 common held-out glints, median subject error was 12.79\degmark{} for the shared circle-based pose, 10.25\degmark{} for the shared ellipse pose, 5.45\degmark{} for personal sign and tilt, 5.58\degmark{} with four personal lamps, 4.90\degmark{} with eight, and 4.72\degmark{} using all eligible calibration lamps. Independently changing the aperture proposal from the circle and eyelid polygon to EllSeg-guided SAM 3.1 increased usable detections from 340 to 350 of 460. Matched median error moved from 4.92\degmark{} to 4.86\degmark{}. In contrast, an automated radial limbus operator raised residual error from 9.56\degmark{} to 33.24\degmark{} over 326 common glints under approximate camera geometry. The pose and visibility edits changed different error terms. Figure~\ref{fig:sampling} separates missing detections from sensitivity within the measured aperture.
 
@@ -173,7 +174,14 @@ The EyeNeRF native sensitivity run traced 1,390,764 samples across 42 eyes in 21
 
 \paragraph{Checks on other captures.} On Yale B, reviewed reference anchors and 960 held-out pair uses across 33 people yielded 11.37\degmark{} for calibrated pixel motion and 10.13\degmark{} for the surface trace. The paired median change was $-1.02$\degmark{} [$-1.58$, +0.26]\degmark{}. All ten USC public demonstration archives were screened. Nine are human and reconstruct bilateral eye crops across 512 available lighting grid positions. Their lossy reflectance encoding and unverified original optical frame support a qualitative archive check. In the published-box reproduction the corneal epipolar curve missed manual corners by 3.4 pixels versus 2.0 for raw rows with the nominal focal estimate. Closest rays were separated by a median of 43.6 millimeters. This is weaker geometric evidence than the measured same-lamp POLAR test.
 
-\subsection{RQ4 Transfer to another rig and to film}
+\subsection{\SubRQ{4}. Scene reconstruction}
+The capture~6 replay renders coarse scene structure from all three virtual cameras, with substantial blur and streaking (Figure~\ref{fig:eyenerf-replay}). These are virtual viewpoints of one fitted field. The release repeats the same observations in its training and test manifests and provides no independent scene RGB or depth reference for this capture.
+
+The film adaptation rendered 18 of the 24 stills and covered all 12 titles. Five stills lacked qualified binocular fits. The left mask for the primary \emph{A Clockwork Orange} still was empty after the authors' erosion, and its backup frame supplied the fit. Thirteen of the 18 center views had zero displayed depth. Figure~\ref{fig:eyenerf-film} shows the five cases selected for visible center-view RGB or depth structure. \emph{The Passion of Joan of Arc} shows a coarse grayscale pattern and zero displayed depth. \emph{Vivre sa vie} and \emph{Come and See} show 3.26\% and 1.57\% displayed depth, respectively. The \emph{Persona} backup shows soft RGB structure and 0.50\% depth at the image edge. \emph{Apocalypse Now} has the largest displayed depth area, 8.20\%. Its 6,000-step follow-up had 3.4\%. On the nearly black \emph{In the Mood for Love} fit, disabling the iris texture brightened the RGB and left zero displayed depth. Depth coverage measures the displayed area of the fitted field.
+
+On the continuous shot, displayed center-view depth increased from 22.9\% with one frame to 61.6\% with 15 frames at 800 steps, and from 20.9\% to 68.6\% at 2,400 steps (Figure~\ref{fig:eyenerf-sequence}). The RGB renders remained blurry. At 2,400 steps, 92.2\% of the sequence fit's displayed depth lay within 0.02 scene units of the virtual camera. The opacity gate counts this near-camera concentration toward coverage. The shot has no independent scene-depth reference.
+
+\subsection{Transfer test}
 On BecomingLit, the expanded frozen models averaged 18.31\degmark{}, 42.44\degmark{}, and 22.11\degmark{} for portrait only, eyes only, and fusion. Expanded standalone models averaged 37.26\degmark{}, 78.76\degmark{}, and 39.08\degmark{} in the same order. One of five people improved with expanded frozen fusion. The earlier standalone fusion improved on all five people, with mean error changing from 47.82\degmark{} to 38.70\degmark{}. All four model groups use the same 20 qualified exposures from five people (Figure~\ref{fig:external} and Table~\ref{tab:three-inputs}).
 
 \paragraph{Ordinary-portrait supporting check.} Of 150 released ordinary portraits, 99 passed the optics screen and 66 had bilateral fit support. The registered peak fell in the support of either eye in 38 cases, compared with 34 for the selected single eye. Median front-hemisphere coverage rose from 33.6\% to 44.5\%. The mapped-eye peak error averaged 35.9\degmark{} when the correct direction was within selected-eye support and 65.7\degmark{} outside it. A confidence gate used optics on 22 of the 150 and changed full-set direction from 26.39\degmark{} to 26.34\degmark{}. In the matched 99-portrait residual experiment the four input conditions had very similar direction error and multi-lobe recall near 29\%. Aligned RGB had the lowest pooled map loss, with seed-dependent signs. Approximate alignment and uncertain room grouping restrict interpretation. The \href{https://github.com/Zedonkay/reverse-cinematography/tree/main/project-results/data/experiments/split-real-scenes}{SPLiT archive} gives all four pooled comparisons.
@@ -182,26 +190,20 @@ The film gallery applies every scored lighting checkpoint when its required inpu
 
 \paragraph{Real studio controls and panorama retrieval.} The Gros--Straub capture set \citep{gros2019studio} supports a two-choice evaluation over 385 frontal photographs from eleven people and seven lamps. Among 2,310 trials, portrait and traced fusion achieved 99.35\% and 99.26\%. Their gains were unresolved on alternative lights within 38\degmark{} and on similar-shading subsets. The larger factorial screen considered 5,775 frames. Across 3,277 face detections, portrait and fused accuracy were 97.08\% and 96.93\%. The 275 binocular agreements gave 98.91\% and 99.39\%, compared with 99.52\% for raw-eye fusion. Controlling person, pose, occlusion and lamp gave similar gains with and without a glint agreement. In a separate SPLiT panorama-ranking protocol, 89 qualified portraits and sixteen candidate references were grouped into eight room groups. Traced fusion reached 33.7\% top-1 versus 21.3\% for corresponding shuffled and learned portrait terms, with a room-bootstrap interval spanning zero against the fixed portrait baseline.
 
-\subsection{RQ5 Novel-view scene rendering from corneal reflections}
-The capture~6 replay renders coarse scene structure from all three virtual cameras, with substantial blur and streaking (Figure~\ref{fig:eyenerf-replay}). These are virtual viewpoints of one fitted field. The release repeats the same observations in its training and test manifests and provides no independent scene RGB or depth reference for this capture.
-
-The film adaptation rendered 18 of the 24 stills and covered all 12 titles. Five stills lacked qualified binocular fits. The left mask for the primary \emph{A Clockwork Orange} still was empty after the authors' erosion, and its backup frame supplied the fit. Thirteen of the 18 center views had zero displayed depth. Figure~\ref{fig:eyenerf-film} shows the five cases selected for visible center-view RGB or depth structure. \emph{The Passion of Joan of Arc} shows a coarse grayscale pattern and zero displayed depth. \emph{Vivre sa vie} and \emph{Come and See} show 3.26\% and 1.57\% displayed depth, respectively. The \emph{Persona} backup shows soft RGB structure and 0.50\% depth at the image edge. \emph{Apocalypse Now} has the largest displayed depth area, 8.20\%. Its 6,000-step follow-up had 3.4\%. On the nearly black \emph{In the Mood for Love} fit, disabling the iris texture brightened the RGB and left zero displayed depth. Depth coverage measures the displayed area of the fitted field.
-
-On the continuous shot, displayed center-view depth increased from 22.9\% with one frame to 61.6\% with 15 frames at 800 steps, and from 20.9\% to 68.6\% at 2,400 steps (Figure~\ref{fig:eyenerf-sequence}). The RGB renders remained blurry. At 2,400 steps, 92.2\% of the sequence fit's displayed depth lay within 0.02 scene units of the virtual camera. The opacity gate counts this near-camera concentration toward coverage. The shot has no independent scene-depth reference.
-
 \subsection{Where performance degrades most}
 \paragraph{Camera shift and lamp support.} Among the measured single-lamp camera splits, eyes only degraded most on Cam08, the $\geq 30\degmark{}$ view-shift group. It added 48.63\degmark{} with frozen DINOv3 and 41.41\degmark{} with standalone DeiT relative to their portrait arms (16 people, 3,760 exposures). In mixed lighting on the primary camera, the largest eyes-only losses by optical support occurred when neither eye had a sampled ray within 12\degmark{} of the added lamp. Errors rose by 40.60\degmark{} and 44.89\degmark{}, compared with 5.53\degmark{} and 16.92\degmark{} when both eyes supported it. These changes are means of person-level median paired differences. The largest frozen fusion degradation among the measured single-lamp cameras was 2.62\degmark{} on Cam39, with a 95\% interval of [$-3.85$, 9.19]\degmark{} (Table~\ref{tab:degradation}).
 
 \paragraph{Cross-rig transfer and film.} On the five-person BecomingLit subset, the standalone eyes-only arm had a mean error of 78.76\degmark{} versus 37.26\degmark{} for portraits on the same exposures. For film, five EyeNeRF center renders have a 99th-percentile RGB value of zero on the 8-bit scale. Four also have zero displayed depth: the primary \emph{Get Out} and the backups for \emph{Casablanca}, \emph{Moonlight}, and \emph{Vivre sa vie}. The fifth, the backup for \emph{The Godfather}, displays depth at two pixels. These film cases measure weak output support. The film data provide no scene accuracy labels.
 
 \subsection{Checks on the optical signal}
-\begin{figure}[t]
-  \centering
-  \includegraphics[width=\columnwidth]{figures/weakfill.png}
-  \caption{Strict joint key and fill recovery on three held-out folds at a common descriptive 10\% false-alarm rate. The chart compares portrait input, raw-eye fusion, traced-ray fusion, and traced rays alone.}
-  \label{fig:weakfill}
-  \Description{Traced-ray fusion exceeds portrait recovery in each fold. The strongest rays-only result is in fold three.}
-\end{figure}
+\begin{figure*}[t]
+  \ReportPanel{fig:weakfill}{\plot{weakfill.png}}{
+  Strict joint key and fill recovery on three held-out folds at a common descriptive 10\% false-alarm rate. The chart compares portrait input, raw-eye fusion, traced-ray fusion, and traced rays alone.}{
+  Traced-ray fusion exceeds portrait recovery in each fold. The strongest rays-only result is in fold three.}\hfill
+  \ReportPanel{fig:external}{\plot{external.png}}{
+  Cross-rig transfer to BecomingLit. Thin lines follow each person across inputs on the same exposures. The dark line gives the five-person mean. Colors show whether fusion reduced or increased the person's error relative to the portrait.}{
+  Four panels show the two cohorts and training regimes. Individual fusion effects vary across the five test people.}
+\end{figure*}
 When two proposed light layouts produced similar low-order shading, adding traced views improved held-out scratch ranking from 47.8\% to 78.5\% on 7,425 POLAR relit pairs. A fixed optics solver reached 81.9\% with ordered rays and 49.7\% after shuffling them. In a separate task with an unknown added light, frozen portrait and fusion both scored 12.45\degmark{}, with a paired interval of [$-0.98$, 0.98]\degmark{}. The candidate-layout result shows when reflected directions can resolve a shading ambiguity. The unknown-light result shows how much harder it is to recover a direction without candidate layouts.
 
 \paragraph{Finding an unknown fill.} In the 56-pixel five-fold pilot with 8,910 test renders, mean key-width error was 8.56\degmark{} with the portrait and 8.70\degmark{} with ray fusion. Mean direction error was 17.71\degmark{} and 17.53\degmark{}. Width results depended strongly on the nominal width: at 18\degmark{}, fusion reduced error from 12.08\degmark{} to 6.86\degmark{}, while at 54\degmark{} it increased it from 9.76\degmark{} to 14.86\degmark{}. At a descriptive 10\% false-alarm rate, joint direction recovery was 1.03\% with the portrait, 1.65\% with rays, and 3.59\% with raw eyes. Recalibrating the width predictions on validation reduced the overall gap.
@@ -215,7 +217,7 @@ The extended 224-pixel run used 65,916 renders per training fold, 36 epochs and 
 Across 60 separate eyes-only fits, traced direction error was 25.8\degmark{}, compared with 50.4\degmark{} shuffled and 23.7\degmark{} raw eyes. The raw-versus-traced paired interval spans zero. Brightness features gave 0.42 stops of strength error compared with 0.57 for traced maps. On source count the scores were 66.9\% and 55.4\%. The three output heads face different identification problems. Geometric ordering mattered more clearly for direction than it did for predicting strength or source count.
 
 \subsection{Checks across training recipes and datasets}
-\paragraph{Variation across datasets and capacity (\ResearchQuestion{1}, \ResearchQuestion{4}).} The early Yale and POLAR pools contain 2,310 and 6,109 frames respectively, with 41 POLAR takes from 11 people. A three-seed scratch eye-and-masked-face model reached 9.27\degmark{} versus 9.67\degmark{} on the 447-frame identity holdout and 10.17\degmark{} versus 10.88\degmark{} on 66 frames holding out both people and lamps. On separate new-lamp ViT-S/16 tests, scratch fusion changed 23.45\degmark{} to 17.33\degmark{} in Yale and 27.99\degmark{} to 24.40\degmark{} in POLAR. Frozen portrait-only reached 11.79\degmark{} and 11.58\degmark{}. Matched raw-eye and shuffle controls sometimes retained similar gains. In a one-seed scratch ViT-L/16 comparison, fusion was worse than portrait on both holdouts (28.32\degmark{} versus 14.05\degmark{} in Yale, and 31.57\degmark{} versus 24.42\degmark{} in POLAR).
+\paragraph{Variation across datasets and capacity (\SubRQ{1} and transfer).} The early Yale and POLAR pools contain 2,310 and 6,109 frames respectively, with 41 POLAR takes from 11 people. A three-seed scratch eye-and-masked-face model reached 9.27\degmark{} versus 9.67\degmark{} on the 447-frame identity holdout and 10.17\degmark{} versus 10.88\degmark{} on 66 frames holding out both people and lamps. On separate new-lamp ViT-S/16 tests, scratch fusion changed 23.45\degmark{} to 17.33\degmark{} in Yale and 27.99\degmark{} to 24.40\degmark{} in POLAR. Frozen portrait-only reached 11.79\degmark{} and 11.58\degmark{}. Matched raw-eye and shuffle controls sometimes retained similar gains. In a one-seed scratch ViT-L/16 comparison, fusion was worse than portrait on both holdouts (28.32\degmark{} versus 14.05\degmark{} in Yale, and 31.57\degmark{} versus 24.42\degmark{} in POLAR).
 
 LightYourFace \citep{gong2026lightyourface} supplies 165,419 rendered fills and 132,048 complete joined training composites from 52,207 source photographs. On the 20-epoch full composite task, frozen versus scratch ViT-S scored 7.56\degmark{} versus 6.68\degmark{} on the in-domain holdout, and 8.33\degmark{} versus 11.13\degmark{} on 3,006 edited composites. Separate POLAR real-response render pairs held out people and environments. The frozen portrait and fusion scores were 12.40\degmark{} and 12.26\degmark{}, versus 16.03\degmark{} and 17.35\degmark{} for scratch. Thus more capacity or a modality gain on one corpus does not establish an optical cause or a transfer gain.
 
@@ -256,13 +258,17 @@ The 336-pixel chart width is the model's input size. Upsampling a sparse eye obs
 
 \paragraph{Validate radiance and depth against the scene.} Acquire bracketed panoramas and paired images of real diffuse and glossy objects under the same lighting, and separate errors on observed directions from errors elsewhere. For EyeNeRF, record calibrated reference cameras and surveyed geometry on several shots, then hold out real RGB views and scene depths. At matched training budgets, vary viewpoint span and frame count separately, including repeated or near-identical poses. Compare against pose- and iris-decomposition controls and repeat seeds. Report reference RGB error, depth error and coverage together, with a sweep of opacity thresholds and the fraction of depth near the virtual camera. These endpoints directly test whether increased support represents the scene.
 
+\paragraph{Disentangle view shift from rig shift.} Capture the same people at multiple camera angles on at least two rigs. Include an agreed subset of lamp directions measured in head coordinates, plus each rig's full light set. Repeat fixed head poses with controlled gaze offsets, then score the original checkpoints before allowing adaptation. A crossed design would estimate separately the effects of projection, visible lamp support, and changes in device or lighting basis. Hold an entire session out to assess re-seating and tracking errors. For each pose and rig, report attempted and accepted counts, paired error on accepted inputs, and full-cohort error when the portrait is the fallback. Test a confidence rule against randomized acceptance at the same coverage on held-out people and lamp directions.
+
 \paragraph{Reproducibility with independent intake.} The archive provides per-exposure scores, manifests and protocols for rechecking the comparisons. Reconstructing the training inputs also requires access to the gated captures, source panoramas, staged features and implementation revisions. An independent replication should record the raw-to-qualified counts and reasons for exclusion before training, keep tuning and final acceptance criteria separate, and release enough fixture data with known geometry to check that the tracing and scoring agree across implementations.
+
+Retain synchronized RAW frames, camera-to-lamp transforms, and the pixels accepted by each fitted eye. Refit the same frame repeatedly to estimate calibration variability at fixed pose. For scene experiments, collect calibrated reference views at several angular offsets. Report error by offset and by the scene region jointly visible in the eyes.
 
 \section{Conclusions}
 \label{sec:conclusions}
-Corneal imaging helps most clearly when the task is to locate a measured lamp in a calibrated near-frontal portrait. For \ResearchQuestion{1}, independent images from both eyes improved the frozen portrait model in 19 of 21 people and reproduced the gain in 14 of 16 confirmation people. Gains were smaller and more variable on alternate views. Eyes only had higher primary-camera measured-lamp error than portrait only in both regimes. For \ResearchQuestion{2}, eyes only improved dedicated direction prediction over portrait only on matched HDR composites, and fusion gave the lowest direction error in both regimes. The HDR peak, map, and relighting metrics gave different input rankings. For \ResearchQuestion{3}, the optical stereo model successfully restricted a measured correspondence search and gave near-depth information under controlled conditions. Independent recovered RGB was the stronger choice for the primary lamp benchmark. For \ResearchQuestion{4}, the expanded frozen benefit did not transfer to the clean BecomingLit subset, and the film demonstrations illustrate output behavior under uncontrolled capture.
+The two recovered corneal views add the clearest benefit for lamp direction (\SubRQ{1}) in calibrated, near-frontal portraits. Frozen fusion improved 19 of 21 people, including 14 of 16 confirmation people. Gains were smaller and more variable on alternate views. Eyes-only inputs had higher primary-camera measured-lamp error than portraits in both regimes. For dense HDR (\SubRQ{2}), fusion gave the lowest dedicated direction error in both regimes. Peak, map, and relighting errors ranked the inputs differently.
 
-For \ResearchQuestion{5}, the multi-frame replay adds qualitative novel-view rendering from corneal reflections. The matched film-sequence fit displays depth over a larger area, with a near-camera concentration at the longer budget. Cross-rig transfer and the gap between direction and probe metrics constrain practical inverse-lighting claims.
+Explicit stereo (\SubRQ{3}) restricted the correspondence search and improved some near-depth comparisons under controlled conditions. Independent recovered RGB was the stronger choice for the primary lamp task. For scene reconstruction (\SubRQ{4}), the multi-frame EyeNeRF replay rendered coarse novel views. The film sequence increased displayed depth area, with much of the longer fit's depth concentrated near the camera. In the separate transfer test, the frozen fusion gain did not recur on the independent BecomingLit captures.
 
 \FloatBarrier
 \clearpage
@@ -279,15 +285,12 @@ For \ResearchQuestion{5}, the multi-frame replay adds qualitative novel-view ren
 \section{Lighting Arm Tables}
 \label{app:arms}
 The three-input table and selected failure cases summarize the held-out comparisons. The \href{https://github.com/Zedonkay/reverse-cinematography/tree/main/project-results/data/faceolat}{experiment archive} contains all per-arm scores, paired effects, and camera splits.
+\input{generated/extended-tables.tex}
+{\renewcommand{\arraystretch}{.88}
 \input{generated/three-inputs.tex}
 \input{generated/degradation.tex}
-\begin{figure}[H]
-  \centering
-  \includegraphics[width=.67\linewidth]{figures/external.png}
-  \caption{Cross-rig transfer to BecomingLit. Thin lines follow each person across inputs on the same exposures. The dark line gives the five-person mean. Colors show whether fusion reduced or increased the person's error relative to the portrait.}
-  \label{fig:external}
-  \Description{Four panels show the two cohorts and training regimes. Individual fusion effects vary across the five test people.}
-\end{figure}
+\CameraMedians}
+Table~\ref{tab:camera} gives pooled exposure medians. Table~\ref{tab:degradation} weights each person equally after taking their within-person median of paired changes.
 
 \clearpage
 \section{Related Work}
@@ -305,6 +308,7 @@ The three-input table and selected failure cases summarize the held-out comparis
 \input{extended-methods.tex}
 \input{extended-results.tex}
 \end{multicols}
+{\setlength{\intextsep}{6pt}\renewcommand{\arraystretch}{.91}\PortraitResidualResults}
 
 \clearpage
 \section{Evaluation Protocols and Checkpoint Selection}
@@ -331,12 +335,15 @@ The units below define what each comparison measures. For the learned lighting e
 \end{table}
 
 \begin{figure}[H]
-  \centering
-  \includegraphics[width=.57\linewidth]{figures/training.png}
-  \caption{Validation trajectories for the matched direction and HDR tasks. Selection uses validation scores before reporting held-out performance. The frozen and standalone schedules differ.}
-  \label{fig:training}
-  \Description{Validation scores change with training length and reach their best values at different epochs across models and tasks.}
+  \ReportPanel{fig:training}{\plot{training.png}}{
+  Validation trajectories for the matched direction and HDR tasks. Selection uses validation scores before reporting held-out performance. The frozen and standalone schedules differ.}{
+  Validation scores change with training length and reach their best values at different epochs across models and tasks.}\hfill
+  \ReportPanel{fig:eyenerf-optical-coverage}{\plot{eyenerf-coverage.png}}{
+  Optical coverage across the 55 staged EyeNeRF photographs. The upper plot counts native accepted samples per eye. The lower plot shows shared support on the epipolar and fixed-depth rasters.}{
+  Both native sample counts and jointly observed raster area vary considerably by capture.}
 \end{figure}
+
+\paragraph{Validation and stopping.} Standalone fusion selected epoch 21 for direction and epoch 96 for HDR, within 300-epoch training budgets. Later training increased validation error for direction. Those different stopping points reflect the objective and schedule in each task. They are chosen before the models are evaluated on the held-out exposures.
 
 \subsection{Scene geometry checkpoints}
 \label{sec:scene-results}
@@ -354,6 +361,27 @@ Five procedural 48-pixel geometry models compare one eye, independent views, fix
 Both 24-still coverage and per-film differences matter. The replacement \emph{In the Mood for Love} frame had a raster of $1786\times1080$ with 1,296 and 1,228 accepted samples for the two eyes. The \emph{Apocalypse Now} replacement frame had a raster of $1920\times816$ with 4,076 and 4,110. The frozen lighting and HDR models, the five 48-pixel geometry models, the 224-pixel pilot and physical sweep have different eligibility. The \href{https://github.com/Zedonkay/reverse-cinematography/blob/main/project-results/demos/predictions.json}{archived film roster} retains the cases with no usable binocular input.
 
 The earlier film atlas also includes L2CS gaze vectors and Gaze-LLE target heatmaps. On the separate 4,782-instance GazeFollow evaluation \citep{recasens2015where}, whole-frame inference gave mean target distance 0.108 and nearest-annotation distance 0.047 in normalized image coordinates. Isolating the head raised these to 0.322 and 0.233, and the center baseline gave 0.295 and 0.229. The gaze demonstration is an auxiliary result about visual context. It is not used to claim ground-truth gaze or scene depth in the films.
+
+\subsection{EyeNeRF availability and diagnostics}
+\begin{multicols}{2}
+Of 24 attempted film exposures, 19 had the binocular fits required by the other two-eye demos. One of those had an empty left-eye mask after EyeNeRF erosion. The 18 completed fits cover all 12 titles because a backup frame could qualify when its paired selection failed. A completed fit can still have sparse support or no displayed depth. The EyeNeRF index records the disposition of each attempted frame. It also records the displayed area, native reflected-ray sample counts, and fixed visualizations for each of three virtual viewpoints.
+
+The short single-exposure schedule uses two masked eyes at one time. The longer run on \emph{Apocalypse Now} supplies an optimization-budget check on the same observation. It changes displayed center depth from 8.2\% at 800 steps to 3.4\% at 6,000 steps. The \emph{In the Mood for Love} texture diagnostic changes the division of appearance between the iris and field. Its scene RGB brightens with the iris texture disabled, while displayed depth stays zero. Each comparison changes one implementation setting on one film example.
+\end{multicols}
+\begin{table}[H]
+  \centering
+  \caption{Film and sequence output eligibility. Checkpoint and output counts refer to the archived data and may cover different exposures.}
+  \begin{tabularx}{\linewidth}{@{}lXX@{}}
+    \toprule
+    Output & Input requirement & Scope in the archive \\
+    \midrule
+    Portrait direction & Full portrait available & 24 stills have portrait-only direction outputs \\
+    Binocular lighting & Two qualified reconstructed corneal views & 19 stills support all three lighting inputs \\
+    Single-exposure EyeNeRF & A usable mask for each eye after erosion & 18 fits; 5 display positive center-view depth \\
+    Matched sequence EyeNeRF & Both masks usable in all sampled frames & One shot, 15 frames, two matched budgets \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
 
 \FloatBarrier
 \clearpage

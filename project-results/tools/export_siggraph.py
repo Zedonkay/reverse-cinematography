@@ -173,7 +173,9 @@ def rebuild_portable(expected):
             raise ValueError(f'Expected {MAIN_PAGES} main, {REFERENCE_PAGES} reference, and {APPENDIX_PAGES} appendix pages. '
                              f'Appendix starts on {starts}, total {pages}.')
         main = ' '.join(' '.join(page_text[:MAIN_PAGES]).split())
-        for heading in ('Limitations', 'Vary corneal pixel density on the same exposures.'):
+        for heading in ('Research question (RQ).', 'Sub-RQ 1. Lamp direction', 'Sub-RQ 2. Dense HDR',
+                        'Sub-RQ 3. Explicit stereo', 'Sub-RQ 4. Scene reconstruction', 'Transfer test',
+                        'Limitations', 'Vary corneal pixel density on the same exposures.'):
             if heading not in main:
                 raise ValueError(f'Main report is missing {heading!r}.')
         references = [page for page, text in enumerate(page_text, 1)
