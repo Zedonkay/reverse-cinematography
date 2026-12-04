@@ -22,3 +22,7 @@ Thirteen of the 18 center views have zero displayed depth pixels. The largest ce
 - [Existing film light-direction and HDR gallery](../demos/index.html)
 
 Regenerate the report's film comparison with `python3 project-results/eyenerf/render_film_comparison.py` from the repository root.
+
+## Continuous-shot pilot
+
+We compare the middle frame with all 15 frames from a three-second shot in Germaine Dulac's *The Seashell and the Clergyman* (1928), beginning at 37:58 in the source scan. Both arms use 512 rays per step and the same virtual camera. At 800 steps the displayed depth area is 22.9% with one frame and 61.6% with 15 frames. At 2,400 steps the respective results are 20.9% and 68.6%. Both RGB renders remain blurry. At 2,400 steps, 92.2% of the sequence arm's displayed center depth is within 0.02 scene units of the camera. The shot has no measured reference depth. [Comparison figure](film-sequence/comparison.png) · [Pilot settings and panels](film-sequence/index.json) · [Film source](https://commons.wikimedia.org/wiki/File:The_Seashell_and_the_Clergyman_(1928).webm)

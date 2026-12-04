@@ -28,7 +28,11 @@ NUMERIC = ('camera.png', 'people.png', 'matched.png', 'training.png', 'external.
            'held-out-model-hdr.png', 'film-catalog-1.png', 'film-catalog-2.png',
            'film-same-exposure-hdr.png', 'film-scene-depth-modes.png')
 EYENERF = OUT / 'eyenerf'
-EYENERF_FIGURES = ('capture-6-full.png', 'film-comparison.png')
+EYENERF_FIGURES = {
+    'capture-6-full.png': 'capture-6-full.png',
+    'film-comparison.png': 'film-comparison.png',
+    'film-sequence-comparison.png': 'film-sequence/comparison.png',
+}
 
 
 def report_verifier():
@@ -45,8 +49,9 @@ def export(expected):
         raise ValueError(f'Expected {expected} completed runs in the archive, found {completed}.')
     eye_index = json.loads((EYENERF / 'film/index.json').read_text())
     eye_fits = [row for row in eye_index['stills'].values() if row['status'] == 'rendered']
-    for name in EYENERF_FIGURES:
-        copy2(EYENERF / name, CANON / 'figures' / name)
+    sequence = json.loads((EYENERF / 'film-sequence/index.json').read_text())
+    for name, source in EYENERF_FIGURES.items():
+        copy2(EYENERF / source, CANON / 'figures' / name)
     subprocess.run([sys.executable, str(CANON / 'build.py')], check=True, cwd=ROOT)
     planned = status['lighting_runs']['planned']
     if f'{completed} of {planned} lighting arms' not in (CANON / 'generated/status.tex').read_text():
@@ -64,8 +69,8 @@ def export(expected):
             copy2(CANON / 'generated' / name, stage / 'generated' / name)
         for name in NUMERIC:
             copy2(ARCHIVE / name, stage / 'figures' / name)
-        for name in EYENERF_FIGURES:
-            copy2(EYENERF / name, stage / 'figures' / name)
+        for name, source in EYENERF_FIGURES.items():
+            copy2(EYENERF / source, stage / 'figures' / name)
         copy2(CANON / 'figures/catadioptric-rays.png', stage / 'figures/catadioptric-rays.png')
         (stage / 'archive-edition.tex').write_text('\\archiveeditiontrue\n')
         with (QA / 'last-build.log').open('w') as log:
@@ -91,6 +96,8 @@ def export(expected):
             'direction_checkpoints': status['demos']['direction_models'],
             'eyenerf_film_fits': len(eye_fits),
             'eyenerf_film_titles': len({row['title'] for row in eye_fits}),
+            'eyenerf_sequence_frames': len(sequence['shot']['frames']),
+            'eyenerf_sequence_budgets': sorted(map(int, sequence['fits'])),
             'pages': pages,
             'source_files': [str(p.relative_to(stage)) for p in source_paths],
         }
@@ -116,6 +123,9 @@ def rebuild_portable(expected):
     dest = REPORT / PDF_NAME
     edition = REPORT / 'edition.json'
     metadata = json.loads(edition.read_text())
+    sequence = json.loads((EYENERF / 'film-sequence/index.json').read_text())
+    for name, source in EYENERF_FIGURES.items():
+        copy2(EYENERF / source, REPORT / 'figures' / name)
     sources = sorted(str(path.relative_to(REPORT)) for path in REPORT.rglob('*')
                      if path.is_file() and path not in {edition, dest})
     with TemporaryDirectory(prefix='rc-portable-siggraph-') as temp:
@@ -145,6 +155,8 @@ def rebuild_portable(expected):
         metadata.update(completed_lighting_runs=completed, planned_lighting_runs=planned,
                         stills=demos['stills'], direction_checkpoints=demos['direction_models'],
                         hdr_checkpoints=demos['hdr_models'],
+                        eyenerf_sequence_frames=len(sequence['shot']['frames']),
+                        eyenerf_sequence_budgets=sorted(map(int, sequence['fits'])),
                         pages=int(re.search(r'^Pages:\s+(\d+)', info, re.M).group(1)), source_files=sources)
         edition.write_text(json.dumps(metadata, indent=2) + '\n')
     manifest()

@@ -109,3 +109,7 @@ The top row shows three slightly shifted RGB views with similar coarse structure
 \clearpage
 \appendixfigure{fig:eyenerf-film}{\plot{film-comparison.png}{.99}}{Center views from single-exposure binocular EyeNeRF fits. Each column uses the primary still from one film. The top row shows unaltered scene RGB. The bottom row shows relative estimated depth where accumulated opacity reaches 0.5. Yellow is nearer within a still. Gray marks areas outside the display mask.}{
 Joan of Arc shows coarse RGB and empty depth, Apocalypse Now has a sparse depth patch, and In the Mood for Love has a nearly black color render and empty depth.}
+
+\clearpage
+\appendixfigure{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}{.99}}{Matched center-view comparison for a single shot from \emph{The Seashell and the Clergyman} \citep{dulac1928seashell}. Columns compare one frame and 15 frames at two training budgets. The top row shows unaltered RGB. The bottom row uses a shared depth scale in scene coordinates and an accumulated opacity threshold of 0.5. Light gray indicates pixels outside the display mask. The broad yellow area in the longer sequence fit is estimated very close to the virtual camera.}{
+Four blurry RGB views above four depth previews. The 15-frame fits have larger displayed depth regions at both budgets. The longer fit puts most displayed depth close to the camera.}

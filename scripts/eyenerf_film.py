@@ -26,7 +26,7 @@ def stage_still(path, box, prior_name, mesh, segment, expected_counts, output):
         rgb = np.asarray(source.convert("RGB"))
     height, width = rgb.shape[:2]
     eyes = trace_film_eyes(rgb, box, prior_name, mesh, segment)
-    if [len(pixels) for _, pixels, _ in eyes] != expected_counts:
+    if expected_counts is not None and [len(pixels) for _, pixels, _ in eyes] != expected_counts:
         raise ValueError("The current native corneal sample counts differ from the archived film fit.")
     matrix = film_eye_intrinsics(width, height, prior_name)
     focal = float(matrix[0, 0])

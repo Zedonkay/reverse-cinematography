@@ -10156,8 +10156,8 @@
   },
   {
     "file": "eyenerf/README.md",
-    "bytes": 3738,
-    "sha256": "4f58eeba58f4518be0829b75d8dc74ca4a21192a4b4a063094587c5f5c25ddef"
+    "bytes": 4536,
+    "sha256": "36f83bdf579753581a7dc4914e7ef9b83a6876d653785c73dc196683e2028152"
   },
   {
     "file": "eyenerf/capture-6-ablations.png",
@@ -10785,6 +10785,56 @@
     "sha256": "f25608677b78b3645ffb748b5c55dd734cca678c3d9cacdc2a69d9f6a74e1faf"
   },
   {
+    "file": "eyenerf/film-sequence/2400/sequence/center-depth.png",
+    "bytes": 10235,
+    "sha256": "e53a777dd5a55da5730d796d7f0e875968fbf11d2ac93ff80b4d4c9aac85d205"
+  },
+  {
+    "file": "eyenerf/film-sequence/2400/sequence/center-rgb.png",
+    "bytes": 58042,
+    "sha256": "6658ed88e9750437d768419a331acaa9d113628679fc5a595214066aa7386ee9"
+  },
+  {
+    "file": "eyenerf/film-sequence/2400/single-frame/center-depth.png",
+    "bytes": 17966,
+    "sha256": "65cf04cae40d73f6579076dafdc3ca10e8c83810c2f2a27f45f2d0d80b4c6ac1"
+  },
+  {
+    "file": "eyenerf/film-sequence/2400/single-frame/center-rgb.png",
+    "bytes": 48259,
+    "sha256": "b207491f5d014055c411e861535f9de7e7e09a95c241b5dccf7e61e2c1eb16b8"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/sequence/center-depth.png",
+    "bytes": 67646,
+    "sha256": "44638362d5fbaf7648a3201a770f46355adff448a750421bd8be3b19a910cdf6"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/sequence/center-rgb.png",
+    "bytes": 58573,
+    "sha256": "19e86b91aac97bd6fb5eac113a071afa879a7e3902ec11320a2f611f020ad321"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/single-frame/center-depth.png",
+    "bytes": 21484,
+    "sha256": "d24a114dacabfd48f840d0cbce7cb187b49641f5cf663852bcd802ace9c29885"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/single-frame/center-rgb.png",
+    "bytes": 40895,
+    "sha256": "57c9c2e24384bd0c241a0920bb10142800b457289d6dbe786db0bc0fe1ce00e1"
+  },
+  {
+    "file": "eyenerf/film-sequence/comparison.png",
+    "bytes": 544072,
+    "sha256": "2293103c429ec32c8e18c21f6c4b3b29809803f30fa33cbbeeb244e540fb8915"
+  },
+  {
+    "file": "eyenerf/film-sequence/index.json",
+    "bytes": 7683,
+    "sha256": "f8fce295c67b230071c4cccfb1bfe63f7b519953a65ffab05805ceef2af3ad1c"
+  },
+  {
     "file": "eyenerf/render_film_comparison.py",
     "bytes": 1946,
     "sha256": "66a2dee0091b0de55bca08ef3da6ea3dc9361b44f8dc2ef27bd1cfe8ac224c62"
@@ -10906,18 +10956,18 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 4565092,
-    "sha256": "7abcd24068a05a65684163ad3032f167061646b9b234e7d1a02efb5f9a93620d"
+    "bytes": 5102494,
+    "sha256": "9fb764c70b6e2cd22af3f25dc29a40166950068fbb97ac353d616c832daf0715"
   },
   {
     "file": "report/demo-index.tex",
-    "bytes": 3736,
-    "sha256": "f2ca5d4226f367e91ff1fec0666607c7bac25892c6b7573bc9418a87ef477fcf"
+    "bytes": 3885,
+    "sha256": "f242610321f8a3a8ddbcf7e1434027873735e06124f7138a581b5a1e5b3fb108"
   },
   {
     "file": "report/edition.json",
-    "bytes": 1328,
-    "sha256": "6b061e24dd3e36406742069a625916bf351a7d674522918eaf058a80e0bb9437"
+    "bytes": 1460,
+    "sha256": "4fe5f315956bd0dc6ce9a303b0a3d10c3045cac0e0766df0cfb0e11fc0b2f7e4"
   },
   {
     "file": "report/extended-methods.tex",
@@ -10985,6 +11035,11 @@
     "sha256": "f9e8389bc14f4e596d5f6c0e8f8f3ba9cd5fe660606df5d8441867928868c8f3"
   },
   {
+    "file": "report/figures/film-sequence-comparison.png",
+    "bytes": 544072,
+    "sha256": "2293103c429ec32c8e18c21f6c4b3b29809803f30fa33cbbeeb244e540fb8915"
+  },
+  {
     "file": "report/figures/held-out-model-hdr.png",
     "bytes": 120149,
     "sha256": "4e736b886edb6c2fe6062b7f64b9a5a5a55a2fe185cbb45fccc316a171e0c686"
@@ -11021,8 +11076,8 @@
   },
   {
     "file": "report/figures.tex",
-    "bytes": 9461,
-    "sha256": "5aca857409ce1f87869c20f3e85a80156d20848f8aa3a55dbfb0906c3add08c6"
+    "bytes": 10212,
+    "sha256": "e36f9b084e9ab37d9b3de4f7c165653c53f21ca8f1e967ecdd71d36441e95b4e"
   },
   {
     "file": "report/generated/extended-tables.tex",
@@ -11051,12 +11106,12 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 33949,
-    "sha256": "ebb791578a6206bb753f960ea5c613274da9830777180c31d130e9c8aeb2945f"
+    "bytes": 35197,
+    "sha256": "3a577fe401cc03e8f306bdf4f3c7d045061f372e83b98b0ef20d131965a16f47"
   },
   {
     "file": "report/references.bib",
-    "bytes": 5112,
-    "sha256": "119c720c95ba177e888e507f89d4c48e59b09c565fc32e47d63e419c14aa10cb"
+    "bytes": 5390,
+    "sha256": "0880cb1f408c96b9ff757b36c8ce4ffc0836b63c5f25ae68f9f6076fde4838ed"
   }
 ]

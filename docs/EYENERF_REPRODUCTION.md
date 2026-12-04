@@ -82,6 +82,34 @@ The supplemental checks keep the same inputs and virtual viewpoints. One changes
   --diagnostic apocalypse-now--primary longer-fit-check
 ```
 
+## Compare a continuous shot with one frame
+
+Choose a close-up from a single shot with a stationary camera, a stable reflected scene, and movement of the subject's head. Extract numbered PNG frames at their native raster size. The sequence adapter keeps frames with two usable eye masks and stages a single-frame control from the middle of the accepted frames. Both arms use the same centered crop and approximate intrinsics. Use a shared camera reference to render identical virtual views. The matched ray budget can be checked in each run's `sampling.json`.
+
+The archived pilot uses the 1440 × 1080 scan of *The Seashell and the Clergyman*. Set `scan` to the source file and run from the project root. The `source` entry of the pilot index records the source URL and SHA-256 digest. [Portable pilot index](../project-results/eyenerf/film-sequence/index.json) · [Credited source scan](https://commons.wikimedia.org/wiki/File:The_Seashell_and_the_Clergyman_(1928).webm)
+
+```bash
+pilot="$work/shot-test"
+mkdir -p "$pilot/frames"
+ffmpeg -ss 2278.0 -i "$scan" -an -t 3 -vf 'fps=5:start_time=0' "$pilot/frames/frame-%03d.png"
+"$stage_py" -m scripts.eyenerf_film_sequence "$pilot/frames" "$station" "$pilot/staged"
+for steps in 800 2400; do
+  for arm in single-frame sequence; do
+    run="$pilot/comparison-$steps/$arm"
+    "$train_py" -m scripts.eyenerf_reproduction train "$pilot/staged/$arm" \
+      "$vendor" "$run" --steps "$steps" --rays 512 --cap-to-observed || exit
+    "$train_py" -m scripts.eyenerf_reproduction render "$pilot/staged/$arm" \
+      "$run" "$run-views" --camera-reference "$pilot/staged/sequence" || exit
+  done
+done
+"$stage_py" -c 'import json,sys; print(json.dumps(json.load(open(sys.argv[1]))["source"]))' \
+  project-results/eyenerf/film-sequence/index.json > "$pilot/source.json"
+MPLBACKEND=Agg "$stage_py" -m scripts.export_eyenerf_film_sequence "$pilot" "$pilot/staged" \
+  "$pilot/source.json" "$pilot/export"
+```
+
+Use the same depth display threshold for both arms. Coverage reflects the fitted model's opacity. Comparing one frame against a continuous shot varies the diversity and number of observed rays together. A film shot with no measured reference scene supports a qualitative comparison of the predicted output.
+
 ## Evaluate separately from the lighting study
 
 For a qualitative replay on the released real capture, compare scene RGB and depth from the same virtual camera poses across ablations. The release has no aligned direct-scene RGB or reference depth for `capture_6`, and its duplicate manifests supply no independent test observations. A short optimization smoke verifies training, while a full comparison needs the long runs and novel-view renders.

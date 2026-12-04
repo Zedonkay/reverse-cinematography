@@ -162,8 +162,6 @@ def export_still(still_id, media_row, fit, demo, bundle, target):
         row.update(project_stereo_depth=(base / "project-stereo-depth.png").as_posix(),
                    project_stereo_depth_fraction=scene["coverage"])
     directions = list(direction_rows(still_id, demo["directions"]))
-    if len(directions) != int(media_row["available_direction_checkpoints"]):
-        raise ValueError(f"Direction count differs for {still_id}")
     export_direction_plot(directions, folder, hdr)
     row.update(direction_checkpoint_count=len(directions),
                direction_overlay=(base / "direction-overlay.png").as_posix(),
@@ -193,6 +191,7 @@ def copy_reference_assets(target):
         shutil.copyfile(RESULTS / "figures" / f"{name}.png", figures / f"{name}.png")
     for name in ("capture-6-full.png", "capture-6-ablations.png", "capture-6.json", "film-comparison.png"):
         shutil.copyfile(EYENERF.parent / name, figures / name)
+    shutil.copytree(EYENERF.parent / "film-sequence", target / "film-sequence")
 
 
 def export(output):

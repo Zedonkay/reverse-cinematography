@@ -43,8 +43,8 @@ if os.environ.get("RC_EYENERF_CAP_TO_OBSERVED") == "1":
         setup_train(self)
         indices = self.nonzero_indices[:, 0]
         counts = indices.bincount(minlength=len(self.train_dataset)).tolist()
-        if len(counts) != 2 or min(counts) == 0:
-            raise ValueError("The single-still fit needs sampled rays from both eyes.")
+        if len(counts) < 2 or min(counts) == 0:
+            raise ValueError("Each staged eye observation needs sampled rays.")
         sampler = self.train_pixel_sampler
         requested = sampler.num_rays_per_batch
         effective = min(requested, len(indices))
@@ -178,7 +178,7 @@ def train(data, vendor, output, ablation, steps, rays, seed, cap_to_observed=Fal
     subprocess.run(command, cwd=output, env=env, check=True)
 
 
-def render(data, run, output):
+def render(data, run, output, camera_reference=None):
     """Render the same three virtual camera poses for each trained ablation."""
     import numpy as np
     import torch
@@ -196,6 +196,11 @@ def render(data, run, output):
     if not np.allclose(poses, poses[0]):
         raise ValueError("Virtual cameras currently require a stationary capture camera.")
     pose = poses[0]
+    if camera_reference is not None:
+        metadata = read_json(camera_reference / "transforms_train.json")
+        reference_poses = np.array([row["transform_matrix"] for row in metadata["frames"]])
+        if not np.allclose(reference_poses, pose):
+            raise ValueError("The virtual camera reference must use the same stationary camera frame.")
     right, up, backward = pose[:3, :3].T
     eye_positions = []
     for row in metadata["frames"]:
@@ -275,13 +280,16 @@ def main():
     preview = commands.add_parser("render")
     for name in ("data", "run", "output"):
         preview.add_argument(name, type=Path)
+    preview.add_argument("--camera-reference", type=Path,
+                         help="Use one staged capture to select identical virtual cameras across fits")
     args = parser.parse_args()
     if args.command == "stage":
         collect(args.capture, args.output.resolve(), args.existing_sample)
     elif args.command == "crop":
         centered_crop(args.source.resolve(), args.output.resolve())
     elif args.command == "render":
-        render(args.data.resolve(), args.run.resolve(), args.output.resolve())
+        camera_reference = args.camera_reference.resolve() if args.camera_reference else None
+        render(args.data.resolve(), args.run.resolve(), args.output.resolve(), camera_reference)
     else:
         if args.steps < 1 or args.rays < 1:
             parser.error("--steps and --rays must be positive")

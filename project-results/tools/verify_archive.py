@@ -172,6 +172,30 @@ def files():
     print(f'Checked {len(FILE_NAMES):,} named archive files.')
 
 
+def eyenerf_sequence_assets():
+    folder = ROOT / 'eyenerf/film-sequence'
+    index = read(checked(folder / 'index.json'))
+    count = len(index['shot']['frames'])
+    assert index['depth_opacity_threshold'] == 0.5
+    assert index['shot']['anchor'] in index['shot']['frames']
+    assert len(index['virtual_camera']['camera_to_worlds']) == 3
+    expected = {'comparison.png'}
+    for budget in index['fits'].values():
+        assert set(budget) == {'single-frame', 'sequence'}
+        for arm, images in budget.items():
+            sampling = images['sampling']
+            assert sampling['effective_rays_per_step'] == index['training_protocol']['rays_per_step']
+            assert len(sampling['post_erosion_samples']) == (2 if arm == 'single-frame' else 2 * count)
+            assert 0 <= images['depth_visible_fraction'] <= 1
+            assert 0 <= images['fraction_of_supported_depth_below_near_threshold'] <= 1
+            expected.update(images[k] for k in ('center_rgb', 'center_depth'))
+    assert index['asset_sha256'].keys() == expected
+    assert {p.relative_to(folder).as_posix() for p in folder.rglob('*') if p.is_file()} == expected | {'index.json'}
+    for name, digest in index['asset_sha256'].items():
+        assert sha256(checked(folder / name).read_bytes()).hexdigest() == digest
+    return index
+
+
 def report_edition(status):
     folder = ROOT / 'report'
     metadata = folder / 'edition.json'
@@ -208,6 +232,16 @@ def report_edition(status):
     if 'eyenerf_film_fits' in record:
         assert 'RQ5 Novel-view scene rendering from corneal reflections' in text
         assert f"rendered {record['eyenerf_film_fits']} of the {record['stills']} stills" in text
+    if 'eyenerf_sequence_frames' in record:
+        sequence = eyenerf_sequence_assets()
+        assert record['eyenerf_sequence_frames'] == len(sequence['shot']['frames'])
+        assert record['eyenerf_sequence_budgets'] == sorted(map(int, sequence['fits']))
+        assert checked(folder / 'figures/film-sequence-comparison.png').read_bytes() == checked(
+            ROOT / 'eyenerf/film-sequence/comparison.png').read_bytes()
+        assert 'Matched film-sequence pilot' in text
+        for budget in sequence['fits'].values():
+            for fit in budget.values():
+                assert f"{fit['depth_visible_fraction']:.1%}" in extracted
 
 
 if __name__ == '__main__':

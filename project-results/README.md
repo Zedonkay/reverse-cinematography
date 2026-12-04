@@ -57,6 +57,7 @@ The plot script uses the included data only. Scores, plotted coordinates and int
 | [Held-out model HDR maps](figures/held-out-model-hdr.png) | [Six model estimates and their common evaluation footprint](data/figure_inputs/held-out-model-radiance.json.gz) |
 | [Native EyeNeRF coverage](figures/eyenerf-coverage.png) | [Recorded capture coverage](data/figure_inputs/eyenerf-stereo-coverage.json) and [native resolution summary](data/figure_inputs/sampling.json) |
 | EyeNeRF novel views from a [released sequence](eyenerf/capture-6-full.png) and [single film stills](eyenerf/film-comparison.png) | [Capture replay settings](eyenerf/capture-6.json) and [per-still renders](eyenerf/film/index.json) |
+| [One-frame versus 15-frame EyeNeRF comparison](eyenerf/film-sequence/comparison.png) | [Matched shot protocol, metrics and center-view panels](eyenerf/film-sequence/index.json) |
 | Film directions, [same-exposure HDR](figures/film-same-exposure-hdr.png) and [scene prediction](figures/film-scene-depth-modes.png) | [Prediction index and per-still assets](demos/) |
 | Film contact sheets for all 24 stills ([part 1](figures/film-catalog-1.png), [part 2](figures/film-catalog-2.png)) | [HDR assets](demos/hdr/) and [depth and support assets](demos/scene/) |
 

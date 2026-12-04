@@ -6,7 +6,7 @@
   "direction_checkpoints": 60,
   "eyenerf_film_fits": 18,
   "eyenerf_film_titles": 12,
-  "pages": 26,
+  "pages": 28,
   "source_files": [
     "ACM-README",
     "ACM-Reference-Format.bst",
@@ -29,6 +29,7 @@
     "figures/film-comparison.png",
     "figures/film-same-exposure-hdr.png",
     "figures/film-scene-depth-modes.png",
+    "figures/film-sequence-comparison.png",
     "figures/held-out-model-hdr.png",
     "figures/matched.png",
     "figures/people.png",
@@ -44,5 +45,10 @@
     "paper.tex",
     "references.bib"
   ],
-  "hdr_checkpoints": 12
+  "hdr_checkpoints": 12,
+  "eyenerf_sequence_frames": 15,
+  "eyenerf_sequence_budgets": [
+    800,
+    2400
+  ]
 }
