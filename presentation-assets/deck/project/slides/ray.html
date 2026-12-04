@@ -1,0 +1,51 @@
+<section id="ray" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Corneal optics · one reflected ray</p>
+<h2>One pixel, one ray, one bounce</h2>
+</div>
+<div style="display:flex; gap:64px; align-items:center;">
+<div class="col" style="width:600px; gap:28px;">
+<div class="step fragment" data-fragment-index="1"><p class="num">1</p><p class="txt">A calibrated <b>camera ray d</b> through one eye pixel hits the fitted cornea.</p></div>
+<div class="step fragment" data-fragment-index="2"><p class="num">2</p><p class="txt">At the hit point the surface has a <b>normal n</b>.</p></div>
+<div class="step fragment" data-fragment-index="3"><p class="num">3</p><p class="txt">The mirror law gives the <b>reflected ray ω</b>, pointing back into the scene.</p></div>
+<div class="callout fragment" data-fragment-index="3">
+<p class="callout-label">Law of reflection</p>
+<p style="font-family:'Source Serif 4', Georgia, serif; font-size:48px; font-weight:600; color:#131C26;">ω = d − 2(d·n) n</p>
+</div>
+</div>
+<div class="diagram" style="width:1000px; height:660px;">
+<svg aria-label="Base diagram: camera on the left, corneal cap on the right with the limbus as a dashed chord" style="position:absolute; left:0; top:0;" width="1000" height="660" viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg">
+<path d="M760 60 Q540 330 760 600 Z" fill="#E4ECF5"/>
+<path d="M760 60 Q540 330 760 600" fill="none" stroke="#131C26" stroke-width="7"/>
+<line x1="760" y1="60" x2="760" y2="600" stroke="#8A8F96" stroke-width="4" stroke-dasharray="14 10"/>
+<circle cx="760" cy="60" r="9" fill="#131C26"/>
+<circle cx="760" cy="600" r="9" fill="#131C26"/>
+<rect x="50" y="424" width="70" height="52" rx="8" fill="#131C26"/>
+<circle cx="90" cy="450" r="14" fill="#F5F3EE"/>
+</svg>
+<svg aria-label="Step 1: the camera ray from the camera to the hit point on the cornea" class="fragment" data-fragment-index="1" style="position:absolute; left:0; top:0;" width="1000" height="660" viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg">
+<line x1="104" y1="446" x2="630" y2="283" stroke="#2E6DB4" stroke-width="7" stroke-linecap="round"/>
+<polygon points="654,276 632,294 626,273" fill="#2E6DB4"/>
+<circle cx="654" cy="276" r="11" fill="#C9731F"/>
+</svg>
+<svg aria-label="Step 2: the surface normal at the hit point" class="fragment" data-fragment-index="2" style="position:absolute; left:0; top:0;" width="1000" height="660" viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg">
+<line x1="654" y1="276" x2="509" y2="253" stroke="#3D4652" stroke-width="5" stroke-dasharray="12 8"/>
+<polygon points="487,249 510,243 507,262" fill="#3D4652"/>
+</svg>
+<svg aria-label="Step 3: the reflected ray from the hit point back toward a lamp in the scene" class="fragment" data-fragment-index="3" style="position:absolute; left:0; top:0;" width="1000" height="660" viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg">
+<line x1="654" y1="276" x2="350" y2="58" stroke="#C9731F" stroke-width="7" stroke-linecap="round"/>
+<polygon points="329,43 357,49 344,67" fill="#C9731F"/>
+<circle cx="302" cy="24" r="18" fill="#C9731F"/>
+</svg>
+<p class="lbl" style="left:30px; top:490px; width:200px;">Camera</p>
+<p class="lbl" style="left:790px; top:300px; width:200px;">Cornea</p>
+<p class="lbl g" style="left:790px; top:578px; width:200px;">Limbus</p>
+<p class="lbl b fragment" data-fragment-index="1" style="left:250px; top:425px; width:300px;">① Camera ray d</p>
+<p class="lbl b fragment" data-fragment-index="1" style="left:680px; top:226px; width:110px;">Hit</p>
+<p class="lbl g fragment" data-fragment-index="2" style="left:290px; top:234px; width:190px; text-align:right;">② Normal n</p>
+<p class="lbl o fragment" data-fragment-index="3" style="left:60px; top:120px; width:330px; text-align:right;">③ Reflected ray ω</p>
+<p class="lbl o fragment" data-fragment-index="3" style="left:340px; top:6px; width:200px;">Light</p>
+</div>
+</div>
+<aside>[3:20–4:40 · 1 min 20 s] Click through three reveals. (1) A calibrated camera ray through one eye pixel hits the fitted corneal surface. (2) At that point the surface has a normal. (3) The mirror law ω = d − 2(d·n)n gives the reflected ray, which points back toward whatever was bright in that direction. Say aloud: a small normal error counts twice in the reflected direction, so pose errors matter; and because the cornea is curved, neighbouring pixels see very different directions, so one eye covers a wide field of view in a few pixels. Caveat: this is the idealised ellipsoidal model from Nishino &amp; Nayar; real eyes add iris texture, eyelid occlusion and tear-film effects. Source: report §2.1, equation for ω; figure redrawn for this talk from report Fig. 1 (catadioptric-rays.png). Transition: “Do that for every eye pixel, not just the glint.”</aside>
+</section>

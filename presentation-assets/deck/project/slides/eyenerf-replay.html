@@ -1,0 +1,17 @@
+<section id="eyenerf-replay" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Corneal optics · EyeNeRF paper replay</p>
+<h2>Replaying the paper's capture 6</h2>
+</div>
+<div class="cols" style="gap:56px; align-items:flex-start;">
+<img class="fig fadein" style="--i:0; width:1120px; height:653px;" src="/_blob/45f6966f8ffcf4299f56d7faff86cfec" alt="EyeNeRF reproduction on author capture 6: left, center and right virtual views. Top row: scene RGB, blurry; bottom row: estimated depth in scene coordinates, from about 1 to 9. 30,000 training steps; qualitative novel-view renders.">
+<div class="col" style="width:488px; gap:24px;">
+<div class="stat in" style="--i:0"><p class="big">10</p><p class="stat-label">photos of one moving person</p></div>
+<div class="stat next in" style="--i:1"><p class="big">20</p><p class="stat-label">masked eye observations</p></div>
+<div class="stat next in" style="--i:2"><p class="big">30,000</p><p class="stat-label">training steps</p></div>
+<div class="callout tight in" style="--i:3"><p class="callout-label">Qualitative</p><p class="txt">The released train and test manifests repeat the same observations, so these are not held-out views.</p></div>
+</div>
+</div>
+<p class="source">Data and method: Alzayer et al., <i>Seeing the World through Your Eyes</i>, CVPR 2024. Our replay: figures/capture-6-full.png, capture-6.json</p>
+<aside>[About 50 s] Our replay of the paper's released capture 6: 10 photos, 20 masked eye observations (two eyes per photo), 30,000 training steps. Top row: the recovered scene colour from three virtual viewpoints; bottom row: estimated depth in scene coordinates. Say clearly: the released train and test manifests list the same observations, so there is no held-out view and these renders are qualitative, not a measured reconstruction. The point for us: with many head poses EyeNeRF does recover a coarse scene. Later, in the appendix, we try it on single film stills, which have only one exposure. Source: handoff figures/capture-6-full.png and capture-6.json (photos 10, masked_eye_observations 20, train_test_identical true, training_steps 30000); paper https://world-from-eyes.github.io/ . Transition: “That is the optics. Now, how do we test whether eye views help lighting?”</aside>
+</section>

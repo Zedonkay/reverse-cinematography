@@ -1,0 +1,35 @@
+<section id="ef-summary" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Appendix B · EyeNeRF on film stills</p>
+<h2>EyeNeRF on single film stills: 18 fits, little depth</h2>
+</div>
+<div class="cols" style="gap:72px; align-items:flex-start;">
+<div class="col" style="width:760px; gap:28px;">
+<div class="stat in" style="--i:0">
+<p class="big">18 of 24</p>
+<p class="stat-label">roster stills fitted, covering all <b>12 films</b>; 6 unavailable</p>
+</div>
+<div class="stat next in" style="--i:1">
+<p class="big">13 of 18</p>
+<p class="stat-label">center views with <b>zero displayed depth</b></p>
+</div>
+<div class="stat next in" style="--i:2">
+<p class="big">8.2%</p>
+<p class="stat-label">largest displayed center-view depth area, <i>Apocalypse Now</i> (primary)</p>
+</div>
+</div>
+<div class="col" style="width:832px; gap:28px;">
+<div class="card in" style="--i:1">
+<h3>Each film fit</h3>
+<p class="txt">Two corneal masks from <b>one exposure</b>, <b>approximate</b> camera intrinsics, <b>800 training steps</b> (41–512 sampled rays per step).</p>
+</div>
+<div class="callout in" style="--i:2">
+<p class="callout-label">Reading the panels</p>
+<p class="txt">The <b>opacity threshold</b> (accumulated opacity ≥ 0.5) decides which depth pixels are displayed. RGB renders keep their original brightness.</p>
+</div>
+<p class="txt in" style="--i:3"><span class="warn">No reference:</span> the film stills have no measured lighting or scene depth, so every fit is qualitative.</p>
+</div>
+</div>
+<p class="source">Source: presentation handoff index.json and film-roster.csv; EyeNeRF after Alzayer et al., CVPR 2024</p>
+<aside>[Appendix B · before the 18 film fits · optional] Unlike the paper, which fits a sequence with head movement, each film fit sees one exposure: two native corneal masks, approximate intrinsics, an 800-step budget and 41–512 sampled rays per step. 18 of the 24 roster stills were fitted, spanning all 12 films; the next 18 slides show every completed fit in roster order, primary and backup separately, followed by the six exclusions. 13 of the 18 center views display no depth at all; the largest displayed area is 8.2% for Apocalypse Now primary. The opacity threshold is a display rule: depth is drawn only where accumulated opacity is at least 0.5, so a blank depth panel means nothing passed the gate, not that the scene is empty. Two diagnostics, backup only: a 6,000-step follow-up on Apocalypse Now shows 3.4% displayed depth (less than the 800-step fit), and the In the Mood for Love iris-texture check leaves zero displayed depth in both runs. Film has no measured lighting or depth, so these are qualitative. Source: handoff README evidence notes; index.json (stills_total 24, rendered 18, center_views_with_zero_depth 13, max_center_depth_fraction 0.0820).</aside>
+</section>

@@ -1,0 +1,34 @@
+<section id="r5" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Results · back to the opening question</p>
+<h2><i>In the Mood for Love</i>: from two eyes to the light</h2>
+</div>
+<div class="film">
+<div class="film-col">
+<p class="film-h"><span class="num-s">1</span>Film still</p>
+<img class="film-img" style="width:520px; height:314px;" src="/_blob/d009c249a6ed9c3a43ebb2ffb5bf41e1" alt="In the Mood for Love (2000) film still with the viewer's-left eye boxed in blue and the viewer's-right eye boxed in orange.">
+<div class="eyes">
+<img class="film-img" style="width:124px; height:124px;" src="/_blob/9141c88ac788a5b57743f0e76da5d189" alt="Close-up of the viewer's-left eye.">
+<img class="film-img" style="width:124px; height:124px;" src="/_blob/6b848b621ec1d6bb22ece16936e5fa54" alt="Close-up of the viewer's-right eye.">
+<p class="small eye-note">The two corneas are the mirrors.</p>
+</div>
+</div>
+<svg class="film-arrow fragment" data-fragment-index="1" aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M4 20 H28" stroke="#8A8F96" stroke-width="5" stroke-linecap="round"/><polygon points="38,20 24,9 24,31" fill="#8A8F96"/></svg>
+<div class="film-col fragment" data-fragment-index="1">
+<p class="film-h"><span class="num-s">2</span>What each eye sees</p>
+<p class="small pano-l"><b class="cb">Left eye</b> · 1,296 samples</p>
+<img class="film-img" style="width:340px; height:170px;" src="/_blob/88fd5d19b7a8901c84759aca71c1cda0" alt="Recovered spherical view from the viewer's-left eye, 1,296 traced samples; dark means no samples.">
+<p class="small pano-l"><b class="co">Right eye</b> · 1,228 samples</p>
+<img class="film-img" style="width:340px; height:170px;" src="/_blob/b12fb0637ff82ad5bea8683dd8e469ab" alt="Recovered spherical view from the viewer's-right eye, 1,228 traced samples; dark means no samples.">
+</div>
+<svg class="film-arrow fragment" data-fragment-index="2" aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M4 20 H28" stroke="#8A8F96" stroke-width="5" stroke-linecap="round"/><polygon points="38,20 24,9 24,31" fill="#8A8F96"/></svg>
+<div class="film-col fragment" data-fragment-index="2">
+<p class="film-h"><span class="num-s">3</span>Predicted light</p>
+<img style="width:488px; height:316px; display:block;" src="/_blob/6e9ff5a7691d2dd2fb2fee7a8b8a5e6d" alt="Direction overlay: 55 checkpoint predictions in camera azimuth and elevation on the frozen independent-fusion relative HDR backdrop at EV 0. Marker color is the model input (orange portrait, white recovered eyes, blue portrait plus recovered eyes); marker shape is the prediction target (circle dominant direction 22, square lighting centroid 22, triangle brightest direction 11).">
+<div class="legend"><p class="small"><b>Color</b> = model input · <b>shape</b> = prediction target</p><p class="small">55 checkpoints: 25 portrait + eyes, 20 eyes only, 10 portrait only</p></div>
+</div>
+</div>
+<div class="callout tight fragment" data-fragment-index="3"><p class="txt" style="font-size:30px;"><b>Takeaway:</b> the strongest evidence is for <b>locating a light in calibrated, near-frontal portraits</b>; HDR fidelity and transfer depend on the setting.</p></div>
+<p class="source">Still: <i>In the Mood for Love</i> (2000), source credit Janus Films (janusfilms.com/films/1021). Outputs: demos/hdr/in-the-mood-for-love--primary, demos/predictions.json. Qualitative, not scored.</p>
+<aside>[17:20–18:00 · 40 s] Three clicks. Close the loop with the opening question on one real film still. Column 1 is the original still with the two eyes boxed (blue = the eye on the viewer's left, orange = viewer's right) and enlarged below. Column 2 is what the corneal imaging step recovers: every eye pixel is traced off the fitted cornea and drawn on a full sphere, centre = toward the camera, left/right = image left/right; it is brightened for display and dark areas had no samples (say this aloud where it is not printed on the slide). Column 3 is the direction overlay: the backdrop is the frozen portrait-plus-independent-eyes model's relative HDR map at exposure 0, and each marker is one trained checkpoint's predicted direction in camera coordinates. Marker colour is the model input (orange portrait only, white recovered eyes only, blue portrait plus recovered eyes); marker shape is the prediction target (circle = dominant direction, 22; square = lighting centroid, 22; triangle = brightest direction from matched HDR labels restricted to the corneal field of view, 11). Some markers overlap. The arms are separately fitted on the same split and architecture within each training regime: in the frozen DINOv3 regime, 5 portrait-only, 20 eyes-only and 20 portrait-plus-eyes checkpoints; in the standalone DeiT-Ti regime, 5 portrait-only and 5 portrait-plus-eyes (no eyes-only arm). Totals: 25 with eyes, 20 eyes only, 10 portrait only. Point at where the blue (portrait-plus-eyes) markers sit compared with the orange (portrait-only) ones; each eye contributes about 1,300 traced samples here. Say aloud: film has no measured lights, unknown lens and colour grading, so this is behaviour, not accuracy; nothing here is scored. Click 3, land the takeaway: the defensible claim is light-source localization in calibrated, near-frontal portraits; dense HDR fidelity and cross-rig transfer depend on the setting. What would strengthen it: more independently calibrated rigs, repeated subjects across view angles, matched spatial controls, multiple seeds. Numbers: 1,296 / 1,228 native samples (index.csv). Privacy: the still is a copyrighted frame; keep this deck private or limited to the class and keep the credit. Source: still and panoramas from the film slide asset bundle (in-the-mood-for-love--primary); light map demos/hdr/in-the-mood-for-love--primary/frozen/combined/ev+0.png; directions demos/predictions.json; overlay from the presentation handoff stills/in-the-mood-for-love--primary/direction-overlay.png; comparable figure in report Fig. 12. Credit: https://www.janusfilms.com/films/1021. Transition: “That’s the main talk. The appendix has more film examples and every EyeNeRF film fit, then questions.”</aside>
+</section>

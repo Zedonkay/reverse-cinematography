@@ -1,0 +1,22 @@
+<section id="r2" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Results · direction vs HDR</p>
+<h2>Finding the brightest direction is not reproducing the light</h2>
+</div>
+<div class="cols" style="gap:56px;">
+<div class="col" style="width:680px; gap:28px;">
+<div class="stat in" style="--i:0">
+<p class="big">47.71° <span class="arrow">→</span> 44.59°</p>
+<p class="stat-label"><b>Mean direction error</b> on the same 7,118 matched exposures, frozen independent fusion</p>
+</div>
+<div class="callout in" style="--i:1">
+<p class="callout-label">Same inputs, HDR metrics</p>
+<p class="txt">Epipolar fusion: map error <b>0.5793 → 0.5666</b> (lower; interval includes 0), probe error <b>0.4733 → 0.5101</b> (worse).</p>
+</div>
+<p class="small in" style="--i:2"><span class="hl">Blue</span>: interval above 0. <span class="warn">Orange</span>: below 0. Gray: includes 0. Indep. = independent views.</p>
+</div>
+<img class="fig fadein" style="--i:1; width:830px; height:610px;" src="/_blob/76f541cb73a54c2cd5841423955a2e3e" alt="Grid of paired gains with 95 percent intervals. Rows: direction head angle, HDR map log RGB error, relighting probe log error. Columns: frozen DINOv3 and standalone DeiT. Independent fusion helps direction in both columns. Frozen map gains include zero; frozen epipolar probe error worsens. Standalone map error worsens and its probe gain includes zero.">
+</div>
+<p class="source">Source: final report Fig. 5, Tables 3 and 6; data/figure_inputs/matched-scores.json (chart redrawn)</p>
+<aside>[12:30–15:15 · 2 min 45 s] Same 7,118 matched FaceOLAT–Laval exposures for every arm, so data is held fixed. Direction: frozen independent fusion lowered mean error from 47.71° to 44.59°; paired gain 2.80° [0.67°, 4.91°], 14 of 21 people. Standalone DeiT: 49.46° → 46.21°, gain 3.03° [1.30°, 4.79°]. Warn the room: these ~45° numbers are means for the brightest direction in a whole HDR environment, a much harder target than one lamp, so don’t compare them with 9.48°. Now the HDR rows. Frozen epipolar fusion had the best frozen map error, 0.5666 vs 0.5793 for portrait, but its interval includes zero (gain 0.0107 [−0.0017, 0.0247]), and its relighting probe error got worse, 0.4733 → 0.5101 (gain −0.0388 [−0.0505, −0.0240], only 2 of 21 improved). Standalone independent fusion went the other way: map error worse, 0.5585 → 0.5924, while the peak direction decoded from its HDR output improved 4.33° [2.82°, 5.68°] for 19 of 21 people. Takeaway: a sharp reflection can pin down where the brightest light is without constraining total energy, colour, or broad sources. Report each endpoint separately. Caveat: HDR targets are relative and scored only inside the eye footprint, median 49.7% of the sphere geometrically and 40.6% actually observed. Rows are metrics, columns are training regimes; only the arms named on the slide are shown (the archived figure has all eight frozen arms). Source: report Fig. 5 (matched.png), Table 3 (tab:matched), Table 6 (tab:matchedeffects); data/figure_inputs/matched-scores.json. Transition: “If aligning the eyes doesn’t help lighting, what is it good for?”</aside>
+</section>
