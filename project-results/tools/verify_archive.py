@@ -88,6 +88,47 @@ def demo_assets(status):
             assert all(len(z) == len(m) for z, m in zip(data['depth_m'], data['support'], strict=True))
 
 
+def eyenerf_assets():
+    folder = ROOT / 'eyenerf'
+    if not (folder / 'README.md').is_file():
+        return
+    capture = read(checked(folder / 'capture-6.json'))
+    assert capture['full_run']['checkpoint_step'] + 1 == capture['full_run']['training_steps'] == 30000
+    for name in ('capture-6-full.png', 'capture-6-ablations.png'):
+        assert sha256(checked(folder / name).read_bytes()).hexdigest() == capture['figures'][name]
+    film = folder / 'film'
+    index = read(checked(film / 'index.json'))
+    gallery = read(DEMO / 'predictions.json')['stills']
+    assert index['depth_opacity_threshold'] == 0.5
+    assert index['stills'].keys() == gallery.keys()
+    expected = {'index.json'}
+
+    def verify_fit(fit):
+        assert 0 < fit['rays_per_step'] <= fit['requested_rays_per_step']
+        assert len(fit['camera_to_worlds']) == len(fit['views']) == 3
+        for view in fit['views']:
+            assert 0 <= view['depth_visible_fraction'] <= 1
+            assert 0 <= view['rgb_p99_8bit'] <= 255
+            for kind in ('rgb', 'depth'):
+                path = (film / view[kind]).resolve()
+                assert path.is_relative_to(film.resolve()) and path.suffix == '.png'
+                assert view[kind] not in expected
+                assert sha256(checked(path).read_bytes()).hexdigest() == view[f'{kind}_sha256']
+                expected.add(view[kind])
+
+    for key, fit in index['stills'].items():
+        assert all(fit[field] == gallery[key][field] for field in ('title', 'native_samples', 'source_credit'))
+        if fit['status'] == 'rendered':
+            verify_fit(fit)
+        else:
+            assert fit['status'] == 'unavailable' and fit['reason']
+    for fit in index['diagnostics'].values():
+        source = index['stills'][fit['still_key']]
+        assert fit['source_sha256'] == source['source_sha256']
+        verify_fit(fit)
+    assert expected == {p.relative_to(film).as_posix() for p in film.rglob('*') if p.is_file()}
+
+
 def files():
     for row in read(DATA / 'files.json'):
         p = checked(ROOT / row['file'])
@@ -125,6 +166,7 @@ def report_edition(status):
 if __name__ == '__main__':
     info = report_scores()
     demo_assets(info)
+    eyenerf_assets()
     report_edition(info)
     files()
     print(info['lighting_runs'], info['demos'])

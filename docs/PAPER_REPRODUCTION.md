@@ -62,6 +62,8 @@ FaceOLAT, BecomingLit, and HumanOLAT have access procedures. Keep their status d
 
 ## Reproduction and the corneal study
 
+The [EyeNeRF replay](EYENERF_REPRODUCTION.md) fits the authors’ multi-frame radiance field on a released capture and defines matched pose and iris-texture ablations.
+
 The existing experiments keep their designation as controlled direction-estimation probes. The real POLAR probe used a 128-pixel input, a 256-bin direction output and at most 400 optimizer updates in the largest measured setting. The full LightYourFace probe used more than 4,000 updates on synthetic fill components under a known added lamp. It supplies photo-branch supervision for lamp direction. For an ambient-light benchmark, convert HDR panoramas into rig-aligned weights and sum the linearized OLAT portraits using the procedure in LightMatch Appendix B. Use the spherical harmonics of the sampled, rig-representable light field as labels. Use actual captured eye pixels for the corneal experiments. Evaluate ray-only, unmasked full portrait, and combined inputs on the same splits and retain raw-iris and shuffled-ray controls when attributing gains to the optical projection. [Previous benchmark protocol](DINOV3_LIGHTING_ESTIMATION.md) · [LightMatch data appendix](https://arxiv.org/html/2611.22005v1#A2)
 
 ### Training data and learning curves
