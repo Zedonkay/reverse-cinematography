@@ -1,0 +1,3296 @@
+{
+  "reference_sha256": "d9e3520b2edbf83ba036e02a8888274202701cc4bedb6740453aba72a827c034",
+  "runs": {
+    "matched-camera-space": {
+      "seed": 607,
+      "primary_only": false,
+      "scores": {
+        "file": "raw-camera-control.json.gz",
+        "keys": [
+          "raw_fusion_error_deg"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "7dfdf447e39ff38eaf559bcd6e8331f342dd5d6f5674e8b78204562cf72382cd"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.038757894188165665,
+          "microbatch": 64,
+          "seconds": 143.10042969696224
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.0391148142516613,
+          "microbatch": 64,
+          "seconds": 160.32765593193471
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.03576425835490227,
+          "microbatch": 64,
+          "seconds": 118.70437999209389
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.04000493139028549,
+          "microbatch": 64,
+          "seconds": 100.1381156546995
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.03886028379201889,
+          "microbatch": 64,
+          "seconds": 127.11305587273091
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03924979642033577,
+          "microbatch": 64,
+          "seconds": 138.90322319278494
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03811284899711609,
+          "microbatch": 64,
+          "seconds": 129.06385096162558
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03936101868748665,
+          "microbatch": 64,
+          "seconds": 102.23526939516887
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03842458873987198,
+          "microbatch": 64,
+          "seconds": 99.11310589499772
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.039134442806243896,
+          "microbatch": 64,
+          "seconds": 109.25178157305345
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.038928959518671036,
+          "microbatch": 64,
+          "seconds": 99.46791429677978
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.038931719958782196,
+          "microbatch": 64,
+          "seconds": 97.67401469592005
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03839784488081932,
+          "microbatch": 64,
+          "seconds": 98.72262650728226
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03881118446588516,
+          "microbatch": 64,
+          "seconds": 99.6821267628111
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.038258735090494156,
+          "microbatch": 64,
+          "seconds": 98.78126944415271
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03854477033019066,
+          "microbatch": 64,
+          "seconds": 96.00313069019467
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.037710316479206085,
+          "microbatch": 64,
+          "seconds": 94.42296145902947
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03749392181634903,
+          "microbatch": 64,
+          "seconds": 93.60688429884613
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03971261903643608,
+          "microbatch": 64,
+          "seconds": 97.6017981460318
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.037271853536367416,
+          "microbatch": 64,
+          "seconds": 100.36451681796461
+        }
+      ],
+      "selected_epoch": 3,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 12.862850510673745,
+        "median_by_camera_deg": {
+          "Cam06": 12.862850510673745,
+          "Cam08": 22.419192634967033,
+          "Cam38": 12.90431243755998,
+          "Cam39": 17.771610062498233
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-608/portrait": {
+      "seed": 608,
+      "primary_only": false,
+      "scores": {
+        "file": "representation-seeds.json.gz",
+        "keys": [
+          "seeds",
+          "608",
+          "scores_deg",
+          "portrait"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "portrait",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.03978380188345909,
+          "microbatch": 64,
+          "seconds": 33.65645364718512
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.039040401577949524,
+          "microbatch": 64,
+          "seconds": 9.195959168020636
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.0379168726503849,
+          "microbatch": 64,
+          "seconds": 11.043707848060876
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03871212899684906,
+          "microbatch": 64,
+          "seconds": 11.253498448058963
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.03915669023990631,
+          "microbatch": 64,
+          "seconds": 11.013438263908029
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03879774734377861,
+          "microbatch": 64,
+          "seconds": 10.523505510762334
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03820866718888283,
+          "microbatch": 64,
+          "seconds": 11.32812029402703
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03812694922089577,
+          "microbatch": 64,
+          "seconds": 10.941211755387485
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03785201162099838,
+          "microbatch": 64,
+          "seconds": 11.231317214202136
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.03839951753616333,
+          "microbatch": 64,
+          "seconds": 11.091102672740817
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03841239586472511,
+          "microbatch": 64,
+          "seconds": 8.892213077284396
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.03829175606369972,
+          "microbatch": 64,
+          "seconds": 10.658582143951207
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03790374472737312,
+          "microbatch": 64,
+          "seconds": 11.636844703927636
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.0377018041908741,
+          "microbatch": 64,
+          "seconds": 10.821066301781684
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.037607692182064056,
+          "microbatch": 64,
+          "seconds": 10.77259377297014
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.038046445697546005,
+          "microbatch": 64,
+          "seconds": 10.678830055054277
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.03845678269863129,
+          "microbatch": 64,
+          "seconds": 10.597123641055077
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03853690251708031,
+          "microbatch": 64,
+          "seconds": 10.842438022140414
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03765053302049637,
+          "microbatch": 64,
+          "seconds": 11.531493459828198
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.037724368274211884,
+          "microbatch": 64,
+          "seconds": 11.482456307858229
+        }
+      ],
+      "selected_epoch": 15,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 9.723252159439227,
+        "median_by_camera_deg": {
+          "Cam06": 9.723252159439227,
+          "Cam08": 18.929873968845214,
+          "Cam38": 10.98941166680168,
+          "Cam39": 13.983904499146174
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-608/raw_fusion": {
+      "seed": 608,
+      "primary_only": false,
+      "scores": {
+        "file": "representation-seeds.json.gz",
+        "keys": [
+          "seeds",
+          "608",
+          "scores_deg",
+          "raw_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.039253119379282,
+          "microbatch": 64,
+          "seconds": 105.26812697993591
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.039314813911914825,
+          "microbatch": 64,
+          "seconds": 112.56713368790224
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.03708222508430481,
+          "microbatch": 64,
+          "seconds": 111.84412574814633
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03796703368425369,
+          "microbatch": 64,
+          "seconds": 101.82559495419264
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.040055204182863235,
+          "microbatch": 64,
+          "seconds": 96.54403319908306
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.0378083772957325,
+          "microbatch": 64,
+          "seconds": 113.6984903588891
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03840800002217293,
+          "microbatch": 64,
+          "seconds": 128.7064283536747
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03913923352956772,
+          "microbatch": 64,
+          "seconds": 121.18727839412168
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03876287862658501,
+          "microbatch": 64,
+          "seconds": 128.8766701980494
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.03867768496274948,
+          "microbatch": 64,
+          "seconds": 138.1879353346303
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03845182806253433,
+          "microbatch": 64,
+          "seconds": 137.87222983781248
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.039401065558195114,
+          "microbatch": 64,
+          "seconds": 122.36915657063946
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03853653743863106,
+          "microbatch": 64,
+          "seconds": 126.97822724282742
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03864414244890213,
+          "microbatch": 64,
+          "seconds": 125.50741386180744
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.038799215108156204,
+          "microbatch": 64,
+          "seconds": 122.59743099333718
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.0383211150765419,
+          "microbatch": 64,
+          "seconds": 151.5490710749291
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.0394776426255703,
+          "microbatch": 64,
+          "seconds": 165.8235461357981
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03888673335313797,
+          "microbatch": 64,
+          "seconds": 158.79985269811004
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.039367787539958954,
+          "microbatch": 64,
+          "seconds": 164.63969180220738
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.039270494133234024,
+          "microbatch": 64,
+          "seconds": 159.9198276619427
+        }
+      ],
+      "selected_epoch": 3,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 13.399163576714047,
+        "median_by_camera_deg": {
+          "Cam06": 13.399163576714047,
+          "Cam08": 22.913004929140165,
+          "Cam38": 13.548420567880807,
+          "Cam39": 20.019565350210396
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-608/corneal_fusion": {
+      "seed": 608,
+      "primary_only": false,
+      "scores": {
+        "file": "representation-seeds.json.gz",
+        "keys": [
+          "seeds",
+          "608",
+          "scores_deg",
+          "corneal_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04143977537751198,
+          "microbatch": 64,
+          "seconds": 140.24102258728817
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.038506943732500076,
+          "microbatch": 64,
+          "seconds": 151.03861483978108
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.036957092583179474,
+          "microbatch": 64,
+          "seconds": 157.65523863164708
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03671159967780113,
+          "microbatch": 64,
+          "seconds": 156.32963211508468
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.036402713507413864,
+          "microbatch": 64,
+          "seconds": 158.10123569704592
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.0347529835999012,
+          "microbatch": 64,
+          "seconds": 159.2751931748353
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03650128096342087,
+          "microbatch": 64,
+          "seconds": 161.71623502392322
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.035562220960855484,
+          "microbatch": 64,
+          "seconds": 156.8602843680419
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03581133484840393,
+          "microbatch": 64,
+          "seconds": 164.3548593968153
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.036313414573669434,
+          "microbatch": 64,
+          "seconds": 155.70824902225286
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03551634028553963,
+          "microbatch": 64,
+          "seconds": 166.09958458831534
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.03606073558330536,
+          "microbatch": 64,
+          "seconds": 165.53514656890184
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03572580963373184,
+          "microbatch": 64,
+          "seconds": 160.28983652265742
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03579915314912796,
+          "microbatch": 64,
+          "seconds": 160.6723184431903
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.03577793762087822,
+          "microbatch": 64,
+          "seconds": 146.22213172307238
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.035758376121520996,
+          "microbatch": 64,
+          "seconds": 130.38052771473303
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.03611430153250694,
+          "microbatch": 64,
+          "seconds": 133.21970665594563
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03610830381512642,
+          "microbatch": 64,
+          "seconds": 134.28550105914474
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03577977418899536,
+          "microbatch": 64,
+          "seconds": 134.7113943179138
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03558872267603874,
+          "microbatch": 64,
+          "seconds": 134.81921805627644
+        }
+      ],
+      "selected_epoch": 6,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 10.481566995959499,
+        "median_by_camera_deg": {
+          "Cam06": 10.481566995959499,
+          "Cam08": 25.529731734283835,
+          "Cam38": 11.738596754776303,
+          "Cam39": 23.228984528374166
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-609/portrait": {
+      "seed": 609,
+      "primary_only": false,
+      "scores": {
+        "file": "representation-seeds.json.gz",
+        "keys": [
+          "seeds",
+          "609",
+          "scores_deg",
+          "portrait"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "portrait",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.038784097880125046,
+          "microbatch": 64,
+          "seconds": 35.13172488473356
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.04027474671602249,
+          "microbatch": 64,
+          "seconds": 44.54201105469838
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.04008246213197708,
+          "microbatch": 64,
+          "seconds": 46.649578952696174
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.037803683429956436,
+          "microbatch": 64,
+          "seconds": 43.91100660106167
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.04079064354300499,
+          "microbatch": 64,
+          "seconds": 47.50062144827098
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.038291025906801224,
+          "microbatch": 64,
+          "seconds": 44.96760939108208
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03792189434170723,
+          "microbatch": 64,
+          "seconds": 44.010363137349486
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03886158764362335,
+          "microbatch": 64,
+          "seconds": 44.082129563204944
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03892042115330696,
+          "microbatch": 64,
+          "seconds": 46.07169345859438
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.038930151611566544,
+          "microbatch": 64,
+          "seconds": 43.757737651932985
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.039168283343315125,
+          "microbatch": 64,
+          "seconds": 46.660141170956194
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.04007633402943611,
+          "microbatch": 64,
+          "seconds": 44.16681578196585
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.04012851044535637,
+          "microbatch": 64,
+          "seconds": 45.29689157800749
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03812335059046745,
+          "microbatch": 64,
+          "seconds": 46.32630961202085
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.038531530648469925,
+          "microbatch": 64,
+          "seconds": 47.6923345788382
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03890904784202576,
+          "microbatch": 64,
+          "seconds": 43.665080673992634
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.0385420136153698,
+          "microbatch": 64,
+          "seconds": 46.45600587595254
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03788302466273308,
+          "microbatch": 64,
+          "seconds": 43.8497074181214
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03813574090600014,
+          "microbatch": 64,
+          "seconds": 47.26806159969419
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03827759996056557,
+          "microbatch": 64,
+          "seconds": 45.15617845393717
+        }
+      ],
+      "selected_epoch": 4,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 14.422153387226427,
+        "median_by_camera_deg": {
+          "Cam06": 14.422153387226427,
+          "Cam08": 20.981504640944543,
+          "Cam38": 14.04092764226074,
+          "Cam39": 19.861228333522046
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-609/raw_fusion": {
+      "seed": 609,
+      "primary_only": false,
+      "scores": {
+        "file": "representation-seeds.json.gz",
+        "keys": [
+          "seeds",
+          "609",
+          "scores_deg",
+          "raw_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.037801239639520645,
+          "microbatch": 64,
+          "seconds": 154.1850637649186
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.03735168278217316,
+          "microbatch": 64,
+          "seconds": 160.4765994581394
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.03938599303364754,
+          "microbatch": 64,
+          "seconds": 152.31842161621898
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03816929832100868,
+          "microbatch": 64,
+          "seconds": 162.97734301676974
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.03881332650780678,
+          "microbatch": 64,
+          "seconds": 156.84736308641732
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03778693079948425,
+          "microbatch": 64,
+          "seconds": 156.31176885263994
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.037639934569597244,
+          "microbatch": 64,
+          "seconds": 162.37091575516388
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03912081941962242,
+          "microbatch": 64,
+          "seconds": 171.11800783500075
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03936078026890755,
+          "microbatch": 64,
+          "seconds": 163.17095991782844
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.0380234569311142,
+          "microbatch": 64,
+          "seconds": 162.58137228991836
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03781880438327789,
+          "microbatch": 64,
+          "seconds": 158.37680246308446
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.0382760725915432,
+          "microbatch": 64,
+          "seconds": 164.09633280197158
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03807871416211128,
+          "microbatch": 64,
+          "seconds": 157.01596371922642
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03721156343817711,
+          "microbatch": 64,
+          "seconds": 153.83184132305905
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.038449544459581375,
+          "microbatch": 64,
+          "seconds": 153.22839029878378
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03801393508911133,
+          "microbatch": 64,
+          "seconds": 154.39301119418815
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.03956326097249985,
+          "microbatch": 64,
+          "seconds": 155.57514366414398
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03839300945401192,
+          "microbatch": 64,
+          "seconds": 153.85528419306502
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03831157088279724,
+          "microbatch": 64,
+          "seconds": 151.90770046878606
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.0381038598716259,
+          "microbatch": 64,
+          "seconds": 158.86418708693236
+        }
+      ],
+      "selected_epoch": 14,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 10.01809802139898,
+        "median_by_camera_deg": {
+          "Cam06": 10.01809802139898,
+          "Cam08": 21.735998282490154,
+          "Cam38": 10.567181744757518,
+          "Cam39": 13.956122341262581
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-609/corneal_fusion": {
+      "seed": 609,
+      "primary_only": false,
+      "scores": {
+        "file": "representation-seeds.json.gz",
+        "keys": [
+          "seeds",
+          "609",
+          "scores_deg",
+          "corneal_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.037950072437524796,
+          "microbatch": 64,
+          "seconds": 166.5661093648523
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.038265179842710495,
+          "microbatch": 64,
+          "seconds": 160.39746991358697
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.03622346743941307,
+          "microbatch": 64,
+          "seconds": 159.81049210298806
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03507125377655029,
+          "microbatch": 64,
+          "seconds": 155.97299739019945
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.0367092490196228,
+          "microbatch": 64,
+          "seconds": 151.23177670920268
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03509130701422691,
+          "microbatch": 64,
+          "seconds": 153.87325783492997
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.033928271383047104,
+          "microbatch": 64,
+          "seconds": 159.39965768996626
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03417531028389931,
+          "microbatch": 64,
+          "seconds": 154.95836822967976
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03546139970421791,
+          "microbatch": 64,
+          "seconds": 159.21737448312342
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.03409823775291443,
+          "microbatch": 64,
+          "seconds": 157.75201755808666
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03443688154220581,
+          "microbatch": 64,
+          "seconds": 141.97519392101094
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.034603700041770935,
+          "microbatch": 64,
+          "seconds": 143.01971061015502
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03485110402107239,
+          "microbatch": 64,
+          "seconds": 110.44647811818868
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.034542202949523926,
+          "microbatch": 64,
+          "seconds": 102.16305784927681
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.03474949300289154,
+          "microbatch": 64,
+          "seconds": 95.61339340917766
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03429916128516197,
+          "microbatch": 64,
+          "seconds": 96.92332170391455
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.034940946847200394,
+          "microbatch": 64,
+          "seconds": 100.2879104949534
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03394490107893944,
+          "microbatch": 64,
+          "seconds": 98.27934466581792
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03492101654410362,
+          "microbatch": 64,
+          "seconds": 99.00069351494312
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03414353355765343,
+          "microbatch": 64,
+          "seconds": 97.70885108225048
+        }
+      ],
+      "selected_epoch": 7,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 10.063256108659495,
+        "median_by_camera_deg": {
+          "Cam06": 10.063256108659495,
+          "Cam08": 19.949870100468374,
+          "Cam38": 12.16751851093393,
+          "Cam39": 18.978993332258632
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-607/portrait-replay": {
+      "seed": 607,
+      "primary_only": false,
+      "scores": {
+        "file": "representation-seeds.json.gz",
+        "keys": [
+          "portrait_replay",
+          "scores_deg"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "portrait",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "7dfdf447e39ff38eaf559bcd6e8331f342dd5d6f5674e8b78204562cf72382cd"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.03968134894967079,
+          "microbatch": 64,
+          "seconds": 52.86810167785734
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.0394403301179409,
+          "microbatch": 64,
+          "seconds": 55.33006112091243
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.037502042949199677,
+          "microbatch": 64,
+          "seconds": 54.035689525306225
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.04062800481915474,
+          "microbatch": 64,
+          "seconds": 50.227470566984266
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.03961886838078499,
+          "microbatch": 64,
+          "seconds": 53.86262280726805
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.04082154482603073,
+          "microbatch": 64,
+          "seconds": 52.8485791888088
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03955060988664627,
+          "microbatch": 64,
+          "seconds": 52.975684323813766
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.04006163403391838,
+          "microbatch": 64,
+          "seconds": 52.85428814124316
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03894735500216484,
+          "microbatch": 64,
+          "seconds": 50.646575613413006
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.039618201553821564,
+          "microbatch": 64,
+          "seconds": 51.74683130485937
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.0387420617043972,
+          "microbatch": 64,
+          "seconds": 51.99128044908866
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.039235688745975494,
+          "microbatch": 64,
+          "seconds": 57.684779185801744
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03978247940540314,
+          "microbatch": 64,
+          "seconds": 52.393383365124464
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03921264782547951,
+          "microbatch": 64,
+          "seconds": 49.5392105281353
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.038988981395959854,
+          "microbatch": 64,
+          "seconds": 54.4791464349255
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03865307196974754,
+          "microbatch": 64,
+          "seconds": 52.640808834228665
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.03898147866129875,
+          "microbatch": 64,
+          "seconds": 51.710456614848226
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.039049070328474045,
+          "microbatch": 64,
+          "seconds": 53.32257288414985
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.0391964428126812,
+          "microbatch": 64,
+          "seconds": 52.421794154215604
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03958301991224289,
+          "microbatch": 64,
+          "seconds": 49.69481370272115
+        }
+      ],
+      "selected_epoch": 3,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 17155,
+        "median_primary_error_deg": 13.398699287009896,
+        "median_by_camera_deg": {
+          "Cam06": 13.398699287009896,
+          "Cam08": 22.35031188715608,
+          "Cam38": 13.349301490040926,
+          "Cam39": 19.366418716358353
+        },
+        "unresolved": 0
+      }
+    },
+    "positive-sector/portrait": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "camera-lamp-sector-holdout.json.gz",
+        "keys": [
+          "scores_deg",
+          "portrait"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "portrait",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "8599a8b8bf75fd3561595714f4be8f3c614d816933c59ca28e8032a855f0c082",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04329065978527069,
+          "microbatch": 64,
+          "seconds": 31.99995602387935
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.04216892644762993,
+          "microbatch": 64,
+          "seconds": 18.2172482162714
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.042654965072870255,
+          "microbatch": 64,
+          "seconds": 17.067957278341055
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.04125165939331055,
+          "microbatch": 64,
+          "seconds": 18.773720466997474
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.041806645691394806,
+          "microbatch": 64,
+          "seconds": 18.58862466318533
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.042320702224969864,
+          "microbatch": 64,
+          "seconds": 19.341392645146698
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.04297220706939697,
+          "microbatch": 64,
+          "seconds": 19.695236534345895
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.04232972115278244,
+          "microbatch": 64,
+          "seconds": 19.382347121834755
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.04086067155003548,
+          "microbatch": 64,
+          "seconds": 18.351742339786142
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.04253920167684555,
+          "microbatch": 64,
+          "seconds": 16.130271411966532
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.041250042617321014,
+          "microbatch": 64,
+          "seconds": 17.035125970840454
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.04203072935342789,
+          "microbatch": 64,
+          "seconds": 20.14032832160592
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.04163385555148125,
+          "microbatch": 64,
+          "seconds": 19.385819835122675
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.04198697954416275,
+          "microbatch": 64,
+          "seconds": 17.96434191428125
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.04219171032309532,
+          "microbatch": 64,
+          "seconds": 18.590347859077156
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.04169608652591705,
+          "microbatch": 64,
+          "seconds": 18.095468609128147
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.04143970087170601,
+          "microbatch": 64,
+          "seconds": 16.270452987402678
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.042325641959905624,
+          "microbatch": 64,
+          "seconds": 18.725704789161682
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.04216800630092621,
+          "microbatch": 64,
+          "seconds": 19.972123426850885
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.04173566773533821,
+          "microbatch": 64,
+          "seconds": 18.44342145882547
+        }
+      ],
+      "selected_epoch": 9,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 13.607738353232651,
+        "median_by_camera_deg": {
+          "Cam06": 13.607738353232651
+        },
+        "unresolved": 0
+      }
+    },
+    "positive-sector/raw_fusion": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "camera-lamp-sector-holdout.json.gz",
+        "keys": [
+          "scores_deg",
+          "raw_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "8599a8b8bf75fd3561595714f4be8f3c614d816933c59ca28e8032a855f0c082",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04268253967165947,
+          "microbatch": 64,
+          "seconds": 103.52660944173113
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.0428212471306324,
+          "microbatch": 64,
+          "seconds": 88.45527453487739
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.042297206819057465,
+          "microbatch": 64,
+          "seconds": 89.56454167608172
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.040281642228364944,
+          "microbatch": 64,
+          "seconds": 89.7172637139447
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.040233172476291656,
+          "microbatch": 64,
+          "seconds": 84.31069994205609
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.04039561003446579,
+          "microbatch": 64,
+          "seconds": 87.62976883910596
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.041532792150974274,
+          "microbatch": 64,
+          "seconds": 86.78963436884806
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.04158734902739525,
+          "microbatch": 64,
+          "seconds": 81.0379083501175
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.040889326483011246,
+          "microbatch": 64,
+          "seconds": 86.78074193233624
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.039947353303432465,
+          "microbatch": 64,
+          "seconds": 92.1860758936964
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.0391986109316349,
+          "microbatch": 64,
+          "seconds": 97.4781605261378
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.0411919504404068,
+          "microbatch": 64,
+          "seconds": 105.1001541512087
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.040065012872219086,
+          "microbatch": 64,
+          "seconds": 105.78840466402471
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03999852016568184,
+          "microbatch": 64,
+          "seconds": 102.00222387863323
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.03943263366818428,
+          "microbatch": 64,
+          "seconds": 101.81835170602426
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.039905570447444916,
+          "microbatch": 64,
+          "seconds": 106.15423313900828
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.03994464501738548,
+          "microbatch": 64,
+          "seconds": 102.10145009681582
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.04130718857049942,
+          "microbatch": 64,
+          "seconds": 101.2268353132531
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.040471747517585754,
+          "microbatch": 64,
+          "seconds": 111.84114616177976
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.041115012019872665,
+          "microbatch": 64,
+          "seconds": 110.21533686295152
+        }
+      ],
+      "selected_epoch": 11,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 10.530730978414732,
+        "median_by_camera_deg": {
+          "Cam06": 10.530730978414732
+        },
+        "unresolved": 0
+      }
+    },
+    "positive-sector/corneal_fusion": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "camera-lamp-sector-holdout.json.gz",
+        "keys": [
+          "scores_deg",
+          "corneal_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "8599a8b8bf75fd3561595714f4be8f3c614d816933c59ca28e8032a855f0c082",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04403218626976013,
+          "microbatch": 64,
+          "seconds": 118.77733189892024
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.039962463080883026,
+          "microbatch": 64,
+          "seconds": 103.80951582500711
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.0394928902387619,
+          "microbatch": 64,
+          "seconds": 100.65480130119249
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.037439145147800446,
+          "microbatch": 64,
+          "seconds": 101.61196053540334
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.036772310733795166,
+          "microbatch": 64,
+          "seconds": 100.35393994906917
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03828229382634163,
+          "microbatch": 64,
+          "seconds": 102.66809892561287
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03689070791006088,
+          "microbatch": 64,
+          "seconds": 95.75661011273041
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03743847459554672,
+          "microbatch": 64,
+          "seconds": 103.01037911372259
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03610178083181381,
+          "microbatch": 64,
+          "seconds": 102.91547681298107
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.036991313099861145,
+          "microbatch": 64,
+          "seconds": 103.28730542305857
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.036947764456272125,
+          "microbatch": 64,
+          "seconds": 102.64112521335483
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.03744351491332054,
+          "microbatch": 64,
+          "seconds": 101.52073758793995
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03672732040286064,
+          "microbatch": 64,
+          "seconds": 101.0175685081631
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.037393033504486084,
+          "microbatch": 64,
+          "seconds": 100.86814798181877
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.036420635879039764,
+          "microbatch": 64,
+          "seconds": 100.50213863095269
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.036279015243053436,
+          "microbatch": 64,
+          "seconds": 102.21776943095028
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.035840798169374466,
+          "microbatch": 64,
+          "seconds": 102.02391858585179
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03648972883820534,
+          "microbatch": 64,
+          "seconds": 100.30070819798857
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03645981848239899,
+          "microbatch": 64,
+          "seconds": 101.7543298988603
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03623790666460991,
+          "microbatch": 64,
+          "seconds": 100.34260790422559
+        }
+      ],
+      "selected_epoch": 17,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 9.980540555912357,
+        "median_by_camera_deg": {
+          "Cam06": 9.980540555912357
+        },
+        "unresolved": 0
+      }
+    },
+    "negative-sector/portrait": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "camera-lamp-negative-sector-holdout.json.gz",
+        "keys": [
+          "scores_deg",
+          "portrait"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "portrait",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "b6bc5ffdb79e4267629178f449a69ee6c5082dedd2f090f267d08c3472fef34f",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04474647715687752,
+          "microbatch": 64,
+          "seconds": 36.36225887108594
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.04124443978071213,
+          "microbatch": 64,
+          "seconds": 30.774192433804274
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.04021816328167915,
+          "microbatch": 64,
+          "seconds": 32.96160117862746
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.04007567837834358,
+          "microbatch": 64,
+          "seconds": 37.36807843996212
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.04172656685113907,
+          "microbatch": 64,
+          "seconds": 36.41319593694061
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.04248831793665886,
+          "microbatch": 64,
+          "seconds": 36.013151118997484
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.040521055459976196,
+          "microbatch": 64,
+          "seconds": 36.34395652869716
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.041113730520009995,
+          "microbatch": 64,
+          "seconds": 35.455692475195974
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.04306597635149956,
+          "microbatch": 64,
+          "seconds": 32.958724211901426
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.0429239422082901,
+          "microbatch": 64,
+          "seconds": 32.941637496929616
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03996249660849571,
+          "microbatch": 64,
+          "seconds": 36.85443769721314
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.040638890117406845,
+          "microbatch": 64,
+          "seconds": 37.62771882908419
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03922503814101219,
+          "microbatch": 64,
+          "seconds": 35.17566053196788
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.04105972871184349,
+          "microbatch": 64,
+          "seconds": 35.78887410229072
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.04077237471938133,
+          "microbatch": 64,
+          "seconds": 34.974962840322405
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.04028834402561188,
+          "microbatch": 64,
+          "seconds": 35.8651302549988
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.03919683024287224,
+          "microbatch": 64,
+          "seconds": 35.48580805491656
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03984520956873894,
+          "microbatch": 64,
+          "seconds": 38.76972392713651
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.04025255888700485,
+          "microbatch": 64,
+          "seconds": 38.25651948293671
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.040730103850364685,
+          "microbatch": 64,
+          "seconds": 31.199871581979096
+        }
+      ],
+      "selected_epoch": 17,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 11.133208240562011,
+        "median_by_camera_deg": {
+          "Cam06": 11.133208240562011
+        },
+        "unresolved": 0
+      }
+    },
+    "negative-sector/raw_fusion": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "camera-lamp-negative-sector-holdout.json.gz",
+        "keys": [
+          "scores_deg",
+          "raw_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "b6bc5ffdb79e4267629178f449a69ee6c5082dedd2f090f267d08c3472fef34f",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.045514971017837524,
+          "microbatch": 64,
+          "seconds": 123.60709989303723
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.0421375036239624,
+          "microbatch": 64,
+          "seconds": 123.48966567404568
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.0434311106801033,
+          "microbatch": 64,
+          "seconds": 125.14458295796067
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.039227183908224106,
+          "microbatch": 64,
+          "seconds": 128.58541557006538
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.038547832518815994,
+          "microbatch": 64,
+          "seconds": 129.74766858806834
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.04002147912979126,
+          "microbatch": 64,
+          "seconds": 126.08182770200074
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.038696568459272385,
+          "microbatch": 64,
+          "seconds": 127.86686489684507
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.04074116423726082,
+          "microbatch": 64,
+          "seconds": 131.21496940078214
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03970556706190109,
+          "microbatch": 64,
+          "seconds": 127.57041322486475
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.04238452389836311,
+          "microbatch": 64,
+          "seconds": 127.45386033505201
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.04063138738274574,
+          "microbatch": 64,
+          "seconds": 125.85136766778305
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.03904302790760994,
+          "microbatch": 64,
+          "seconds": 138.4941365220584
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03894423693418503,
+          "microbatch": 64,
+          "seconds": 130.7878902228549
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03991331532597542,
+          "microbatch": 64,
+          "seconds": 132.9169091177173
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.03945846110582352,
+          "microbatch": 64,
+          "seconds": 130.66036723786965
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.038791533559560776,
+          "microbatch": 64,
+          "seconds": 122.09487520391122
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.03833869844675064,
+          "microbatch": 64,
+          "seconds": 131.8994285571389
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03922922909259796,
+          "microbatch": 64,
+          "seconds": 124.97401684476063
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03984379023313522,
+          "microbatch": 64,
+          "seconds": 126.03831368172541
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03898318484425545,
+          "microbatch": 64,
+          "seconds": 121.69126574415714
+        }
+      ],
+      "selected_epoch": 17,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 10.421411568018252,
+        "median_by_camera_deg": {
+          "Cam06": 10.421411568018252
+        },
+        "unresolved": 0
+      }
+    },
+    "negative-sector/corneal_fusion": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "camera-lamp-negative-sector-holdout.json.gz",
+        "keys": [
+          "scores_deg",
+          "corneal_fusion"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "b6bc5ffdb79e4267629178f449a69ee6c5082dedd2f090f267d08c3472fef34f",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04666727036237717,
+          "microbatch": 64,
+          "seconds": 122.09620850114152
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.039245396852493286,
+          "microbatch": 64,
+          "seconds": 126.99107855511829
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.04431091248989105,
+          "microbatch": 64,
+          "seconds": 126.78757319506258
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03933867812156677,
+          "microbatch": 64,
+          "seconds": 125.57837214134634
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.03779836371541023,
+          "microbatch": 64,
+          "seconds": 125.78843413759023
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.038269978016614914,
+          "microbatch": 64,
+          "seconds": 126.89235341129825
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.037816211581230164,
+          "microbatch": 64,
+          "seconds": 133.67192444112152
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03869544714689255,
+          "microbatch": 64,
+          "seconds": 143.43897788133472
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03737569972872734,
+          "microbatch": 64,
+          "seconds": 128.17085335077718
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.04015514999628067,
+          "microbatch": 64,
+          "seconds": 124.97355633974075
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03665837645530701,
+          "microbatch": 64,
+          "seconds": 128.79669042490423
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.03720952197909355,
+          "microbatch": 64,
+          "seconds": 130.01859437394887
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03603127598762512,
+          "microbatch": 64,
+          "seconds": 127.26479462906718
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.037600256502628326,
+          "microbatch": 64,
+          "seconds": 115.80400088289753
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.035299334675073624,
+          "microbatch": 64,
+          "seconds": 122.89544892124832
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.036774639040231705,
+          "microbatch": 64,
+          "seconds": 125.43061992712319
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.036132339388132095,
+          "microbatch": 64,
+          "seconds": 129.59118386590853
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.035657040774822235,
+          "microbatch": 64,
+          "seconds": 127.64244114607573
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.0370977558195591,
+          "microbatch": 64,
+          "seconds": 121.43772694701329
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.041850119829177856,
+          "microbatch": 64,
+          "seconds": 128.36391569999978
+        }
+      ],
+      "selected_epoch": 15,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 10.14944135001052,
+        "median_by_camera_deg": {
+          "Cam06": 10.14944135001052
+        },
+        "unresolved": 0
+      }
+    },
+    "positive-sector/shuffled": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "camera-lamp-sector-holdout.json.gz",
+        "keys": [
+          "shuffle",
+          "scores_deg"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "8599a8b8bf75fd3561595714f4be8f3c614d816933c59ca28e8032a855f0c082",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04414623603224754,
+          "microbatch": 64,
+          "seconds": 127.24615784501657
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.0415688157081604,
+          "microbatch": 64,
+          "seconds": 103.78017204673961
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.04004081338644028,
+          "microbatch": 64,
+          "seconds": 106.98617610521615
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03714562952518463,
+          "microbatch": 64,
+          "seconds": 105.611543267034
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.03689716383814812,
+          "microbatch": 64,
+          "seconds": 106.2451113271527
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.037486616522073746,
+          "microbatch": 64,
+          "seconds": 108.78497551009059
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03803955018520355,
+          "microbatch": 64,
+          "seconds": 108.14382452797145
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03758363425731659,
+          "microbatch": 64,
+          "seconds": 107.76238606590778
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03738955408334732,
+          "microbatch": 64,
+          "seconds": 104.68120440701023
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.03758861497044563,
+          "microbatch": 64,
+          "seconds": 105.4151411592029
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03702080249786377,
+          "microbatch": 64,
+          "seconds": 105.13846098072827
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.037182021886110306,
+          "microbatch": 64,
+          "seconds": 107.01158383581787
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03858150169253349,
+          "microbatch": 64,
+          "seconds": 106.57686564978212
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.037219755351543427,
+          "microbatch": 64,
+          "seconds": 105.56817724602297
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.035957466810941696,
+          "microbatch": 64,
+          "seconds": 104.70331946527585
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03604600951075554,
+          "microbatch": 64,
+          "seconds": 106.11026875535026
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.035779621452093124,
+          "microbatch": 64,
+          "seconds": 104.32472304441035
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03629252314567566,
+          "microbatch": 64,
+          "seconds": 98.68407657882199
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.036637429147958755,
+          "microbatch": 64,
+          "seconds": 92.76571426959708
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03621355816721916,
+          "microbatch": 64,
+          "seconds": 95.02322484878823
+        }
+      ],
+      "selected_epoch": 17,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 9.924073930894913,
+        "median_by_camera_deg": {
+          "Cam06": 9.924073930894913
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-607/shuffled": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "angular-shuffle-control.json.gz",
+        "keys": [
+          "shuffled_fusion_error_deg"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.038818761706352234,
+          "microbatch": 64,
+          "seconds": 174.87950943177566
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.0374198742210865,
+          "microbatch": 64,
+          "seconds": 170.91218292480335
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.0351288765668869,
+          "microbatch": 64,
+          "seconds": 164.4764958866872
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03784588351845741,
+          "microbatch": 64,
+          "seconds": 169.57472846983
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.0359015166759491,
+          "microbatch": 64,
+          "seconds": 158.90011182473972
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03504319116473198,
+          "microbatch": 64,
+          "seconds": 173.92922313790768
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03754197061061859,
+          "microbatch": 64,
+          "seconds": 152.71111173322424
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.037624821066856384,
+          "microbatch": 64,
+          "seconds": 160.16651332564652
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.036170583218336105,
+          "microbatch": 64,
+          "seconds": 157.29984983894974
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.0350104458630085,
+          "microbatch": 64,
+          "seconds": 158.17706684721634
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03533152490854263,
+          "microbatch": 64,
+          "seconds": 161.26983468281105
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.03508828580379486,
+          "microbatch": 64,
+          "seconds": 165.51572495419532
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.035648196935653687,
+          "microbatch": 64,
+          "seconds": 164.56834153505042
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03457438945770264,
+          "microbatch": 64,
+          "seconds": 169.08262463798746
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.0354868546128273,
+          "microbatch": 64,
+          "seconds": 164.6357084820047
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03523211553692818,
+          "microbatch": 64,
+          "seconds": 164.1488803741522
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.035291772335767746,
+          "microbatch": 64,
+          "seconds": 173.3177577080205
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03519386798143387,
+          "microbatch": 64,
+          "seconds": 167.1378091974184
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03494057431817055,
+          "microbatch": 64,
+          "seconds": 162.95597421983257
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03581063076853752,
+          "microbatch": 64,
+          "seconds": 142.28378869779408
+        }
+      ],
+      "selected_epoch": 14,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 8.957286696145832,
+        "median_by_camera_deg": {
+          "Cam06": 8.957286696145832
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-608/shuffled": {
+      "seed": 608,
+      "primary_only": true,
+      "scores": {
+        "file": "angular-shuffle-control.json.gz",
+        "keys": [
+          "seed_608",
+          "scores_deg"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.03903621807694435,
+          "microbatch": 64,
+          "seconds": 140.1344012422487
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.03869285807013512,
+          "microbatch": 64,
+          "seconds": 141.2023169551976
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.03562607988715172,
+          "microbatch": 64,
+          "seconds": 137.7397638480179
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.03612259775400162,
+          "microbatch": 64,
+          "seconds": 136.1577684720978
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.036065421998500824,
+          "microbatch": 64,
+          "seconds": 141.6869731550105
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03601772338151932,
+          "microbatch": 64,
+          "seconds": 140.45839918684214
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.03693916276097298,
+          "microbatch": 64,
+          "seconds": 145.91828504996374
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.03619140386581421,
+          "microbatch": 64,
+          "seconds": 155.35835826583207
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03665124997496605,
+          "microbatch": 64,
+          "seconds": 153.62652944913134
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.036132365465164185,
+          "microbatch": 64,
+          "seconds": 161.55646678293124
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.03648235276341438,
+          "microbatch": 64,
+          "seconds": 165.8592072497122
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.036114197224378586,
+          "microbatch": 64,
+          "seconds": 164.06796297291294
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.035745248198509216,
+          "microbatch": 64,
+          "seconds": 160.24741946300492
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.03679782152175903,
+          "microbatch": 64,
+          "seconds": 160.2780010458082
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.03693852946162224,
+          "microbatch": 64,
+          "seconds": 168.14623646391556
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.03642471879720688,
+          "microbatch": 64,
+          "seconds": 173.06418788572773
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.035362545400857925,
+          "microbatch": 64,
+          "seconds": 165.29912852775306
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.03660121560096741,
+          "microbatch": 64,
+          "seconds": 164.76480886293575
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03608841076493263,
+          "microbatch": 64,
+          "seconds": 164.1556479879655
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03572872653603554,
+          "microbatch": 64,
+          "seconds": 161.56085944687948
+        }
+      ],
+      "selected_epoch": 17,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 9.436666730770947,
+        "median_by_camera_deg": {
+          "Cam06": 9.436666730770947
+        },
+        "unresolved": 0
+      }
+    },
+    "seed-607/constant-aperture": {
+      "seed": 607,
+      "primary_only": true,
+      "scores": {
+        "file": "angular-mask-control.json.gz",
+        "keys": [
+          "mask_error_deg"
+        ]
+      },
+      "protocol": {
+        "task": "direct",
+        "mode": "combined",
+        "regime": "frozen",
+        "batch": 256,
+        "micro": 64,
+        "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ]
+        ],
+        "plan": "f94419f6f75530262e8b7bf48c57e6530f09f3c503448e7e38e993727b9ad504",
+        "code": "1a9532fa10f15fd3114d46ee0d98991d6d0965f55df2f1b0b2dda28323825fb5"
+      },
+      "validation_history": [
+        {
+          "phase": "base",
+          "epoch": 1,
+          "val_sh_mse": 0.04035254567861557,
+          "microbatch": 64,
+          "seconds": 89.04870542092249
+        },
+        {
+          "phase": "base",
+          "epoch": 2,
+          "val_sh_mse": 0.035735681653022766,
+          "microbatch": 64,
+          "seconds": 85.20076906867325
+        },
+        {
+          "phase": "base",
+          "epoch": 3,
+          "val_sh_mse": 0.03653493523597717,
+          "microbatch": 64,
+          "seconds": 80.5273677892983
+        },
+        {
+          "phase": "base",
+          "epoch": 4,
+          "val_sh_mse": 0.039077650755643845,
+          "microbatch": 64,
+          "seconds": 86.23468540376052
+        },
+        {
+          "phase": "base",
+          "epoch": 5,
+          "val_sh_mse": 0.03736317157745361,
+          "microbatch": 64,
+          "seconds": 84.20156679721549
+        },
+        {
+          "phase": "base",
+          "epoch": 6,
+          "val_sh_mse": 0.03809265047311783,
+          "microbatch": 64,
+          "seconds": 82.1404989673756
+        },
+        {
+          "phase": "base",
+          "epoch": 7,
+          "val_sh_mse": 0.037971530109643936,
+          "microbatch": 64,
+          "seconds": 86.67636185698211
+        },
+        {
+          "phase": "base",
+          "epoch": 8,
+          "val_sh_mse": 0.0382159948348999,
+          "microbatch": 64,
+          "seconds": 81.10462160268798
+        },
+        {
+          "phase": "base",
+          "epoch": 9,
+          "val_sh_mse": 0.03701368346810341,
+          "microbatch": 64,
+          "seconds": 87.50537403579801
+        },
+        {
+          "phase": "base",
+          "epoch": 10,
+          "val_sh_mse": 0.03611035645008087,
+          "microbatch": 64,
+          "seconds": 92.95783003605902
+        },
+        {
+          "phase": "base",
+          "epoch": 11,
+          "val_sh_mse": 0.036130547523498535,
+          "microbatch": 64,
+          "seconds": 88.37305463338271
+        },
+        {
+          "phase": "base",
+          "epoch": 12,
+          "val_sh_mse": 0.0358022041618824,
+          "microbatch": 64,
+          "seconds": 90.55282984301448
+        },
+        {
+          "phase": "base",
+          "epoch": 13,
+          "val_sh_mse": 0.03630157932639122,
+          "microbatch": 64,
+          "seconds": 91.46838085679337
+        },
+        {
+          "phase": "base",
+          "epoch": 14,
+          "val_sh_mse": 0.038104768842458725,
+          "microbatch": 64,
+          "seconds": 91.63395459577441
+        },
+        {
+          "phase": "base",
+          "epoch": 15,
+          "val_sh_mse": 0.03613419085741043,
+          "microbatch": 64,
+          "seconds": 91.49965368909761
+        },
+        {
+          "phase": "base",
+          "epoch": 16,
+          "val_sh_mse": 0.036190010607242584,
+          "microbatch": 64,
+          "seconds": 93.32339867716655
+        },
+        {
+          "phase": "base",
+          "epoch": 17,
+          "val_sh_mse": 0.036310628056526184,
+          "microbatch": 64,
+          "seconds": 91.74535016203299
+        },
+        {
+          "phase": "base",
+          "epoch": 18,
+          "val_sh_mse": 0.036385565996170044,
+          "microbatch": 64,
+          "seconds": 97.86562319286168
+        },
+        {
+          "phase": "base",
+          "epoch": 19,
+          "val_sh_mse": 0.03648541122674942,
+          "microbatch": 64,
+          "seconds": 100.01085110101849
+        },
+        {
+          "phase": "base",
+          "epoch": 20,
+          "val_sh_mse": 0.03621722012758255,
+          "microbatch": 64,
+          "seconds": 105.18660439411178
+        }
+      ],
+      "selected_epoch": 2,
+      "test_report": {
+        "task": "direct",
+        "people": 21,
+        "test_examples": 4935,
+        "median_primary_error_deg": 15.503450555684415,
+        "median_by_camera_deg": {
+          "Cam06": 15.503450555684415
+        },
+        "unresolved": 0
+      }
+    }
+  }
+}

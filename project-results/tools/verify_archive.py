@@ -11,6 +11,8 @@ import re
 import subprocess
 
 from degradation_table import OUTPUT as DEGRADATION_TABLE, SOURCE as DEGRADATION_SOURCE, render_table
+from export_ablation_runs import LEDGER as ABLATION_LEDGER, REFERENCE as ABLATION_REFERENCE, runs as ablation_specs
+from export_ablation_runs import score_values, test_statistics
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -236,6 +238,40 @@ def representation_controls():
         paired_gain(primary_rows, primary_indices, values, portrait, control['mask_over_portrait'])
         paired_gain(primary_rows, primary_indices, corneal, values, control['corneal_over_mask'])
         paired_gain(primary_rows, primary_indices, shuffle_scores, values, control['shuffled_over_mask'])
+
+
+def ablation_runs():
+    ledger = read(checked(ABLATION_LEDGER))
+    reference = checked(ABLATION_REFERENCE)
+    assert ledger['reference_sha256'] == sha256(reference.read_bytes()).hexdigest()
+    rows = read(reference)['rows']
+    primary = [row for row in rows if row['primary']]
+    records = ledger['runs']
+    specs = list(ablation_specs())
+    assert set(records) == {run.name for run in specs}
+    packages = {}
+    for run in specs:
+        record = records[run.name]
+        assert record['seed'] == run.seed and record['primary_only'] == run.primary_only
+        assert record['scores'] == run.score_source
+        if run.package not in packages:
+            package = read(checked(ABLATION_LEDGER.parent / run.score_source['file']))
+            assert package['reference_sha256'] == ledger['reference_sha256']
+            packages[run.package] = package
+        scores = score_values(packages[run.package], run)
+        protocol = record['protocol']
+        history = record['validation_history']
+        assert protocol['task'] == 'direct' and protocol['regime'] == 'frozen'
+        assert protocol['phases'] == [['base', 20, 0.0003]]
+        assert [row['epoch'] for row in history] == list(range(1, 21))
+        assert all(row['phase'] == 'base' and row['microbatch'] == protocol['micro']
+                   and 0 <= row['val_sh_mse'] < math.inf and 0 < row['seconds'] < math.inf for row in history)
+        assert record['selected_epoch'] == min(history, key=lambda row: row['val_sh_mse'])['epoch']
+        test = record['test_report']
+        assert test['task'] == 'direct' and 0 <= test['unresolved'] <= len(scores)
+        expected = test_statistics(primary if run.primary_only else rows, scores)
+        assert all(test[key] == value for key, value in expected.items()), run.name
+    print(f'Verified {len(records)} scored ablation runs and their validation histories.')
 
 
 def sensitivity_controls():
@@ -506,6 +542,7 @@ def report_edition(status):
 if __name__ == '__main__':
     info = report_scores()
     representation_controls()
+    ablation_runs()
     sensitivity_controls()
     demo_assets(info)
     eyenerf_assets()
