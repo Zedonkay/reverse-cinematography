@@ -86,6 +86,21 @@ def report_scores():
     return status
 
 
+def verify_person_gains(gains, saved):
+    assert gains == saved['person_median_gain_deg']
+    assert saved['people'] == len(gains)
+    assert saved['people_improved'] == sum(gain > 0 for gain in gains.values())
+    assert math.isclose(saved['mean_person_median_gain_deg'], mean(gains.values()), abs_tol=1e-12)
+
+
+def paired_gain(rows, indices, alternative, original, saved):
+    by_person = {}
+    for i in indices:
+        by_person.setdefault(rows[i]['person'], []).append(original[i] - alternative[i])
+    assert saved['examples'] == len(indices)
+    verify_person_gains({person: median(values) for person, values in by_person.items()}, saved)
+
+
 def paired_control_scores(rows, errors, scopes, results):
     assert set(errors) == {'portrait', 'raw_fusion', 'corneal_fusion'}
     assert all(len(values) == len(rows) and all(0 <= value <= 180 for value in values) for values in errors.values())
@@ -96,14 +111,7 @@ def paired_control_scores(rows, errors, scopes, results):
             assert math.isclose(result['median_error_deg'][arm], median(values[i] for i in indices))
         for key, saved in result['paired_gain_deg'].items():
             alternative, original = key.split('_vs_')
-            by_person = {}
-            for i in indices:
-                by_person.setdefault(rows[i]['person'], []).append(errors[original][i] - errors[alternative][i])
-            gains = {person: median(values) for person, values in by_person.items()}
-            assert gains == saved['person_median_gain_deg']
-            assert saved['people'] == len(gains) and saved['examples'] == len(indices)
-            assert saved['people_improved'] == sum(gain > 0 for gain in gains.values())
-            assert math.isclose(saved['mean_person_median_gain_deg'], mean(gains.values()), abs_tol=1e-12)
+            paired_gain(rows, indices, errors[alternative], errors[original], saved)
 
 
 def representation_controls():
@@ -132,16 +140,28 @@ def representation_controls():
         assert support['criterion_deg'] == 12 and len(counts) == len(primary)
         assert set(counts) == {0, 1, 2}
         for n in (0, 1, 2):
-            result = support['corneal_over_raw'][str(n)]
-            assert result['examples'] == counts.count(n)
+            indices = [i for i, count in zip(primary, counts, strict=True) if count == n]
+            paired_gain(rows, indices, errors['corneal_fusion'], errors['raw_fusion'],
+                        support['corneal_over_raw'][str(n)])
 
     repeats = root / 'representation-seeds.json.gz'
+    seed_results = {}
     if repeats.is_file():
         repeated = read(checked(repeats))
         assert repeated['reference_sha256'] == digest
-        for seed, record in repeated['seeds'].items():
+        seed_results = repeated['seeds']
+        for seed, record in seed_results.items():
             assert all(protocol['seed'] == int(seed) for protocol in record['protocols'].values())
             paired_control_scores(rows, record['scores_deg'], scopes, record['results'])
+        if 'portrait_replay' in repeated:
+            replay = repeated['portrait_replay']
+            values = replay['scores_deg']
+            assert replay['seed'] == 607 and replay['protocol']['mode'] == 'portrait'
+            assert len(values) == len(rows) and all(0 <= value <= 180 for value in values)
+            assert math.isclose(replay['median_primary_error_deg'], median(values[i] for i in primary))
+            absolute_difference = mean(abs(values[i] - errors['portrait'][i]) for i in primary)
+            assert math.isclose(replay['mean_absolute_primary_difference_deg'], absolute_difference)
+            paired_gain(rows, primary, values, errors['portrait'], replay['paired_primary_gain_deg'])
 
     for name in ('camera-lamp-sector-holdout.json.gz', 'camera-lamp-negative-sector-holdout.json.gz'):
         sector = root / name
@@ -154,32 +174,68 @@ def representation_controls():
         masks = {'held_out_lamps': [i for i, row in enumerate(subset) if row['lamp'] in lamps],
                  'seen_lamps': [i for i, row in enumerate(subset) if row['lamp'] not in lamps]}
         paired_control_scores(subset, holdout['scores_deg'], masks, holdout['results'])
+        if 'arm_protocols' in holdout:
+            protocols = holdout['arm_protocols']
+            assert protocols.keys() == holdout['scores_deg'].keys()
+            assert all(run['plan'] == holdout['plan_signature'] and run['regime'] == 'frozen'
+                       for run in protocols.values())
+            assert protocols['portrait']['mode'] == 'portrait'
+            assert protocols['raw_fusion'] == protocols['corneal_fusion']
         if 'shuffle' in holdout:
             shuffled = holdout['shuffle']
+            if 'arm_protocols' in holdout:
+                assert shuffled['protocol'] == protocols['corneal_fusion']
             values = shuffled['scores_deg']
             assert len(values) == len(subset) and all(0 <= value <= 180 for value in values)
             for label, indices in masks.items():
-                assert math.isclose(shuffled['results'][label]['median_error_deg'], median(values[i] for i in indices))
+                saved = shuffled['results'][label]
+                assert math.isclose(saved['median_error_deg'], median(values[i] for i in indices))
+                paired_gain(subset, indices, holdout['scores_deg']['corneal_fusion'], values, saved['ordered_gain'])
+            if 'ordered_gain_unseen_minus_seen' in shuffled:
+                results = shuffled['results']
+                unseen = results['held_out_lamps']['ordered_gain']['person_median_gain_deg']
+                seen = results['seen_lamps']['ordered_gain']['person_median_gain_deg']
+                assert unseen.keys() == seen.keys()
+                verify_person_gains({person: gain - seen[person] for person, gain in unseen.items()},
+                                    shuffled['ordered_gain_unseen_minus_seen'])
 
+    primary_rows = [rows[i] for i in primary]
+    primary_indices = range(len(primary_rows))
+    portrait = [errors['portrait'][i] for i in primary]
+    corneal = [errors['corneal_fusion'][i] for i in primary]
+    raw_scores = [errors['raw_fusion'][i] for i in primary]
     shuffle = root / 'angular-shuffle-control.json.gz'
+    shuffle_scores = None
     if shuffle.is_file():
         shuffled = read(checked(shuffle))
         assert shuffled['reference_sha256'] == digest
-        values = shuffled['shuffled_fusion_error_deg']
-        assert len(values) == len(primary) and all(0 <= value <= 180 for value in values)
-        assert math.isclose(shuffled['median_shuffled_fusion_error_deg'], median(values))
+        shuffle_scores = shuffled['shuffled_fusion_error_deg']
+        assert len(shuffle_scores) == len(primary) and all(0 <= value <= 180 for value in shuffle_scores)
+        assert math.isclose(shuffled['median_shuffled_fusion_error_deg'], median(shuffle_scores))
+        paired_gain(primary_rows, primary_indices, corneal, shuffle_scores, shuffled['corneal_over_shuffled'])
+        paired_gain(primary_rows, primary_indices, shuffle_scores, portrait, shuffled['shuffled_over_portrait'])
+        paired_gain(primary_rows, primary_indices, raw_scores, shuffle_scores, shuffled['raw_over_shuffled'])
         if 'seed_608' in shuffled:
-            repeated = shuffled['seed_608']
-            assert repeated['protocol']['seed'] == 608 and len(repeated['scores_deg']) == len(primary)
-            assert math.isclose(repeated['median_error_deg'], median(repeated['scores_deg']))
+            shuffle_repeat = shuffled['seed_608']
+            values = shuffle_repeat['scores_deg']
+            assert shuffle_repeat['protocol']['seed'] == 608
+            assert len(values) == len(primary) and all(0 <= value <= 180 for value in values)
+            assert math.isclose(shuffle_repeat['median_error_deg'], median(values))
+            repeated_corneal = seed_results['608']['scores_deg']['corneal_fusion']
+            paired_gain(primary_rows, primary_indices, [repeated_corneal[i] for i in primary], values,
+                        shuffle_repeat['corneal_over_shuffled'])
 
     masks = root / 'angular-mask-control.json.gz'
     if masks.is_file():
+        assert shuffle_scores is not None
         control = read(checked(masks))
         assert control['reference_sha256'] == digest
         values = control['mask_error_deg']
         assert len(values) == len(primary) and all(0 <= value <= 180 for value in values)
         assert math.isclose(control['median_mask_error_deg'], median(values))
+        paired_gain(primary_rows, primary_indices, values, portrait, control['mask_over_portrait'])
+        paired_gain(primary_rows, primary_indices, corneal, values, control['corneal_over_mask'])
+        paired_gain(primary_rows, primary_indices, shuffle_scores, values, control['shuffled_over_mask'])
 
 
 def sensitivity_controls():
