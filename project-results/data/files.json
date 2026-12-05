@@ -11011,8 +11011,8 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 5248092,
-    "sha256": "3ac8ba166912d219b59fe43778d2a6d9e6e7cfc2b1cedb8becb2a53a98e726df"
+    "bytes": 5248349,
+    "sha256": "8eddcce2e781390dfe3a5d0e0e9942b5bc948878ecfa636d69171d5acbb6cf6d"
   },
   {
     "file": "report/demo-index.tex",
@@ -11201,8 +11201,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 69556,
-    "sha256": "e8d34455e2d37f7d9d0efeef4380d6bc8920602e15244cd39cbe3f7b0c43a10c"
+    "bytes": 69375,
+    "sha256": "ec69d192db22540ffa3d080dacbe50a4674bfc84338e0419ff524c971318e156"
   },
   {
     "file": "report/references.bib",
