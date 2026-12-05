@@ -126,6 +126,14 @@ def representation_controls():
     scopes = {'primary': primary, 'alternate': [i for i, row in enumerate(rows) if not row['primary']],
               'primary_confirmation': [i for i in primary if rows[i]['confirmation']]}
     paired_control_scores(rows, errors, scopes, control['results'])
+    if 'primary_support' in control:
+        support = control['primary_support']
+        counts = support['eyes_with_support']
+        assert support['criterion_deg'] == 12 and len(counts) == len(primary)
+        assert set(counts) == {0, 1, 2}
+        for n in (0, 1, 2):
+            result = support['corneal_over_raw'][str(n)]
+            assert result['examples'] == counts.count(n)
 
     repeats = root / 'representation-seeds.json.gz'
     if repeats.is_file():
@@ -135,8 +143,10 @@ def representation_controls():
             assert all(protocol['seed'] == int(seed) for protocol in record['protocols'].values())
             paired_control_scores(rows, record['scores_deg'], scopes, record['results'])
 
-    sector = root / 'camera-lamp-sector-holdout.json.gz'
-    if sector.is_file():
+    for name in ('camera-lamp-sector-holdout.json.gz', 'camera-lamp-negative-sector-holdout.json.gz'):
+        sector = root / name
+        if not sector.is_file():
+            continue
         holdout = read(checked(sector))
         assert holdout['reference_sha256'] == digest
         lamps = set(holdout['protocol']['withheld_lamps'])
@@ -144,6 +154,12 @@ def representation_controls():
         masks = {'held_out_lamps': [i for i, row in enumerate(subset) if row['lamp'] in lamps],
                  'seen_lamps': [i for i, row in enumerate(subset) if row['lamp'] not in lamps]}
         paired_control_scores(subset, holdout['scores_deg'], masks, holdout['results'])
+        if 'shuffle' in holdout:
+            shuffled = holdout['shuffle']
+            values = shuffled['scores_deg']
+            assert len(values) == len(subset) and all(0 <= value <= 180 for value in values)
+            for label, indices in masks.items():
+                assert math.isclose(shuffled['results'][label]['median_error_deg'], median(values[i] for i in indices))
 
     shuffle = root / 'angular-shuffle-control.json.gz'
     if shuffle.is_file():
@@ -152,6 +168,18 @@ def representation_controls():
         values = shuffled['shuffled_fusion_error_deg']
         assert len(values) == len(primary) and all(0 <= value <= 180 for value in values)
         assert math.isclose(shuffled['median_shuffled_fusion_error_deg'], median(values))
+        if 'seed_608' in shuffled:
+            repeated = shuffled['seed_608']
+            assert repeated['protocol']['seed'] == 608 and len(repeated['scores_deg']) == len(primary)
+            assert math.isclose(repeated['median_error_deg'], median(repeated['scores_deg']))
+
+    masks = root / 'angular-mask-control.json.gz'
+    if masks.is_file():
+        control = read(checked(masks))
+        assert control['reference_sha256'] == digest
+        values = control['mask_error_deg']
+        assert len(values) == len(primary) and all(0 <= value <= 180 for value in values)
+        assert math.isclose(control['median_mask_error_deg'], median(values))
 
 
 def sensitivity_controls():

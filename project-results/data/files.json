@@ -855,6 +855,21 @@
     "sha256": "7852645e565aaa6c228c9041a2713b5cf3ed522659e29d4325d3a140c2391537"
   },
   {
+    "file": "data/faceolat/training-full/angular-mask-control.json.gz",
+    "bytes": 46602,
+    "sha256": "bb46d0bd8df0329d47b844754afbe355222898c9311e5e8599e8fd774a52a8f0"
+  },
+  {
+    "file": "data/faceolat/training-full/angular-shuffle-control.json.gz",
+    "bytes": 46422,
+    "sha256": "0acb90665a1c7548280a535c73aac94ffdfb7089ce2dddbb5e14a46aa2461506"
+  },
+  {
+    "file": "data/faceolat/training-full/camera-lamp-sector-holdout.json.gz",
+    "bytes": 134184,
+    "sha256": "7330e9396fef4955f42fd842573efe26c56e6ffbd72d9be83127030dfc68ba6c"
+  },
+  {
     "file": "data/faceolat/training-full/complete.json",
     "bytes": 77,
     "sha256": "60a6a2cec62dfd01ede97358496865480e2dcce07e2ac9938391fa0a9796f121"
@@ -1246,8 +1261,13 @@
   },
   {
     "file": "data/faceolat/training-full/raw-camera-control.json.gz",
-    "bytes": 155557,
-    "sha256": "4f9464ee5a6b2b42d706cda8860b56d28e118fbf6c634e2b098b0aa0560435d5"
+    "bytes": 157203,
+    "sha256": "d74ae9227cd6f17648a6f9861994053caac3e1dec4764d50a3664bbf6f9edaa6"
+  },
+  {
+    "file": "data/faceolat/training-full/representation-seeds.json.gz",
+    "bytes": 457140,
+    "sha256": "96958a2e5caecabf095568c12ff59610b5fb58076cf3c007e3ebab535ae1b6c8"
   },
   {
     "file": "data/faceolat/training-hdr/complete.json",
@@ -10981,8 +11001,8 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 5246503,
-    "sha256": "377d46d51b8952c6d55da02d9b720a4d037a6608cbc9543ffcd111bcf4283125"
+    "bytes": 5247429,
+    "sha256": "dd3313aff0e31fed89b3b0bc68e550ae1a5471212d775a9aca4c8b11994fde0e"
   },
   {
     "file": "report/demo-index.tex",
@@ -11171,8 +11191,8 @@
   },
   {
     "file": "report/paper.tex",
-    "bytes": 68566,
-    "sha256": "6566a99ac827711c335b5339b6e4ebf4498221ad555849b255c9638c9bd40d06"
+    "bytes": 68986,
+    "sha256": "5a667cf2f40ff9d899573684ff4b7cf9acdbf53e6b2efe6e0b80c87e99c84d2c"
   },
   {
     "file": "report/references.bib",

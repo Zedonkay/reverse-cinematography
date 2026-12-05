@@ -87,6 +87,24 @@ def run(output, raw, angular, sector_start):
     score(output, paths, withheld)
 
 
+def run_shuffle(output, features, sector_start):
+    reference = faceolat_full.RUN
+    root = output / 'shuffled'
+    data = read_plan(reference, root)
+    canonical, withheld = holdout(data, sector_start)
+    data.plan = output / 'training-plan'
+    saved = read_json(data.plan / 'provenance.json')['inputs']
+    if saved['reference_training_take'] != canonical or saved['withheld_lamps'] != sorted(withheld):
+        raise ValueError('The shuffle must use the original lamp-sector plan')
+    selection(data, withheld)
+    data.groups = {name: ids for name, ids in data.groups.items() if data.rows[ids[0]]['primary']}
+    link(root / 'direct' / 'features', features)
+    original = read_json(reference / 'direct' / 'runs' / 'frozen' / 'combined' / 'protocol.json')
+    print(f'Starting lamp holdout, shuffled, {len(withheld)} test lamps', flush=True)
+    with gpu_lane():
+        lighting.train(data, 'frozen', 'combined', original['micro'])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--raw', required=True, type=Path)
@@ -94,13 +112,17 @@ def main():
     parser.add_argument('--output', required=True, type=Path)
     parser.add_argument('--sector-start', type=int, choices=(-90, 0), default=0)
     parser.add_argument('--start-after', type=Path, help='Run when the specified prior GPU run has scored')
+    parser.add_argument('--shuffle-features', type=Path, help='Add a shuffle arm to an existing sector plan')
     args = parser.parse_args()
     torch.set_num_threads(4)
     torch.set_float32_matmul_precision('high')
     with workspace_lock(args.output):
         while args.start_after is not None and not args.start_after.is_file():
             sleep(20)
-        run(args.output, args.raw, args.angular_cache, args.sector_start)
+        if args.shuffle_features is None:
+            run(args.output, args.raw, args.angular_cache, args.sector_start)
+        else:
+            run_shuffle(args.output, args.shuffle_features, args.sector_start)
 
 
 if __name__ == '__main__':

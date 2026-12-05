@@ -73,6 +73,8 @@ def main():
     parser.add_argument('--raw', required=True, type=Path)
     parser.add_argument('--output', required=True, type=Path)
     parser.add_argument('--start-after', type=Path)
+    parser.add_argument('--reuse-features', type=Path, help='Use an existing primary-camera shuffle feature directory')
+    parser.add_argument('--seed', type=int, default=607)
     args = parser.parse_args()
     reference = faceolat_full.RUN
     original = read_json(reference / 'direct' / 'runs' / 'frozen' / 'combined' / 'protocol.json')
@@ -83,11 +85,16 @@ def main():
     torch.set_num_threads(4)
     torch.set_float32_matmul_precision('high')
     with workspace_lock(args.output):
-        cache_primary(data, args.raw)
+        if (args.output / 'direct' / 'runs' / 'frozen' / 'combined' / 'test-report.json').is_file():
+            return
+        if args.reuse_features is None:
+            cache_primary(data, args.raw)
+        else:
+            link(args.output / 'direct' / 'features', args.reuse_features)
         while args.start_after is not None and not args.start_after.is_file():
             sleep(20)
         with gpu_lane():
-            lighting.train(data, 'frozen', 'combined', original['micro'])
+            lighting.train(data, 'frozen', 'combined', original['micro'], seed=args.seed)
 
 
 if __name__ == '__main__':
