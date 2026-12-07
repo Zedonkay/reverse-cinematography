@@ -1,0 +1,452 @@
+[
+  {
+    "epoch": 1,
+    "updates_per_model": 257,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.8038784422220723,
+        "sh_normalized_rmse": 0.42464164247115455,
+        "localization_loss": 6.802943609094107,
+        "joint_recovery": 0.07338709677419354,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 3.171875
+      },
+      "images": {
+        "radiance_relative_l1": 0.8174231325105954,
+        "sh_normalized_rmse": 0.4225607344059534,
+        "localization_loss": 7.311696600144909,
+        "joint_recovery": 0.0,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 1.203125
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7705437404974814,
+        "sh_normalized_rmse": 0.42694064117567515,
+        "localization_loss": 6.8670496550939415,
+        "joint_recovery": 0.1217741935483871,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 3.453125
+      }
+    }
+  },
+  {
+    "epoch": 2,
+    "updates_per_model": 514,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7926794647689789,
+        "sh_normalized_rmse": 0.37766675921457427,
+        "localization_loss": 6.861794824497674,
+        "joint_recovery": 0.07016129032258064,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": -0.5703125
+      },
+      "images": {
+        "radiance_relative_l1": 0.7908470555819491,
+        "sh_normalized_rmse": 0.4207171142782255,
+        "localization_loss": 7.587057988361646,
+        "joint_recovery": 0.004838709677419355,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 2.25
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7200422653587916,
+        "sh_normalized_rmse": 0.45662428058924215,
+        "localization_loss": 6.2839564241388794,
+        "joint_recovery": 0.1443548387096774,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": -0.578125
+      }
+    }
+  },
+  {
+    "epoch": 3,
+    "updates_per_model": 771,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.784579103944763,
+        "sh_normalized_rmse": 0.40134100736549466,
+        "localization_loss": 7.190077145894368,
+        "joint_recovery": 0.06693548387096775,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 4.84375
+      },
+      "images": {
+        "radiance_relative_l1": 0.8498945343238051,
+        "sh_normalized_rmse": 0.3733100495992168,
+        "localization_loss": 8.238422500446278,
+        "joint_recovery": 0.04758064516129032,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 5.75
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7630961938731132,
+        "sh_normalized_rmse": 0.4622734074651073,
+        "localization_loss": 7.405741722353043,
+        "joint_recovery": 0.10483870967741936,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 1.1875
+      }
+    }
+  },
+  {
+    "epoch": 4,
+    "updates_per_model": 1028,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.8310124024107892,
+        "sh_normalized_rmse": 0.4199449057540586,
+        "localization_loss": 8.711084349437426,
+        "joint_recovery": 0.055645161290322584,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 3.375
+      },
+      "images": {
+        "radiance_relative_l1": 0.7775127123600694,
+        "sh_normalized_rmse": 0.42232265761622817,
+        "localization_loss": 8.057342229863648,
+        "joint_recovery": 0.06451612903225806,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 6.25
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7839400959591711,
+        "sh_normalized_rmse": 0.4700472868338067,
+        "localization_loss": 8.297048347227035,
+        "joint_recovery": 0.06935483870967742,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 0.0185546875
+      }
+    }
+  },
+  {
+    "epoch": 5,
+    "updates_per_model": 1285,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7976095543513375,
+        "sh_normalized_rmse": 0.35666400945234683,
+        "localization_loss": 6.667932612921602,
+        "joint_recovery": 0.08951612903225807,
+        "test_or_dev_false_alarm": 0.09032258064516129,
+        "confidence_cutoff": 7.25
+      },
+      "images": {
+        "radiance_relative_l1": 0.8178808196898429,
+        "sh_normalized_rmse": 0.3891781999339019,
+        "localization_loss": 7.768501863171977,
+        "joint_recovery": 0.09435483870967742,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 6.625
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7807568266026436,
+        "sh_normalized_rmse": 0.3969212539033383,
+        "localization_loss": 6.532514570092642,
+        "joint_recovery": 0.10887096774193548,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 4.4375
+      }
+    }
+  },
+  {
+    "epoch": 6,
+    "updates_per_model": 1542,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7608931154493362,
+        "sh_normalized_rmse": 0.43502980632887733,
+        "localization_loss": 7.371905952371577,
+        "joint_recovery": 0.05967741935483871,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 4.21875
+      },
+      "images": {
+        "radiance_relative_l1": 0.8316355708946463,
+        "sh_normalized_rmse": 0.37201885645508126,
+        "localization_loss": 7.627944837590699,
+        "joint_recovery": 0.09516129032258064,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 4.78125
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7914460986211735,
+        "sh_normalized_rmse": 0.473593963959044,
+        "localization_loss": 7.604693597362887,
+        "joint_recovery": 0.09193548387096774,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 1.0546875
+      }
+    }
+  },
+  {
+    "epoch": 7,
+    "updates_per_model": 1799,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7509183981566019,
+        "sh_normalized_rmse": 0.3794359977186848,
+        "localization_loss": 6.596426386474281,
+        "joint_recovery": 0.08790322580645162,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 7.0
+      },
+      "images": {
+        "radiance_relative_l1": 0.8008548725516565,
+        "sh_normalized_rmse": 0.40372652473949616,
+        "localization_loss": 7.880935699709,
+        "joint_recovery": 0.06129032258064516,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 8.5
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7663761109193807,
+        "sh_normalized_rmse": 0.41369963173944785,
+        "localization_loss": 6.903491000718968,
+        "joint_recovery": 0.12903225806451613,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 6.4375
+      }
+    }
+  },
+  {
+    "epoch": 8,
+    "updates_per_model": 2056,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.836821516274765,
+        "sh_normalized_rmse": 0.36571222447780194,
+        "localization_loss": 7.83953908899779,
+        "joint_recovery": 0.04596774193548387,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 6.25
+      },
+      "images": {
+        "radiance_relative_l1": 0.8424068226448951,
+        "sh_normalized_rmse": 0.3576215229527925,
+        "localization_loss": 8.007642138901577,
+        "joint_recovery": 0.07822580645161291,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 6.625
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7878331304718089,
+        "sh_normalized_rmse": 0.4739345351033794,
+        "localization_loss": 8.683233946113177,
+        "joint_recovery": 0.03225806451612903,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 0.3984375
+      }
+    }
+  },
+  {
+    "epoch": 9,
+    "updates_per_model": 2313,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7728104212111042,
+        "sh_normalized_rmse": 0.4194048956957876,
+        "localization_loss": 8.01206810243668,
+        "joint_recovery": 0.06854838709677419,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 1.8984375
+      },
+      "images": {
+        "radiance_relative_l1": 0.9092972946904039,
+        "sh_normalized_rmse": 0.3545044529141598,
+        "localization_loss": 8.294322836270897,
+        "joint_recovery": 0.0935483870967742,
+        "test_or_dev_false_alarm": 0.09032258064516129,
+        "confidence_cutoff": 7.46875
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7897855472821061,
+        "sh_normalized_rmse": 0.4369880253008457,
+        "localization_loss": 8.756802997794203,
+        "joint_recovery": 0.09919354838709678,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": -2.28125
+      }
+    }
+  },
+  {
+    "epoch": 10,
+    "updates_per_model": 2570,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.8911068560295208,
+        "sh_normalized_rmse": 0.36850188603845013,
+        "localization_loss": 7.074494966896632,
+        "joint_recovery": 0.06290322580645161,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 5.125
+      },
+      "images": {
+        "radiance_relative_l1": 0.8503555324769789,
+        "sh_normalized_rmse": 0.3491578902488434,
+        "localization_loss": 8.27057040019702,
+        "joint_recovery": 0.09193548387096774,
+        "test_or_dev_false_alarm": 0.09032258064516129,
+        "confidence_cutoff": 7.625
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7782155408974617,
+        "sh_normalized_rmse": 0.41805888140393843,
+        "localization_loss": 6.972801036219443,
+        "joint_recovery": 0.1064516129032258,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 2.265625
+      }
+    }
+  },
+  {
+    "epoch": 11,
+    "updates_per_model": 2827,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7475855371724534,
+        "sh_normalized_rmse": 0.4300644998388585,
+        "localization_loss": 7.573751344988423,
+        "joint_recovery": 0.056451612903225805,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 4.0
+      },
+      "images": {
+        "radiance_relative_l1": 0.8387547735244997,
+        "sh_normalized_rmse": 0.3551298852048574,
+        "localization_loss": 8.401102011690858,
+        "joint_recovery": 0.07580645161290323,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 8.625
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7893519688998499,
+        "sh_normalized_rmse": 0.4653881427241109,
+        "localization_loss": 8.517864366756973,
+        "joint_recovery": 0.08225806451612903,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": -0.96484375
+      }
+    }
+  },
+  {
+    "epoch": 12,
+    "updates_per_model": 3084,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7930380943401526,
+        "sh_normalized_rmse": 0.395540095228822,
+        "localization_loss": 8.125350105121571,
+        "joint_recovery": 0.0467741935483871,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 5.8125
+      },
+      "images": {
+        "radiance_relative_l1": 0.8365494400102605,
+        "sh_normalized_rmse": 0.38869208898996155,
+        "localization_loss": 8.517928650558636,
+        "joint_recovery": 0.07661290322580645,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 8.375
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.80070290456536,
+        "sh_normalized_rmse": 0.4553291716002008,
+        "localization_loss": 8.43415028254191,
+        "joint_recovery": 0.06612903225806452,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 0.94140625
+      }
+    }
+  },
+  {
+    "epoch": 13,
+    "updates_per_model": 3341,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7887367749326332,
+        "sh_normalized_rmse": 0.364284817574005,
+        "localization_loss": 7.772112825865387,
+        "joint_recovery": 0.04838709677419355,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 8.1875
+      },
+      "images": {
+        "radiance_relative_l1": 0.9014719578687863,
+        "sh_normalized_rmse": 0.3610329810610061,
+        "localization_loss": 8.588304181252756,
+        "joint_recovery": 0.08064516129032258,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 6.46875
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7433827428087112,
+        "sh_normalized_rmse": 0.45540799245398533,
+        "localization_loss": 7.4273985042366935,
+        "joint_recovery": 0.08064516129032258,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 3.0
+      }
+    }
+  },
+  {
+    "epoch": 14,
+    "updates_per_model": 3598,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.8346815065590925,
+        "sh_normalized_rmse": 0.3270637098699808,
+        "localization_loss": 6.967208513649561,
+        "joint_recovery": 0.09516129032258064,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 7.75
+      },
+      "images": {
+        "radiance_relative_l1": 0.8479907890881903,
+        "sh_normalized_rmse": 0.36449050171080455,
+        "localization_loss": 8.743987073180495,
+        "joint_recovery": 0.03790322580645161,
+        "test_or_dev_false_alarm": 0.09032258064516129,
+        "confidence_cutoff": 8.8125
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.8160169345396822,
+        "sh_normalized_rmse": 0.3875026509926845,
+        "localization_loss": 7.541423201817338,
+        "joint_recovery": 0.09596774193548387,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 5.25
+      }
+    }
+  },
+  {
+    "epoch": 15,
+    "updates_per_model": 3855,
+    "validation": {
+      "portrait": {
+        "radiance_relative_l1": 0.7819242644293974,
+        "sh_normalized_rmse": 0.3747648521236354,
+        "localization_loss": 7.400186556129046,
+        "joint_recovery": 0.031451612903225803,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 7.5625
+      },
+      "images": {
+        "radiance_relative_l1": 0.8318574976376308,
+        "sh_normalized_rmse": 0.3668853425651148,
+        "localization_loss": 8.437371631335187,
+        "joint_recovery": 0.07661290322580645,
+        "test_or_dev_false_alarm": 0.0935483870967742,
+        "confidence_cutoff": 8.5
+      },
+      "portrait-all": {
+        "radiance_relative_l1": 0.7747072069875656,
+        "sh_normalized_rmse": 0.4240233646445377,
+        "localization_loss": 7.468428195420132,
+        "joint_recovery": 0.09838709677419355,
+        "test_or_dev_false_alarm": 0.0967741935483871,
+        "confidence_cutoff": 4.59375
+      }
+    }
+  }
+]

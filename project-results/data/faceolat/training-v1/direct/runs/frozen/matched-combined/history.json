@@ -1,0 +1,122 @@
+[
+  {
+    "phase": "base",
+    "epoch": 1,
+    "val_sh_mse": 0.04973597452044487,
+    "seconds": 18.731957176234573
+  },
+  {
+    "phase": "base",
+    "epoch": 2,
+    "val_sh_mse": 0.034990228712558746,
+    "seconds": 11.57806676859036
+  },
+  {
+    "phase": "base",
+    "epoch": 3,
+    "val_sh_mse": 0.037907674908638,
+    "seconds": 11.63126487378031
+  },
+  {
+    "phase": "base",
+    "epoch": 4,
+    "val_sh_mse": 0.04004431143403053,
+    "seconds": 11.316542025189847
+  },
+  {
+    "phase": "base",
+    "epoch": 5,
+    "val_sh_mse": 0.034808870404958725,
+    "seconds": 11.572902201674879
+  },
+  {
+    "phase": "base",
+    "epoch": 6,
+    "val_sh_mse": 0.03574993088841438,
+    "seconds": 11.333292540162802
+  },
+  {
+    "phase": "base",
+    "epoch": 7,
+    "val_sh_mse": 0.03223063796758652,
+    "seconds": 11.692067116964608
+  },
+  {
+    "phase": "base",
+    "epoch": 8,
+    "val_sh_mse": 0.03160806745290756,
+    "seconds": 11.843763391952962
+  },
+  {
+    "phase": "base",
+    "epoch": 9,
+    "val_sh_mse": 0.03271728381514549,
+    "seconds": 12.510553875006735
+  },
+  {
+    "phase": "base",
+    "epoch": 10,
+    "val_sh_mse": 0.03268821910023689,
+    "seconds": 11.8502565510571
+  },
+  {
+    "phase": "base",
+    "epoch": 11,
+    "val_sh_mse": 0.03180338069796562,
+    "seconds": 11.501774705015123
+  },
+  {
+    "phase": "base",
+    "epoch": 12,
+    "val_sh_mse": 0.031131865456700325,
+    "seconds": 11.449807359836996
+  },
+  {
+    "phase": "base",
+    "epoch": 13,
+    "val_sh_mse": 0.031017759814858437,
+    "seconds": 11.41669363481924
+  },
+  {
+    "phase": "base",
+    "epoch": 14,
+    "val_sh_mse": 0.03140795975923538,
+    "seconds": 11.385831060819328
+  },
+  {
+    "phase": "base",
+    "epoch": 15,
+    "val_sh_mse": 0.031176192685961723,
+    "seconds": 11.406635776162148
+  },
+  {
+    "phase": "base",
+    "epoch": 16,
+    "val_sh_mse": 0.031667038798332214,
+    "seconds": 11.41025757510215
+  },
+  {
+    "phase": "base",
+    "epoch": 17,
+    "val_sh_mse": 0.03174261748790741,
+    "seconds": 11.400108237750828
+  },
+  {
+    "phase": "base",
+    "epoch": 18,
+    "val_sh_mse": 0.03097865730524063,
+    "seconds": 11.444082180038095
+  },
+  {
+    "phase": "base",
+    "epoch": 19,
+    "val_sh_mse": 0.03190705180168152,
+    "seconds": 11.369848612230271
+  },
+  {
+    "phase": "base",
+    "epoch": 20,
+    "val_sh_mse": 0.03169756755232811,
+    "seconds": 11.381464518606663
+  }
+]

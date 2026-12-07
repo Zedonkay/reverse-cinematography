@@ -1,0 +1,181 @@
+\documentclass[acmtog,nonacm]{acmart}
+
+\settopmatter{printacmref=false,printfolios=true}
+\setcopyright{none}
+\citestyle{acmauthoryear}
+\usepackage{placeins}
+\newcommand{\degmark}{\ensuremath{{}^{\circ}}}
+\newcommand{\ResearchQuestion}[1]{\textbf{RQ#1}}
+\newcommand{\local}[2]{\href{run:#1}{#2}}
+\newif\ifarchiveedition
+\InputIfFileExists{archive-edition.tex}{}{}
+\input{generated/status.tex}
+
+\title[When Corneal Imaging Helps]{When Corneal Imaging Helps Recover Lighting and Scene Structure}
+\author{Reverse Cinematography Project}
+\authorsaddresses{}
+\renewcommand{\shortauthors}{Reverse Cinematography Project}
+
+\begin{document}
+\raggedbottom
+\begin{abstract}
+We ask when images reconstructed from both corneas improve lighting estimation from a portrait. We recover RGB scene images from the original eye pixels using an ellipsoidal camera--cornea model. We then compare independent, fixed-depth, epipolar-aligned, and correspondence-matched views against the same portrait baseline. For measured single lamps on the primary FaceOLAT camera, the frozen DINOv3 estimator with the two independent views reduced median error from 13.34\degmark{} to 9.48\degmark{}. The equally weighted mean of person-level median gains was 4.76\degmark{} (95\% identity-bootstrap interval 3.09\degmark{} to 6.81\degmark{}), with gains in 19 of 21 people. The estimated gain fell to 0.61\degmark{} on alternate cameras, and error increased from 18.31\degmark{} to 22.11\degmark{} in a five-person BecomingLit transfer. In a matched comparison on the same FaceOLAT--Laval exposures, independent eye fusion improved peak direction with both frozen and standalone transformers. For full high dynamic range (HDR) prediction, the best frozen epipolar map had slightly lower in-view map error and higher relighting-probe error. Physical epipolar geometry improved a measured binocular matching search. Metric scene depth evidence comes from controlled simulation, supplemented by qualitative outputs on real photographs and film. These results locate the clearest benefit in calibrated, near-frontal source localization and identify the conditions where it weakens.
+\end{abstract}
+
+\keywords{corneal imaging, inverse lighting, portrait lighting, HDR environment maps, corneal stereo}
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+Portrait lighting can often be inferred from shading on the face. A corneal reflection supplies a second measurement of the same surrounding illumination. Each visible cornea acts as a curved mirror, with many reflected directions observable in a small patch of the original photograph. \citet{nishino2006corneal} show how to calibrate this catadioptric system from a limbus and back-project an environment image, and how two eyes constrain scene correspondence. We investigate whether those recovered images improve estimation over a whole portrait that already contains the eyes at ordinary portrait scale.
+
+The question matters because detectable information and predictive utility are different empirical quantities. A high-contrast catchlight may carry directional evidence when alternative environments produce nearly identical diffuse shading. Its use in an estimator also depends on sampling, visibility, geometric registration, and the model's response to the data distribution. A source direction can improve without a corresponding improvement in relighting. Separating these outcomes is particularly important for HDR estimation, where diffuse shading, localized specular structure, and radiance across many directions must be estimated simultaneously \citep{fei2024split}.
+
+We study four questions. Each names an input intervention and an observable outcome.
+
+\begin{enumerate}
+\item \ResearchQuestion{1} \textit{When do the two recovered images improve lamp direction?} Does the gain recur across held-out identities, new views, and added-light conditions?
+\item \ResearchQuestion{2} \textit{Does the gain extend to dense HDR?} With exposure, camera, and evaluation footprint held fixed, how do peak direction, map error, and relighting-probe error change?
+\item \ResearchQuestion{3} \textit{What does explicit stereo add?} Does aligning or matching the eyes improve learned lighting estimates, observed binocular correspondence, or measured depth in simulation?
+\item \ResearchQuestion{4} \textit{How well does it transfer?} Do the existing FaceOLAT models improve direction on independently measured BecomingLit captures, and what can the outputs on film demonstrate?
+\end{enumerate}
+
+The primary benchmark uses measured FaceOLAT responses and verified Laval HDR environments. We test input representations within each architecture, compare two prediction targets on the same rendered exposures, and use an independently captured rig for transfer. Earlier calibration, weak-source, and equal-shading experiments test mechanisms behind the main effects. The results report paired errors and coverage. Film and real-scene demonstrations illustrate the outputs and their support.
+
+\section{Methodology}
+\label{sec:methods}
+
+\subsection{Corneal calibration and recovered inputs}
+\label{sec:optics}
+We fit a projected limbus ellipse for each eye and estimate the three-dimensional limbus position and two possible orientations. FaceOLAT supplies calibrated intrinsics, distortion, camera poses, and a lamp frame. Intervening fully lit reference pictures provide the eye and portrait positions. We interpolate local translations to the remaining lamp frames. We reserve 96 of the 331 globally indexed lights for optical calibration and use the remaining 235 for supervised lighting. Reliable glints from the reserved calibration lamps refine the tilt and resolve the orientation branch. With fewer than eight usable calibration detections per eye, we fall back to the limbus pose prior.
+
+For each accepted original camera pixel, we intersect its calibrated ray with the front ellipsoid and compute the surface normal. If $\mathbf{d}$ points from the camera to the cornea and $\mathbf{n}$ is the unit normal at the intersection, the reflected ray direction is
+\[
+\boldsymbol{\omega}=\mathbf{d}-2(\mathbf{d}\cdot\mathbf{n})\mathbf{n}.
+\]
+We retain original RGB, source coordinates, surface location, and observed support. We rasterize the measurements in camera-frame angular coordinates. The FaceOLAT source raster is $2160\times4096$, with several thousand native samples per eye in initial qualified takes. Independent master products can retain a $1024\times512$ spherical raster. The main models read $336\times336$ charts derived from native samples and a padded portrait of the same model size. Black pixels outside recovered support are zero-filled before normalization. Figures~\ref{fig:optics} and~\ref{fig:sampling} show the recovered images and the effects of reducing native sampling.
+
+For \ResearchQuestion{1}--\ResearchQuestion{3}, the same accepted samples supply four binocular representations. \emph{Independent} views are single-eye camera-frame RGB panoramas. \emph{Fixed-depth} views share a central stereo plane at 1~m with the fitted limbus centers as viewpoints. \emph{Epipolar} views use the two limbus centers and an anchor corneal point to index the common plane of Equation~20 of \citet{nishino2006corneal}. \emph{Correspondence} registers the right chart to the left using masked patch similarity along shared rows with forward--reverse agreement within one cell. We determine this registration on the common fully lit reference. Correspondence and the epipolar coordinate warp are separate interventions. For triangulation, we use the two noncentral reflected rays and record their closest-approach midpoint and separation.
+
+\subsection{Datasets, tasks, and evaluation controls}
+
+\paragraph{FaceOLAT and Laval.} FaceOLAT provides the physical portrait and eye responses to individual lamps \citep{rao2025faceolat}. The expanded protocol used 186 eligible takes across 134 available people: 99 train, 14 development, and 21 test. All views of a person stay in one partition. Held-out evaluation uses a primary near-frontal camera and qualified alternate cameras. Sixteen test people were absent from the first study. The extended direct task has 43,710 captures, including 17,155 test captures, of which 4,935 are from the primary camera. We verified 2,438 HDR panoramas (2,233 indoor, 205 outdoor) before projecting their illumination onto the FaceOLAT stage \citep{lavalhdr}. Source variants and rotations stay together at partitioning.
+
+\paragraph{Two direction tasks for \ResearchQuestion{1}.} The measured direct task estimates a real lamp from one frame. We train against nine luminance spherical-harmonic (SH) coefficients and decode direction from the first-order terms. The mixed on/off task linearly sums measured lamp responses to render two exposures of a shared ambient environment, with a controlled lamp contribution added to one. The two inputs share exposure normalization. The learned head predicts both sets of SH coefficients and differences the first-order terms to isolate the added lamp. We score the realized rig light direction, based on the actual applied weights. The verified expanded mixed test contains 2,782 pairs across cameras, including 800 primary-camera pairs.
+
+\paragraph{Matched direction and dense HDR for \ResearchQuestion{2}.} Exactly the same single composites and splits supply both tasks: 16,384 training rows, 1,024 validation rows, and 7,118 test rows. Each exposure uses RGB rig weights integrated from a Laval panorama. The direction task predicts the unit direction of the brightest in-footprint cell by minimizing a cosine loss. The dense task predicts a $128\times64$ relative RGB radiance map in camera coordinates. We train on $\log(1+8L)$ for linear radiance $L$. The dense objective combines the solid-angle-weighted RGB map MAE, a bank of 40 diffuse and 40 concentrated specular probe errors with weight 0.25, and absolute log-luminance-energy error with weight 0.08. We also score the peak direction decoded from the predicted HDR map.
+
+The expected visible footprint follows the limbus-limited construction of \citet{nishino2006corneal}. We union both geometric footprints, use partial area coverage per cell, and apply the same mask to every input arm, including portrait only. A secondary map score measures directions supported by actual native samples. Median coverage was 49.7\% of spherical area under the geometric mask and 40.6\% under native measured support. The optical footprint is separate from the fraction of source radiance projected into the image-generating basis. The median represented energy was 72.6\% after omitting reserved or unavailable rig directions.
+
+\paragraph{Measured stereo and controlled depth for \ResearchQuestion{3}.} A separate POLAR audit compares raw image rows, direction-only matching, and epipolar shortlisting using same-lamp catchlights in both eyes \citep{polar2026}. Synthetic paired observations place a textured plane near 0.45 or 1.35~m and maintain exactly the same reconstructed left-eye RGB and support. The two-eye test evaluates whether the change in right-eye parallax reveals the depth difference. A larger procedural test varies shapes, pose, texture, iris contamination, and camera error, with metric depth and novel-view reference RGB. EyeNeRF observations provide real examples of extracted color and sparse matching under approximate geometry \citep{alzayer2024eyenerf}.
+
+\paragraph{Independent transfer for \ResearchQuestion{4}.} BecomingLit provides camera calibration, surveyed LED positions, and fully lit images between single-light frames \citep{schmidt2025becominglit}. We selected five eyewear-free people in one near-frontal view and scored 20 native $2200\times3208$ captures, two exposures per person at each of two opposed LEDs. Tracking references establish the eye poses independently of scored lamp labels. Our image qualification used aperture ratio at least 0.54, eye drift at most 3 pixels, correlation at least 0.35, and at least 250 traceable samples per eye. The qualified observations supplied 3,036--5,230 samples per eye. We ran existing FaceOLAT checkpoints without fitting any model on BecomingLit. In film we use approximate optics to visualize recovered RGB, relative HDR, and scene outputs. Film stills supply no independent lighting or depth measurements.
+
+\subsection{Architecture, optimization, and statistics}
+The frozen model reads each active view with the same released self-supervised DINOv3 ViT-B/16 \citep{simeoni2025dinov3}. The measured and mixed tasks use a LightMatch-style head with a 512-dimensional projection, eight learned queries, two attention blocks, and nine SH outputs \citep{chen2026lightmatch}. The matched direction and HDR tasks share a two-layer, width-160 transformer decoder. It receives 49 pooled tokens per view. Direction regression averages the readout tokens and normalizes a three-vector. Dense prediction assigns an $8\times8$ RGB output patch to each of 128 learned queries. The standalone models train a random-init DeiT-Ti/16 end to end with the same task readout \citep{touvron2021deit}. Within each regime, the model and protocol are fixed as the input views change. Between regimes, backbone size and optimization differ along with initialization.
+
+Each task has nine frozen arms: portrait and an eye-only or fused arm for each of the four binocular representations. The standalone comparison uses portrait only and portrait plus both independent views. The first and expanded direct/mixed matrices have 22 arms each. The matched direction/HDR matrix has another 22. We use a nominal effective optimizer batch of 256 with gradient accumulation, retaining the final partial batch in the SH tasks. The frozen measured task takes 20 epochs. The mixed task takes 20 base epochs and four adaptation epochs with replay. The other frozen heads take 120 epochs. Standalone arms use a 300-epoch AdamW schedule. Each matched scratch fit receives 19,200 optimizer updates. Validation selects checkpoints before test scoring.
+
+For measured and mixed tasks we report the pooled primary-camera median alongside an equally weighted person estimator. We first subtract paired exposure errors, take each person's median difference, then average across people. For matched direction, map, and probe comparisons we average exposure differences within person before averaging across people. Reported 95\% intervals use 6,000 person bootstrap draws for legacy direction and 2,000 for matched tasks. Positive gain means lower error with the alternative input. The intervals describe variation across the test people for the trained checkpoints. Camera, support, and source-strength strata are descriptive.
+
+\input{extended-methods.tex}
+
+\section{Results}
+\label{sec:results}
+
+\subsection{RQ1 When recovered RGB helps localize a lamp}
+Independent fusion with the frozen backbone reduced primary-view single-lamp median error from 13.34\degmark{} to 9.48\degmark{}. Across 21 people the paired gain was 4.76\degmark{} and 19 improved (Table~\ref{tab:cohort}). In the 16-person confirmation subset the gain was 4.98\degmark{} with 14 improvements. The benefit was smaller on alternate views, at 0.61\degmark{} across 20 people. Cam38 retained a mean gain of 2.40\degmark{} while Cam08 and Cam39 averaged $-0.28$\degmark{} and $-2.62$\degmark{}, respectively. Figure~\ref{fig:people} shows the camera and person variation.
+
+\begin{table}[t]
+  \caption{Expanded FaceOLAT direct task. Paired person-weighted gain, in degrees, for frozen independent fusion over the portrait. Positive values favor fusion.}
+  \label{tab:cohort}
+  \centering
+  \begin{tabular}{lrrr}
+    \toprule
+    Setting & Gain & 95\% interval & Improved \\
+    \midrule
+    Primary & $+4.76$ & $[3.09, 6.81]$ & $19/21$ \\
+    Confirmation, primary & $+4.98$ & $[2.92, 7.50]$ & $14/16$ \\
+    Alternate cameras & $+0.61$ & $[-0.74, 1.96]$ & $13/20$ \\
+    Confirmation, alternate & $+0.02$ & $[-1.53, 1.52]$ & $8/15$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+On the mixed on/off task, frozen independent fusion reduced the primary-view median from 17.23\degmark{} to 14.99\degmark{}, with a paired person gain of 3.13\degmark{} [0.82\degmark{}, 5.92\degmark{}]. In confirmation identities alone the mean gain was 1.34\degmark{} [$-0.16$\degmark{}, 2.91\degmark{}], while their alternate-camera gain was $-3.05$\degmark{} [$-4.20$\degmark{}, $-1.91$\degmark{}]. Scratch mixed fusion had higher primary error than scratch portrait (19.92\degmark{} versus 17.40\degmark{}). \ScratchDirectResult{}
+
+Under measured lamps, the frozen fused model improved every identity on the subset where both recovered eyes had a native ray within 12\degmark{} of the lamp. It also improved many people in the subset where neither eye met that support criterion. The support label uses the known lamp direction and characterizes the experiment retrospectively. The result motivates controls that distinguish angular signal from the other information supplied by eye crops and their masks.
+
+\subsection{RQ2 Direction gains and dense HDR fidelity}
+On the matched single composites, frozen independent fusion reduced pooled direction error from 47.71\degmark{} to 44.59\degmark{}. The paired gain of 2.80\degmark{} [0.67\degmark{}, 4.91\degmark{}] favored 14 of 21 people. The standalone pair improved from 49.46\degmark{} to 46.21\degmark{}, with a gain of 3.03\degmark{} [1.30\degmark{}, 4.79\degmark{}] and 15 people improving. For both fused models, the brightest direction decoded from the dense output was also more accurate than the matched separate direction head: 42.16\degmark{} for frozen fusion and 43.51\degmark{} for standalone fusion.
+
+Frozen epipolar fusion obtained the lowest frozen in-view log-map MAE (0.5666 versus 0.5793 for portrait). The paired gain was 0.0107 [$-0.0017$, 0.0247], with 13 of 21 people improving. Its probe error increased from 0.4733 to 0.5101. Only two people improved on that metric, with a paired gain of $-0.0388$ [$-0.0505$, $-0.0240$]. Standalone independent fusion increased map error (0.5585 to 0.5924) while improving the HDR peak by 4.33\degmark{} [2.82\degmark{}, 5.68\degmark{}] in the paired analysis, favoring 19 of 21 people. Figure~\ref{fig:matched} shows the task-specific outcomes across inputs, and Figure~\ref{fig:heldouthdr} shows the first saved matched HDR example.
+
+For both training regimes, the validation-optimal checkpoint often appeared well before the end of the 120- or 300-epoch schedule. In standalone fusion, the selected matched direction epoch was 21 and the selected HDR epoch was 96. Each full matching fusion run consumed about seven cumulative hours of epoch time on one RTX 4090. Later training increased validation direction error in both regimes (Figure~\ref{fig:convergence}). These long trajectories are evidence about validation behavior under the fixed budgets.
+
+\subsection{RQ3 What epipolar alignment and matching add}
+The frozen independent fusion arm led on measured primary-camera lamps (9.48\degmark{}). The fixed-depth, epipolar, and correspondence fusion arms scored 14.32\degmark{}, 14.45\degmark{}, and 15.58\degmark{}, respectively. In the mixed task fixed-depth fusion reached 14.37\degmark{} compared with 14.99\degmark{} for independent fusion. The HDR map and probe rankings likewise differed. Alignment and automatic matching were most directly supported by geometric correspondence measurements.
+
+On 288 binocular POLAR same-lamp glint pairs, median localization miss fell from 2.20 native pixels with raw image rows to 0.70 pixels with the paper's curves. A two-pixel epipolar shortlist retained 83.2\% of correct correspondences with a median 27.3\% of candidates. Combining the shortlist with direction ranking raised the top-three rate from 76.7\% to 82.6\%. Six people improved and four worsened. A lamp-split gate had +7.7 percentage points of subject-weighted gain with an interval of [$-2.9$, +21.1] points (Figure~\ref{fig:stereo}).
+
+A true noncentral matcher given the two candidate depths correctly ordered all 4,096 held-out ambiguity pairs, with an exact 50\% expected ceiling for the identical left inputs under tie scoring. A central matcher under estimated calibration achieved 31.1\%. The two systems differ in calibration as well as ray geometry. In the larger simulation, noncentral matching lowered absolute depth error for surfaces at most 0.65~m away from 1.90 to 0.83~m, while increasing it from 0.65 to 1.75~m at 1.50~m and beyond. Sparse EyeNeRF reconstructions retained 1,772 colored points in 38 of 55 photographs. That real-data test provides point clouds and coverage under the estimated camera--eye geometry.
+
+\subsection{RQ4 Transfer to another rig and to film}
+On BecomingLit the expanded frozen portrait model averaged 18.31\degmark{}, compared with 22.11\degmark{} for fusion. One of five people improved. First-cohort frozen models also worsened with fusion (32.94\degmark{} to 39.36\degmark{}). The earlier standalone pair improved on all five people (47.82\degmark{} to 38.70\degmark{}) and retained higher absolute error than the expanded frozen pair. The same 20 qualified exposures support all three comparisons (Figure~\ref{fig:external}).
+
+The film gallery applies every scored lighting checkpoint when its required inputs can be formed. Nineteen of 24 archived frames have qualified binocular scene inputs. The two replacement stills show very different native support at similar model resolution. The galleries provide recovered per-eye RGB, epipolar views, estimated directions, relative HDR OpenEXR maps with alpha support, and qualitative midpoint RGB and depth from procedural-scene-trained models and a physical stereo sweep. Figures~\ref{fig:films} and~\ref{fig:filmscene} show examples from \emph{In the Mood for Love} and \emph{Apocalypse Now}.
+
+\input{extended-results.tex}
+
+\section{Discussion}
+\label{sec:discussion}
+\paragraph{Why benefits differ across people and cameras (\ResearchQuestion{1}, \ResearchQuestion{4}).} The measured-primary result is robust to expanding the identity set under the same rig and near-frontal camera. The alternate-camera and BecomingLit results suggest the estimated benefit depends on how well acquisition and registration match training. Possible contributors include source visibility, eye-image sampling, calibration priors, radiometric normalization, and how the model uses the added tokens. Observing a downturn after a camera shift establishes dependence on the setting. Disentangling those explanations requires varying camera and eye calibration independently.
+
+Our controlled source experiments help attribute utility to directional reflection structure. In POLAR trials with two candidate layouts engineered to produce similar low-order shading, adding traced maps improved scratch ranking from 47.8\% to 78.5\%, while the fixed optics system reached 81.9\% and its shuffle control reached 49.7\%. When the task instead required locating an unknown weak second emitter, overall recovery was much lower and differed strongly by person. Replacing ray bins at the true fill direction reduced successes from 247 to 137 on 816 supported held-out trials. Perturbing the mirrored control region left 247. These controlled interventions establish that directional information can be useful when broad facial shading is ambiguous. They also explain why a positive result from a known-layout test carries a narrower claim than reliable recovery of an unknown scene.
+
+\paragraph{Different tasks make different use of eyes (\ResearchQuestion{2}, \ResearchQuestion{3}).} A small, stable reflection can locate a bright direction without constraining total energy, color, or the spatial distribution of broader sources. Pixel error and light-probe error weight these errors differently. The HDR result should therefore be read endpoint by endpoint. Likewise, epipolar constraints directly reduce binocular search but reshape the available evidence when used as learned lighting inputs. Independent images preserve each observation in its own sampling frame. A matched raster can lose measured context if only a small subset can be registered. Dense depth has a direct need for parallax and ray intersections. The deterministic depth results show where that geometry helps and where it becomes unstable.
+
+\paragraph{A plausible advantage needs the right contrast.} The controlled results show three favorable conditions: a measured lamp in a stable rig, candidate layouts with deliberately similar broad shading, and a depth pair with asymmetric evidence between the eyes. Other outcomes illustrate separate bottlenecks. A mixed-illumination estimator must isolate a weak source, an HDR predictor has to assign radiance to many supported directions, and real-scene stereo depends on both calibration and valid correspondence. The gains after interventions and their absence on some held-out groups narrow the scope of claims for each task.
+
+\section{Limitations}
+\label{sec:limits}
+\paragraph{Calibration and attribution (\ResearchQuestion{1}, \ResearchQuestion{3}).} FaceOLAT test eyes can use auxiliary reserved lamps for calibration. Distinct scored lamps keep this setup separate from fitting the test targets. Portrait fusion changes native detail, token count, support, and angular arrangement together. Earlier raw-eye, shuffle, and localized ray controls establish mechanisms in other tasks, while the expanded 336-pixel matrix needs equally matched spatial controls for a causal read of the feature gain. Each primary high-resolution arm is one fit. Bootstrap intervals describe variation across people and omit variance from repeating seeds.
+
+\paragraph{Radiometry and reconstruction (\ResearchQuestion{2}, \ResearchQuestion{3}).} HDR labels retain a source panorama beyond the represented rig basis. A geometric footprint indicates what could reflect from a limbus-capped eye. Native visible support is more limited because of aperture, occlusion, motion, and raster sampling. Dense map targets are relative and score only supported directions. The procedural scenes have known depth and simplified materials. The learned geometry pilots lack completed matched high-resolution held-out depth scores. Real photographs and film lack surveyed counterpart depth for the reconstructed points.
+
+\paragraph{Population and transfer (\ResearchQuestion{4}).} The high-resolution models were developed on one main rig. The BecomingLit result spans five qualified people, one camera, and two lamps. Broader evidence requires more independently calibrated captures, repeated subjects at several view angles, and preregistered admissibility rules. Camera and light-visibility strata are descriptive and several model and data choices were explored. Film remains a qualitative display with approximate intrinsics and unknown color grading.
+
+\section{Conclusions}
+\label{sec:conclusions}
+Corneal imaging helps most clearly when the task is to locate a measured lamp in a calibrated near-frontal portrait. For \ResearchQuestion{1}, independent images from both eyes improved the frozen portrait model in 19 of 21 people and reproduced the gain in 14 of 16 confirmation people. Gains were smaller and more variable on alternate views. For \ResearchQuestion{2}, peak direction improved under matched HDR composites in both transformer regimes, while radiance and relighting fidelity showed different and sometimes opposing effects. For \ResearchQuestion{3}, the optical stereo model successfully restricted a measured correspondence search and gave near-depth information under controlled conditions. Independent recovered RGB was the stronger choice for the primary lamp benchmark. For \ResearchQuestion{4}, the expanded frozen benefit did not transfer to the clean BecomingLit subset, and the film demonstrations illustrate output behavior under uncontrolled capture.
+
+The project establishes an empirical boundary between physical information present in eye reflections and reliable gains from supplying that information to a learned estimator. The cross-rig result and the difference between direction and probe metrics are important to any claim about practical inverse lighting.
+
+\FloatBarrier
+\clearpage
+\balance
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\clearpage
+\onecolumn
+\appendix
+\section{Lighting Arm Tables}
+\label{app:arms}
+Tables~\ref{tab:primary} and~\ref{tab:matched} give the pooled per-arm results. The primary-camera table reports medians and the matched task reports means over all 7,118 test rows. Tables~\ref{tab:camera}--\ref{tab:matchedeffects} provide expanded camera and paired effects. Tables~\ref{tab:weakfill}--\ref{tab:geoval} report earlier source, SPLiT and procedural validation outcomes.
+\input{generated/tables.tex}
+\clearpage
+\input{generated/extended-tables.tex}
+
+\clearpage
+\section{Demonstration Catalog}
+\label{app:extra}
+\RunStatus{} \FilmStatus{} The per-still inventory counts predictions from the eligible models rather than total runs. Missing binocular views remain visible in the inventory and in the contact sheets.
+\input{generated/film-table.tex}
+\input{demo-index.tex}
+
+\FloatBarrier
+\clearpage
+\input{figures.tex}
+
+\end{document}

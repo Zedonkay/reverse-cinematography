@@ -1,0 +1,382 @@
+{
+  "scope": "Known layouts. Nonnegative fusion weights fitted on the in-domain validation folds.",
+  "sh_match_tolerance": 2e-06,
+  "results": {
+    "test": {
+      "all": {
+        "pairs": 2016,
+        "accuracy": {
+          "portrait": 0.6748511904761905,
+          "physical rays": 0.8328373015873016,
+          "global fusion": 0.8536706349206349,
+          "ambiguity-aware fusion": 0.8576388888888888,
+          "optics on matched shading": 0.8645833333333334
+        },
+        "difference_vs_optics": {
+          "portrait": {
+            "difference": -0.1579861111111111,
+            "ci95": [
+              -0.31169869612674533,
+              0.050958555540285215
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "physical rays": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "global fusion": {
+            "difference": 0.020833333333333332,
+            "ci95": [
+              -0.0265499745846041,
+              0.08702534186158062
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "ambiguity-aware fusion": {
+            "difference": 0.0248015873015873,
+            "ci95": [
+              -0.026595073591590464,
+              0.0962247644361186
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "optics on matched shading": {
+            "difference": 0.031746031746031744,
+            "ci95": [
+              0.0016364944771020827,
+              0.071396595828414
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          }
+        }
+      },
+      "unmatched": {
+        "pairs": 672,
+        "accuracy": {
+          "portrait": 0.8404017857142857,
+          "physical rays": 0.8333333333333334,
+          "global fusion": 0.9233630952380952,
+          "ambiguity-aware fusion": 0.9285714285714286,
+          "optics on matched shading": 0.9285714285714286
+        },
+        "difference_vs_optics": {
+          "portrait": {
+            "difference": 0.007068452380952381,
+            "ci95": [
+              -0.12826698096171704,
+              0.16440316211878003
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "physical rays": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "global fusion": {
+            "difference": 0.0900297619047619,
+            "ci95": [
+              0.00606738476113822,
+              0.20321853589682984
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "ambiguity-aware fusion": {
+            "difference": 0.09523809523809523,
+            "ci95": [
+              0.004909483431306248,
+              0.214189787485242
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "optics on matched shading": {
+            "difference": 0.09523809523809523,
+            "ci95": [
+              0.004909483431306248,
+              0.214189787485242
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          }
+        }
+      },
+      "sh-matched": {
+        "pairs": 672,
+        "accuracy": {
+          "portrait": 0.6785714285714286,
+          "physical rays": 0.8355654761904762,
+          "global fusion": 0.8586309523809523,
+          "ambiguity-aware fusion": 0.8653273809523809,
+          "optics on matched shading": 0.8355654761904762
+        },
+        "difference_vs_optics": {
+          "portrait": {
+            "difference": -0.15699404761904762,
+            "ci95": [
+              -0.3651518766320249,
+              0.14804031875141843
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "physical rays": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "global fusion": {
+            "difference": 0.023065476190476192,
+            "ci95": [
+              -0.07333506044905008,
+              0.15572653343051132
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "ambiguity-aware fusion": {
+            "difference": 0.02976190476190476,
+            "ci95": [
+              -0.05460032100072804,
+              0.16033441082378025
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "optics on matched shading": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          }
+        }
+      },
+      "face-matched": {
+        "pairs": 672,
+        "accuracy": {
+          "portrait": 0.5055803571428571,
+          "physical rays": 0.8296130952380952,
+          "global fusion": 0.7790178571428571,
+          "ambiguity-aware fusion": 0.7790178571428571,
+          "optics on matched shading": 0.8296130952380952
+        },
+        "difference_vs_optics": {
+          "portrait": {
+            "difference": -0.3240327380952381,
+            "ci95": [
+              -0.5278138050797881,
+              -0.06710410353252978
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "physical rays": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "global fusion": {
+            "difference": -0.050595238095238096,
+            "ci95": [
+              -0.14897047405311695,
+              0.02373850475993065
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "ambiguity-aware fusion": {
+            "difference": -0.050595238095238096,
+            "ci95": [
+              -0.14715224330290555,
+              0.019831896551724078
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          },
+          "optics on matched shading": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 32
+          }
+        }
+      }
+    },
+    "outdoor": {
+      "all": {
+        "pairs": 820,
+        "accuracy": {
+          "portrait": 0.5009146341463414,
+          "physical rays": 0.8152439024390243,
+          "global fusion": 0.7634146341463415,
+          "ambiguity-aware fusion": 0.7652439024390244,
+          "optics on matched shading": 0.8152439024390243
+        },
+        "difference_vs_optics": {
+          "portrait": {
+            "difference": -0.31432926829268293,
+            "ci95": [
+              -0.5204807444490437,
+              -0.06922718508997434
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 205
+          },
+          "physical rays": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 205
+          },
+          "global fusion": {
+            "difference": -0.051829268292682924,
+            "ci95": [
+              -0.15461258906279537,
+              0.022210021845792714
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 205
+          },
+          "ambiguity-aware fusion": {
+            "difference": -0.05,
+            "ci95": [
+              -0.14940548780487803,
+              0.02107318789584799
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 205
+          },
+          "optics on matched shading": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 205
+          }
+        }
+      },
+      "unseen HDRIs": {
+        "pairs": 692,
+        "accuracy": {
+          "portrait": 0.5046965317919075,
+          "physical rays": 0.8171965317919075,
+          "global fusion": 0.7702312138728323,
+          "ambiguity-aware fusion": 0.773121387283237,
+          "optics on matched shading": 0.8171965317919075
+        },
+        "difference_vs_optics": {
+          "portrait": {
+            "difference": -0.3125,
+            "ci95": [
+              -0.5155140180148868,
+              -0.06962640575798475
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 173
+          },
+          "physical rays": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 173
+          },
+          "global fusion": {
+            "difference": -0.04696531791907514,
+            "ci95": [
+              -0.14588125806194321,
+              0.02741894188505439
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 173
+          },
+          "ambiguity-aware fusion": {
+            "difference": -0.04407514450867052,
+            "ci95": [
+              -0.14261429614923585,
+              0.026647403457172588
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 173
+          },
+          "optics on matched shading": {
+            "difference": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "subjects": 10,
+            "lighting_families": 28,
+            "panoramas": 173
+          }
+        }
+      }
+    }
+  }
+}

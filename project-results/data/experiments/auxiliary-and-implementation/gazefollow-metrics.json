@@ -1,0 +1,18 @@
+{
+  "frames": 4782,
+  "people": 4782,
+  "results": {
+    "whole frame": {
+      "mean_target_distance": 0.10834235487322542,
+      "nearest_annotation_distance": 0.04739738521183644
+    },
+    "head isolated at inference": {
+      "mean_target_distance": 0.32214973551793746,
+      "nearest_annotation_distance": 0.23287334804146034
+    },
+    "image center": {
+      "mean_target_distance": 0.29492500375419733,
+      "nearest_annotation_distance": 0.2294955308553829
+    }
+  }
+}

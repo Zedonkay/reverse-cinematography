@@ -1,0 +1,82 @@
+const picker = Object.fromEntries(
+  ['shot', 'direction', 'hdr', 'scene', 'exposure'].map(id => [id, document.getElementById(id)])
+);
+const byId = id => document.getElementById(id);
+
+function setOptions(element, entries, defaultValue) {
+  const before = element.value;
+  element.replaceChildren(...entries.map(([value, label]) => new Option(label, value)));
+  if (entries.some(([value]) => value === before)) element.value = before;
+  else if (entries.some(([value]) => value === defaultValue)) element.value = defaultValue;
+  element.disabled = entries.length === 0;
+  if (entries.length === 0) element.add(new Option('Unavailable', ''));
+}
+
+function addDownload(element, words, path, label) {
+  const a = document.createElement('a');
+  a.href = path;
+  a.textContent = label;
+  a.download = '';
+  element.replaceChildren(document.createTextNode(words), a);
+}
+
+function draw() {
+  const still = archive.stills[picker.shot.value];
+  const activeDirection = still.directions[picker.direction.value];
+  const point = activeDirection?.degrees ?? still.earlier_directions[picker.direction.value];
+  byId('dot').hidden = !point;
+  if (point) {
+    byId('dot').setAttribute('cx', 140 + point[0] * 130 / 180);
+    byId('dot').setAttribute('cy', 55 - point[1] * 45 / 90);
+  }
+  byId('angle').textContent = point
+    ? `Azimuth ${point[0].toFixed(1)}° · Elevation ${point[1].toFixed(1)}°`
+    : 'Direction unavailable at this input.';
+
+  const hdr = still.hdr[picker.hdr.value];
+  const hdrImage = byId('hdrImage');
+  picker.exposure.disabled = !hdr;
+  hdrImage.hidden = !hdr;
+  if (hdr) {
+    hdrImage.src = `${hdr}/ev${picker.exposure.value}.png`;
+    addDownload(byId('hdrInfo'), 'Relative radiance with footprint alpha. ', `${hdr}/radiance.json.gz`, 'Download data');
+  } else {
+    byId('hdrInfo').textContent = 'HDR unavailable for this still.';
+  }
+
+  const geometry = still.scene[picker.scene.value];
+  const depthImage = byId('depthImage');
+  depthImage.hidden = !geometry;
+  if (geometry) {
+    depthImage.src = `${geometry.folder}/depth.png`;
+    const coverage = Math.round(100 * geometry.coverage);
+    addDownload(byId('depthInfo'), `${coverage}% displayed support. `, `${geometry.folder}/depth.json.gz`, 'Download depth and mask');
+  } else {
+    byId('depthInfo').textContent = 'Scene estimates require both recovered views.';
+  }
+}
+
+function changeStill() {
+  const still = archive.stills[picker.shot.value];
+  const credit = document.createElement('a');
+  credit.href = still.source_credit;
+  credit.textContent = 'Credited still source';
+  const samples = still.native_samples
+    ? ` · Native eye samples ${still.native_samples.map(n => n.toLocaleString()).join(' / ')}`
+    : ' · Two-eye inputs unavailable';
+  byId('credit').replaceChildren(credit, document.createTextNode(samples));
+  const modern = Object.keys(still.directions).map(k => [k, k]);
+  const earlier = Object.keys(still.earlier_directions).map(k => [k, `Archived · ${k}`]);
+  setOptions(picker.direction, [...modern, ...earlier], 'training-full/direct/frozen/combined');
+  setOptions(picker.hdr, Object.keys(still.hdr).map(k => [k, k]), 'frozen/combined');
+  setOptions(picker.scene, Object.keys(still.scene).map(k => [k, k]), 'all');
+  draw();
+}
+
+const shots = Object.entries(archive.stills).sort((a,b) =>
+  Number(b[1].role === 'New selection') - Number(a[1].role === 'New selection')
+);
+setOptions(picker.shot, shots.map(([k, v]) => [k, `${v.title} (${v.year}) · ${v.role}`]));
+picker.shot.addEventListener('change', changeStill);
+for (const key of ['direction', 'hdr', 'scene', 'exposure']) picker[key].addEventListener('change', draw);
+changeStill();

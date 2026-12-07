@@ -1,0 +1,2102 @@
+[
+  {
+    "phase": "scratch",
+    "epoch": 1,
+    "val_sh_mse": 0.05769224092364311,
+    "microbatch": 48,
+    "seconds": 257.099558216054
+  },
+  {
+    "phase": "scratch",
+    "epoch": 2,
+    "val_sh_mse": 0.044201407581567764,
+    "microbatch": 48,
+    "seconds": 262.8212831863202
+  },
+  {
+    "phase": "scratch",
+    "epoch": 3,
+    "val_sh_mse": 0.042017411440610886,
+    "microbatch": 48,
+    "seconds": 259.8128725080751
+  },
+  {
+    "phase": "scratch",
+    "epoch": 4,
+    "val_sh_mse": 0.042176906019449234,
+    "microbatch": 48,
+    "seconds": 263.7257850258611
+  },
+  {
+    "phase": "scratch",
+    "epoch": 5,
+    "val_sh_mse": 0.04236267879605293,
+    "microbatch": 48,
+    "seconds": 260.67332865390927
+  },
+  {
+    "phase": "scratch",
+    "epoch": 6,
+    "val_sh_mse": 0.04056905582547188,
+    "microbatch": 48,
+    "seconds": 265.5531159550883
+  },
+  {
+    "phase": "scratch",
+    "epoch": 7,
+    "val_sh_mse": 0.039230771362781525,
+    "microbatch": 48,
+    "seconds": 268.96190451225266
+  },
+  {
+    "phase": "scratch",
+    "epoch": 8,
+    "val_sh_mse": 0.04126434028148651,
+    "microbatch": 48,
+    "seconds": 261.45670099928975
+  },
+  {
+    "phase": "scratch",
+    "epoch": 9,
+    "val_sh_mse": 0.04128161817789078,
+    "microbatch": 48,
+    "seconds": 262.9845656519756
+  },
+  {
+    "phase": "scratch",
+    "epoch": 10,
+    "val_sh_mse": 0.040172964334487915,
+    "microbatch": 48,
+    "seconds": 259.8430542862043
+  },
+  {
+    "phase": "scratch",
+    "epoch": 11,
+    "val_sh_mse": 0.04014371335506439,
+    "microbatch": 48,
+    "seconds": 261.03313638828695
+  },
+  {
+    "phase": "scratch",
+    "epoch": 12,
+    "val_sh_mse": 0.04103194549679756,
+    "microbatch": 48,
+    "seconds": 263.157429670915
+  },
+  {
+    "phase": "scratch",
+    "epoch": 13,
+    "val_sh_mse": 0.04223106801509857,
+    "microbatch": 48,
+    "seconds": 268.24951153993607
+  },
+  {
+    "phase": "scratch",
+    "epoch": 14,
+    "val_sh_mse": 0.04258333146572113,
+    "microbatch": 48,
+    "seconds": 275.28859667433426
+  },
+  {
+    "phase": "scratch",
+    "epoch": 15,
+    "val_sh_mse": 0.04227355122566223,
+    "microbatch": 48,
+    "seconds": 273.93672381481156
+  },
+  {
+    "phase": "scratch",
+    "epoch": 16,
+    "val_sh_mse": 0.04248447343707085,
+    "microbatch": 48,
+    "seconds": 271.89888145402074
+  },
+  {
+    "phase": "scratch",
+    "epoch": 17,
+    "val_sh_mse": 0.042502183467149734,
+    "microbatch": 48,
+    "seconds": 275.1847128998488
+  },
+  {
+    "phase": "scratch",
+    "epoch": 18,
+    "val_sh_mse": 0.041859906166791916,
+    "microbatch": 48,
+    "seconds": 272.6986637231894
+  },
+  {
+    "phase": "scratch",
+    "epoch": 19,
+    "val_sh_mse": 0.04168611764907837,
+    "microbatch": 48,
+    "seconds": 259.9032068881206
+  },
+  {
+    "phase": "scratch",
+    "epoch": 20,
+    "val_sh_mse": 0.0417763888835907,
+    "microbatch": 48,
+    "seconds": 261.61493535200134
+  },
+  {
+    "phase": "scratch",
+    "epoch": 21,
+    "val_sh_mse": 0.04238433018326759,
+    "microbatch": 48,
+    "seconds": 260.22978051099926
+  },
+  {
+    "phase": "scratch",
+    "epoch": 22,
+    "val_sh_mse": 0.042113516479730606,
+    "microbatch": 48,
+    "seconds": 258.0102352122776
+  },
+  {
+    "phase": "scratch",
+    "epoch": 23,
+    "val_sh_mse": 0.04120256379246712,
+    "microbatch": 48,
+    "seconds": 256.59795617172495
+  },
+  {
+    "phase": "scratch",
+    "epoch": 24,
+    "val_sh_mse": 0.04360106587409973,
+    "microbatch": 48,
+    "seconds": 257.4846943197772
+  },
+  {
+    "phase": "scratch",
+    "epoch": 25,
+    "val_sh_mse": 0.04321679100394249,
+    "microbatch": 48,
+    "seconds": 262.24402023712173
+  },
+  {
+    "phase": "scratch",
+    "epoch": 26,
+    "val_sh_mse": 0.04309344291687012,
+    "microbatch": 48,
+    "seconds": 261.9704787726514
+  },
+  {
+    "phase": "scratch",
+    "epoch": 27,
+    "val_sh_mse": 0.04204757511615753,
+    "microbatch": 48,
+    "seconds": 262.6244077188894
+  },
+  {
+    "phase": "scratch",
+    "epoch": 28,
+    "val_sh_mse": 0.04286770895123482,
+    "microbatch": 48,
+    "seconds": 261.62595740007237
+  },
+  {
+    "phase": "scratch",
+    "epoch": 29,
+    "val_sh_mse": 0.042530518025159836,
+    "microbatch": 48,
+    "seconds": 211.20637295767665
+  },
+  {
+    "phase": "scratch",
+    "epoch": 30,
+    "val_sh_mse": 0.04259084165096283,
+    "microbatch": 48,
+    "seconds": 211.83975768228993
+  },
+  {
+    "phase": "scratch",
+    "epoch": 31,
+    "val_sh_mse": 0.04249764233827591,
+    "microbatch": 48,
+    "seconds": 234.6082190712914
+  },
+  {
+    "phase": "scratch",
+    "epoch": 32,
+    "val_sh_mse": 0.04267790913581848,
+    "microbatch": 48,
+    "seconds": 235.66715688211843
+  },
+  {
+    "phase": "scratch",
+    "epoch": 33,
+    "val_sh_mse": 0.04200451448559761,
+    "microbatch": 48,
+    "seconds": 212.19090541685
+  },
+  {
+    "phase": "scratch",
+    "epoch": 34,
+    "val_sh_mse": 0.042107950896024704,
+    "microbatch": 48,
+    "seconds": 224.59542925516143
+  },
+  {
+    "phase": "scratch",
+    "epoch": 35,
+    "val_sh_mse": 0.04132213070988655,
+    "microbatch": 48,
+    "seconds": 185.57716619130224
+  },
+  {
+    "phase": "scratch",
+    "epoch": 36,
+    "val_sh_mse": 0.042905520647764206,
+    "microbatch": 48,
+    "seconds": 189.24722061119974
+  },
+  {
+    "phase": "scratch",
+    "epoch": 37,
+    "val_sh_mse": 0.04272478073835373,
+    "microbatch": 48,
+    "seconds": 184.57292685192078
+  },
+  {
+    "phase": "scratch",
+    "epoch": 38,
+    "val_sh_mse": 0.04220043495297432,
+    "microbatch": 48,
+    "seconds": 186.93140348559245
+  },
+  {
+    "phase": "scratch",
+    "epoch": 39,
+    "val_sh_mse": 0.04109027236700058,
+    "microbatch": 48,
+    "seconds": 191.63989367801696
+  },
+  {
+    "phase": "scratch",
+    "epoch": 40,
+    "val_sh_mse": 0.043051622807979584,
+    "microbatch": 48,
+    "seconds": 192.4294572812505
+  },
+  {
+    "phase": "scratch",
+    "epoch": 41,
+    "val_sh_mse": 0.042459893971681595,
+    "microbatch": 48,
+    "seconds": 189.74609917774796
+  },
+  {
+    "phase": "scratch",
+    "epoch": 42,
+    "val_sh_mse": 0.04234244301915169,
+    "microbatch": 48,
+    "seconds": 189.57267805561423
+  },
+  {
+    "phase": "scratch",
+    "epoch": 43,
+    "val_sh_mse": 0.04276970401406288,
+    "microbatch": 48,
+    "seconds": 196.19240827765316
+  },
+  {
+    "phase": "scratch",
+    "epoch": 44,
+    "val_sh_mse": 0.04315846413373947,
+    "microbatch": 48,
+    "seconds": 194.43783121090382
+  },
+  {
+    "phase": "scratch",
+    "epoch": 45,
+    "val_sh_mse": 0.04308183118700981,
+    "microbatch": 48,
+    "seconds": 196.08042992511764
+  },
+  {
+    "phase": "scratch",
+    "epoch": 46,
+    "val_sh_mse": 0.04179640859365463,
+    "microbatch": 48,
+    "seconds": 195.114315753337
+  },
+  {
+    "phase": "scratch",
+    "epoch": 47,
+    "val_sh_mse": 0.04250258579850197,
+    "microbatch": 48,
+    "seconds": 192.52984124282375
+  },
+  {
+    "phase": "scratch",
+    "epoch": 48,
+    "val_sh_mse": 0.04213017225265503,
+    "microbatch": 48,
+    "seconds": 191.6622469010763
+  },
+  {
+    "phase": "scratch",
+    "epoch": 49,
+    "val_sh_mse": 0.041843149811029434,
+    "microbatch": 48,
+    "seconds": 190.04805500479415
+  },
+  {
+    "phase": "scratch",
+    "epoch": 50,
+    "val_sh_mse": 0.04182756692171097,
+    "microbatch": 48,
+    "seconds": 188.6061481689103
+  },
+  {
+    "phase": "scratch",
+    "epoch": 51,
+    "val_sh_mse": 0.04237593710422516,
+    "microbatch": 48,
+    "seconds": 188.8787923399359
+  },
+  {
+    "phase": "scratch",
+    "epoch": 52,
+    "val_sh_mse": 0.04198820888996124,
+    "microbatch": 48,
+    "seconds": 192.50573257962242
+  },
+  {
+    "phase": "scratch",
+    "epoch": 53,
+    "val_sh_mse": 0.04154123738408089,
+    "microbatch": 48,
+    "seconds": 185.82543418277055
+  },
+  {
+    "phase": "scratch",
+    "epoch": 54,
+    "val_sh_mse": 0.0414937362074852,
+    "microbatch": 48,
+    "seconds": 189.24453062517568
+  },
+  {
+    "phase": "scratch",
+    "epoch": 55,
+    "val_sh_mse": 0.04265650361776352,
+    "microbatch": 48,
+    "seconds": 187.25952836498618
+  },
+  {
+    "phase": "scratch",
+    "epoch": 56,
+    "val_sh_mse": 0.04183432459831238,
+    "microbatch": 48,
+    "seconds": 188.33838215982541
+  },
+  {
+    "phase": "scratch",
+    "epoch": 57,
+    "val_sh_mse": 0.042484384030103683,
+    "microbatch": 48,
+    "seconds": 186.61974534811452
+  },
+  {
+    "phase": "scratch",
+    "epoch": 58,
+    "val_sh_mse": 0.04279492795467377,
+    "microbatch": 48,
+    "seconds": 190.0803889548406
+  },
+  {
+    "phase": "scratch",
+    "epoch": 59,
+    "val_sh_mse": 0.04293668270111084,
+    "microbatch": 48,
+    "seconds": 187.81338005978614
+  },
+  {
+    "phase": "scratch",
+    "epoch": 60,
+    "val_sh_mse": 0.042628977447748184,
+    "microbatch": 48,
+    "seconds": 186.2615108722821
+  },
+  {
+    "phase": "scratch",
+    "epoch": 61,
+    "val_sh_mse": 0.0427328385412693,
+    "microbatch": 48,
+    "seconds": 185.49301430489868
+  },
+  {
+    "phase": "scratch",
+    "epoch": 62,
+    "val_sh_mse": 0.04162799194455147,
+    "microbatch": 48,
+    "seconds": 186.02200348163024
+  },
+  {
+    "phase": "scratch",
+    "epoch": 63,
+    "val_sh_mse": 0.042197756469249725,
+    "microbatch": 48,
+    "seconds": 189.2382835187018
+  },
+  {
+    "phase": "scratch",
+    "epoch": 64,
+    "val_sh_mse": 0.041955433785915375,
+    "microbatch": 48,
+    "seconds": 185.29520950186998
+  },
+  {
+    "phase": "scratch",
+    "epoch": 65,
+    "val_sh_mse": 0.04269765317440033,
+    "microbatch": 48,
+    "seconds": 189.303749284707
+  },
+  {
+    "phase": "scratch",
+    "epoch": 66,
+    "val_sh_mse": 0.04162178933620453,
+    "microbatch": 48,
+    "seconds": 186.44173800665885
+  },
+  {
+    "phase": "scratch",
+    "epoch": 67,
+    "val_sh_mse": 0.04238966852426529,
+    "microbatch": 48,
+    "seconds": 184.43900664523244
+  },
+  {
+    "phase": "scratch",
+    "epoch": 68,
+    "val_sh_mse": 0.04227568581700325,
+    "microbatch": 48,
+    "seconds": 186.8364358167164
+  },
+  {
+    "phase": "scratch",
+    "epoch": 69,
+    "val_sh_mse": 0.042344290763139725,
+    "microbatch": 48,
+    "seconds": 181.94243824575096
+  },
+  {
+    "phase": "scratch",
+    "epoch": 70,
+    "val_sh_mse": 0.04255532845854759,
+    "microbatch": 48,
+    "seconds": 185.45857916912064
+  },
+  {
+    "phase": "scratch",
+    "epoch": 71,
+    "val_sh_mse": 0.04189636558294296,
+    "microbatch": 48,
+    "seconds": 188.20056161517277
+  },
+  {
+    "phase": "scratch",
+    "epoch": 72,
+    "val_sh_mse": 0.04288133606314659,
+    "microbatch": 48,
+    "seconds": 229.9401553813368
+  },
+  {
+    "phase": "scratch",
+    "epoch": 73,
+    "val_sh_mse": 0.041243504732847214,
+    "microbatch": 48,
+    "seconds": 311.7075907769613
+  },
+  {
+    "phase": "scratch",
+    "epoch": 74,
+    "val_sh_mse": 0.04117339849472046,
+    "microbatch": 48,
+    "seconds": 311.916534204036
+  },
+  {
+    "phase": "scratch",
+    "epoch": 75,
+    "val_sh_mse": 0.042185962200164795,
+    "microbatch": 48,
+    "seconds": 310.69302591634914
+  },
+  {
+    "phase": "scratch",
+    "epoch": 76,
+    "val_sh_mse": 0.04248668625950813,
+    "microbatch": 48,
+    "seconds": 314.56008944567293
+  },
+  {
+    "phase": "scratch",
+    "epoch": 77,
+    "val_sh_mse": 0.04265782609581947,
+    "microbatch": 48,
+    "seconds": 312.58501181704924
+  },
+  {
+    "phase": "scratch",
+    "epoch": 78,
+    "val_sh_mse": 0.041708026081323624,
+    "microbatch": 48,
+    "seconds": 313.43067879695445
+  },
+  {
+    "phase": "scratch",
+    "epoch": 79,
+    "val_sh_mse": 0.042101725935935974,
+    "microbatch": 48,
+    "seconds": 312.7696258290671
+  },
+  {
+    "phase": "scratch",
+    "epoch": 80,
+    "val_sh_mse": 0.04132780060172081,
+    "microbatch": 48,
+    "seconds": 313.21751219173893
+  },
+  {
+    "phase": "scratch",
+    "epoch": 81,
+    "val_sh_mse": 0.042013153433799744,
+    "microbatch": 48,
+    "seconds": 311.8512191111222
+  },
+  {
+    "phase": "scratch",
+    "epoch": 82,
+    "val_sh_mse": 0.04209575802087784,
+    "microbatch": 48,
+    "seconds": 312.65454690204933
+  },
+  {
+    "phase": "scratch",
+    "epoch": 83,
+    "val_sh_mse": 0.042656511068344116,
+    "microbatch": 48,
+    "seconds": 314.27749126031995
+  },
+  {
+    "phase": "scratch",
+    "epoch": 84,
+    "val_sh_mse": 0.042291201651096344,
+    "microbatch": 48,
+    "seconds": 309.65426282025874
+  },
+  {
+    "phase": "scratch",
+    "epoch": 85,
+    "val_sh_mse": 0.04195572808384895,
+    "microbatch": 48,
+    "seconds": 312.6694170939736
+  },
+  {
+    "phase": "scratch",
+    "epoch": 86,
+    "val_sh_mse": 0.04143204167485237,
+    "microbatch": 48,
+    "seconds": 311.8204978881404
+  },
+  {
+    "phase": "scratch",
+    "epoch": 87,
+    "val_sh_mse": 0.0420626625418663,
+    "microbatch": 48,
+    "seconds": 312.9875609278679
+  },
+  {
+    "phase": "scratch",
+    "epoch": 88,
+    "val_sh_mse": 0.04188942909240723,
+    "microbatch": 48,
+    "seconds": 294.7335396599956
+  },
+  {
+    "phase": "scratch",
+    "epoch": 89,
+    "val_sh_mse": 0.04189608246088028,
+    "microbatch": 48,
+    "seconds": 275.4327889070846
+  },
+  {
+    "phase": "scratch",
+    "epoch": 90,
+    "val_sh_mse": 0.041387397795915604,
+    "microbatch": 48,
+    "seconds": 276.10461036581546
+  },
+  {
+    "phase": "scratch",
+    "epoch": 91,
+    "val_sh_mse": 0.04250858351588249,
+    "microbatch": 48,
+    "seconds": 279.7188267586753
+  },
+  {
+    "phase": "scratch",
+    "epoch": 92,
+    "val_sh_mse": 0.04319752752780914,
+    "microbatch": 48,
+    "seconds": 275.75732989422977
+  },
+  {
+    "phase": "scratch",
+    "epoch": 93,
+    "val_sh_mse": 0.042125154286623,
+    "microbatch": 48,
+    "seconds": 276.47770906612277
+  },
+  {
+    "phase": "scratch",
+    "epoch": 94,
+    "val_sh_mse": 0.042731769382953644,
+    "microbatch": 48,
+    "seconds": 275.9873710060492
+  },
+  {
+    "phase": "scratch",
+    "epoch": 95,
+    "val_sh_mse": 0.04201316088438034,
+    "microbatch": 48,
+    "seconds": 273.47241465514526
+  },
+  {
+    "phase": "scratch",
+    "epoch": 96,
+    "val_sh_mse": 0.042097389698028564,
+    "microbatch": 48,
+    "seconds": 275.15829590382054
+  },
+  {
+    "phase": "scratch",
+    "epoch": 97,
+    "val_sh_mse": 0.0419657900929451,
+    "microbatch": 48,
+    "seconds": 273.5422787978314
+  },
+  {
+    "phase": "scratch",
+    "epoch": 98,
+    "val_sh_mse": 0.04199312627315521,
+    "microbatch": 48,
+    "seconds": 275.2513605877757
+  },
+  {
+    "phase": "scratch",
+    "epoch": 99,
+    "val_sh_mse": 0.04168897867202759,
+    "microbatch": 48,
+    "seconds": 273.8756141839549
+  },
+  {
+    "phase": "scratch",
+    "epoch": 100,
+    "val_sh_mse": 0.04191270470619202,
+    "microbatch": 48,
+    "seconds": 275.1279362789355
+  },
+  {
+    "phase": "scratch",
+    "epoch": 101,
+    "val_sh_mse": 0.04168631508946419,
+    "microbatch": 48,
+    "seconds": 274.38159653684124
+  },
+  {
+    "phase": "scratch",
+    "epoch": 102,
+    "val_sh_mse": 0.041917264461517334,
+    "microbatch": 48,
+    "seconds": 275.5648674252443
+  },
+  {
+    "phase": "scratch",
+    "epoch": 103,
+    "val_sh_mse": 0.04169972613453865,
+    "microbatch": 48,
+    "seconds": 270.7040426209569
+  },
+  {
+    "phase": "scratch",
+    "epoch": 104,
+    "val_sh_mse": 0.041544556617736816,
+    "microbatch": 48,
+    "seconds": 275.23583951359615
+  },
+  {
+    "phase": "scratch",
+    "epoch": 105,
+    "val_sh_mse": 0.042168572545051575,
+    "microbatch": 48,
+    "seconds": 276.08338105864823
+  },
+  {
+    "phase": "scratch",
+    "epoch": 106,
+    "val_sh_mse": 0.04151304438710213,
+    "microbatch": 48,
+    "seconds": 274.710284946952
+  },
+  {
+    "phase": "scratch",
+    "epoch": 107,
+    "val_sh_mse": 0.041640836745500565,
+    "microbatch": 48,
+    "seconds": 274.286978605669
+  },
+  {
+    "phase": "scratch",
+    "epoch": 108,
+    "val_sh_mse": 0.04176800325512886,
+    "microbatch": 48,
+    "seconds": 275.904291045852
+  },
+  {
+    "phase": "scratch",
+    "epoch": 109,
+    "val_sh_mse": 0.04171307384967804,
+    "microbatch": 48,
+    "seconds": 275.32252349192277
+  },
+  {
+    "phase": "scratch",
+    "epoch": 110,
+    "val_sh_mse": 0.04201517999172211,
+    "microbatch": 48,
+    "seconds": 272.23096772888675
+  },
+  {
+    "phase": "scratch",
+    "epoch": 111,
+    "val_sh_mse": 0.04257809370756149,
+    "microbatch": 48,
+    "seconds": 275.1858525602147
+  },
+  {
+    "phase": "scratch",
+    "epoch": 112,
+    "val_sh_mse": 0.04180247336626053,
+    "microbatch": 48,
+    "seconds": 272.5495399478823
+  },
+  {
+    "phase": "scratch",
+    "epoch": 113,
+    "val_sh_mse": 0.042116690427064896,
+    "microbatch": 48,
+    "seconds": 272.90757841803133
+  },
+  {
+    "phase": "scratch",
+    "epoch": 114,
+    "val_sh_mse": 0.04145755246281624,
+    "microbatch": 48,
+    "seconds": 270.85740487184376
+  },
+  {
+    "phase": "scratch",
+    "epoch": 115,
+    "val_sh_mse": 0.042033903300762177,
+    "microbatch": 48,
+    "seconds": 275.58845774596557
+  },
+  {
+    "phase": "scratch",
+    "epoch": 116,
+    "val_sh_mse": 0.04198986664414406,
+    "microbatch": 48,
+    "seconds": 273.0974705568515
+  },
+  {
+    "phase": "scratch",
+    "epoch": 117,
+    "val_sh_mse": 0.04159753769636154,
+    "microbatch": 48,
+    "seconds": 274.26308090798557
+  },
+  {
+    "phase": "scratch",
+    "epoch": 118,
+    "val_sh_mse": 0.04164695739746094,
+    "microbatch": 48,
+    "seconds": 273.48754227207974
+  },
+  {
+    "phase": "scratch",
+    "epoch": 119,
+    "val_sh_mse": 0.04188825562596321,
+    "microbatch": 48,
+    "seconds": 274.6704535870813
+  },
+  {
+    "phase": "scratch",
+    "epoch": 120,
+    "val_sh_mse": 0.04220058396458626,
+    "microbatch": 48,
+    "seconds": 276.52400652784854
+  },
+  {
+    "phase": "scratch",
+    "epoch": 121,
+    "val_sh_mse": 0.042650699615478516,
+    "microbatch": 48,
+    "seconds": 275.1150780119933
+  },
+  {
+    "phase": "scratch",
+    "epoch": 122,
+    "val_sh_mse": 0.0430041067302227,
+    "microbatch": 48,
+    "seconds": 276.0600144099444
+  },
+  {
+    "phase": "scratch",
+    "epoch": 123,
+    "val_sh_mse": 0.043629154562950134,
+    "microbatch": 48,
+    "seconds": 259.94576056534424
+  },
+  {
+    "phase": "scratch",
+    "epoch": 124,
+    "val_sh_mse": 0.0429578572511673,
+    "microbatch": 48,
+    "seconds": 243.50997158000246
+  },
+  {
+    "phase": "scratch",
+    "epoch": 125,
+    "val_sh_mse": 0.04191219434142113,
+    "microbatch": 48,
+    "seconds": 242.77161862514913
+  },
+  {
+    "phase": "scratch",
+    "epoch": 126,
+    "val_sh_mse": 0.04128590226173401,
+    "microbatch": 48,
+    "seconds": 245.02624662499875
+  },
+  {
+    "phase": "scratch",
+    "epoch": 127,
+    "val_sh_mse": 0.041303861886262894,
+    "microbatch": 48,
+    "seconds": 243.51977114006877
+  },
+  {
+    "phase": "scratch",
+    "epoch": 128,
+    "val_sh_mse": 0.04152459651231766,
+    "microbatch": 48,
+    "seconds": 244.95139754284173
+  },
+  {
+    "phase": "scratch",
+    "epoch": 129,
+    "val_sh_mse": 0.04153069853782654,
+    "microbatch": 48,
+    "seconds": 245.65672582387924
+  },
+  {
+    "phase": "scratch",
+    "epoch": 130,
+    "val_sh_mse": 0.04152955114841461,
+    "microbatch": 48,
+    "seconds": 245.88579718209803
+  },
+  {
+    "phase": "scratch",
+    "epoch": 131,
+    "val_sh_mse": 0.04128071665763855,
+    "microbatch": 48,
+    "seconds": 242.6597540071234
+  },
+  {
+    "phase": "scratch",
+    "epoch": 132,
+    "val_sh_mse": 0.04138944298028946,
+    "microbatch": 48,
+    "seconds": 242.81795246200636
+  },
+  {
+    "phase": "scratch",
+    "epoch": 133,
+    "val_sh_mse": 0.041159797459840775,
+    "microbatch": 48,
+    "seconds": 243.70344854705036
+  },
+  {
+    "phase": "scratch",
+    "epoch": 134,
+    "val_sh_mse": 0.04127122089266777,
+    "microbatch": 48,
+    "seconds": 243.49702421715483
+  },
+  {
+    "phase": "scratch",
+    "epoch": 135,
+    "val_sh_mse": 0.04115809127688408,
+    "microbatch": 48,
+    "seconds": 242.93028970388696
+  },
+  {
+    "phase": "scratch",
+    "epoch": 136,
+    "val_sh_mse": 0.04157983511686325,
+    "microbatch": 48,
+    "seconds": 244.5386349754408
+  },
+  {
+    "phase": "scratch",
+    "epoch": 137,
+    "val_sh_mse": 0.041448768228292465,
+    "microbatch": 48,
+    "seconds": 244.10036119027063
+  },
+  {
+    "phase": "scratch",
+    "epoch": 138,
+    "val_sh_mse": 0.04134739190340042,
+    "microbatch": 48,
+    "seconds": 244.42200868204236
+  },
+  {
+    "phase": "scratch",
+    "epoch": 139,
+    "val_sh_mse": 0.04141118749976158,
+    "microbatch": 48,
+    "seconds": 240.08912747679278
+  },
+  {
+    "phase": "scratch",
+    "epoch": 140,
+    "val_sh_mse": 0.04115010425448418,
+    "microbatch": 48,
+    "seconds": 242.67051319917664
+  },
+  {
+    "phase": "scratch",
+    "epoch": 141,
+    "val_sh_mse": 0.04161230847239494,
+    "microbatch": 48,
+    "seconds": 241.51873478898779
+  },
+  {
+    "phase": "scratch",
+    "epoch": 142,
+    "val_sh_mse": 0.041451334953308105,
+    "microbatch": 48,
+    "seconds": 242.77556852111593
+  },
+  {
+    "phase": "scratch",
+    "epoch": 143,
+    "val_sh_mse": 0.04151364788413048,
+    "microbatch": 48,
+    "seconds": 244.1399278161116
+  },
+  {
+    "phase": "scratch",
+    "epoch": 144,
+    "val_sh_mse": 0.04126305505633354,
+    "microbatch": 48,
+    "seconds": 246.40777025325224
+  },
+  {
+    "phase": "scratch",
+    "epoch": 145,
+    "val_sh_mse": 0.04160258173942566,
+    "microbatch": 48,
+    "seconds": 243.11197631107643
+  },
+  {
+    "phase": "scratch",
+    "epoch": 146,
+    "val_sh_mse": 0.041213806718587875,
+    "microbatch": 48,
+    "seconds": 246.32480730907992
+  },
+  {
+    "phase": "scratch",
+    "epoch": 147,
+    "val_sh_mse": 0.04126136749982834,
+    "microbatch": 48,
+    "seconds": 248.19654197478667
+  },
+  {
+    "phase": "scratch",
+    "epoch": 148,
+    "val_sh_mse": 0.04127174988389015,
+    "microbatch": 48,
+    "seconds": 248.30746557703242
+  },
+  {
+    "phase": "scratch",
+    "epoch": 149,
+    "val_sh_mse": 0.04171086475253105,
+    "microbatch": 48,
+    "seconds": 246.98798118717968
+  },
+  {
+    "phase": "scratch",
+    "epoch": 150,
+    "val_sh_mse": 0.04152463749051094,
+    "microbatch": 48,
+    "seconds": 249.45763688068837
+  },
+  {
+    "phase": "scratch",
+    "epoch": 151,
+    "val_sh_mse": 0.040958575904369354,
+    "microbatch": 48,
+    "seconds": 135.9831081563607
+  },
+  {
+    "phase": "scratch",
+    "epoch": 152,
+    "val_sh_mse": 0.041625119745731354,
+    "microbatch": 48,
+    "seconds": 130.3568423576653
+  },
+  {
+    "phase": "scratch",
+    "epoch": 153,
+    "val_sh_mse": 0.04134967923164368,
+    "microbatch": 48,
+    "seconds": 128.61913358373567
+  },
+  {
+    "phase": "scratch",
+    "epoch": 154,
+    "val_sh_mse": 0.04172709211707115,
+    "microbatch": 48,
+    "seconds": 127.3732966678217
+  },
+  {
+    "phase": "scratch",
+    "epoch": 155,
+    "val_sh_mse": 0.04171324521303177,
+    "microbatch": 48,
+    "seconds": 127.61582835996523
+  },
+  {
+    "phase": "scratch",
+    "epoch": 156,
+    "val_sh_mse": 0.042320359498262405,
+    "microbatch": 48,
+    "seconds": 128.13426211290061
+  },
+  {
+    "phase": "scratch",
+    "epoch": 157,
+    "val_sh_mse": 0.04137537628412247,
+    "microbatch": 48,
+    "seconds": 127.84430692205206
+  },
+  {
+    "phase": "scratch",
+    "epoch": 158,
+    "val_sh_mse": 0.041715048253536224,
+    "microbatch": 48,
+    "seconds": 128.37601463589817
+  },
+  {
+    "phase": "scratch",
+    "epoch": 159,
+    "val_sh_mse": 0.041459888219833374,
+    "microbatch": 48,
+    "seconds": 127.16614512912929
+  },
+  {
+    "phase": "scratch",
+    "epoch": 160,
+    "val_sh_mse": 0.041440073400735855,
+    "microbatch": 48,
+    "seconds": 128.15573694603518
+  },
+  {
+    "phase": "scratch",
+    "epoch": 161,
+    "val_sh_mse": 0.04155546426773071,
+    "microbatch": 48,
+    "seconds": 128.06595840584487
+  },
+  {
+    "phase": "scratch",
+    "epoch": 162,
+    "val_sh_mse": 0.041551731526851654,
+    "microbatch": 48,
+    "seconds": 128.61277327407151
+  },
+  {
+    "phase": "scratch",
+    "epoch": 163,
+    "val_sh_mse": 0.04143838211894035,
+    "microbatch": 48,
+    "seconds": 128.1327789858915
+  },
+  {
+    "phase": "scratch",
+    "epoch": 164,
+    "val_sh_mse": 0.0413968451321125,
+    "microbatch": 48,
+    "seconds": 126.88722889125347
+  },
+  {
+    "phase": "scratch",
+    "epoch": 165,
+    "val_sh_mse": 0.041469499468803406,
+    "microbatch": 48,
+    "seconds": 127.96956282807514
+  },
+  {
+    "phase": "scratch",
+    "epoch": 166,
+    "val_sh_mse": 0.04149772599339485,
+    "microbatch": 48,
+    "seconds": 126.77468050876632
+  },
+  {
+    "phase": "scratch",
+    "epoch": 167,
+    "val_sh_mse": 0.04148479551076889,
+    "microbatch": 48,
+    "seconds": 126.47138758702204
+  },
+  {
+    "phase": "scratch",
+    "epoch": 168,
+    "val_sh_mse": 0.0413680262863636,
+    "microbatch": 48,
+    "seconds": 127.7705073999241
+  },
+  {
+    "phase": "scratch",
+    "epoch": 169,
+    "val_sh_mse": 0.041388798505067825,
+    "microbatch": 48,
+    "seconds": 127.86710967496037
+  },
+  {
+    "phase": "scratch",
+    "epoch": 170,
+    "val_sh_mse": 0.04135817289352417,
+    "microbatch": 48,
+    "seconds": 127.61953556444496
+  },
+  {
+    "phase": "scratch",
+    "epoch": 171,
+    "val_sh_mse": 0.0413089357316494,
+    "microbatch": 48,
+    "seconds": 127.88969221897423
+  },
+  {
+    "phase": "scratch",
+    "epoch": 172,
+    "val_sh_mse": 0.04149127006530762,
+    "microbatch": 48,
+    "seconds": 126.97529553016648
+  },
+  {
+    "phase": "scratch",
+    "epoch": 173,
+    "val_sh_mse": 0.04148096218705177,
+    "microbatch": 48,
+    "seconds": 126.09891949873418
+  },
+  {
+    "phase": "scratch",
+    "epoch": 174,
+    "val_sh_mse": 0.04133640229701996,
+    "microbatch": 48,
+    "seconds": 125.38871179474518
+  },
+  {
+    "phase": "scratch",
+    "epoch": 175,
+    "val_sh_mse": 0.04131654277443886,
+    "microbatch": 48,
+    "seconds": 126.27847410365939
+  },
+  {
+    "phase": "scratch",
+    "epoch": 176,
+    "val_sh_mse": 0.04119615629315376,
+    "microbatch": 48,
+    "seconds": 126.60480517428368
+  },
+  {
+    "phase": "scratch",
+    "epoch": 177,
+    "val_sh_mse": 0.041287340223789215,
+    "microbatch": 48,
+    "seconds": 127.90835362719372
+  },
+  {
+    "phase": "scratch",
+    "epoch": 178,
+    "val_sh_mse": 0.04109562933444977,
+    "microbatch": 48,
+    "seconds": 126.42097711702809
+  },
+  {
+    "phase": "scratch",
+    "epoch": 179,
+    "val_sh_mse": 0.041174035519361496,
+    "microbatch": 48,
+    "seconds": 126.31207382213324
+  },
+  {
+    "phase": "scratch",
+    "epoch": 180,
+    "val_sh_mse": 0.0412769578397274,
+    "microbatch": 48,
+    "seconds": 126.40418873820454
+  },
+  {
+    "phase": "scratch",
+    "epoch": 181,
+    "val_sh_mse": 0.04138452559709549,
+    "microbatch": 48,
+    "seconds": 126.96839461103082
+  },
+  {
+    "phase": "scratch",
+    "epoch": 182,
+    "val_sh_mse": 0.04141682758927345,
+    "microbatch": 48,
+    "seconds": 127.36537181492895
+  },
+  {
+    "phase": "scratch",
+    "epoch": 183,
+    "val_sh_mse": 0.04130858555436134,
+    "microbatch": 48,
+    "seconds": 131.2026255968958
+  },
+  {
+    "phase": "scratch",
+    "epoch": 184,
+    "val_sh_mse": 0.04122762009501457,
+    "microbatch": 48,
+    "seconds": 129.31823002407327
+  },
+  {
+    "phase": "scratch",
+    "epoch": 185,
+    "val_sh_mse": 0.04135684296488762,
+    "microbatch": 48,
+    "seconds": 130.17941377311945
+  },
+  {
+    "phase": "scratch",
+    "epoch": 186,
+    "val_sh_mse": 0.041218485683202744,
+    "microbatch": 48,
+    "seconds": 129.3357050330378
+  },
+  {
+    "phase": "scratch",
+    "epoch": 187,
+    "val_sh_mse": 0.04131489247083664,
+    "microbatch": 48,
+    "seconds": 128.38094971096143
+  },
+  {
+    "phase": "scratch",
+    "epoch": 188,
+    "val_sh_mse": 0.041270505636930466,
+    "microbatch": 48,
+    "seconds": 128.73406976321712
+  },
+  {
+    "phase": "scratch",
+    "epoch": 189,
+    "val_sh_mse": 0.04136233031749725,
+    "microbatch": 48,
+    "seconds": 129.69329354912043
+  },
+  {
+    "phase": "scratch",
+    "epoch": 190,
+    "val_sh_mse": 0.041180629283189774,
+    "microbatch": 48,
+    "seconds": 128.8589846934192
+  },
+  {
+    "phase": "scratch",
+    "epoch": 191,
+    "val_sh_mse": 0.041306912899017334,
+    "microbatch": 48,
+    "seconds": 129.09241221100092
+  },
+  {
+    "phase": "scratch",
+    "epoch": 192,
+    "val_sh_mse": 0.04148091375827789,
+    "microbatch": 48,
+    "seconds": 130.44126863125712
+  },
+  {
+    "phase": "scratch",
+    "epoch": 193,
+    "val_sh_mse": 0.04124376177787781,
+    "microbatch": 48,
+    "seconds": 128.8901658100076
+  },
+  {
+    "phase": "scratch",
+    "epoch": 194,
+    "val_sh_mse": 0.041358426213264465,
+    "microbatch": 48,
+    "seconds": 128.70808269595727
+  },
+  {
+    "phase": "scratch",
+    "epoch": 195,
+    "val_sh_mse": 0.041634876281023026,
+    "microbatch": 48,
+    "seconds": 129.64330042572692
+  },
+  {
+    "phase": "scratch",
+    "epoch": 196,
+    "val_sh_mse": 0.04143809527158737,
+    "microbatch": 48,
+    "seconds": 127.54610249819234
+  },
+  {
+    "phase": "scratch",
+    "epoch": 197,
+    "val_sh_mse": 0.04135122522711754,
+    "microbatch": 48,
+    "seconds": 127.4550375295803
+  },
+  {
+    "phase": "scratch",
+    "epoch": 198,
+    "val_sh_mse": 0.04152124002575874,
+    "microbatch": 48,
+    "seconds": 126.73982830997556
+  },
+  {
+    "phase": "scratch",
+    "epoch": 199,
+    "val_sh_mse": 0.041216615587472916,
+    "microbatch": 48,
+    "seconds": 127.76426556287333
+  },
+  {
+    "phase": "scratch",
+    "epoch": 200,
+    "val_sh_mse": 0.041246555745601654,
+    "microbatch": 48,
+    "seconds": 128.68034757394344
+  },
+  {
+    "phase": "scratch",
+    "epoch": 201,
+    "val_sh_mse": 0.04121576249599457,
+    "microbatch": 48,
+    "seconds": 128.35157212615013
+  },
+  {
+    "phase": "scratch",
+    "epoch": 202,
+    "val_sh_mse": 0.04136263579130173,
+    "microbatch": 48,
+    "seconds": 128.06473275180906
+  },
+  {
+    "phase": "scratch",
+    "epoch": 203,
+    "val_sh_mse": 0.04130462929606438,
+    "microbatch": 48,
+    "seconds": 127.6872065491043
+  },
+  {
+    "phase": "scratch",
+    "epoch": 204,
+    "val_sh_mse": 0.041295550763607025,
+    "microbatch": 48,
+    "seconds": 127.2913267868571
+  },
+  {
+    "phase": "scratch",
+    "epoch": 205,
+    "val_sh_mse": 0.041203249245882034,
+    "microbatch": 48,
+    "seconds": 130.1505025178194
+  },
+  {
+    "phase": "scratch",
+    "epoch": 206,
+    "val_sh_mse": 0.04125586524605751,
+    "microbatch": 48,
+    "seconds": 128.22880335105583
+  },
+  {
+    "phase": "scratch",
+    "epoch": 207,
+    "val_sh_mse": 0.04125351086258888,
+    "microbatch": 48,
+    "seconds": 129.17395664891228
+  },
+  {
+    "phase": "scratch",
+    "epoch": 208,
+    "val_sh_mse": 0.041401442140340805,
+    "microbatch": 48,
+    "seconds": 128.35888398624957
+  },
+  {
+    "phase": "scratch",
+    "epoch": 209,
+    "val_sh_mse": 0.04120740294456482,
+    "microbatch": 48,
+    "seconds": 127.49487158702686
+  },
+  {
+    "phase": "scratch",
+    "epoch": 210,
+    "val_sh_mse": 0.04132991284132004,
+    "microbatch": 48,
+    "seconds": 129.06280652387068
+  },
+  {
+    "phase": "scratch",
+    "epoch": 211,
+    "val_sh_mse": 0.04130237177014351,
+    "microbatch": 48,
+    "seconds": 130.74322934495285
+  },
+  {
+    "phase": "scratch",
+    "epoch": 212,
+    "val_sh_mse": 0.041315387934446335,
+    "microbatch": 48,
+    "seconds": 129.30487735709175
+  },
+  {
+    "phase": "scratch",
+    "epoch": 213,
+    "val_sh_mse": 0.0413115993142128,
+    "microbatch": 48,
+    "seconds": 129.1850450290367
+  },
+  {
+    "phase": "scratch",
+    "epoch": 214,
+    "val_sh_mse": 0.04133074730634689,
+    "microbatch": 48,
+    "seconds": 129.26257642684504
+  },
+  {
+    "phase": "scratch",
+    "epoch": 215,
+    "val_sh_mse": 0.04136163368821144,
+    "microbatch": 48,
+    "seconds": 128.91941348975524
+  },
+  {
+    "phase": "scratch",
+    "epoch": 216,
+    "val_sh_mse": 0.04129303619265556,
+    "microbatch": 48,
+    "seconds": 130.74237639689818
+  },
+  {
+    "phase": "scratch",
+    "epoch": 217,
+    "val_sh_mse": 0.04126939922571182,
+    "microbatch": 48,
+    "seconds": 129.50818583369255
+  },
+  {
+    "phase": "scratch",
+    "epoch": 218,
+    "val_sh_mse": 0.04112308844923973,
+    "microbatch": 48,
+    "seconds": 129.79408456711099
+  },
+  {
+    "phase": "scratch",
+    "epoch": 219,
+    "val_sh_mse": 0.04130184277892113,
+    "microbatch": 48,
+    "seconds": 129.12252003420144
+  },
+  {
+    "phase": "scratch",
+    "epoch": 220,
+    "val_sh_mse": 0.041189998388290405,
+    "microbatch": 48,
+    "seconds": 128.82065207883716
+  },
+  {
+    "phase": "scratch",
+    "epoch": 221,
+    "val_sh_mse": 0.041191793978214264,
+    "microbatch": 48,
+    "seconds": 128.17198362015188
+  },
+  {
+    "phase": "scratch",
+    "epoch": 222,
+    "val_sh_mse": 0.041205890476703644,
+    "microbatch": 48,
+    "seconds": 129.3323353100568
+  },
+  {
+    "phase": "scratch",
+    "epoch": 223,
+    "val_sh_mse": 0.04129967838525772,
+    "microbatch": 48,
+    "seconds": 128.67169922217727
+  },
+  {
+    "phase": "scratch",
+    "epoch": 224,
+    "val_sh_mse": 0.041311223059892654,
+    "microbatch": 48,
+    "seconds": 130.176158295013
+  },
+  {
+    "phase": "scratch",
+    "epoch": 225,
+    "val_sh_mse": 0.041220247745513916,
+    "microbatch": 48,
+    "seconds": 129.1553229102865
+  },
+  {
+    "phase": "scratch",
+    "epoch": 226,
+    "val_sh_mse": 0.04119393974542618,
+    "microbatch": 48,
+    "seconds": 129.22543709538877
+  },
+  {
+    "phase": "scratch",
+    "epoch": 227,
+    "val_sh_mse": 0.041258666664361954,
+    "microbatch": 48,
+    "seconds": 128.73680632328615
+  },
+  {
+    "phase": "scratch",
+    "epoch": 228,
+    "val_sh_mse": 0.041235439479351044,
+    "microbatch": 48,
+    "seconds": 129.46436011930928
+  },
+  {
+    "phase": "scratch",
+    "epoch": 229,
+    "val_sh_mse": 0.041222210973501205,
+    "microbatch": 48,
+    "seconds": 130.62908580712974
+  },
+  {
+    "phase": "scratch",
+    "epoch": 230,
+    "val_sh_mse": 0.041114889085292816,
+    "microbatch": 48,
+    "seconds": 131.536823452916
+  },
+  {
+    "phase": "scratch",
+    "epoch": 231,
+    "val_sh_mse": 0.041230618953704834,
+    "microbatch": 48,
+    "seconds": 127.28611852694303
+  },
+  {
+    "phase": "scratch",
+    "epoch": 232,
+    "val_sh_mse": 0.0414213165640831,
+    "microbatch": 48,
+    "seconds": 128.88152037607506
+  },
+  {
+    "phase": "scratch",
+    "epoch": 233,
+    "val_sh_mse": 0.04116993397474289,
+    "microbatch": 48,
+    "seconds": 130.45547718089074
+  },
+  {
+    "phase": "scratch",
+    "epoch": 234,
+    "val_sh_mse": 0.041208960115909576,
+    "microbatch": 48,
+    "seconds": 128.81832103105262
+  },
+  {
+    "phase": "scratch",
+    "epoch": 235,
+    "val_sh_mse": 0.04116934537887573,
+    "microbatch": 48,
+    "seconds": 129.34587760875002
+  },
+  {
+    "phase": "scratch",
+    "epoch": 236,
+    "val_sh_mse": 0.04120820388197899,
+    "microbatch": 48,
+    "seconds": 129.04466336918995
+  },
+  {
+    "phase": "scratch",
+    "epoch": 237,
+    "val_sh_mse": 0.04125331714749336,
+    "microbatch": 48,
+    "seconds": 129.12642245925963
+  },
+  {
+    "phase": "scratch",
+    "epoch": 238,
+    "val_sh_mse": 0.041219163686037064,
+    "microbatch": 48,
+    "seconds": 129.64063938427716
+  },
+  {
+    "phase": "scratch",
+    "epoch": 239,
+    "val_sh_mse": 0.04115983843803406,
+    "microbatch": 48,
+    "seconds": 130.03698661131784
+  },
+  {
+    "phase": "scratch",
+    "epoch": 240,
+    "val_sh_mse": 0.041214440017938614,
+    "microbatch": 48,
+    "seconds": 128.58836996601894
+  },
+  {
+    "phase": "scratch",
+    "epoch": 241,
+    "val_sh_mse": 0.04127876088023186,
+    "microbatch": 48,
+    "seconds": 131.84955330798402
+  },
+  {
+    "phase": "scratch",
+    "epoch": 242,
+    "val_sh_mse": 0.04124515876173973,
+    "microbatch": 48,
+    "seconds": 129.61037808982655
+  },
+  {
+    "phase": "scratch",
+    "epoch": 243,
+    "val_sh_mse": 0.04119656980037689,
+    "microbatch": 48,
+    "seconds": 130.07627143291757
+  },
+  {
+    "phase": "scratch",
+    "epoch": 244,
+    "val_sh_mse": 0.041272182017564774,
+    "microbatch": 48,
+    "seconds": 129.1187717639841
+  },
+  {
+    "phase": "scratch",
+    "epoch": 245,
+    "val_sh_mse": 0.041200947016477585,
+    "microbatch": 48,
+    "seconds": 130.28926850808784
+  },
+  {
+    "phase": "scratch",
+    "epoch": 246,
+    "val_sh_mse": 0.04120472073554993,
+    "microbatch": 48,
+    "seconds": 129.12026869878173
+  },
+  {
+    "phase": "scratch",
+    "epoch": 247,
+    "val_sh_mse": 0.04120894894003868,
+    "microbatch": 48,
+    "seconds": 128.26521151838824
+  },
+  {
+    "phase": "scratch",
+    "epoch": 248,
+    "val_sh_mse": 0.0411638543009758,
+    "microbatch": 48,
+    "seconds": 128.46836337307468
+  },
+  {
+    "phase": "scratch",
+    "epoch": 249,
+    "val_sh_mse": 0.041119810193777084,
+    "microbatch": 48,
+    "seconds": 129.80490799201652
+  },
+  {
+    "phase": "scratch",
+    "epoch": 250,
+    "val_sh_mse": 0.04124138131737709,
+    "microbatch": 48,
+    "seconds": 130.17825846513733
+  },
+  {
+    "phase": "scratch",
+    "epoch": 251,
+    "val_sh_mse": 0.04118165746331215,
+    "microbatch": 48,
+    "seconds": 129.40400107763708
+  },
+  {
+    "phase": "scratch",
+    "epoch": 252,
+    "val_sh_mse": 0.04115809127688408,
+    "microbatch": 48,
+    "seconds": 129.7273680609651
+  },
+  {
+    "phase": "scratch",
+    "epoch": 253,
+    "val_sh_mse": 0.04117482900619507,
+    "microbatch": 48,
+    "seconds": 128.46869775932282
+  },
+  {
+    "phase": "scratch",
+    "epoch": 254,
+    "val_sh_mse": 0.041229765862226486,
+    "microbatch": 48,
+    "seconds": 127.95245469082147
+  },
+  {
+    "phase": "scratch",
+    "epoch": 255,
+    "val_sh_mse": 0.04119859263300896,
+    "microbatch": 48,
+    "seconds": 155.91769652673975
+  },
+  {
+    "phase": "scratch",
+    "epoch": 256,
+    "val_sh_mse": 0.04121654853224754,
+    "microbatch": 48,
+    "seconds": 130.26416836306453
+  },
+  {
+    "phase": "scratch",
+    "epoch": 257,
+    "val_sh_mse": 0.041163913905620575,
+    "microbatch": 48,
+    "seconds": 130.2745229252614
+  },
+  {
+    "phase": "scratch",
+    "epoch": 258,
+    "val_sh_mse": 0.04121391847729683,
+    "microbatch": 48,
+    "seconds": 128.98155963793397
+  },
+  {
+    "phase": "scratch",
+    "epoch": 259,
+    "val_sh_mse": 0.04123442992568016,
+    "microbatch": 48,
+    "seconds": 129.40911542018875
+  },
+  {
+    "phase": "scratch",
+    "epoch": 260,
+    "val_sh_mse": 0.04127755016088486,
+    "microbatch": 48,
+    "seconds": 129.40589885273948
+  },
+  {
+    "phase": "scratch",
+    "epoch": 261,
+    "val_sh_mse": 0.04124253988265991,
+    "microbatch": 48,
+    "seconds": 130.49076006375253
+  },
+  {
+    "phase": "scratch",
+    "epoch": 262,
+    "val_sh_mse": 0.041246432811021805,
+    "microbatch": 48,
+    "seconds": 130.699857739266
+  },
+  {
+    "phase": "scratch",
+    "epoch": 263,
+    "val_sh_mse": 0.04120143502950668,
+    "microbatch": 48,
+    "seconds": 130.37593866093084
+  },
+  {
+    "phase": "scratch",
+    "epoch": 264,
+    "val_sh_mse": 0.041206296533346176,
+    "microbatch": 48,
+    "seconds": 129.47586558526382
+  },
+  {
+    "phase": "scratch",
+    "epoch": 265,
+    "val_sh_mse": 0.04120894521474838,
+    "microbatch": 48,
+    "seconds": 129.40937560470775
+  },
+  {
+    "phase": "scratch",
+    "epoch": 266,
+    "val_sh_mse": 0.04121556878089905,
+    "microbatch": 48,
+    "seconds": 129.83798929210752
+  },
+  {
+    "phase": "scratch",
+    "epoch": 267,
+    "val_sh_mse": 0.04124309867620468,
+    "microbatch": 48,
+    "seconds": 129.19021141296253
+  },
+  {
+    "phase": "scratch",
+    "epoch": 268,
+    "val_sh_mse": 0.0411849245429039,
+    "microbatch": 48,
+    "seconds": 130.63627272378653
+  },
+  {
+    "phase": "scratch",
+    "epoch": 269,
+    "val_sh_mse": 0.0412057489156723,
+    "microbatch": 48,
+    "seconds": 130.4846393619664
+  },
+  {
+    "phase": "scratch",
+    "epoch": 270,
+    "val_sh_mse": 0.04122980684041977,
+    "microbatch": 48,
+    "seconds": 130.27436004998162
+  },
+  {
+    "phase": "scratch",
+    "epoch": 271,
+    "val_sh_mse": 0.041232816874980927,
+    "microbatch": 48,
+    "seconds": 130.4012388382107
+  },
+  {
+    "phase": "scratch",
+    "epoch": 272,
+    "val_sh_mse": 0.04119732230901718,
+    "microbatch": 48,
+    "seconds": 129.99422074807808
+  },
+  {
+    "phase": "scratch",
+    "epoch": 273,
+    "val_sh_mse": 0.0412464439868927,
+    "microbatch": 48,
+    "seconds": 130.67837450886145
+  },
+  {
+    "phase": "scratch",
+    "epoch": 274,
+    "val_sh_mse": 0.041197508573532104,
+    "microbatch": 48,
+    "seconds": 129.20781351299956
+  },
+  {
+    "phase": "scratch",
+    "epoch": 275,
+    "val_sh_mse": 0.04119317606091499,
+    "microbatch": 48,
+    "seconds": 129.77151946118101
+  },
+  {
+    "phase": "scratch",
+    "epoch": 276,
+    "val_sh_mse": 0.04119468107819557,
+    "microbatch": 48,
+    "seconds": 129.65196529775858
+  },
+  {
+    "phase": "scratch",
+    "epoch": 277,
+    "val_sh_mse": 0.041210468858480453,
+    "microbatch": 48,
+    "seconds": 129.56203090306371
+  },
+  {
+    "phase": "scratch",
+    "epoch": 278,
+    "val_sh_mse": 0.0412106066942215,
+    "microbatch": 48,
+    "seconds": 130.66202038805932
+  },
+  {
+    "phase": "scratch",
+    "epoch": 279,
+    "val_sh_mse": 0.04119991138577461,
+    "microbatch": 48,
+    "seconds": 129.96261526504532
+  },
+  {
+    "phase": "scratch",
+    "epoch": 280,
+    "val_sh_mse": 0.04120330512523651,
+    "microbatch": 48,
+    "seconds": 130.51726808398962
+  },
+  {
+    "phase": "scratch",
+    "epoch": 281,
+    "val_sh_mse": 0.041239071637392044,
+    "microbatch": 48,
+    "seconds": 128.4053207929246
+  },
+  {
+    "phase": "scratch",
+    "epoch": 282,
+    "val_sh_mse": 0.0412074513733387,
+    "microbatch": 48,
+    "seconds": 128.57456317264587
+  },
+  {
+    "phase": "scratch",
+    "epoch": 283,
+    "val_sh_mse": 0.04121120646595955,
+    "microbatch": 48,
+    "seconds": 128.88635315699503
+  },
+  {
+    "phase": "scratch",
+    "epoch": 284,
+    "val_sh_mse": 0.04120618849992752,
+    "microbatch": 48,
+    "seconds": 129.1431659469381
+  },
+  {
+    "phase": "scratch",
+    "epoch": 285,
+    "val_sh_mse": 0.0412115715444088,
+    "microbatch": 48,
+    "seconds": 128.7714022421278
+  },
+  {
+    "phase": "scratch",
+    "epoch": 286,
+    "val_sh_mse": 0.0411958321928978,
+    "microbatch": 48,
+    "seconds": 129.66619113599882
+  },
+  {
+    "phase": "scratch",
+    "epoch": 287,
+    "val_sh_mse": 0.0412282794713974,
+    "microbatch": 48,
+    "seconds": 130.16762324981391
+  },
+  {
+    "phase": "scratch",
+    "epoch": 288,
+    "val_sh_mse": 0.041207797825336456,
+    "microbatch": 48,
+    "seconds": 128.79912248020992
+  },
+  {
+    "phase": "scratch",
+    "epoch": 289,
+    "val_sh_mse": 0.041216809302568436,
+    "microbatch": 48,
+    "seconds": 129.32109638489783
+  },
+  {
+    "phase": "scratch",
+    "epoch": 290,
+    "val_sh_mse": 0.041245922446250916,
+    "microbatch": 48,
+    "seconds": 128.71115721482784
+  },
+  {
+    "phase": "scratch",
+    "epoch": 291,
+    "val_sh_mse": 0.041209232062101364,
+    "microbatch": 48,
+    "seconds": 128.09784590592608
+  },
+  {
+    "phase": "scratch",
+    "epoch": 292,
+    "val_sh_mse": 0.04119978845119476,
+    "microbatch": 48,
+    "seconds": 128.21042333217338
+  },
+  {
+    "phase": "scratch",
+    "epoch": 293,
+    "val_sh_mse": 0.04120410233736038,
+    "microbatch": 48,
+    "seconds": 128.2650231299922
+  },
+  {
+    "phase": "scratch",
+    "epoch": 294,
+    "val_sh_mse": 0.04118920862674713,
+    "microbatch": 48,
+    "seconds": 128.31023536482826
+  },
+  {
+    "phase": "scratch",
+    "epoch": 295,
+    "val_sh_mse": 0.04122142493724823,
+    "microbatch": 48,
+    "seconds": 128.1877397489734
+  },
+  {
+    "phase": "scratch",
+    "epoch": 296,
+    "val_sh_mse": 0.04122210294008255,
+    "microbatch": 48,
+    "seconds": 128.24410440213978
+  },
+  {
+    "phase": "scratch",
+    "epoch": 297,
+    "val_sh_mse": 0.04121999070048332,
+    "microbatch": 48,
+    "seconds": 127.61586847063154
+  },
+  {
+    "phase": "scratch",
+    "epoch": 298,
+    "val_sh_mse": 0.04120461270213127,
+    "microbatch": 48,
+    "seconds": 127.37888977583498
+  },
+  {
+    "phase": "scratch",
+    "epoch": 299,
+    "val_sh_mse": 0.04120710864663124,
+    "microbatch": 48,
+    "seconds": 128.64978993823752
+  },
+  {
+    "phase": "scratch",
+    "epoch": 300,
+    "val_sh_mse": 0.041203778237104416,
+    "microbatch": 48,
+    "seconds": 128.3560215830803
+  }
+]

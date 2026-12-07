@@ -1,0 +1,22 @@
+{
+  "snapshot_time": "2026-12-03T16:04-05:00",
+  "lighting_runs": {
+    "planned": 66,
+    "scored": 66,
+    "by_cohort": {
+      "training-v1": 22,
+      "training-full": 22,
+      "training-hdr": 22
+    }
+  },
+  "pending": [],
+  "demos": {
+    "hdr_maps": 209,
+    "scene_maps": 124,
+    "direction_predictions": 1095,
+    "stills": 24,
+    "direction_models": 55,
+    "hdr_models": 11,
+    "scene_models": 7
+  }
+}

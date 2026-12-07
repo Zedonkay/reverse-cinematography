@@ -1,0 +1,48 @@
+{
+  "pairs": 137,
+  "capture_groups": 25,
+  "distinct_probe_bytes": 25,
+  "portrait_sizes": [
+    [
+      256,
+      256
+    ]
+  ],
+  "probe_sizes": [
+    [
+      1024,
+      512
+    ]
+  ],
+  "portrait_header_attributes": [
+    "channels:chlist",
+    "compression:compression",
+    "dataWindow:box2i",
+    "displayWindow:box2i",
+    "lineOrder:lineOrder",
+    "pixelAspectRatio:float",
+    "screenWindowCenter:v2f",
+    "screenWindowWidth:float"
+  ],
+  "probe_header_attributes": [
+    "channels:chlist",
+    "compression:compression",
+    "dataWindow:box2i",
+    "displayWindow:box2i",
+    "lineOrder:lineOrder",
+    "pixelAspectRatio:float",
+    "screenWindowCenter:v2f",
+    "screenWindowWidth:float"
+  ],
+  "faces_detected": 137,
+  "median_native_iris_diameter_px": 10.521047917452737,
+  "eye_status": {
+    "no compact highlight": 137,
+    "compact highlight": 76,
+    "iris diameter below 10 px": 61
+  },
+  "portraits_with_two_traced_glints": 17,
+  "two_eye_agreement_threshold_deg": 16,
+  "portraits_with_agreeing_glints": 2,
+  "optical_assumptions": "Approximate focal length of 1.5 image widths and a camera-facing corneal axis."
+}

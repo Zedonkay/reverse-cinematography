@@ -135,8 +135,8 @@ def gaze_axis(center, minor, tilt, eye, config):
     raise ValueError("ambiguous gaze sign; supply a label-blind gaze_xy annotation")
 
 
-def reflect(rays, limbus_center, outward):
-    """Intersect the ellipsoid front surface and back-trace mirror rays toward lights."""
+def trace_reflection(rays, limbus_center, outward, *, front_hemisphere=True):
+    """Return reflected directions, OpenCV camera intersections in mm, and validity."""
     inward = -outward
     apex = limbus_center - LIMBUS_DEPTH * inward
     offset = -apex
@@ -147,15 +147,55 @@ def reflect(rays, limbus_center, outward):
     c = offset @ offset + (P - 1) * offset_z**2 - 2 * CURVATURE * offset_z
     discriminant = b**2 - 4 * a * c
     t = (-b - np.sqrt(np.maximum(discriminant, 0))) / (2 * a)
-    surface = t[:, None] * rays + offset
+    hit = t[:, None] * rays
+    surface = hit + offset
     height = surface @ inward
     normals = unit(surface + ((P - 1) * height - CURVATURE)[:, None] * inward)
     to_camera = -rays
     cosine = np.sum(normals * to_camera, axis=1)
     incident = (2 * normals * cosine[:, None] - to_camera) * AXES
-    valid = ((discriminant >= 0) & (t > 0) & (height <= LIMBUS_DEPTH + 1e-6)
-             & (cosine > 0) & (incident[:, 2] >= 0))
+    valid = ((discriminant >= 0) & (t > 0) & (height <= LIMBUS_DEPTH + 1e-6) & (cosine > 0))
+    if front_hemisphere:
+        valid &= incident[:, 2] >= 0
+    return incident, hit, valid
+
+
+def limbus_fov_rays(center, outward):
+    """Back-trace the full visible ellipsoidal cap bounded by the limbus (IJCV §4.2)."""
+    inward = -unit(outward)
+    reference = np.eye(3)[np.argmin(np.abs(inward))]
+    a = unit(np.cross(inward, reference))
+    b = np.cross(inward, a)
+    theta = np.linspace(0., 2*np.pi, 720, endpoint=False)
+    radius = np.linspace(0., LIMBUS, 181)[:, None, None]
+    radial = radius * (np.cos(theta)[:, None]*a + np.sin(theta)[:, None]*b)
+    height = ((CURVATURE - np.sqrt(CURVATURE**2 - P*radius**2))/P)
+    points = center + radial + (height-LIMBUS_DEPTH)*inward
+    normal = unit(radial + (P*height-CURVATURE)*inward)
+    to_camera = -unit(points)
+    cosine = np.sum(normal*to_camera, axis=-1)
+    reflected = 2*normal*cosine[..., None] - to_camera
+    return reflected[cosine > 0.] * AXES
+
+
+def reflect(rays, limbus_center, outward):
+    """Intersect the ellipsoid front surface and back-trace mirror rays toward lights."""
+    incident, _, valid = trace_reflection(rays, limbus_center, outward)
     return incident, valid
+
+
+def native_samples(image, mask, origin, inverse_intrinsics, center, outward):
+    """Keep each accepted native RGB sample with its pixel and physical ray."""
+    y, x = np.nonzero(mask)
+    pixels = np.c_[x, y] + origin
+    rays = unit(np.c_[pixels, np.ones(len(pixels))] @ inverse_intrinsics.T)
+    direction, hit, valid = trace_reflection(rays, center, outward)
+    return {
+        'image_pixels_xy': pixels[valid],
+        'rgb': image[y[valid], x[valid]],
+        'light_direction_camera': direction[valid].astype(np.float32),
+        'reflection_point_opencv_mm': hit[valid].astype(np.float32),
+    }
 
 
 def project(image, mask, box, intrinsics, center, outward):

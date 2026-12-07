@@ -1,0 +1,233 @@
+{
+  "scope": "Development only. The intended key direction excludes nearby candidates. The differential methods also receive a measured no-fill control.",
+  "folds": {
+    "fold-1": {
+      "0.06": {
+        "portraits": 310,
+        "eligible": 270,
+        "correct": {
+          "single_image_contrast": 0,
+          "matched_contrast_difference": 51,
+          "matched_rms_contrast_difference": 52
+        }
+      },
+      "0.12": {
+        "portraits": 310,
+        "eligible": 270,
+        "correct": {
+          "single_image_contrast": 4,
+          "matched_contrast_difference": 55,
+          "matched_rms_contrast_difference": 59
+        }
+      },
+      "0.25": {
+        "portraits": 310,
+        "eligible": 270,
+        "correct": {
+          "single_image_contrast": 11,
+          "matched_contrast_difference": 56,
+          "matched_rms_contrast_difference": 63
+        }
+      },
+      "0.5": {
+        "portraits": 310,
+        "eligible": 270,
+        "correct": {
+          "single_image_contrast": 19,
+          "matched_contrast_difference": 56,
+          "matched_rms_contrast_difference": 65
+        }
+      }
+    },
+    "fold-2": {
+      "0.06": {
+        "portraits": 310,
+        "eligible": 310,
+        "correct": {
+          "single_image_contrast": 8,
+          "matched_contrast_difference": 51,
+          "matched_rms_contrast_difference": 81
+        }
+      },
+      "0.12": {
+        "portraits": 310,
+        "eligible": 310,
+        "correct": {
+          "single_image_contrast": 13,
+          "matched_contrast_difference": 60,
+          "matched_rms_contrast_difference": 86
+        }
+      },
+      "0.25": {
+        "portraits": 310,
+        "eligible": 310,
+        "correct": {
+          "single_image_contrast": 19,
+          "matched_contrast_difference": 61,
+          "matched_rms_contrast_difference": 87
+        }
+      },
+      "0.5": {
+        "portraits": 310,
+        "eligible": 310,
+        "correct": {
+          "single_image_contrast": 30,
+          "matched_contrast_difference": 61,
+          "matched_rms_contrast_difference": 88
+        }
+      }
+    },
+    "fold-3": {
+      "0.06": {
+        "portraits": 310,
+        "eligible": 305,
+        "correct": {
+          "single_image_contrast": 7,
+          "matched_contrast_difference": 168,
+          "matched_rms_contrast_difference": 200
+        }
+      },
+      "0.12": {
+        "portraits": 310,
+        "eligible": 305,
+        "correct": {
+          "single_image_contrast": 35,
+          "matched_contrast_difference": 172,
+          "matched_rms_contrast_difference": 204
+        }
+      },
+      "0.25": {
+        "portraits": 310,
+        "eligible": 305,
+        "correct": {
+          "single_image_contrast": 60,
+          "matched_contrast_difference": 176,
+          "matched_rms_contrast_difference": 204
+        }
+      },
+      "0.5": {
+        "portraits": 310,
+        "eligible": 305,
+        "correct": {
+          "single_image_contrast": 104,
+          "matched_contrast_difference": 176,
+          "matched_rms_contrast_difference": 204
+        }
+      }
+    },
+    "fold-4": {
+      "0.06": {
+        "portraits": 310,
+        "eligible": 273,
+        "correct": {
+          "single_image_contrast": 18,
+          "matched_contrast_difference": 137,
+          "matched_rms_contrast_difference": 144
+        }
+      },
+      "0.12": {
+        "portraits": 310,
+        "eligible": 273,
+        "correct": {
+          "single_image_contrast": 45,
+          "matched_contrast_difference": 134,
+          "matched_rms_contrast_difference": 148
+        }
+      },
+      "0.25": {
+        "portraits": 310,
+        "eligible": 273,
+        "correct": {
+          "single_image_contrast": 62,
+          "matched_contrast_difference": 138,
+          "matched_rms_contrast_difference": 148
+        }
+      },
+      "0.5": {
+        "portraits": 310,
+        "eligible": 273,
+        "correct": {
+          "single_image_contrast": 90,
+          "matched_contrast_difference": 138,
+          "matched_rms_contrast_difference": 148
+        }
+      }
+    },
+    "fold-5": {
+      "0.06": {
+        "portraits": 310,
+        "eligible": 288,
+        "correct": {
+          "single_image_contrast": 10,
+          "matched_contrast_difference": 41,
+          "matched_rms_contrast_difference": 43
+        }
+      },
+      "0.12": {
+        "portraits": 310,
+        "eligible": 288,
+        "correct": {
+          "single_image_contrast": 13,
+          "matched_contrast_difference": 44,
+          "matched_rms_contrast_difference": 43
+        }
+      },
+      "0.25": {
+        "portraits": 310,
+        "eligible": 288,
+        "correct": {
+          "single_image_contrast": 18,
+          "matched_contrast_difference": 47,
+          "matched_rms_contrast_difference": 43
+        }
+      },
+      "0.5": {
+        "portraits": 310,
+        "eligible": 288,
+        "correct": {
+          "single_image_contrast": 30,
+          "matched_contrast_difference": 51,
+          "matched_rms_contrast_difference": 43
+        }
+      }
+    }
+  },
+  "pooled": {
+    "0.06": {
+      "portraits": 1550,
+      "eligible": 1446,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.029737206085753802,
+        "matched_contrast_difference": 0.30982019363762103,
+        "matched_rms_contrast_difference": 0.359612724757953
+      }
+    },
+    "0.12": {
+      "portraits": 1550,
+      "eligible": 1446,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.07607192254495158,
+        "matched_contrast_difference": 0.3215767634854772,
+        "matched_rms_contrast_difference": 0.37344398340248963
+      }
+    },
+    "0.25": {
+      "portraits": 1550,
+      "eligible": 1446,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.11756569847856155,
+        "matched_contrast_difference": 0.330567081604426,
+        "matched_rms_contrast_difference": 0.3769017980636238
+      }
+    },
+    "0.5": {
+      "portraits": 1550,
+      "eligible": 1446,
+      "accuracy_given_support": {
+        "single_image_contrast": 0.1887966804979253,
+        "matched_contrast_difference": 0.3333333333333333,
+        "matched_rms_contrast_difference": 0.3789764868603043
+      }
+    }
+  }
+}

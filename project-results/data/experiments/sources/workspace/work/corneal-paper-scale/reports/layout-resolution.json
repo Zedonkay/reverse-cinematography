@@ -1,0 +1,207 @@
+{
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "test_pairs": 2016,
+  "results": {
+    "scratch face": {
+      "native": {
+        "accuracy": 0.6697668650793651,
+        "change_vs_native": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      }
+    },
+    "imagenet face": {
+      "native": {
+        "accuracy": 0.6748511904761905,
+        "change_vs_native": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      }
+    },
+    "scratch face+raw": {
+      "native": {
+        "accuracy": 0.6654265873015873,
+        "change_vs_native": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "quarter": {
+        "accuracy": 0.6656746031746031,
+        "change_vs_native": {
+          "difference": 0.000248015873015873,
+          "ci95": [
+            -0.0007850222107770553,
+            0.002006528128617472
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "occluded": {
+        "accuracy": 0.6654265873015873,
+        "change_vs_native": {
+          "difference": 0.0,
+          "ci95": [
+            -0.004419233783457922,
+            0.004480892182505076
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      }
+    },
+    "imagenet face+raw": {
+      "native": {
+        "accuracy": 0.693328373015873,
+        "change_vs_native": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "quarter": {
+        "accuracy": 0.6930803571428571,
+        "change_vs_native": {
+          "difference": -0.000248015873015873,
+          "ci95": [
+            -0.0014462627782727646,
+            0.0
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "occluded": {
+        "accuracy": 0.6928323412698413,
+        "change_vs_native": {
+          "difference": -0.000496031746031746,
+          "ci95": [
+            -0.00453819299051324,
+            0.003876573667597858
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      }
+    },
+    "scratch face+ray": {
+      "native": {
+        "accuracy": 0.6489335317460317,
+        "change_vs_native": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "quarter": {
+        "accuracy": 0.6491815476190477,
+        "change_vs_native": {
+          "difference": 0.000248015873015873,
+          "ci95": [
+            -0.0008988302424316325,
+            0.0022190995206573818
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "occluded": {
+        "accuracy": 0.6510416666666666,
+        "change_vs_native": {
+          "difference": 0.0021081349206349205,
+          "ci95": [
+            -0.003923948896243551,
+            0.008798431372549018
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      }
+    },
+    "imagenet face+ray": {
+      "native": {
+        "accuracy": 0.6700148809523809,
+        "change_vs_native": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "quarter": {
+        "accuracy": 0.669890873015873,
+        "change_vs_native": {
+          "difference": -0.0001240079365079365,
+          "ci95": [
+            -0.001930688994642483,
+            0.0008796045945719147
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      },
+      "occluded": {
+        "accuracy": 0.6711309523809523,
+        "change_vs_native": {
+          "difference": 0.0011160714285714285,
+          "ci95": [
+            -0.003416656411904899,
+            0.006619415965408689
+          ],
+          "subjects": 10,
+          "lighting_families": 28,
+          "panoramas": 32
+        }
+      }
+    }
+  },
+  "scope": "Inference perturbation on held-out photos. Face pixels and model weights are fixed."
+}

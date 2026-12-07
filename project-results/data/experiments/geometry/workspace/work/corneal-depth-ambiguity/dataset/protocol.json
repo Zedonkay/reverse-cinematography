@@ -1,0 +1,15 @@
+{
+  "code": "307948eb98143e3d968fa885b3384becfed1964bcc81b5eb137efc92f34142be",
+  "rig_generator": "56af8f568eae4ec08936ce13b5008463e510868c4c042e6f313ba44b3afbb49e",
+  "split_sizes": [
+    65536,
+    4096,
+    8192
+  ],
+  "planes_mm": [
+    450.0,
+    1350.0
+  ],
+  "pair_design": "Different physical planes with the same left-eye RGB and support.",
+  "ground_truth": "Metric forward depth and novel midpoint RGB."
+}

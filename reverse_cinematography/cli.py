@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
+from . import scratch
 from .evaluate import evaluate, plot, transfer
 from .fixture import run as smoke
 from .gallery import FILMS, gallery
@@ -28,6 +29,9 @@ def main():
         "evaluate": ("root", "study", "run", "metrics"),
         "transfer": ("root", "output", "metrics"),
         "plot": ("report", "output"),
+        "scratch-stage": ("root", "take"),
+        "scratch-train": ("root", "study", "run"),
+        "scratch-evaluate": ("root", "study", "run"),
         "gallery-template": ("output",),
         "gallery": ("root", "roster", "output"),
         "smoke": ("root",),
@@ -39,7 +43,7 @@ def main():
             sub.add_argument(field, type=Path)
     for command in ("stage", "render", "import-portrait", "prepare"):
         options[command].add_argument("--budget-bytes", type=int, default=TB)
-    for command in ("train", "evaluate", "transfer", "gallery"):
+    for command in ("train", "evaluate", "transfer", "gallery", "scratch-train", "scratch-evaluate"):
         options[command].add_argument("--device", default="cpu", choices=("cpu", "cuda"))
     for command in ("transfer", "gallery"):
         options[command].add_argument("--run", type=Path)
@@ -57,14 +61,20 @@ def main():
     options["train"].add_argument("--epochs", type=int, default=40)
     options["train"].add_argument("--batch-size", type=int, default=32)
     options["evaluate"].add_argument("--split", choices=("val", "test"), required=True)
+    options["scratch-train"].add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
+    options["scratch-train"].add_argument("--epochs", type=int, default=30)
+    options["scratch-train"].add_argument("--batch-size", type=int, default=64)
     options["gallery"].add_argument("--seed", type=int, default=0)
     options["gallery"].add_argument("--transfer-protocol", type=Path)
     a = parser.parse_args()
     if a.command in {"stage", "render", "import-portrait", "prepare", "optics-pilot", "smoke"}:
         with workspace_lock(a.root, ("stage", "rendered", "prepared", "training")):
             result = dispatch(a)
-    elif a.command in {"train", "evaluate"}:
+    elif a.command in {"train", "evaluate", "scratch-train", "scratch-evaluate"}:
         with workspace_lock(a.run):
+            result = dispatch(a)
+    elif a.command == "scratch-stage":
+        with workspace_lock(a.root):
             result = dispatch(a)
     elif a.command in {"transfer", "gallery"}:
         with workspace_lock(a.output):
@@ -100,6 +110,12 @@ def dispatch(a):
         result = {key: report[key] for key in ("alpha", "coverage", "by_room")}
     elif a.command == "plot":
         result = plot(a.report, a.output)
+    elif a.command == "scratch-stage":
+        result = scratch.stage_take(a.take, a.root)
+    elif a.command == "scratch-train":
+        result = scratch.train(a.root, a.study, a.run, a.seeds, a.epochs, a.batch_size, a.device)
+    elif a.command == "scratch-evaluate":
+        result = scratch.evaluate(a.root, a.study, a.run, a.device)
     elif a.command == "gallery-template":
         write_json(a.output, {film: {} for film in FILMS})
         result = a.output

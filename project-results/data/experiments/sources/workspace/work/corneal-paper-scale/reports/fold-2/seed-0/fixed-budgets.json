@@ -1,0 +1,512 @@
+{
+  "fold": 2,
+  "budgets": {
+    "12": {
+      "updates": 12360,
+      "methods": {
+        "portrait": {
+          "direction_error_deg": 15.791771444073824,
+          "width_error_deg": 5.540700488997423,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.03639169472502806,
+            "joint sources without presence gate": 0.11195286195286196,
+            "per_ratio": {
+              "0.06": 0.031088664421997758,
+              "0.12": 0.05723905723905724,
+              "0.25": 0.04713804713804714,
+              "0.5": 0.010101010101010102
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.039195183776932825
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.014705882352941176
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.09709172259507831,
+                "joint_sources": 0.033948545861297544,
+                "joint_sources_without_presence_gate": 0.08892617449664429
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.10292792792792793,
+                "joint_sources": 0.03885135135135135,
+                "joint_sources_without_presence_gate": 0.13513513513513514
+              }
+            }
+          }
+        },
+        "portrait-raw": {
+          "direction_error_deg": 16.21374639242231,
+          "width_error_deg": 5.504176386576148,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.04659090909090909,
+            "joint sources without presence gate": 0.12626262626262627,
+            "per_ratio": {
+              "0.06": 0.04377104377104377,
+              "0.12": 0.0441638608305275,
+              "0.25": 0.05763187429854097,
+              "0.5": 0.040796857463524135
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.04394803548795944
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.0670343137254902
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.19261744966442956,
+                "joint_sources": 0.04233780760626398,
+                "joint_sources_without_presence_gate": 0.1174496644295302
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.006756756756756757,
+                "joint_sources": 0.05087274774774775,
+                "joint_sources_without_presence_gate": 0.13513513513513514
+              }
+            }
+          }
+        },
+        "portrait-rays": {
+          "direction_error_deg": 14.209852432214669,
+          "width_error_deg": 6.4156221462739165,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.10978535353535354,
+            "joint sources without presence gate": 0.20875420875420875,
+            "per_ratio": {
+              "0.06": 0.07407407407407407,
+              "0.12": 0.11254208754208753,
+              "0.25": 0.14814814814814814,
+              "0.5": 0.10437710437710437
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.12397813688212929
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.0
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.07281879194630873,
+                "joint_sources": 0.2154781879194631,
+                "joint_sources_without_presence_gate": 0.35570469798657717
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.12736486486486487,
+                "joint_sources": 0.0033783783783783786,
+                "joint_sources_without_presence_gate": 0.060810810810810814
+              }
+            }
+          }
+        },
+        "rays": {
+          "direction_error_deg": 22.34516130665125,
+          "width_error_deg": 4.7505646202706355,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.09999999999999999,
+            "joint sources": 0.030303030303030304,
+            "joint sources without presence gate": 0.05808080808080808,
+            "per_ratio": {
+              "0.06": 0.016835016835016835,
+              "0.12": 0.016835016835016835,
+              "0.25": 0.013468013468013467,
+              "0.5": 0.07407407407407407
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.034220532319391636
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.0
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.09543624161073826,
+                "joint_sources": 0.050335570469798654,
+                "joint_sources_without_presence_gate": 0.10234899328859061
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.1045945945945946,
+                "joint_sources": 0.010135135135135136,
+                "joint_sources_without_presence_gate": 0.013513513513513514
+              }
+            }
+          }
+        }
+      }
+    },
+    "24": {
+      "updates": 24720,
+      "methods": {
+        "portrait": {
+          "direction_error_deg": 15.794561383483737,
+          "width_error_deg": 4.621748911375309,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.046296296296296294,
+            "joint sources without presence gate": 0.0867003367003367,
+            "per_ratio": {
+              "0.06": 0.04377104377104377,
+              "0.12": 0.06060606060606061,
+              "0.25": 0.050505050505050504,
+              "0.5": 0.030303030303030304
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.04752851711026616
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.03676470588235294
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.013422818791946308,
+                "joint_sources": 0.026845637583892617,
+                "joint_sources_without_presence_gate": 0.07214765100671142
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.1871621621621622,
+                "joint_sources": 0.06587837837837837,
+                "joint_sources_without_presence_gate": 0.10135135135135136
+              }
+            }
+          }
+        },
+        "portrait-raw": {
+          "direction_error_deg": 18.068603949200998,
+          "width_error_deg": 5.01770902140337,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.025729517396184065,
+            "joint sources without presence gate": 0.0968013468013468,
+            "per_ratio": {
+              "0.06": 0.025476992143658814,
+              "0.12": 0.04040404040404041,
+              "0.25": 0.016835016835016835,
+              "0.5": 0.020202020202020204
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.023352344740177444
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.04411764705882353
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.03445190156599554,
+                "joint_sources": 0.008389261744966443,
+                "joint_sources_without_presence_gate": 0.06208053691275168
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.16599099099099102,
+                "joint_sources": 0.04318693693693694,
+                "joint_sources_without_presence_gate": 0.13175675675675674
+              }
+            }
+          }
+        },
+        "portrait-rays": {
+          "direction_error_deg": 14.823197091343946,
+          "width_error_deg": 4.172417000299669,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.1905723905723906,
+            "joint sources without presence gate": 0.22643097643097643,
+            "per_ratio": {
+              "0.06": 0.13468013468013468,
+              "0.12": 0.20774410774410776,
+              "0.25": 0.23232323232323232,
+              "0.5": 0.18754208754208757
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.20218631178707222
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.10073529411764708
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.19261744966442956,
+                "joint_sources": 0.3110738255033557,
+                "joint_sources_without_presence_gate": 0.36073825503355705
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.006756756756756757,
+                "joint_sources": 0.06925675675675676,
+                "joint_sources_without_presence_gate": 0.09121621621621621
+              }
+            }
+          }
+        },
+        "rays": {
+          "direction_error_deg": 19.367724802107674,
+          "width_error_deg": 4.856314980373032,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.027504208754208753,
+            "joint sources without presence gate": 0.05218855218855219,
+            "per_ratio": {
+              "0.06": 0.026936026936026935,
+              "0.12": 0.046043771043771047,
+              "0.25": 0.02356902356902357,
+              "0.5": 0.013468013468013467
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.031059885931558933
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.0
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.03590604026845638,
+                "joint_sources": 0.05314597315436242,
+                "joint_sources_without_presence_gate": 0.09899328859060402
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.16452702702702704,
+                "joint_sources": 0.0016891891891891893,
+                "joint_sources_without_presence_gate": 0.005067567567567568
+              }
+            }
+          }
+        }
+      }
+    },
+    "36": {
+      "updates": 37080,
+      "methods": {
+        "portrait": {
+          "direction_error_deg": 14.56436025078285,
+          "width_error_deg": 7.607223001959521,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.035101010101010105,
+            "joint sources without presence gate": 0.10185185185185185,
+            "per_ratio": {
+              "0.06": 0.013468013468013467,
+              "0.12": 0.030303030303030304,
+              "0.25": 0.05622895622895624,
+              "0.5": 0.04040404040404041
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.034220532319391636
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.04191176470588237
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.0,
+                "joint_sources": 0.028020134228187926,
+                "joint_sources_without_presence_gate": 0.11409395973154363
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.2006756756756757,
+                "joint_sources": 0.04222972972972973,
+                "joint_sources_without_presence_gate": 0.08952702702702703
+              }
+            }
+          }
+        },
+        "portrait-raw": {
+          "direction_error_deg": 18.487578571483812,
+          "width_error_deg": 5.960790596354542,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.013468013468013467,
+            "joint sources without presence gate": 0.07575757575757576,
+            "per_ratio": {
+              "0.06": 0.003367003367003367,
+              "0.12": 0.020202020202020204,
+              "0.25": 0.016835016835016835,
+              "0.5": 0.013468013468013467
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.011406844106463879
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.029411764705882353
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.13892617449664432,
+                "joint_sources": 0.0016778523489932886,
+                "joint_sources_without_presence_gate": 0.06375838926174497
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.060810810810810814,
+                "joint_sources": 0.02533783783783784,
+                "joint_sources_without_presence_gate": 0.08783783783783784
+              }
+            }
+          }
+        },
+        "portrait-rays": {
+          "direction_error_deg": 15.325831747876713,
+          "width_error_deg": 4.297197070154014,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.15126262626262627,
+            "joint sources without presence gate": 0.2053872053872054,
+            "per_ratio": {
+              "0.06": 0.08754208754208755,
+              "0.12": 0.16498316498316498,
+              "0.25": 0.18754208754208757,
+              "0.5": 0.16498316498316498
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.15085551330798477
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.15441176470588236
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.17919463087248325,
+                "joint_sources": 0.19916107382550335,
+                "joint_sources_without_presence_gate": 0.2701342281879195
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.02027027027027027,
+                "joint_sources": 0.10304054054054054,
+                "joint_sources_without_presence_gate": 0.14020270270270271
+              }
+            }
+          }
+        },
+        "rays": {
+          "direction_error_deg": 20.717873821699744,
+          "width_error_deg": 5.1861630126666896,
+          "descriptive_matched_false_alarms": {
+            "false alarms": 0.1,
+            "joint sources": 0.009259259259259259,
+            "joint sources without presence gate": 0.04377104377104377,
+            "per_ratio": {
+              "0.06": 0.016835016835016835,
+              "0.12": 0.006734006734006734,
+              "0.25": 0.006734006734006734,
+              "0.5": 0.006734006734006734
+            },
+            "per_optical_support": {
+              "in view": {
+                "trials": 1052,
+                "joint_sources": 0.010456273764258554
+              },
+              "outside view": {
+                "trials": 136,
+                "joint_sources": 0.0
+              }
+            },
+            "per_person_at_shared_cutoff": {
+              "028": {
+                "positive_trials": 596,
+                "no_fill_trials": 149,
+                "false_alarms": 0.07114093959731545,
+                "joint_sources": 0.016778523489932886,
+                "joint_sources_without_presence_gate": 0.08221476510067115
+              },
+              "031": {
+                "positive_trials": 592,
+                "no_fill_trials": 148,
+                "false_alarms": 0.12905405405405407,
+                "joint_sources": 0.0016891891891891893,
+                "joint_sources_without_presence_gate": 0.005067567567567568
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

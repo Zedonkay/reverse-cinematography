@@ -1,0 +1,2896 @@
+{
+  "scoring": "Exploratory. Identities and exact registration unverified.",
+  "held_out_portraits": 99,
+  "conditions": {
+    "frozen-split": {
+      "dominant_deg": {
+        "mean": 25.64797162765023,
+        "n": 99
+      },
+      "direction_deg": {
+        "mean": 26.06221432114716,
+        "n": 21
+      },
+      "width_deg": {
+        "mean": 3.3532385864642436,
+        "n": 10
+      },
+      "weighted_recall": {
+        "mean": 0.29734228974939303,
+        "n": 78
+      },
+      "secondary_recall": {
+        "mean": 0.28205128205128205,
+        "n": 78
+      },
+      "recall": {
+        "mean": 0.2702991452991453,
+        "n": 78
+      },
+      "precision": {
+        "mean": 0.37008547008547005,
+        "n": 78
+      },
+      "matched_angle_deg": {
+        "mean": 8.82277753889464,
+        "n": 49
+      },
+      "map_loss": {
+        "mean": 0.32863421986495406,
+        "n": 99
+      },
+      "pooled_precision": 0.30978260869565216,
+      "zero_detections": 0,
+      "multisource_scored": 78
+    },
+    "geometry-only": {
+      "dominant_deg": {
+        "mean": 55.450627756953665,
+        "n": 99
+      },
+      "direction_deg": {
+        "mean": 58.50440596525192,
+        "n": 21
+      },
+      "width_deg": {
+        "mean": 3.8403397708393285,
+        "n": 10
+      },
+      "weighted_recall": {
+        "mean": 0.32263053717322926,
+        "n": 78
+      },
+      "secondary_recall": {
+        "mean": 0.32051282051282054,
+        "n": 78
+      },
+      "recall": {
+        "mean": 0.327991452991453,
+        "n": 78
+      },
+      "precision": {
+        "mean": 0.09528826103249519,
+        "n": 78
+      },
+      "matched_angle_deg": {
+        "mean": 8.961421510908886,
+        "n": 46
+      },
+      "map_loss": {
+        "mean": null,
+        "n": 0
+      },
+      "pooled_precision": 0.0549618320610687,
+      "zero_detections": 0,
+      "multisource_scored": 78
+    },
+    "fixed-fusion": {
+      "dominant_deg": {
+        "mean": 25.659022144196054,
+        "n": 99
+      },
+      "direction_deg": {
+        "mean": 26.075484142186156,
+        "n": 21
+      },
+      "width_deg": {
+        "mean": 3.512412627933506,
+        "n": 10
+      },
+      "weighted_recall": {
+        "mean": 0.2904216226590543,
+        "n": 78
+      },
+      "secondary_recall": {
+        "mean": 0.28205128205128205,
+        "n": 78
+      },
+      "recall": {
+        "mean": 0.25427350427350426,
+        "n": 78
+      },
+      "precision": {
+        "mean": 0.3474358974358974,
+        "n": 78
+      },
+      "matched_angle_deg": {
+        "mean": 8.557377949343865,
+        "n": 47
+      },
+      "map_loss": {
+        "mean": 0.3238260046120707,
+        "n": 99
+      },
+      "pooled_precision": 0.2972972972972973,
+      "zero_detections": 0,
+      "multisource_scored": 78
+    },
+    "face-only": {
+      "dominant_deg": {
+        "mean": 25.43503947573273,
+        "n": 99
+      },
+      "direction_deg": {
+        "mean": 25.083309998630654,
+        "n": 21
+      },
+      "width_deg": {
+        "mean": 3.739726942956532,
+        "n": 10
+      },
+      "weighted_recall": {
+        "mean": 0.2888538407094096,
+        "n": 78
+      },
+      "secondary_recall": {
+        "mean": 0.2863247863247863,
+        "n": 78
+      },
+      "recall": {
+        "mean": 0.26353276353276356,
+        "n": 78
+      },
+      "precision": {
+        "mean": 0.3702279202279203,
+        "n": 78
+      },
+      "matched_angle_deg": {
+        "mean": 8.72975206830077,
+        "n": 50
+      },
+      "map_loss": {
+        "mean": 0.3211136517608648,
+        "n": 99
+      },
+      "pooled_precision": 0.31098696461824954,
+      "zero_detections": 0,
+      "multisource_scored": 234
+    },
+    "face-cornea": {
+      "dominant_deg": {
+        "mean": 25.530521620457545,
+        "n": 99
+      },
+      "direction_deg": {
+        "mean": 25.53140713374383,
+        "n": 21
+      },
+      "width_deg": {
+        "mean": 3.7336830857981624,
+        "n": 10
+      },
+      "weighted_recall": {
+        "mean": 0.2870485676243781,
+        "n": 78
+      },
+      "secondary_recall": {
+        "mean": 0.28205128205128205,
+        "n": 78
+      },
+      "recall": {
+        "mean": 0.26282051282051283,
+        "n": 78
+      },
+      "precision": {
+        "mean": 0.3774928774928775,
+        "n": 78
+      },
+      "matched_angle_deg": {
+        "mean": 8.737422343055774,
+        "n": 50
+      },
+      "map_loss": {
+        "mean": 0.3175100196724084,
+        "n": 99
+      },
+      "pooled_precision": 0.31086142322097376,
+      "zero_detections": 0,
+      "multisource_scored": 234
+    },
+    "cornea-only": {
+      "dominant_deg": {
+        "mean": 56.302067109247865,
+        "n": 99
+      },
+      "direction_deg": {
+        "mean": 59.344579466696665,
+        "n": 21
+      },
+      "width_deg": {
+        "mean": 171.40001809026975,
+        "n": 10
+      },
+      "weighted_recall": {
+        "mean": 0.05275169578564224,
+        "n": 78
+      },
+      "secondary_recall": {
+        "mean": 0.034188034188034185,
+        "n": 78
+      },
+      "recall": {
+        "mean": 0.04273504273504274,
+        "n": 78
+      },
+      "precision": {
+        "mean": 0.1111111111111111,
+        "n": 78
+      },
+      "matched_angle_deg": {
+        "mean": 8.042659179640669,
+        "n": 14
+      },
+      "map_loss": {
+        "mean": 0.37146838724556613,
+        "n": 99
+      },
+      "pooled_precision": 0.10743801652892562,
+      "zero_detections": 0,
+      "multisource_scored": 234
+    }
+  },
+  "paired": {
+    "dominant_deg": {
+      "mean": 0.0954821447248128,
+      "n": 99,
+      "groups": 9
+    },
+    "direction_deg": {
+      "mean": 0.44809713511317256,
+      "n": 21,
+      "groups": 4
+    },
+    "width_deg": {
+      "mean": -0.006043857158368904,
+      "n": 10,
+      "groups": 2
+    },
+    "weighted_recall": {
+      "mean": -0.0018052730850314873,
+      "n": 78,
+      "groups": 7
+    },
+    "secondary_recall": {
+      "mean": -0.004273504273504272,
+      "n": 78,
+      "groups": 7
+    },
+    "recall": {
+      "mean": -0.0007122507122507126,
+      "n": 78,
+      "groups": 7
+    },
+    "precision": {
+      "mean": 0.007264957264957265,
+      "n": 78,
+      "groups": 7
+    },
+    "matched_angle_deg": {
+      "mean": 0.007670274755004609,
+      "n": 50,
+      "groups": 7
+    },
+    "map_loss": {
+      "mean": -0.003603632088456427,
+      "n": 99,
+      "groups": 9
+    }
+  },
+  "groups": {
+    "indoor-white-atrium-and-gallery": {
+      "environment": "indoor",
+      "evidence": "Conservative merge based on open upper-level balustrades, white curved walls, and black floor inlays. Physical co-location is uncertain.",
+      "ids": [
+        "I-7377",
+        "I-7378",
+        "I-7379",
+        "I-7388",
+        "I-7390",
+        "I-7392",
+        "I-7398",
+        "I-7402",
+        "I-7412",
+        "I-7413",
+        "I-7417",
+        "I-7422",
+        "I-7425",
+        "I-7426",
+        "I-7434",
+        "I-7437",
+        "I-7443",
+        "I-7446",
+        "I-7447",
+        "I-7448"
+      ],
+      "eligible": [
+        "I-7378",
+        "I-7379",
+        "I-7390",
+        "I-7392",
+        "I-7402",
+        "I-7412",
+        "I-7413",
+        "I-7422",
+        "I-7426",
+        "I-7434",
+        "I-7437",
+        "I-7443",
+        "I-7446",
+        "I-7448"
+      ],
+      "excluded": [
+        "I-7377",
+        "I-7388",
+        "I-7398",
+        "I-7417",
+        "I-7425",
+        "I-7447"
+      ]
+    },
+    "indoor-metal-lined-corridor": {
+      "environment": "indoor",
+      "evidence": "Enclosed corridor with a distinctive stainless-panel wall and central doorway.",
+      "ids": [
+        "I-7891",
+        "I-7893",
+        "I-7899",
+        "I-7910",
+        "I-7911",
+        "I-7913",
+        "I-7926",
+        "I-7930",
+        "I-7931",
+        "I-7934"
+      ],
+      "eligible": [
+        "I-7891",
+        "I-7893",
+        "I-7910",
+        "I-7911",
+        "I-7926",
+        "I-7930",
+        "I-7931",
+        "I-7934"
+      ],
+      "excluded": [
+        "I-7899",
+        "I-7913"
+      ]
+    },
+    "indoor-small-classroom": {
+      "environment": "indoor",
+      "evidence": "Compact room with movable yellow tablet chairs, curtains and green board.",
+      "ids": [
+        "I-7699",
+        "I-7700",
+        "I-7703",
+        "I-7709",
+        "I-7711",
+        "I-7713",
+        "I-7718",
+        "I-7719",
+        "I-7727",
+        "I-7731"
+      ],
+      "eligible": [
+        "I-7699",
+        "I-7700",
+        "I-7703",
+        "I-7711",
+        "I-7713",
+        "I-7719",
+        "I-7731"
+      ],
+      "excluded": [
+        "I-7709",
+        "I-7718",
+        "I-7727"
+      ]
+    },
+    "indoor-glass-lobby": {
+      "environment": "indoor",
+      "evidence": "Conservative merge for variants of the glass lobby, with translucent grid ceiling and red lanterns. References 04 and 08 share the same visible architecture under a near-quarter-turn change. Related views 06 and 09 have similar architecture; exact co-location is uncertain.",
+      "ids": [
+        "I-7486",
+        "I-7487",
+        "I-7488",
+        "I-7491",
+        "I-7495",
+        "I-7496",
+        "I-7497",
+        "I-7500",
+        "I-7502",
+        "I-7505",
+        "I-7936",
+        "I-7941",
+        "I-7973",
+        "I-7975",
+        "I-7453",
+        "I-7454",
+        "I-7459",
+        "I-7461",
+        "I-7470",
+        "I-7472",
+        "I-7473",
+        "I-7475",
+        "I-7478",
+        "I-7483",
+        "I-7983",
+        "I-7985",
+        "I-7986",
+        "I-7994",
+        "I-8000",
+        "I-8004",
+        "I-8006",
+        "I-8011",
+        "I-8022",
+        "I-8030"
+      ],
+      "eligible": [
+        "I-7486",
+        "I-7487",
+        "I-7491",
+        "I-7495",
+        "I-7496",
+        "I-7497",
+        "I-7500",
+        "I-7505",
+        "I-7973",
+        "I-7975",
+        "I-7454",
+        "I-7459",
+        "I-7461",
+        "I-7470",
+        "I-7472",
+        "I-7473",
+        "I-7478",
+        "I-7483",
+        "I-7983",
+        "I-7985",
+        "I-7986",
+        "I-8004",
+        "I-8006",
+        "I-8022",
+        "I-8030"
+      ],
+      "excluded": [
+        "I-7488",
+        "I-7502",
+        "I-7936",
+        "I-7941",
+        "I-7453",
+        "I-7475",
+        "I-7994",
+        "I-8000",
+        "I-8011"
+      ]
+    },
+    "indoor-tiered-lecture-room": {
+      "environment": "indoor",
+      "evidence": "Distinct fixed rows of white seating, dark segmented ceiling, and lecture board.",
+      "ids": [
+        "I-7739",
+        "I-7740",
+        "I-7748",
+        "I-7750",
+        "I-7751",
+        "I-7756",
+        "I-7765",
+        "I-7768",
+        "I-7773",
+        "I-7778"
+      ],
+      "eligible": [
+        "I-7739",
+        "I-7740",
+        "I-7750",
+        "I-7756",
+        "I-7765",
+        "I-7768",
+        "I-7773",
+        "I-7778"
+      ],
+      "excluded": [
+        "I-7748",
+        "I-7751"
+      ]
+    },
+    "outdoor-rounded-building-plaza": {
+      "environment": "outdoor",
+      "evidence": "Repeated curved office facade, canopy and cable railings.",
+      "ids": [
+        "O-7262",
+        "O-7271",
+        "O-7281",
+        "O-7302",
+        "O-7312",
+        "O-7333",
+        "O-7786",
+        "O-7799",
+        "O-7806",
+        "O-7844",
+        "O-7852",
+        "O-7878"
+      ],
+      "eligible": [
+        "O-7262",
+        "O-7271",
+        "O-7844"
+      ],
+      "excluded": [
+        "O-7281",
+        "O-7302",
+        "O-7312",
+        "O-7333",
+        "O-7786",
+        "O-7799",
+        "O-7806",
+        "O-7852",
+        "O-7878"
+      ]
+    },
+    "outdoor-tree-lined-courtyard": {
+      "environment": "outdoor",
+      "evidence": "Repeated campus facades, curved glass building, paving and bare trees.",
+      "ids": [
+        "O-7339",
+        "O-7340",
+        "O-7343",
+        "O-7351",
+        "O-7355",
+        "O-7357",
+        "O-7359",
+        "O-7368",
+        "O-7369",
+        "O-7376",
+        "O-7531",
+        "O-7535",
+        "O-7537",
+        "O-7543",
+        "O-7544",
+        "O-7545",
+        "O-7552",
+        "O-7554",
+        "O-7559",
+        "O-7561",
+        "O-7660",
+        "O-7661",
+        "O-7662",
+        "O-7667",
+        "O-7671",
+        "O-7672",
+        "O-7673",
+        "O-7675",
+        "O-7684",
+        "O-7695"
+      ],
+      "eligible": [
+        "O-7340",
+        "O-7343",
+        "O-7351",
+        "O-7359",
+        "O-7368",
+        "O-7531",
+        "O-7537",
+        "O-7543",
+        "O-7544",
+        "O-7545",
+        "O-7552",
+        "O-7554",
+        "O-7559",
+        "O-7660",
+        "O-7661",
+        "O-7662",
+        "O-7667",
+        "O-7671",
+        "O-7672",
+        "O-7684",
+        "O-7695"
+      ],
+      "excluded": [
+        "O-7339",
+        "O-7355",
+        "O-7357",
+        "O-7369",
+        "O-7376",
+        "O-7535",
+        "O-7561",
+        "O-7673",
+        "O-7675"
+      ]
+    },
+    "outdoor-open-plaza": {
+      "environment": "outdoor",
+      "evidence": "Open plaza from opposite bearings with the same tall angular gate structure.",
+      "ids": [
+        "O-7562",
+        "O-7574",
+        "O-7586",
+        "O-7591",
+        "O-7603",
+        "O-7618"
+      ],
+      "eligible": [
+        "O-7574",
+        "O-7603",
+        "O-7618"
+      ],
+      "excluded": [
+        "O-7562",
+        "O-7586",
+        "O-7591"
+      ]
+    },
+    "outdoor-low-resolution": {
+      "environment": "outdoor",
+      "evidence": "Two low-resolution capture environments held together because a shared capture session or site cannot be excluded.",
+      "ids": [
+        "O-9010",
+        "O-9011",
+        "O-9015",
+        "O-9016",
+        "O-9017",
+        "O-9018",
+        "O-9020",
+        "O-9030",
+        "O-9031",
+        "O-9042",
+        "O-9048",
+        "O-9051",
+        "O-9052",
+        "O-9053",
+        "O-9055",
+        "O-9060",
+        "O-9061",
+        "O-9062"
+      ],
+      "eligible": [
+        "O-9010",
+        "O-9011",
+        "O-9015",
+        "O-9017",
+        "O-9020",
+        "O-9031",
+        "O-9042",
+        "O-9051",
+        "O-9052",
+        "O-9053"
+      ],
+      "excluded": [
+        "O-9016",
+        "O-9018",
+        "O-9030",
+        "O-9048",
+        "O-9055",
+        "O-9060",
+        "O-9061",
+        "O-9062"
+      ]
+    }
+  },
+  "paired_equal_scene_weight": {
+    "dominant_deg": 0.08588342370359357,
+    "direction_deg": 0.306084411596219,
+    "width_deg": 0.016895175522488443,
+    "weighted_recall": -0.0026382070314799537,
+    "secondary_recall": -0.005952380952380952,
+    "recall": -0.0009212018140589568,
+    "precision": 0.010430839002267572,
+    "matched_angle_deg": -0.01289332749589597,
+    "map_loss": -0.0065072504344540335
+  },
+  "paired_by_group": {
+    "indoor-glass-lobby": {
+      "dominant_deg": {
+        "mean": 0.04496767580833747,
+        "n": 25,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 25,
+        "groups": 1
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 25,
+        "groups": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 25,
+        "groups": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 25,
+        "groups": 1
+      },
+      "matched_angle_deg": {
+        "mean": -0.11029264415848053,
+        "n": 17,
+        "groups": 1
+      },
+      "map_loss": {
+        "mean": -0.0003540439009576679,
+        "n": 25,
+        "groups": 1
+      }
+    },
+    "indoor-metal-lined-corridor": {
+      "dominant_deg": {
+        "mean": -0.4897543823394568,
+        "n": 8,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 8,
+        "groups": 1
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 8,
+        "groups": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 8,
+        "groups": 1
+      },
+      "precision": {
+        "mean": 0.034722222222222224,
+        "n": 8,
+        "groups": 1
+      },
+      "matched_angle_deg": {
+        "mean": 0.07523251856306912,
+        "n": 6,
+        "groups": 1
+      },
+      "map_loss": {
+        "mean": -0.02116887716897431,
+        "n": 8,
+        "groups": 1
+      }
+    },
+    "indoor-small-classroom": {
+      "dominant_deg": {
+        "mean": 0.012544222491021781,
+        "n": 7,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": 0.013719624456407953,
+        "n": 7,
+        "groups": 1
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 7,
+        "groups": 1
+      },
+      "recall": {
+        "mean": 0.01587301587301588,
+        "n": 7,
+        "groups": 1
+      },
+      "precision": {
+        "mean": 0.023809523809523805,
+        "n": 7,
+        "groups": 1
+      },
+      "matched_angle_deg": {
+        "mean": 0.07767567571783879,
+        "n": 6,
+        "groups": 1
+      },
+      "map_loss": {
+        "mean": 0.002222180048351698,
+        "n": 7,
+        "groups": 1
+      }
+    },
+    "indoor-tiered-lecture-room": {
+      "dominant_deg": {
+        "mean": 0.02715942564929552,
+        "n": 8,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": -0.011539156089938274,
+        "n": 8,
+        "groups": 1
+      },
+      "secondary_recall": {
+        "mean": -0.041666666666666664,
+        "n": 8,
+        "groups": 1
+      },
+      "recall": {
+        "mean": -0.010416666666666671,
+        "n": 8,
+        "groups": 1
+      },
+      "precision": {
+        "mean": 0.02083333333333333,
+        "n": 8,
+        "groups": 1
+      },
+      "matched_angle_deg": {
+        "mean": 0.3213554415892708,
+        "n": 7,
+        "groups": 1
+      },
+      "map_loss": {
+        "mean": -0.02387548910117425,
+        "n": 8,
+        "groups": 1
+      }
+    },
+    "indoor-white-atrium-and-gallery": {
+      "dominant_deg": {
+        "mean": 0.0910359125680645,
+        "n": 14,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": 0.04604223822770529,
+        "n": 7,
+        "groups": 1
+      },
+      "width_deg": {
+        "mean": -0.04045240617965492,
+        "n": 7,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": -0.020647917586829354,
+        "n": 7,
+        "groups": 1
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 7,
+        "groups": 1
+      },
+      "recall": {
+        "mean": -0.011904761904761906,
+        "n": 7,
+        "groups": 1
+      },
+      "precision": {
+        "mean": -0.00634920634920635,
+        "n": 7,
+        "groups": 1
+      },
+      "matched_angle_deg": {
+        "mean": -0.4542242841829722,
+        "n": 2,
+        "groups": 1
+      },
+      "map_loss": {
+        "mean": 0.0042010157717085285,
+        "n": 14,
+        "groups": 1
+      }
+    },
+    "outdoor-low-resolution": {
+      "dominant_deg": {
+        "mean": 0.8702513347046157,
+        "n": 10,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": 0.8702513347046157,
+        "n": 10,
+        "groups": 1
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "secondary_recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "precision": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "matched_angle_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "map_loss": {
+        "mean": -0.0024372899084074582,
+        "n": 10,
+        "groups": 1
+      }
+    },
+    "outdoor-open-plaza": {
+      "dominant_deg": {
+        "mean": 0.03859337464198761,
+        "n": 3,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": 0.03859337464198761,
+        "n": 3,
+        "groups": 1
+      },
+      "width_deg": {
+        "mean": 0.0742427572246318,
+        "n": 3,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "secondary_recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "precision": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "matched_angle_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "map_loss": {
+        "mean": -0.01679387993660575,
+        "n": 3,
+        "groups": 1
+      }
+    },
+    "outdoor-rounded-building-plaza": {
+      "dominant_deg": {
+        "mean": 0.10514022023727006,
+        "n": 3,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": 0.2694506988105676,
+        "n": 1,
+        "groups": 1
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 2,
+        "groups": 1
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 2,
+        "groups": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 2,
+        "groups": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 2,
+        "groups": 1
+      },
+      "matched_angle_deg": {
+        "mean": 2.6645352591003757e-15,
+        "n": 2,
+        "groups": 1
+      },
+      "map_loss": {
+        "mean": -0.0011315429263346426,
+        "n": 3,
+        "groups": 1
+      }
+    },
+    "outdoor-tree-lined-courtyard": {
+      "dominant_deg": {
+        "mean": 0.07301302957120641,
+        "n": 21,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 21,
+        "groups": 1
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 21,
+        "groups": 1
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 21,
+        "groups": 1
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 21,
+        "groups": 1
+      },
+      "matched_angle_deg": {
+        "mean": -4.440892098500626e-16,
+        "n": 10,
+        "groups": 1
+      },
+      "map_loss": {
+        "mean": 0.0007726732123075421,
+        "n": 21,
+        "groups": 1
+      }
+    }
+  },
+  "paired_by_fold": {
+    "fold-1": {
+      "dominant_deg": {
+        "mean": 0.05777098948269068,
+        "n": 46,
+        "groups": 2
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 46,
+        "groups": 2
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 46,
+        "groups": 2
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 46,
+        "groups": 2
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 46,
+        "groups": 2
+      },
+      "matched_angle_deg": {
+        "mean": -0.06944351669237679,
+        "n": 27,
+        "groups": 2
+      },
+      "map_loss": {
+        "mean": 0.00016032695509818882,
+        "n": 46,
+        "groups": 2
+      }
+    },
+    "fold-2": {
+      "dominant_deg": {
+        "mean": 0.3246717961431036,
+        "n": 31,
+        "groups": 3
+      },
+      "direction_deg": {
+        "mean": 0.5308711185082409,
+        "n": 17,
+        "groups": 2
+      },
+      "width_deg": {
+        "mean": -0.04045240617965492,
+        "n": 7,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": -0.003464146565210701,
+        "n": 14,
+        "groups": 2
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 14,
+        "groups": 2
+      },
+      "recall": {
+        "mean": 0.001984126984126987,
+        "n": 14,
+        "groups": 2
+      },
+      "precision": {
+        "mean": 0.008730158730158727,
+        "n": 14,
+        "groups": 2
+      },
+      "matched_angle_deg": {
+        "mean": -0.055299314257363966,
+        "n": 8,
+        "groups": 2
+      },
+      "map_loss": {
+        "mean": 0.0016127929696227968,
+        "n": 31,
+        "groups": 3
+      }
+    },
+    "fold-3": {
+      "dominant_deg": {
+        "mean": -0.14861631222197805,
+        "n": 22,
+        "groups": 4
+      },
+      "direction_deg": {
+        "mean": 0.0963077056841326,
+        "n": 4,
+        "groups": 2
+      },
+      "width_deg": {
+        "mean": 0.0742427572246318,
+        "n": 3,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": -0.005128513817750344,
+        "n": 18,
+        "groups": 3
+      },
+      "secondary_recall": {
+        "mean": -0.018518518518518517,
+        "n": 18,
+        "groups": 3
+      },
+      "recall": {
+        "mean": -0.004629629629629632,
+        "n": 18,
+        "groups": 3
+      },
+      "precision": {
+        "mean": 0.024691358024691357,
+        "n": 18,
+        "groups": 3
+      },
+      "matched_angle_deg": {
+        "mean": 0.1800588801668877,
+        "n": 15,
+        "groups": 3
+      },
+      "map_loss": {
+        "mean": -0.018824145397727712,
+        "n": 22,
+        "groups": 4
+      }
+    }
+  },
+  "paired_by_apparent_visibility": {
+    "False": {
+      "dominant_deg": {
+        "mean": 0.18997774505877904,
+        "n": 65,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.5521445901092743,
+        "n": 18,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006715396842632115,
+        "n": 9,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": 0.0016104273381735087,
+        "n": 47,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": 0.007092198581560285,
+        "n": 47,
+        "groups": 7
+      },
+      "recall": {
+        "mean": 0.00591016548463357,
+        "n": 47,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.013238770685579196,
+        "n": 47,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.015997954166731197,
+        "n": 29,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.004337478487412915,
+        "n": 65,
+        "groups": 9
+      }
+    },
+    "True": {
+      "dominant_deg": {
+        "mean": -0.08517120885482855,
+        "n": 34,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": -0.17618759486343816,
+        "n": 3,
+        "groups": 2
+      },
+      "width_deg": {
+        "mean": 0.0,
+        "n": 1,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": -0.006983915662148739,
+        "n": 31,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.021505376344086023,
+        "n": 31,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.010752688172043012,
+        "n": 31,
+        "groups": 7
+      },
+      "precision": {
+        "mean": -0.0017921146953405018,
+        "n": 31,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": -0.003829853956427347,
+        "n": 21,
+        "groups": 6
+      },
+      "map_loss": {
+        "mean": -0.0022006904433925535,
+        "n": 34,
+        "groups": 9
+      }
+    }
+  },
+  "paired_by_reference_width": {
+    "128": {
+      "dominant_deg": {
+        "mean": 0.8702513347046157,
+        "n": 10,
+        "groups": 1
+      },
+      "direction_deg": {
+        "mean": 0.8702513347046157,
+        "n": 10,
+        "groups": 1
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "secondary_recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "recall": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "precision": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "matched_angle_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "map_loss": {
+        "mean": -0.0024372899084074582,
+        "n": 10,
+        "groups": 1
+      }
+    },
+    "2048": {
+      "dominant_deg": {
+        "mean": 0.00842942674955404,
+        "n": 89,
+        "groups": 8
+      },
+      "direction_deg": {
+        "mean": 0.0643205900300425,
+        "n": 11,
+        "groups": 3
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004609,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003734681771607997,
+        "n": 89,
+        "groups": 8
+      }
+    }
+  },
+  "paired_by_source_separation": {
+    "< 35\u00b0": {
+      "dominant_deg": {
+        "mean": -0.13981741489857277,
+        "n": 28,
+        "groups": 4
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": -0.003296901739982364,
+        "n": 28,
+        "groups": 4
+      },
+      "secondary_recall": {
+        "mean": -0.011904761904761902,
+        "n": 28,
+        "groups": 4
+      },
+      "recall": {
+        "mean": -0.0029761904761904773,
+        "n": 28,
+        "groups": 4
+      },
+      "precision": {
+        "mean": 0.015873015873015872,
+        "n": 28,
+        "groups": 4
+      },
+      "matched_angle_deg": {
+        "mean": 0.11253680010430452,
+        "n": 24,
+        "groups": 4
+      },
+      "map_loss": {
+        "mean": -0.012840891683695366,
+        "n": 28,
+        "groups": 4
+      }
+    },
+    "\u2265 35\u00b0": {
+      "dominant_deg": {
+        "mean": 0.0791516021507976,
+        "n": 50,
+        "groups": 5
+      },
+      "direction_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "width_deg": {
+        "mean": null,
+        "n": 0,
+        "groups": 0
+      },
+      "weighted_recall": {
+        "mean": -0.0009699610382589963,
+        "n": 50,
+        "groups": 5
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 50,
+        "groups": 5
+      },
+      "recall": {
+        "mean": 0.0005555555555555563,
+        "n": 50,
+        "groups": 5
+      },
+      "precision": {
+        "mean": 0.0024444444444444435,
+        "n": 50,
+        "groups": 5
+      },
+      "matched_angle_deg": {
+        "mean": -0.08912959479819531,
+        "n": 26,
+        "groups": 5
+      },
+      "map_loss": {
+        "mean": 0.0009723806566619498,
+        "n": 50,
+        "groups": 5
+      }
+    }
+  },
+  "paired_by_seed": {
+    "0": {
+      "dominant_deg": {
+        "mean": 0.1320821146377977,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.6981835215493671,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.15951783996759303,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018653096889596048,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": 0.001068376068376068,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.004700854700854702,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.0812231203831638,
+        "n": 48,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.005750782875451752,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "1": {
+      "dominant_deg": {
+        "mean": 0.17389668639619163,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.853953807664917,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": 0.06884172607762302,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0007889740260410746,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.01282051282051282,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": -0.002564102564102564,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": -0.11861883609695992,
+        "n": 49,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": 0.0060497129125347045,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "2": {
+      "dominant_deg": {
+        "mean": -0.019532366859551863,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": -0.20784592387476586,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": 0.07254454241486315,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.002761535540093776,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.003205128205128205,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.01965811965811966,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.07435185000607245,
+        "n": 47,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.01110982630245221,
+        "n": 99,
+        "groups": 9
+      }
+    }
+  },
+  "paired_by_setting": {
+    "Indoor": {
+      "dominant_deg": {
+        "mean": -0.019584764918109645,
+        "n": 62,
+        "groups": 5
+      },
+      "direction_deg": {
+        "mean": 0.04604223822770529,
+        "n": 7,
+        "groups": 1
+      },
+      "width_deg": {
+        "mean": -0.04045240617965492,
+        "n": 7,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": -0.0025602054660446546,
+        "n": 55,
+        "groups": 5
+      },
+      "secondary_recall": {
+        "mean": -0.006060606060606059,
+        "n": 55,
+        "groups": 5
+      },
+      "recall": {
+        "mean": -0.0010101010101010105,
+        "n": 55,
+        "groups": 5
+      },
+      "precision": {
+        "mean": 0.010303030303030303,
+        "n": 55,
+        "groups": 5
+      },
+      "matched_angle_deg": {
+        "mean": 0.010092466782900775,
+        "n": 38,
+        "groups": 5
+      },
+      "map_loss": {
+        "mean": -0.004755428170044337,
+        "n": 62,
+        "groups": 5
+      }
+    },
+    "Outdoor": {
+      "dominant_deg": {
+        "mean": 0.2882969662886287,
+        "n": 37,
+        "groups": 4
+      },
+      "direction_deg": {
+        "mean": 0.6491245835559062,
+        "n": 14,
+        "groups": 3
+      },
+      "width_deg": {
+        "mean": 0.0742427572246318,
+        "n": 3,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": 0.0,
+        "n": 23,
+        "groups": 2
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 23,
+        "groups": 2
+      },
+      "recall": {
+        "mean": 0.0,
+        "n": 23,
+        "groups": 2
+      },
+      "precision": {
+        "mean": 0.0,
+        "n": 23,
+        "groups": 2
+      },
+      "matched_angle_deg": {
+        "mean": 7.401486830834377e-17,
+        "n": 12,
+        "groups": 2
+      },
+      "map_loss": {
+        "mean": -0.00167359541120101,
+        "n": 37,
+        "groups": 4
+      }
+    }
+  },
+  "by_setting": {
+    "Indoor": {
+      "frozen-split": {
+        "dominant_deg": {
+          "mean": 26.57748216112235,
+          "n": 62
+        },
+        "direction_deg": {
+          "mean": 12.385032685349174,
+          "n": 7
+        },
+        "width_deg": {
+          "mean": 4.475952586298999,
+          "n": 7
+        },
+        "weighted_recall": {
+          "mean": 0.362638085897209,
+          "n": 55
+        },
+        "secondary_recall": {
+          "mean": 0.4,
+          "n": 55
+        },
+        "recall": {
+          "mean": 0.28939393939393937,
+          "n": 55
+        },
+        "precision": {
+          "mean": 0.3915151515151514,
+          "n": 55
+        },
+        "matched_angle_deg": {
+          "mean": 8.603882382205565,
+          "n": 37
+        },
+        "map_loss": {
+          "mean": 0.34775146011710617,
+          "n": 62
+        },
+        "pooled_precision": 0.3488372093023256,
+        "zero_detections": 0,
+        "multisource_scored": 55
+      },
+      "geometry-only": {
+        "dominant_deg": {
+          "mean": 57.23737299107197,
+          "n": 62
+        },
+        "direction_deg": {
+          "mean": 61.88379162560473,
+          "n": 7
+        },
+        "width_deg": {
+          "mean": 2.674031911961499,
+          "n": 7
+        },
+        "weighted_recall": {
+          "mean": 0.34535656886125,
+          "n": 55
+        },
+        "secondary_recall": {
+          "mean": 0.34545454545454546,
+          "n": 55
+        },
+        "recall": {
+          "mean": 0.35303030303030297,
+          "n": 55
+        },
+        "precision": {
+          "mean": 0.11910546310477271,
+          "n": 55
+        },
+        "matched_angle_deg": {
+          "mean": 8.802401800718929,
+          "n": 34
+        },
+        "map_loss": {
+          "mean": null,
+          "n": 0
+        },
+        "pooled_precision": 0.06566820276497695,
+        "zero_detections": 0,
+        "multisource_scored": 55
+      },
+      "fixed-fusion": {
+        "dominant_deg": {
+          "mean": 27.1053227994248,
+          "n": 62
+        },
+        "direction_deg": {
+          "mean": 12.389244867081668,
+          "n": 7
+        },
+        "width_deg": {
+          "mean": 4.475952586298999,
+          "n": 7
+        },
+        "weighted_recall": {
+          "mean": 0.362200360058481,
+          "n": 55
+        },
+        "secondary_recall": {
+          "mean": 0.4,
+          "n": 55
+        },
+        "recall": {
+          "mean": 0.28484848484848485,
+          "n": 55
+        },
+        "precision": {
+          "mean": 0.379090909090909,
+          "n": 55
+        },
+        "matched_angle_deg": {
+          "mean": 8.526262191644529,
+          "n": 37
+        },
+        "map_loss": {
+          "mean": 0.3426839649190777,
+          "n": 62
+        },
+        "pooled_precision": 0.3515625,
+        "zero_detections": 0,
+        "multisource_scored": 55
+      },
+      "face-only": {
+        "dominant_deg": {
+          "mean": 26.577847890075173,
+          "n": 62
+        },
+        "direction_deg": {
+          "mean": 12.345076862583454,
+          "n": 7
+        },
+        "width_deg": {
+          "mean": 4.5280513417158375,
+          "n": 7
+        },
+        "weighted_recall": {
+          "mean": 0.3505999218041416,
+          "n": 55
+        },
+        "secondary_recall": {
+          "mean": 0.40606060606060607,
+          "n": 55
+        },
+        "recall": {
+          "mean": 0.27979797979797977,
+          "n": 55
+        },
+        "precision": {
+          "mean": 0.39272727272727276,
+          "n": 55
+        },
+        "matched_angle_deg": {
+          "mean": 8.53363254661714,
+          "n": 38
+        },
+        "map_loss": {
+          "mean": 0.3326031307283236,
+          "n": 62
+        },
+        "pooled_precision": 0.35405405405405405,
+        "zero_detections": 0,
+        "multisource_scored": 165
+      },
+      "face-cornea": {
+        "dominant_deg": {
+          "mean": 26.558263125157065,
+          "n": 62
+        },
+        "direction_deg": {
+          "mean": 12.391119100811158,
+          "n": 7
+        },
+        "width_deg": {
+          "mean": 4.487598935536183,
+          "n": 7
+        },
+        "weighted_recall": {
+          "mean": 0.34803971633809694,
+          "n": 55
+        },
+        "secondary_recall": {
+          "mean": 0.3999999999999999,
+          "n": 55
+        },
+        "recall": {
+          "mean": 0.27878787878787875,
+          "n": 55
+        },
+        "precision": {
+          "mean": 0.40303030303030307,
+          "n": 55
+        },
+        "matched_angle_deg": {
+          "mean": 8.543725013400042,
+          "n": 38
+        },
+        "map_loss": {
+          "mean": 0.3278477025582793,
+          "n": 62
+        },
+        "pooled_precision": 0.3542234332425068,
+        "zero_detections": 0,
+        "multisource_scored": 165
+      },
+      "cornea-only": {
+        "dominant_deg": {
+          "mean": 64.09506091232427,
+          "n": 62
+        },
+        "direction_deg": {
+          "mean": 69.67680522617698,
+          "n": 7
+        },
+        "width_deg": {
+          "mean": 172.81183148748033,
+          "n": 7
+        },
+        "weighted_recall": {
+          "mean": 0.07481149584145627,
+          "n": 55
+        },
+        "secondary_recall": {
+          "mean": 0.048484848484848485,
+          "n": 55
+        },
+        "recall": {
+          "mean": 0.06060606060606061,
+          "n": 55
+        },
+        "precision": {
+          "mean": 0.15757575757575756,
+          "n": 55
+        },
+        "matched_angle_deg": {
+          "mean": 8.042659179640669,
+          "n": 14
+        },
+        "map_loss": {
+          "mean": 0.34103121250323226,
+          "n": 62
+        },
+        "pooled_precision": 0.15294117647058825,
+        "zero_detections": 0,
+        "multisource_scored": 165
+      }
+    },
+    "Outdoor": {
+      "frozen-split": {
+        "dominant_deg": {
+          "mean": 24.090413436426672,
+          "n": 37
+        },
+        "direction_deg": {
+          "mean": 32.90080513904616,
+          "n": 14
+        },
+        "width_deg": {
+          "mean": 0.7335725868498167,
+          "n": 3
+        },
+        "weighted_recall": {
+          "mean": 0.14120016852635467,
+          "n": 23
+        },
+        "secondary_recall": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "recall": {
+          "mean": 0.22463768115942026,
+          "n": 23
+        },
+        "precision": {
+          "mean": 0.3188405797101449,
+          "n": 23
+        },
+        "matched_angle_deg": {
+          "mean": 9.497704272019293,
+          "n": 12
+        },
+        "map_loss": {
+          "mean": 0.2965999253883746,
+          "n": 37
+        },
+        "pooled_precision": 0.21818181818181817,
+        "zero_detections": 0,
+        "multisource_scored": 23
+      },
+      "geometry-only": {
+        "dominant_deg": {
+          "mean": 52.45662222951216,
+          "n": 37
+        },
+        "direction_deg": {
+          "mean": 56.814713135075515,
+          "n": 14
+        },
+        "width_deg": {
+          "mean": 6.5617247748875975,
+          "n": 3
+        },
+        "weighted_recall": {
+          "mean": 0.26828567878883197,
+          "n": 23
+        },
+        "secondary_recall": {
+          "mean": 0.2608695652173913,
+          "n": 23
+        },
+        "recall": {
+          "mean": 0.2681159420289855,
+          "n": 23
+        },
+        "precision": {
+          "mean": 0.03833408216400544,
+          "n": 23
+        },
+        "matched_angle_deg": {
+          "mean": 9.411977356447098,
+          "n": 12
+        },
+        "map_loss": {
+          "mean": null,
+          "n": 0
+        },
+        "pooled_precision": 0.033936651583710405,
+        "zero_detections": 0,
+        "multisource_scored": 23
+      },
+      "fixed-fusion": {
+        "dominant_deg": {
+          "mean": 23.235491316515457,
+          "n": 37
+        },
+        "direction_deg": {
+          "mean": 32.9186037797384,
+          "n": 14
+        },
+        "width_deg": {
+          "mean": 1.264152725080688,
+          "n": 3
+        },
+        "weighted_recall": {
+          "mean": 0.118776815834338,
+          "n": 23
+        },
+        "secondary_recall": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "recall": {
+          "mean": 0.18115942028985504,
+          "n": 23
+        },
+        "precision": {
+          "mean": 0.2717391304347826,
+          "n": 23
+        },
+        "matched_angle_deg": {
+          "mean": 8.67250625283141,
+          "n": 10
+        },
+        "map_loss": {
+          "mean": 0.2922261792327613,
+          "n": 37
+        },
+        "pooled_precision": 0.17543859649122806,
+        "zero_detections": 0,
+        "multisource_scored": 23
+      },
+      "face-only": {
+        "dominant_deg": {
+          "mean": 23.520063213861604,
+          "n": 37
+        },
+        "direction_deg": {
+          "mean": 31.45242656665426,
+          "n": 14
+        },
+        "width_deg": {
+          "mean": 1.9003033458514853,
+          "n": 3
+        },
+        "weighted_recall": {
+          "mean": 0.14120016852635467,
+          "n": 23
+        },
+        "secondary_recall": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "recall": {
+          "mean": 0.22463768115942026,
+          "n": 23
+        },
+        "precision": {
+          "mean": 0.3164251207729469,
+          "n": 23
+        },
+        "matched_angle_deg": {
+          "mean": 9.350797220298928,
+          "n": 12
+        },
+        "map_loss": {
+          "mean": 0.3018610113289068,
+          "n": 37
+        },
+        "pooled_precision": 0.2155688622754491,
+        "zero_detections": 0,
+        "multisource_scored": 69
+      },
+      "face-cornea": {
+        "dominant_deg": {
+          "mean": 23.808360180150242,
+          "n": 37
+        },
+        "direction_deg": {
+          "mean": 32.10155115021016,
+          "n": 14
+        },
+        "width_deg": {
+          "mean": 1.9745461030761173,
+          "n": 3
+        },
+        "weighted_recall": {
+          "mean": 0.14120016852635467,
+          "n": 23
+        },
+        "secondary_recall": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "recall": {
+          "mean": 0.22463768115942026,
+          "n": 23
+        },
+        "precision": {
+          "mean": 0.3164251207729469,
+          "n": 23
+        },
+        "matched_angle_deg": {
+          "mean": 9.350797220298928,
+          "n": 12
+        },
+        "map_loss": {
+          "mean": 0.3001874159177058,
+          "n": 37
+        },
+        "pooled_precision": 0.2155688622754491,
+        "zero_detections": 0,
+        "multisource_scored": 69
+      },
+      "cornea-only": {
+        "dominant_deg": {
+          "mean": 43.243536952741444,
+          "n": 37
+        },
+        "direction_deg": {
+          "mean": 54.1784665869565,
+          "n": 14
+        },
+        "width_deg": {
+          "mean": 168.10578683011173,
+          "n": 3
+        },
+        "weighted_recall": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "secondary_recall": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "recall": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "precision": {
+          "mean": 0.0,
+          "n": 23
+        },
+        "matched_angle_deg": {
+          "mean": null,
+          "n": 0
+        },
+        "map_loss": {
+          "mean": 0.42247122059758496,
+          "n": 37
+        },
+        "pooled_precision": 0.0,
+        "zero_detections": 0,
+        "multisource_scored": 69
+      }
+    }
+  },
+  "sensitivity": {
+    "focal 1.15\u00d7 width": {
+      "dominant_deg": {
+        "mean": 0.09759749793694067,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.448489673032504,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004583,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.0036074003917000944,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "focal 2.0\u00d7 width": {
+      "dominant_deg": {
+        "mean": 0.09662732585244631,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.44628615464661114,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.0076702747550045644,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003593291968739206,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw +10\u00b0": {
+      "dominant_deg": {
+        "mean": 0.1344488023041429,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.4056437414755436,
+        "n": 22,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.024594173553278174,
+        "n": 9,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": 0.003574474912107179,
+        "n": 77,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": 0.004329004329004329,
+        "n": 77,
+        "groups": 7
+      },
+      "recall": {
+        "mean": 0.00432900432900433,
+        "n": 77,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.017676767676767683,
+        "n": 77,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": -0.0006978137363881329,
+        "n": 46,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.00334198377690752,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw +5\u00b0": {
+      "dominant_deg": {
+        "mean": 0.14880789725848956,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.47512841653310217,
+        "n": 20,
+        "groups": 3
+      },
+      "width_deg": {
+        "mean": -0.04045240617965492,
+        "n": 7,
+        "groups": 1
+      },
+      "weighted_recall": {
+        "mean": -0.0008472127871526253,
+        "n": 79,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": 0.0,
+        "n": 79,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.001054852320675106,
+        "n": 79,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.006680731364275668,
+        "n": 79,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": -0.009041342342220128,
+        "n": 61,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.0034954960776182207,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw -10\u00b0": {
+      "dominant_deg": {
+        "mean": 0.14605083024727059,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.3492399304968454,
+        "n": 23,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": 0.01578527674229211,
+        "n": 11,
+        "groups": 3
+      },
+      "weighted_recall": {
+        "mean": -0.005300406322439918,
+        "n": 76,
+        "groups": 6
+      },
+      "secondary_recall": {
+        "mean": 0.004385964912280702,
+        "n": 76,
+        "groups": 6
+      },
+      "recall": {
+        "mean": -0.00584795321637427,
+        "n": 76,
+        "groups": 6
+      },
+      "precision": {
+        "mean": 0.0018274853801169598,
+        "n": 76,
+        "groups": 6
+      },
+      "matched_angle_deg": {
+        "mean": -0.060455082139757754,
+        "n": 40,
+        "groups": 6
+      },
+      "map_loss": {
+        "mean": -0.0034026818995327793,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw -5\u00b0": {
+      "dominant_deg": {
+        "mean": 0.14528746503654746,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.4152010470736602,
+        "n": 23,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.022134756197950523,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0023283323089066583,
+        "n": 76,
+        "groups": 6
+      },
+      "secondary_recall": {
+        "mean": -0.004385964912280702,
+        "n": 76,
+        "groups": 6
+      },
+      "recall": {
+        "mean": -0.0021929824561403503,
+        "n": 76,
+        "groups": 6
+      },
+      "precision": {
+        "mean": 0.003289473684210527,
+        "n": 76,
+        "groups": 6
+      },
+      "matched_angle_deg": {
+        "mean": -0.08912302483768415,
+        "n": 46,
+        "groups": 6
+      },
+      "map_loss": {
+        "mean": -0.0034318867592156147,
+        "n": 99,
+        "groups": 9
+      }
+    }
+  },
+  "sensitivity_same_portraits_nominal": {
+    "focal 1.15\u00d7 width": {
+      "dominant_deg": {
+        "mean": 0.0954821447248128,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.44809713511317256,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004609,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003603632088456427,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "focal 2.0\u00d7 width": {
+      "dominant_deg": {
+        "mean": 0.0954821447248128,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.44809713511317256,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004609,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003603632088456427,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw +10\u00b0": {
+      "dominant_deg": {
+        "mean": 0.0954821447248128,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.44809713511317256,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004609,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003603632088456427,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw +5\u00b0": {
+      "dominant_deg": {
+        "mean": 0.0954821447248128,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.44809713511317256,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004609,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003603632088456427,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw -10\u00b0": {
+      "dominant_deg": {
+        "mean": 0.0954821447248128,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.44809713511317256,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004609,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003603632088456427,
+        "n": 99,
+        "groups": 9
+      }
+    },
+    "yaw -5\u00b0": {
+      "dominant_deg": {
+        "mean": 0.0954821447248128,
+        "n": 99,
+        "groups": 9
+      },
+      "direction_deg": {
+        "mean": 0.44809713511317256,
+        "n": 21,
+        "groups": 4
+      },
+      "width_deg": {
+        "mean": -0.006043857158368904,
+        "n": 10,
+        "groups": 2
+      },
+      "weighted_recall": {
+        "mean": -0.0018052730850314873,
+        "n": 78,
+        "groups": 7
+      },
+      "secondary_recall": {
+        "mean": -0.004273504273504272,
+        "n": 78,
+        "groups": 7
+      },
+      "recall": {
+        "mean": -0.0007122507122507126,
+        "n": 78,
+        "groups": 7
+      },
+      "precision": {
+        "mean": 0.007264957264957265,
+        "n": 78,
+        "groups": 7
+      },
+      "matched_angle_deg": {
+        "mean": 0.007670274755004609,
+        "n": 50,
+        "groups": 7
+      },
+      "map_loss": {
+        "mean": -0.003603632088456427,
+        "n": 99,
+        "groups": 9
+      }
+    }
+  },
+  "fixed_fusion_weights": {
+    "fold-1": 0.25,
+    "fold-2": 0.25,
+    "fold-3": 0.25
+  },
+  "fit_eye_outcomes": {
+    "ambiguous gaze sign with crop/flip TTA": 59,
+    "fit passed": 165,
+    "limbus tilt exceeds the frontal cohort limit": 54,
+    "excluded at label qualification": 14,
+    "limbus arc too short": 8
+  },
+  "source_definition": {
+    "maximum_lobes": 4,
+    "minimum_peak_fraction": 0.2,
+    "minimum_separation_deg": 18,
+    "component_fraction_of_peak": 0.5,
+    "minimum_secondary_energy_fraction": 0.03,
+    "note": "Brightness lobes in the reference HDR hemisphere, not verified fixtures or imposed OLAT sources"
+  },
+  "source_cohort": {
+    "4 lobes / 2048 px": 22,
+    "1 lobes / 2048 px": 11,
+    "2 lobes / 2048 px": 39,
+    "3 lobes / 2048 px": 17,
+    "1 lobes / 128 px": 10
+  },
+  "selected_gaze_method": {
+    "L2CS crop/flip consensus": 97,
+    "frontal prior": 2
+  },
+  "median_cornea_solid_angle_fraction": 0.3356001860375038,
+  "entrypoint_sha256": "78929d30baf23a49d98e034d28d98b43a0720d31741a398431f655062cf10c04"
+}

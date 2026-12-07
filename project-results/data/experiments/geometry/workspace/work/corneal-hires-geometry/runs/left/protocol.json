@@ -1,0 +1,12 @@
+{
+  "code": "4358721599e6b2147ed0010f6d36608543b8f5c6bb93d9ece143d0fa4b7a7647",
+  "data": "3b3a71b021755eb45b9ea365fa259f3f302dabebc104d0589f68ac1034d3db96",
+  "geometry": "left",
+  "epochs": 300,
+  "batch": 256,
+  "microbatch": 8,
+  "updates": 4800,
+  "input_grid": 224,
+  "architecture": "Random-init DeiT-Ti/16 ViT; two transformer decoder blocks; linear dense patch head",
+  "training": "AdamW, wd .05, five-epoch warmup, cosine schedule; metric point loss plus depth/RGB/foreground"
+}

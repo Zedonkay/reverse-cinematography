@@ -1,0 +1,476 @@
+{
+  "code": "2a33017192fec600712507b427fa7db12865eda6c2c6b49a74d0c60a5df01121",
+  "fits_on_validation": [
+    {
+      "fold": 1,
+      "fit": [
+        0.9322501281767714,
+        3.2929299856341947
+      ],
+      "n_validation": 72
+    },
+    {
+      "fold": 2,
+      "fit": [
+        0.5882103658078405,
+        7.300601111296383
+      ],
+      "n_validation": 72
+    },
+    {
+      "fold": 3,
+      "fit": [
+        0.36923423463335253,
+        5.462689446558373
+      ],
+      "n_validation": 60
+    },
+    {
+      "fold": 4,
+      "fit": [
+        1.1278130024482504,
+        4.278333072802384
+      ],
+      "n_validation": 60
+    },
+    {
+      "fold": 5,
+      "fit": [
+        0.49178461721520567,
+        5.847373684688897
+      ],
+      "n_validation": 72
+    }
+  ],
+  "result": {
+    "unmatched": {
+      "native": {
+        "accuracy": {
+          "physical rays": 0.8348214285714286,
+          "raw templates": 0.8616071428571429,
+          "shuffled physics": 0.5245535714285714,
+          "masked face": 0.7075892857142857,
+          "face + optical score": 0.8125
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.12723214285714285,
+            "ci95": [
+              0.015901988636363634,
+              0.25
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": -0.026785714285714284,
+            "ci95": [
+              -0.14673913043478262,
+              0.0625
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.31026785714285715,
+            "ci95": [
+              0.15625,
+              0.4505857998590556
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.10491071428571429,
+            "ci95": [
+              0.020454545454545454,
+              0.2118691358958837
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      },
+      "quarter": {
+        "accuracy": {
+          "physical rays": 0.8482142857142857,
+          "raw templates": 0.8683035714285714,
+          "shuffled physics": 0.4955357142857143,
+          "masked face": 0.7075892857142857,
+          "face + optical score": 0.8415178571428571
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.140625,
+            "ci95": [
+              0.02556673237476809,
+              0.2602538386054028
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": -0.020089285714285716,
+            "ci95": [
+              -0.1201923076923077,
+              0.05896548027444249
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.35267857142857145,
+            "ci95": [
+              0.21061418529199713,
+              0.479846710189452
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.13392857142857142,
+            "ci95": [
+              0.04998820754716981,
+              0.2375061274509803
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      },
+      "occluded": {
+        "accuracy": {
+          "physical rays": 0.6138392857142857,
+          "raw templates": 0.6875,
+          "shuffled physics": 0.4888392857142857,
+          "masked face": 0.7075892857142857,
+          "face + optical score": 0.7142857142857143
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": -0.09375,
+            "ci95": [
+              -0.23809523809523808,
+              0.07109545206971653
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": -0.07366071428571429,
+            "ci95": [
+              -0.16228070175438597,
+              0.009620098039215617
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.125,
+            "ci95": [
+              0.03537735849056604,
+              0.24355077185244564
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.006696428571428571,
+            "ci95": [
+              -0.021278217436429683,
+              0.04637240783410136
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      }
+    },
+    "sh-matched": {
+      "native": {
+        "accuracy": {
+          "physical rays": 0.8392857142857143,
+          "raw templates": 0.9196428571428571,
+          "shuffled physics": 0.5267857142857143,
+          "masked face": 0.5245535714285714,
+          "face + optical score": 0.828125
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.31473214285714285,
+            "ci95": [
+              0.09051125478927204,
+              0.4610730253353203
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": -0.08035714285714286,
+            "ci95": [
+              -0.3094262295081967,
+              0.07181618248772494
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.3125,
+            "ci95": [
+              0.08704737103174602,
+              0.48941119350282475
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.30357142857142855,
+            "ci95": [
+              0.09049790008841732,
+              0.45519289083557946
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      },
+      "quarter": {
+        "accuracy": {
+          "physical rays": 0.8125,
+          "raw templates": 0.9107142857142857,
+          "shuffled physics": 0.49107142857142855,
+          "masked face": 0.5245535714285714,
+          "face + optical score": 0.8058035714285714
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.28794642857142855,
+            "ci95": [
+              0.0773695054945055,
+              0.4375
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": -0.09821428571428571,
+            "ci95": [
+              -0.31154109589041096,
+              0.04838709677419355
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.32142857142857145,
+            "ci95": [
+              0.10997177419354838,
+              0.48863636363636365
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.28125,
+            "ci95": [
+              0.0634672619047619,
+              0.44412581699346393
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      },
+      "occluded": {
+        "accuracy": {
+          "physical rays": 0.7767857142857143,
+          "raw templates": 0.8482142857142857,
+          "shuffled physics": 0.5111607142857143,
+          "masked face": 0.5245535714285714,
+          "face + optical score": 0.765625
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.25223214285714285,
+            "ci95": [
+              0.0490093954248366,
+              0.4027908805031445
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": -0.07142857142857142,
+            "ci95": [
+              -0.27219516696955925,
+              0.09821428571428571
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.265625,
+            "ci95": [
+              0.08007085272606383,
+              0.4075
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.24107142857142858,
+            "ci95": [
+              0.05680397727272727,
+              0.38443396226415094
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      }
+    },
+    "face-matched": {
+      "native": {
+        "accuracy": {
+          "physical rays": 0.8303571428571429,
+          "raw templates": 0.734375,
+          "shuffled physics": 0.48660714285714285,
+          "masked face": 0.4966517857142857,
+          "face + optical score": 0.8191964285714286
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.33370535714285715,
+            "ci95": [
+              0.10226799242424243,
+              0.49768917624521064
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": 0.09598214285714286,
+            "ci95": [
+              -0.10578125000000001,
+              0.2942410714285713
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.34375,
+            "ci95": [
+              0.09835699648711943,
+              0.5219330495356036
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.32254464285714285,
+            "ci95": [
+              0.09051125478927204,
+              0.49330357142857145
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      },
+      "quarter": {
+        "accuracy": {
+          "physical rays": 0.7388392857142857,
+          "raw templates": 0.6651785714285714,
+          "shuffled physics": 0.48660714285714285,
+          "masked face": 0.4966517857142857,
+          "face + optical score": 0.7455357142857143
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.2421875,
+            "ci95": [
+              0.023809523809523808,
+              0.4239178959627328
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": 0.07366071428571429,
+            "ci95": [
+              -0.08554724880382776,
+              0.2363720986460347
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.25223214285714285,
+            "ci95": [
+              0.03514824538934426,
+              0.43393840799031463
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.24888392857142858,
+            "ci95": [
+              0.03537183077830188,
+              0.4245400943396225
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      },
+      "occluded": {
+        "accuracy": {
+          "physical rays": 0.7834821428571429,
+          "raw templates": 0.6674107142857143,
+          "shuffled physics": 0.4642857142857143,
+          "masked face": 0.4966517857142857,
+          "face + optical score": 0.7433035714285714
+        },
+        "paired": {
+          "physical rays vs masked face": {
+            "delta": 0.28683035714285715,
+            "ci95": [
+              0.06458165322580646,
+              0.4458482142857141
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs raw templates": {
+            "delta": 0.11607142857142858,
+            "ci95": [
+              -0.16417910447761194,
+              0.3936203457446808
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "physical rays vs shuffled physics": {
+            "delta": 0.31919642857142855,
+            "ci95": [
+              0.09998842592592593,
+              0.4828920586714911
+            ],
+            "people": 10,
+            "environments": 28
+          },
+          "face + optical score vs masked face": {
+            "delta": 0.24665178571428573,
+            "ci95": [
+              0.018436102831594633,
+              0.4335332961309524
+            ],
+            "people": 10,
+            "environments": 28
+          }
+        }
+      }
+    }
+  }
+}

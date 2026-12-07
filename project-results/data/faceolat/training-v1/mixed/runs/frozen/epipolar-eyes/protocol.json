@@ -1,0 +1,22 @@
+{
+  "task": "mixed",
+  "mode": "epipolar-eyes",
+  "regime": "frozen",
+  "batch": 256,
+  "micro": 16,
+  "checkpoint": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+  "phases": [
+    [
+      "base",
+      20,
+      0.0003
+    ],
+    [
+      "adaptation",
+      4,
+      0.0001
+    ]
+  ],
+  "plan": "999f573b97b59132e6530cb8d8d20315f024152796b854980b14414547de1262",
+  "code": "efbe7b9fbeeb194468ebba02117fad61fe54bf6120570bc83c04fc90e5c7dee4"
+}

@@ -1,0 +1,16 @@
+{
+  "held_out_pairs": 4096,
+  "known_depth_hypotheses_mm": [
+    450.0,
+    1350.0
+  ],
+  "single_eye_paired_accuracy": 0.5,
+  "estimated_central": {
+    "paired_accuracy": 0.310546875,
+    "equal_prior_depth_class_accuracy": 0.401123046875
+  },
+  "reference_noncentral_rays": {
+    "paired_accuracy": 1.0,
+    "equal_prior_depth_class_accuracy": 1.0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "1e2f090ab2a656857c5e286b46371cfee1f582a38df39ffbb0c0844266f191c6",
+  "geometry": "0674809288a083549448ce69a127596d7537c8a4043703c2c1fde53f93105ae3",
+  "grid": [
+    48,
+    48
+  ],
+  "extent_rad": 0.61,
+  "split_counts": [
+    65536,
+    4096,
+    8192
+  ],
+  "target_origin": "Estimated stereo midpoint, depth along the stereo forward axis",
+  "native_camera": "Exact ellipsoid, vertex-dependent reflection origin; independent fitting perturbation",
+  "rgb_channels": [
+    "left independent",
+    "right independent",
+    "left paper epipolar",
+    "right paper epipolar"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "split": "test",
+  "fill_trials": 1188,
+  "lateral_fill_trials": 1040,
+  "local_control": {
+    "cap_degrees": 15.0,
+    "eligible_trials": 816,
+    "per_person": {
+      "038": 404,
+      "053": 412
+    },
+    "per_ratio": {
+      "0.06": 204,
+      "0.12": 204,
+      "0.25": 204,
+      "0.5": 204
+    }
+  },
+  "methods": {
+    "portrait-rays": {
+      "checkpoint_epoch": 3,
+      "original eye": {
+        "joint_recovery": 0.33585858585858586,
+        "median_fill_error_deg": 17.370141494707916,
+        "mean_fill_presence_logit": 3.818399667739868,
+        "no_fill_false_alarm": 0.1447811447811448,
+        "lateral_fill_median_error_deg": 17.370141494707916,
+        "lateral_fill_mirrored_target_median_error_deg": 76.9280095408352,
+        "local_control_trials": {
+          "joint_recovery": 0.30269607843137253,
+          "median_fill_error_deg": 17.370141494707916,
+          "fill_within_tolerance": 0.3897058823529412,
+          "by_person": {
+            "038": 0.6113861386138614,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.22549019607843138,
+            "0.12": 0.28921568627450983,
+            "0.25": 0.4215686274509804,
+            "0.5": 0.27450980392156865
+          }
+        }
+      },
+      "eye from matched no-fill render": {
+        "joint_recovery": 0.06060606060606061,
+        "median_fill_error_deg": 39.6303473573623,
+        "mean_fill_presence_logit": -0.8743554353713989,
+        "no_fill_false_alarm": 0.1447811447811448,
+        "lateral_fill_median_error_deg": 43.38381213494471,
+        "lateral_fill_mirrored_target_median_error_deg": 59.95215395075591,
+        "local_control_trials": {
+          "joint_recovery": 0.04779411764705882,
+          "median_fill_error_deg": 44.742896172007505,
+          "fill_within_tolerance": 0.15441176470588236,
+          "by_person": {
+            "038": 0.09653465346534654,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.0,
+            "0.12": 0.014705882352941176,
+            "0.25": 0.0784313725490196,
+            "0.5": 0.09803921568627451
+          }
+        }
+      },
+      "horizontally mirrored eyes": {
+        "joint_recovery": 0.013468013468013467,
+        "median_fill_error_deg": 52.87311088369227,
+        "mean_fill_presence_logit": 4.083324909210205,
+        "no_fill_false_alarm": 0.31313131313131315,
+        "lateral_fill_median_error_deg": 60.45088850693324,
+        "lateral_fill_mirrored_target_median_error_deg": 27.746263047781937,
+        "local_control_trials": {
+          "joint_recovery": 0.012254901960784314,
+          "median_fill_error_deg": 72.11636420507416,
+          "fill_within_tolerance": 0.058823529411764705,
+          "by_person": {
+            "038": 0.024752475247524754,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.0,
+            "0.12": 0.0,
+            "0.25": 0.014705882352941176,
+            "0.5": 0.03431372549019608
+          }
+        }
+      },
+      "remove fill near true direction": {
+        "joint_recovery": 0.24326599326599327,
+        "median_fill_error_deg": 18.590459986303863,
+        "mean_fill_presence_logit": 3.695201372859454,
+        "no_fill_false_alarm": 0.1447811447811448,
+        "lateral_fill_median_error_deg": 18.692517082824356,
+        "lateral_fill_mirrored_target_median_error_deg": 75.2524029769475,
+        "local_control_trials": {
+          "joint_recovery": 0.16789215686274508,
+          "median_fill_error_deg": 19.770144037793003,
+          "fill_within_tolerance": 0.23529411764705882,
+          "by_person": {
+            "038": 0.33910891089108913,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.13725490196078433,
+            "0.12": 0.14215686274509803,
+            "0.25": 0.19607843137254902,
+            "0.5": 0.19607843137254902
+          }
+        }
+      },
+      "remove fill near mirrored direction": {
+        "joint_recovery": 0.33585858585858586,
+        "median_fill_error_deg": 17.364461235488545,
+        "mean_fill_presence_logit": 3.8178369284478904,
+        "no_fill_false_alarm": 0.1447811447811448,
+        "lateral_fill_median_error_deg": 17.364461235488545,
+        "lateral_fill_mirrored_target_median_error_deg": 76.82511137851351,
+        "local_control_trials": {
+          "joint_recovery": 0.30269607843137253,
+          "median_fill_error_deg": 17.364461235488545,
+          "fill_within_tolerance": 0.3897058823529412,
+          "by_person": {
+            "038": 0.6113861386138614,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.22549019607843138,
+            "0.12": 0.28921568627450983,
+            "0.25": 0.4215686274509804,
+            "0.5": 0.27450980392156865
+          }
+        }
+      }
+    },
+    "rays": {
+      "checkpoint_epoch": 16,
+      "original eye": {
+        "joint_recovery": 0.16414141414141414,
+        "median_fill_error_deg": 27.59635110841102,
+        "mean_fill_presence_logit": 9.181190490722656,
+        "no_fill_false_alarm": 0.2356902356902357,
+        "lateral_fill_median_error_deg": 27.5178827801032,
+        "lateral_fill_mirrored_target_median_error_deg": 76.71262717175273,
+        "local_control_trials": {
+          "joint_recovery": 0.14950980392156862,
+          "median_fill_error_deg": 27.275091898680458,
+          "fill_within_tolerance": 0.1948529411764706,
+          "by_person": {
+            "038": 0.30198019801980197,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.14705882352941177,
+            "0.12": 0.17647058823529413,
+            "0.25": 0.1715686274509804,
+            "0.5": 0.10294117647058823
+          }
+        }
+      },
+      "eye from matched no-fill render": {
+        "joint_recovery": 0.0,
+        "median_fill_error_deg": 57.114592775101755,
+        "mean_fill_presence_logit": 2.200058937072754,
+        "no_fill_false_alarm": 0.2356902356902357,
+        "lateral_fill_median_error_deg": 57.15562214575468,
+        "lateral_fill_mirrored_target_median_error_deg": 64.46829203693079,
+        "local_control_trials": {
+          "joint_recovery": 0.0,
+          "median_fill_error_deg": 56.8539257145667,
+          "fill_within_tolerance": 0.029411764705882353,
+          "by_person": {
+            "038": 0.0,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.0,
+            "0.12": 0.0,
+            "0.25": 0.0,
+            "0.5": 0.0
+          }
+        }
+      },
+      "horizontally mirrored eyes": {
+        "joint_recovery": 0.0,
+        "median_fill_error_deg": 63.32103887132368,
+        "mean_fill_presence_logit": 7.759105682373047,
+        "no_fill_false_alarm": 0.03367003367003367,
+        "lateral_fill_median_error_deg": 71.8033092516266,
+        "lateral_fill_mirrored_target_median_error_deg": 21.076654301229834,
+        "local_control_trials": {
+          "joint_recovery": 0.0,
+          "median_fill_error_deg": 77.46796069086105,
+          "fill_within_tolerance": 0.006127450980392157,
+          "by_person": {
+            "038": 0.0,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.0,
+            "0.12": 0.0,
+            "0.25": 0.0,
+            "0.5": 0.0
+          }
+        }
+      },
+      "remove fill near true direction": {
+        "joint_recovery": 0.14057239057239057,
+        "median_fill_error_deg": 28.607530190132238,
+        "mean_fill_presence_logit": 8.880468503393308,
+        "no_fill_false_alarm": 0.2356902356902357,
+        "lateral_fill_median_error_deg": 28.334820498220456,
+        "lateral_fill_mirrored_target_median_error_deg": 76.96033264266484,
+        "local_control_trials": {
+          "joint_recovery": 0.11519607843137254,
+          "median_fill_error_deg": 27.939630535043456,
+          "fill_within_tolerance": 0.14215686274509803,
+          "by_person": {
+            "038": 0.23267326732673269,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.11764705882352941,
+            "0.12": 0.12745098039215685,
+            "0.25": 0.12745098039215685,
+            "0.5": 0.08823529411764706
+          }
+        }
+      },
+      "remove fill near mirrored direction": {
+        "joint_recovery": 0.1632996632996633,
+        "median_fill_error_deg": 27.58347866676144,
+        "mean_fill_presence_logit": 9.186795937894571,
+        "no_fill_false_alarm": 0.2356902356902357,
+        "lateral_fill_median_error_deg": 27.48297442244337,
+        "lateral_fill_mirrored_target_median_error_deg": 76.65354513278122,
+        "local_control_trials": {
+          "joint_recovery": 0.1482843137254902,
+          "median_fill_error_deg": 27.295505280807316,
+          "fill_within_tolerance": 0.19117647058823528,
+          "by_person": {
+            "038": 0.2995049504950495,
+            "053": 0.0
+          },
+          "by_ratio": {
+            "0.06": 0.14215686274509803,
+            "0.12": 0.17647058823529413,
+            "0.25": 0.1715686274509804,
+            "0.5": 0.10294117647058823
+          }
+        }
+      }
+    }
+  }
+}
