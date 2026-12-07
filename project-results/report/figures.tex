@@ -1,0 +1,98 @@
+\section{Selected Figures}
+\label{app:figures}
+
+\subsection{Explicit stereo}
+\ifarchiveedition
+\newcommand{\DepthExhibit}{depth-ambiguity.png}
+\else
+\newcommand{\DepthExhibit}{paired-depth-example.png}
+\fi
+\begin{figure}[H]
+  \ReportPanel[\textbf{Rank versus coverage.} The measured audit uses the same 288 binocular lamp pairs for both ranking methods. An epipolar band of two native pixels retains 83.2\% of true matches while keeping a median 27.3\% of candidate points. The per-person plot shows where the combined method gains or loses rank.]%
+  {fig:stereo}{\plot{stereo.png}}{
+    Measured POLAR binocular correspondence. Markers compare direction ranking with epipolar shortlisting followed by direction ranking.}{
+    Per-person top-three correspondence rates with and without the epipolar shortlist.}\hfill
+  \ReportPanel{fig:depth}{\includegraphics[width=\linewidth,height=.27\textheight,keepaspectratio]{figures/\DepthExhibit}}{
+    Controlled depth ambiguity. The left-eye rasters are identical by construction. Right-eye disparity changes with depth.}{
+    Near and far cases with identical left views and different right views.}
+\end{figure}
+
+\begin{table}[H]
+  \centering
+  \caption{Deterministic depth baselines on the same 8,192 simulated test scenes. Coverage counts pixels supplied by stereo. Reported MAE includes fallback depths where the method provides them.}
+  \label{tab:physics-depth}
+  \small
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Method & Depth MAE (m) & Near MAE (m) & Far MAE (m) & Absolute relative error & Stereo coverage \\
+    \midrule
+    Constant depth & 0.770 & 1.903 & 0.649 & 0.522 & 0.0\% \\
+    Central sweep & 1.539 & 0.893 & 1.659 & 0.710 & 98.8\% \\
+    Noncentral sweep & 1.605 & 0.834 & 1.750 & 0.723 & 99.8\% \\
+    Confidence-gated sweep & 0.809 & 1.514 & 0.724 & 0.498 & 6.2\% \\
+    Epipolar triangulation & 0.799 & 1.788 & 0.695 & 0.521 & 3.4\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\GeometryDevelopmentResults
+\begin{multicols}{2}
+\paragraph{Reading the geometry experiments.} Figure~\ref{fig:stereo} gives a measured correspondence check where both eyes reflect a known lamp. A narrower search improves the candidate ranking, which is one requirement for triangulation. Figure~\ref{fig:depth} tests an identifiability question under a controlled simulator. The paired left images match exactly and the right-eye disparity differentiates the two depths. It shows what the second measurement can resolve given known correspondences and accurate geometry. Those conditions are easier to arrange than recovering unknown scene points in a photograph.
+
+Table~\ref{tab:physics-depth} reports the error of physical estimators. The noncentral sweep improves the near range at a substantial cost in the far range. The learned models in Table~\ref{tab:geoval} use five input representations and are evaluated at a development snapshot. The one-eye model can exploit the synthetic scene distribution, reflected appearance, and view information. Its high depth ordering is compatible with chance on deliberately indistinguishable left inputs.
+\end{multicols}
+
+\clearpage
+\subsection{Matched direction and dense HDR}
+\begin{figure}[H]
+  \ReportPanel{fig:matched}{\plot{matched.png}}{
+    Matched FaceOLAT--Laval effects. Rows are direction error, RGB map error, and rendered-probe error. Columns are frozen and standalone. Positive gains favor the supplied eye input over the corresponding portrait baseline.}{
+    Paired effects and intervals for the same matched HDR exposures. Direction and probe rankings differ.}\hfill
+  \ifarchiveedition
+  \ReportPanel[\textbf{Reading an HDR preview.} Gray marks the region outside the common evaluation footprint. Every panel uses the same preview exposure, so differences within that footprint can be compared directly for this exposure. The maps come from a dense prediction head. The direction head is trained separately and its test errors are plotted on the left. The full benchmark averages over the matched exposure set, which includes illuminants with diffuse and concentrated sources.]%
+  {fig:heldouthdr}{\plot{held-out-model-hdr.png}}{
+    Six predictions for one held-out HDR exposure. Rows are frozen and standalone. Columns are portrait only, eyes only, and fusion. All use the same exposure and footprint.}{
+    Six relative HDR estimates for one exposure, with gray outside the evaluation footprint.}
+  \else
+  \ReportPanel{fig:heldouthdr}{\plot{benchmark-hdr.png}}{
+    Held-out Laval reference and model predictions under the same exposure, footprint, and preview transfer function.}{
+    Laval reference and predictions under a common mask.}
+  \fi
+\end{figure}
+
+\MatchedLightingEffects
+\begin{multicols}{2}
+The two direction columns in Table~\ref{tab:matchedeffects} refer to different model outputs. Direction gain is from the dedicated direction head. HDR peak gain is from the brightest in-footprint cell decoded from a dense RGB map. Figure~\ref{fig:matched} shows the dedicated head and the two dense objectives. The alternatives use the same input exposures and footprint, and each gain is relative to its own regime's portrait prediction.
+
+Map error averages RGB disagreements over area. The probe test averages simulated diffuse and concentrated specular responses across multiple orientations. Peak error depends on the winning cell. A map can place its strongest lobe closer to the correct direction yet still disagree over enough of the footprint to worsen the other scores. Figure~\ref{fig:heldouthdr} illustrates the consistent preview scaling used to inspect these outputs.
+
+The frozen epipolar fusion arm is an example. Its dedicated direction score has a negative paired gain, while its dense output has a positive peak gain. The paired log RGB gain is small and its interval includes zero. Its probe change is consistently unfavorable across the reported bootstrap interval. Each metric captures a different consequence of changing input representation.
+\end{multicols}
+
+\clearpage
+\subsection{EyeNeRF replay and film comparisons}
+\begin{figure}[H]
+  \ReportPanel{fig:eyenerf-replay}{\plot{capture-6-full.png}}{
+    EyeNeRF replay on ten released frames. Rows show scene RGB and estimated depth in model coordinates. Columns are three virtual viewpoints of the same fitted field.}{
+    A blurry scene with similar coarse structure across three virtual camera poses.}\hfill
+  \ReportPanel{fig:eyenerf-sequence}{\plot{film-sequence-comparison.png}}{
+    Matched center views from \emph{The Seashell and the Clergyman}. Columns compare one frame and 15 frames at 800 and 2,400 steps. Depth uses one scale and opacity of at least 0.5.}{
+    Four RGB renders above four depth previews. The 15-frame fits cover more of the image at both budgets.}
+\end{figure}
+
+\begin{figure}[H]
+  \ReportPanel{fig:eyenerf-film-contrasts}{\plot{film-comparison.png}}{
+    Three examples of single-exposure EyeNeRF fits. The left has coarse RGB appearance, the middle displays both outputs, and the right has very weak RGB. Both outer previews have zero displayed depth.}{
+    RGB and estimated depth for three film exposures with different levels of visible structure.}\hfill
+  \ReportPanel{fig:stereo-film}{\plot{film-scene-depth-modes.png}}{
+    Qualitative midpoint depth from the film stereo demonstrations. Five learned input modes and the physical sweep display their own estimates and support. The still has no measured scene depth.}{
+    Six depth previews show different support and structure for one film exposure.}
+\end{figure}
+
+\begin{multicols}{2}
+\paragraph{What changes between the film arms.} The sequence adds masks from 14 more exposures around the same middle frame. Both arms use equivalent training updates at the corresponding budget. More observations introduce movement and reduce repeated sampling from the same image. The film shot comparison therefore measures their combined effect. The overlap of scene directions depends on both the motion across frames and the accepted native samples in the two masks.
+
+\paragraph{What the three outputs measure.} On the same still, separate pipelines can produce relative HDR, physical stereo depth, and an EyeNeRF center view with different coverage. The relative HDR preview describes illumination on a common geometric footprint. The stereo sweep estimates midpoint scene depth from the two reflected directions. EyeNeRF estimates depth from its fitted density. Its opacity mask defines a separate support set.
+
+\paragraph{How to read blank and near-camera depth.} Blank areas in Figure~\ref{fig:eyenerf-film-contrasts} fail the opacity and depth display rules. Displayed near-camera pixels can instead come from field density accumulated close to the virtual origin. For the sequence fit at 2,400 steps, that concentration accounts for 92.2\% of displayed depth. Visual evidence of parallax in an independent reference view would be needed to validate the field as scene geometry. Figure~\ref{fig:stereo-film} is a different family of estimates with its own depth support and scale.
+\end{multicols}

@@ -1,0 +1,115 @@
+{
+  "subject": "027",
+  "test_pairs": 297,
+  "test_environment_capture_groups": 290,
+  "models": {
+    "frozen/combined": {
+      "test_pairs": 297,
+      "people": 1,
+      "sh_mse": 0.0032276485580950975,
+      "median_added_light_error_deg": 4.485325336456299,
+      "zero_difference_count": 0,
+      "protocol": {
+        "regime": "frozen",
+        "mode": "combined",
+        "image_size": 336,
+        "batch": 256,
+        "microbatch": 24,
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ],
+          [
+            "adaptation",
+            4,
+            0.0001
+          ]
+        ],
+        "code": "bb4f30126156ba91db3afa6a1c63d6d48443435eaea78a0338d76f1187be43d3",
+        "data": "4a39df0d45fd7ccfb98ebb078db141317ea624c7e895d2169eb968ba15686a7b",
+        "targets": "nine luminance SH coefficients per photo, lowest four on adaptation-only rows",
+        "scratch_recipe": "DeiT-Ti/16, AdamW, wd .05, 5-epoch warmup, cosine, paired horizontal flip"
+      }
+    },
+    "frozen/eyes": {
+      "test_pairs": 297,
+      "people": 1,
+      "sh_mse": 0.01138209830969572,
+      "median_added_light_error_deg": 7.133182048797607,
+      "zero_difference_count": 0,
+      "protocol": {
+        "regime": "frozen",
+        "mode": "eyes",
+        "image_size": 336,
+        "batch": 256,
+        "microbatch": 24,
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ],
+          [
+            "adaptation",
+            4,
+            0.0001
+          ]
+        ],
+        "code": "bb4f30126156ba91db3afa6a1c63d6d48443435eaea78a0338d76f1187be43d3",
+        "data": "4a39df0d45fd7ccfb98ebb078db141317ea624c7e895d2169eb968ba15686a7b",
+        "targets": "nine luminance SH coefficients per photo, lowest four on adaptation-only rows",
+        "scratch_recipe": "DeiT-Ti/16, AdamW, wd .05, 5-epoch warmup, cosine, paired horizontal flip"
+      }
+    },
+    "frozen/portrait": {
+      "test_pairs": 297,
+      "people": 1,
+      "sh_mse": 0.0037880728486925364,
+      "median_added_light_error_deg": 5.443701267242432,
+      "zero_difference_count": 0,
+      "protocol": {
+        "regime": "frozen",
+        "mode": "portrait",
+        "image_size": 336,
+        "batch": 256,
+        "microbatch": 24,
+        "phases": [
+          [
+            "base",
+            20,
+            0.0003
+          ],
+          [
+            "adaptation",
+            4,
+            0.0001
+          ]
+        ],
+        "code": "bb4f30126156ba91db3afa6a1c63d6d48443435eaea78a0338d76f1187be43d3",
+        "data": "4a39df0d45fd7ccfb98ebb078db141317ea624c7e895d2169eb968ba15686a7b",
+        "targets": "nine luminance SH coefficients per photo, lowest four on adaptation-only rows",
+        "scratch_recipe": "DeiT-Ti/16, AdamW, wd .05, 5-epoch warmup, cosine, paired horizontal flip"
+      }
+    }
+  },
+  "paired_comparisons": {
+    "frozen/combined vs frozen/portrait": {
+      "median_error_reduction_deg": 0.9581317901611328,
+      "capture_group_ci95_deg": [
+        0.47993241548538207,
+        1.8118705451488488
+      ],
+      "fraction_of_paired_trials_improved": 0.5892255892255892
+    },
+    "frozen/eyes vs frozen/portrait": {
+      "median_error_reduction_deg": -1.6896905899047852,
+      "capture_group_ci95_deg": [
+        -2.758131408691406,
+        -0.7927191734313972
+      ],
+      "fraction_of_paired_trials_improved": 0.3434343434343434
+    }
+  }
+}

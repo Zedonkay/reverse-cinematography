@@ -1,0 +1,458 @@
+{
+  "held_out_people": 10,
+  "held_out_pairs": 2970,
+  "results": {
+    "all": {
+      "pairs": 2970,
+      "unique_panoramas": 297,
+      "metrics": {
+        "frozen portrait": {
+          "median_degrees": 10.759666583826654,
+          "mean_degrees": 12.454055275508543,
+          "within_15_degrees": 0.7087542087542088
+        },
+        "frozen cornea": {
+          "median_degrees": 41.07372492697823,
+          "mean_degrees": 51.578677818736324,
+          "within_15_degrees": 0.11616161616161616
+        },
+        "frozen combined": {
+          "median_degrees": 11.194420989942161,
+          "mean_degrees": 12.454004891856108,
+          "within_15_degrees": 0.706060606060606
+        },
+        "scratch portrait": {
+          "median_degrees": 17.922077395088003,
+          "mean_degrees": 21.08384893526013,
+          "within_15_degrees": 0.4057239057239057
+        },
+        "scratch cornea": {
+          "median_degrees": 52.23254965515886,
+          "mean_degrees": 58.14377847913415,
+          "within_15_degrees": 0.05286195286195286
+        },
+        "scratch combined": {
+          "median_degrees": 16.105281854661193,
+          "mean_degrees": 19.117229967526328,
+          "within_15_degrees": 0.4562289562289562
+        }
+      },
+      "difference_in_mean_degrees": {
+        "frozen cornea vs frozen portrait": {
+          "delta": 39.12462254322778,
+          "ci95": [
+            33.83417631025954,
+            44.58532209620016
+          ],
+          "people": 10,
+          "environments": 297
+        },
+        "frozen combined vs frozen portrait": {
+          "delta": -5.038365243624159e-05,
+          "ci95": [
+            -0.9814787204425107,
+            0.9763613376401814
+          ],
+          "people": 10,
+          "environments": 297
+        },
+        "scratch cornea vs scratch portrait": {
+          "delta": 37.05992954387402,
+          "ci95": [
+            32.336774934316686,
+            42.01739230557397
+          ],
+          "people": 10,
+          "environments": 297
+        },
+        "scratch combined vs scratch portrait": {
+          "delta": -1.9666189677338002,
+          "ci95": [
+            -4.016828761610795,
+            -0.04431022922478991
+          ],
+          "people": 10,
+          "environments": 297
+        }
+      }
+    },
+    "indoor": {
+      "pairs": 2720,
+      "unique_panoramas": 272,
+      "metrics": {
+        "frozen portrait": {
+          "median_degrees": 10.703587252264175,
+          "mean_degrees": 12.344239967668887,
+          "within_15_degrees": 0.7084558823529412
+        },
+        "frozen cornea": {
+          "median_degrees": 41.17557448714809,
+          "mean_degrees": 51.73336719609002,
+          "within_15_degrees": 0.11323529411764706
+        },
+        "frozen combined": {
+          "median_degrees": 11.189081712442693,
+          "mean_degrees": 12.366254265043517,
+          "within_15_degrees": 0.7095588235294118
+        },
+        "scratch portrait": {
+          "median_degrees": 17.943100865711912,
+          "mean_degrees": 21.20662355093444,
+          "within_15_degrees": 0.40551470588235294
+        },
+        "scratch cornea": {
+          "median_degrees": 52.305693863408266,
+          "mean_degrees": 58.18792820914806,
+          "within_15_degrees": 0.05220588235294118
+        },
+        "scratch combined": {
+          "median_degrees": 16.111103422435587,
+          "mean_degrees": 19.098414267461948,
+          "within_15_degrees": 0.4551470588235294
+        }
+      },
+      "difference_in_mean_degrees": {
+        "frozen cornea vs frozen portrait": {
+          "delta": 39.38912722842113,
+          "ci95": [
+            34.00314857498773,
+            44.939595171021516
+          ],
+          "people": 10,
+          "environments": 272
+        },
+        "frozen combined vs frozen portrait": {
+          "delta": 0.022014297374627536,
+          "ci95": [
+            -0.976523299098828,
+            1.0157950143384147
+          ],
+          "people": 10,
+          "environments": 272
+        },
+        "scratch cornea vs scratch portrait": {
+          "delta": 36.98130465821362,
+          "ci95": [
+            32.262997266541205,
+            42.155009672861034
+          ],
+          "people": 10,
+          "environments": 272
+        },
+        "scratch combined vs scratch portrait": {
+          "delta": -2.108209283472494,
+          "ci95": [
+            -4.268924866743062,
+            -0.05328689576129849
+          ],
+          "people": 10,
+          "environments": 272
+        }
+      }
+    },
+    "outdoor": {
+      "pairs": 250,
+      "unique_panoramas": 25,
+      "metrics": {
+        "frozen portrait": {
+          "median_degrees": 11.883930035932575,
+          "mean_degrees": 13.648845824803976,
+          "within_15_degrees": 0.712
+        },
+        "frozen cornea": {
+          "median_degrees": 39.255782892488924,
+          "mean_degrees": 49.89565739312807,
+          "within_15_degrees": 0.148
+        },
+        "frozen combined": {
+          "median_degrees": 11.303727534909317,
+          "mean_degrees": 13.408731711577081,
+          "within_15_degrees": 0.668
+        },
+        "scratch portrait": {
+          "median_degrees": 17.71608219062287,
+          "mean_degrees": 19.748061116723605,
+          "within_15_degrees": 0.408
+        },
+        "scratch cornea": {
+          "median_degrees": 51.42727453700796,
+          "mean_degrees": 57.66342941658282,
+          "within_15_degrees": 0.06
+        },
+        "scratch combined": {
+          "median_degrees": 15.947107150459574,
+          "mean_degrees": 19.32194478422679,
+          "within_15_degrees": 0.468
+        }
+      },
+      "difference_in_mean_degrees": {
+        "frozen cornea vs frozen portrait": {
+          "delta": 36.24681156832409,
+          "ci95": [
+            27.82811613886678,
+            45.5939988131388
+          ],
+          "people": 10,
+          "environments": 25
+        },
+        "frozen combined vs frozen portrait": {
+          "delta": -0.24011411322689083,
+          "ci95": [
+            -2.1715922320135816,
+            1.7608604897884188
+          ],
+          "people": 10,
+          "environments": 25
+        },
+        "scratch cornea vs scratch portrait": {
+          "delta": 37.915368299859225,
+          "ci95": [
+            29.418288822996104,
+            46.4800611394466
+          ],
+          "people": 10,
+          "environments": 25
+        },
+        "scratch combined vs scratch portrait": {
+          "delta": -0.42611633249681324,
+          "ci95": [
+            -3.3993656517133535,
+            2.2862581081607467
+          ],
+          "people": 10,
+          "environments": 25
+        }
+      }
+    }
+  },
+  "per_fold": {
+    "frozen portrait": [
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 18,
+            "continuous": 10.860927482778878,
+            "realized": 9.934632650197372,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 4,
+            "continuous": 11.405925525085012,
+            "realized": 10.436046827055264,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 6973961
+      },
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 20,
+            "continuous": 10.658979220197066,
+            "realized": 9.807631223954058,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 3,
+            "continuous": 10.341520190990412,
+            "realized": 9.261735023525011,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 6973961
+      }
+    ],
+    "frozen cornea": [
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 16,
+            "continuous": 47.35454980948914,
+            "realized": 46.91949852569138,
+            "zero_difference_count": 3
+          },
+          "adaptation": {
+            "best_epoch": 4,
+            "continuous": 48.30975546356877,
+            "realized": 47.938564767390126,
+            "zero_difference_count": 3
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 6973961
+      },
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 19,
+            "continuous": 29.148819789530652,
+            "realized": 28.828960244947712,
+            "zero_difference_count": 27
+          },
+          "adaptation": {
+            "best_epoch": 3,
+            "continuous": 32.06503630509598,
+            "realized": 31.901342393209603,
+            "zero_difference_count": 27
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 6973961
+      }
+    ],
+    "frozen combined": [
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 20,
+            "continuous": 12.883182421499571,
+            "realized": 11.817792681322224,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 4,
+            "continuous": 11.25584073140193,
+            "realized": 10.101611918805881,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 6973961
+      },
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 19,
+            "continuous": 11.276394314327705,
+            "realized": 10.278542118321356,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 3,
+            "continuous": 11.155115685719,
+            "realized": 9.923472574277351,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 6973961
+      }
+    ],
+    "scratch portrait": [
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 12,
+            "continuous": 21.68389918553345,
+            "realized": 21.33352918450798,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 3,
+            "continuous": 18.9701791469199,
+            "realized": 18.577113591101657,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 92615177
+      },
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 8,
+            "continuous": 18.975731906180805,
+            "realized": 18.582254707716576,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 4,
+            "continuous": 17.057594202298304,
+            "realized": 16.445877438121588,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 92615177
+      }
+    ],
+    "scratch cornea": [
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 20,
+            "continuous": 47.29238070050233,
+            "realized": 47.1494678467467,
+            "zero_difference_count": 7
+          },
+          "adaptation": {
+            "best_epoch": 3,
+            "continuous": 46.454580428389995,
+            "realized": 46.4895276263,
+            "zero_difference_count": 7
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 92615177
+      },
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 20,
+            "continuous": 60.224827385970244,
+            "realized": 59.67049400245712,
+            "zero_difference_count": 150
+          },
+          "adaptation": {
+            "best_epoch": 2,
+            "continuous": 59.42299285942284,
+            "realized": 59.007079173337615,
+            "zero_difference_count": 112
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 92615177
+      }
+    ],
+    "scratch combined": [
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 8,
+            "continuous": 19.024900882717322,
+            "realized": 19.141700760378185,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 3,
+            "continuous": 16.517163681844753,
+            "realized": 15.941825768195022,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 92615177
+      },
+      {
+        "metrics": {
+          "base": {
+            "best_epoch": 6,
+            "continuous": 16.050431299663696,
+            "realized": 15.62488514693339,
+            "zero_difference_count": 0
+          },
+          "adaptation": {
+            "best_epoch": 4,
+            "continuous": 15.882493455131831,
+            "realized": 15.171938596225484,
+            "zero_difference_count": 0
+          }
+        },
+        "updates": 12336,
+        "trainable_parameters": 92615177
+      }
+    ]
+  }
+}

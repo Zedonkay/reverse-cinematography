@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\caption{Where direction degrades. Changes in degrees relative to the portrait-only arm on the same exposures. Each cell averages within-person median paired error changes. Positive values mean higher error. Primary-camera support counts eyes with an observed ray within 12\degmark{} of the target lamp. The case splits are descriptive.}
+\label{tab:degradation}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+& & & \multicolumn{2}{c}{Frozen DINOv3} & \multicolumn{2}{c}{Standalone DeiT} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Case & People & Exposures & Eyes & Fusion & Eyes & Fusion \\
+\midrule
+Measured single lamp, Cam06 (primary) & 21 & 4,935 & $+3.02$ & $-4.76$ & $+7.81$ & $+0.32$ \\
+Measured single lamp, Cam08 ($\geq 30\degmark{}$ shift) & 16 & 3,760 & $+48.63$ & $+0.28$ & $+41.41$ & $+0.83$ \\
+Measured single lamp, Cam38 & 18 & 4,230 & $+10.88$ & $-2.40$ & $+14.63$ & $+0.69$ \\
+Measured single lamp, Cam39 & 18 & 4,230 & $+22.42$ & $+2.62$ & $+18.19$ & $+0.24$ \\
+Mixed lighting, Cam08 & 16 & 610 & $+32.82$ & $+3.46$ & $+48.34$ & $+3.73$ \\
+Mixed, primary, lamp in neither eye & 20 & 221 & $+40.60$ & $-3.27$ & $+44.89$ & $+3.41$ \\
+Mixed, primary, lamp in one eye & 20 & 138 & $+22.48$ & $-1.81$ & $+28.36$ & $+2.28$ \\
+Mixed, primary, lamp in both eyes & 21 & 441 & $+5.53$ & $-3.91$ & $+16.92$ & $+2.23$ \\
+\bottomrule
+\end{tabular}
+\end{table}

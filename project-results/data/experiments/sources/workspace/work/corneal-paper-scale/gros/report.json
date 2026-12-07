@@ -1,0 +1,2056 @@
+{
+  "people": 11,
+  "published_photos": 5775,
+  "face_detections": 3277,
+  "coverage": {
+    "vanilla at pose 0": {
+      "published_photos": 385,
+      "face_detections": 22,
+      "usable_eye": 1,
+      "binocular_glints": 0
+    },
+    "vanilla at pose 1": {
+      "published_photos": 385,
+      "face_detections": 360,
+      "usable_eye": 341,
+      "binocular_glints": 18
+    },
+    "vanilla at pose 2": {
+      "published_photos": 385,
+      "face_detections": 385,
+      "usable_eye": 385,
+      "binocular_glints": 60
+    },
+    "vanilla at pose 3": {
+      "published_photos": 385,
+      "face_detections": 362,
+      "usable_eye": 324,
+      "binocular_glints": 15
+    },
+    "vanilla at pose 4": {
+      "published_photos": 385,
+      "face_detections": 8,
+      "usable_eye": 2,
+      "binocular_glints": 0
+    },
+    "glasses at pose 0": {
+      "published_photos": 385,
+      "face_detections": 29,
+      "usable_eye": 4,
+      "binocular_glints": 0
+    },
+    "glasses at pose 1": {
+      "published_photos": 385,
+      "face_detections": 357,
+      "usable_eye": 296,
+      "binocular_glints": 25
+    },
+    "glasses at pose 2": {
+      "published_photos": 385,
+      "face_detections": 385,
+      "usable_eye": 363,
+      "binocular_glints": 49
+    },
+    "glasses at pose 3": {
+      "published_photos": 385,
+      "face_detections": 367,
+      "usable_eye": 296,
+      "binocular_glints": 19
+    },
+    "glasses at pose 4": {
+      "published_photos": 385,
+      "face_detections": 14,
+      "usable_eye": 2,
+      "binocular_glints": 0
+    },
+    "hat at pose 0": {
+      "published_photos": 385,
+      "face_detections": 7,
+      "usable_eye": 1,
+      "binocular_glints": 0
+    },
+    "hat at pose 1": {
+      "published_photos": 385,
+      "face_detections": 324,
+      "usable_eye": 296,
+      "binocular_glints": 15
+    },
+    "hat at pose 2": {
+      "published_photos": 385,
+      "face_detections": 352,
+      "usable_eye": 333,
+      "binocular_glints": 60
+    },
+    "hat at pose 3": {
+      "published_photos": 385,
+      "face_detections": 304,
+      "usable_eye": 282,
+      "binocular_glints": 14
+    },
+    "hat at pose 4": {
+      "published_photos": 385,
+      "face_detections": 1,
+      "usable_eye": 0,
+      "binocular_glints": 0
+    }
+  },
+  "frame_rejections": [],
+  "results": {
+    "all detected faces": {
+      "portrait": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.9707557725561998,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.7989522937646221,
+        "change_vs_portrait": -0.17180347879157767,
+        "change_ci95": [
+          -0.19020300462249615,
+          -0.152442348319537
+        ]
+      },
+      "rays": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.7622317160004068,
+        "change_vs_portrait": -0.2085240565557929,
+        "change_ci95": [
+          -0.23045467796803734,
+          -0.18749951819303115
+        ]
+      },
+      "shuffled rays": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.6456108229071305,
+        "change_vs_portrait": -0.32514494964906926,
+        "change_ci95": [
+          -0.34052222303460683,
+          -0.3088542891089295
+        ]
+      },
+      "portrait-raw": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.973146170277693,
+        "change_vs_portrait": 0.0023903977214932356,
+        "change_ci95": [
+          -0.0022894122523780436,
+          0.007373849164783062
+        ]
+      },
+      "portrait-rays": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.9693317058285017,
+        "change_vs_portrait": -0.0014240667276980978,
+        "change_ci95": [
+          -0.005844445523734487,
+          0.0030116436208546147
+        ]
+      },
+      "portrait-optical": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.9707557725561998,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 3277,
+        "decisions": 19662,
+        "people": 11,
+        "accuracy": 0.653316041094497,
+        "change_vs_portrait": -0.3174397314617028,
+        "change_ci95": [
+          -0.34374075695671874,
+          -0.28716965058619376
+        ]
+      }
+    },
+    "usable eye": {
+      "portrait": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.9789245841877421,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.8552631578947368,
+        "change_vs_portrait": -0.12366142629300524,
+        "change_ci95": [
+          -0.1430355284100777,
+          -0.10574928887026146
+        ]
+      },
+      "rays": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.815105946684894,
+        "change_vs_portrait": -0.16381863750284803,
+        "change_ci95": [
+          -0.1838345328869063,
+          -0.1450033574507874
+        ]
+      },
+      "shuffled rays": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.6840396445659603,
+        "change_vs_portrait": -0.29488493962178175,
+        "change_ci95": [
+          -0.30943281444181225,
+          -0.2786288999012032
+        ]
+      },
+      "portrait-raw": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.9812599681020734,
+        "change_vs_portrait": 0.002335383914331283,
+        "change_ci95": [
+          -0.0008396100844445443,
+          0.005591514703969838
+        ]
+      },
+      "portrait-rays": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.9779562542720438,
+        "change_vs_portrait": -0.0009683299156983364,
+        "change_ci95": [
+          -0.004129963781951946,
+          0.0021945939852601997
+        ]
+      },
+      "portrait-optical": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.9789245841877421,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 2926,
+        "decisions": 17556,
+        "people": 11,
+        "accuracy": 0.6717076782866257,
+        "change_vs_portrait": -0.30721690590111644,
+        "change_ci95": [
+          -0.33543381913870407,
+          -0.27629917737258797
+        ]
+      }
+    },
+    "similar photographed shading": {
+      "portrait": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.932495741056218,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.7240204429301533,
+        "change_vs_portrait": -0.20847529812606475,
+        "change_ci95": [
+          -0.23698921668397818,
+          -0.1811335802747694
+        ]
+      },
+      "rays": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.67206132879046,
+        "change_vs_portrait": -0.2604344122657581,
+        "change_ci95": [
+          -0.30170866551485614,
+          -0.21425713756495374
+        ]
+      },
+      "shuffled rays": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.5391822827938672,
+        "change_vs_portrait": -0.3933134582623509,
+        "change_ci95": [
+          -0.41979971538258987,
+          -0.36393856337000235
+        ]
+      },
+      "portrait-raw": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.938458262350937,
+        "change_vs_portrait": 0.00596252129471891,
+        "change_ci95": [
+          -0.0031484315479973646,
+          0.016292766170730152
+        ]
+      },
+      "portrait-rays": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.926107325383305,
+        "change_vs_portrait": -0.006388415672913117,
+        "change_ci95": [
+          -0.017335414473559248,
+          0.003714381891715772
+        ]
+      },
+      "portrait-optical": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.932495741056218,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 2837,
+        "decisions": 4696,
+        "people": 11,
+        "accuracy": 0.5632453151618398,
+        "change_vs_portrait": -0.3692504258943782,
+        "change_ci95": [
+          -0.42115900193360195,
+          -0.3174747697969266
+        ]
+      }
+    },
+    "nearby candidate directions": {
+      "portrait": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.9069085089357162,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.7417978127500667,
+        "change_vs_portrait": -0.1651106961856495,
+        "change_ci95": [
+          -0.2014465577283686,
+          -0.1296043693325173
+        ]
+      },
+      "rays": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.6756468391571085,
+        "change_vs_portrait": -0.23126166977860763,
+        "change_ci95": [
+          -0.2733165762023574,
+          -0.18558647545191928
+        ]
+      },
+      "shuffled rays": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.5417444651907175,
+        "change_vs_portrait": -0.36516404374499867,
+        "change_ci95": [
+          -0.3928005286357124,
+          -0.3342216247809455
+        ]
+      },
+      "portrait-raw": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.9146439050413444,
+        "change_vs_portrait": 0.007735396105628167,
+        "change_ci95": [
+          -0.0061629566222343255,
+          0.021485696244234565
+        ]
+      },
+      "portrait-rays": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.8981061616431049,
+        "change_vs_portrait": -0.008802347292611363,
+        "change_ci95": [
+          -0.024228224717915376,
+          0.005586703732129151
+        ]
+      },
+      "portrait-optical": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.9069085089357162,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 2765,
+        "decisions": 3749,
+        "people": 11,
+        "accuracy": 0.5282742064550546,
+        "change_vs_portrait": -0.3786343024806615,
+        "change_ci95": [
+          -0.4295173293152972,
+          -0.32226935777662363
+        ]
+      }
+    },
+    "binocular glints": {
+      "portrait": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.9890909090909091,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.916969696969697,
+        "change_vs_portrait": -0.07212121212121213,
+        "change_ci95": [
+          -0.1058204365079365,
+          -0.0452083734978472
+        ]
+      },
+      "rays": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.896969696969697,
+        "change_vs_portrait": -0.09212121212121212,
+        "change_ci95": [
+          -0.14262043149636433,
+          -0.06160432498650389
+        ]
+      },
+      "shuffled rays": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.6254545454545455,
+        "change_vs_portrait": -0.36363636363636365,
+        "change_ci95": [
+          -0.39169741603019065,
+          -0.32459588992642896
+        ]
+      },
+      "portrait-raw": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.9951515151515151,
+        "change_vs_portrait": 0.006060606060606059,
+        "change_ci95": [
+          0.002202401653914521,
+          0.009763028696083085
+        ]
+      },
+      "portrait-rays": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.9939393939393939,
+        "change_vs_portrait": 0.004848484848484848,
+        "change_ci95": [
+          0.0013123359580052491,
+          0.008333333333333331
+        ]
+      },
+      "portrait-optical": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.9890909090909091,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 275,
+        "decisions": 1650,
+        "people": 11,
+        "accuracy": 0.7793939393939394,
+        "change_vs_portrait": -0.2096969696969697,
+        "change_ci95": [
+          -0.23546580281203905,
+          -0.18619191222291462
+        ]
+      }
+    },
+    "vanilla at pose 0": {
+      "portrait": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.5833333333333334,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.19696969696969696,
+        "change_vs_portrait": -0.38636363636363635,
+        "change_ci95": [
+          -0.6410256410256411,
+          -0.18938131313131332
+        ]
+      },
+      "rays": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.25,
+        "change_vs_portrait": -0.3333333333333333,
+        "change_ci95": [
+          -0.6333333333333333,
+          -0.0984848484848485
+        ]
+      },
+      "shuffled rays": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.26515151515151514,
+        "change_vs_portrait": -0.3181818181818182,
+        "change_ci95": [
+          -0.6177361853832443,
+          -0.08973214285714302
+        ]
+      },
+      "portrait-raw": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.6060606060606061,
+        "change_vs_portrait": 0.022727272727272728,
+        "change_ci95": [
+          -0.14583333333333334,
+          0.19166666666666668
+        ]
+      },
+      "portrait-rays": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.6363636363636364,
+        "change_vs_portrait": 0.05303030303030303,
+        "change_ci95": [
+          -0.11403508771929824,
+          0.21717171717171718
+        ]
+      },
+      "portrait-optical": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.5833333333333334,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 22,
+        "decisions": 132,
+        "people": 10,
+        "accuracy": 0.4810606060606061,
+        "change_vs_portrait": -0.10227272727272728,
+        "change_ci95": [
+          -0.2648809523809524,
+          0.045454545454545456
+        ]
+      }
+    },
+    "vanilla at pose 1": {
+      "portrait": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.9541666666666667,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.8171296296296297,
+        "change_vs_portrait": -0.13703703703703704,
+        "change_ci95": [
+          -0.1735178790523533,
+          -0.09622059775715028
+        ]
+      },
+      "rays": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.7569444444444444,
+        "change_vs_portrait": -0.19722222222222222,
+        "change_ci95": [
+          -0.23534798534798534,
+          -0.15138381143716587
+        ]
+      },
+      "shuffled rays": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.6708333333333333,
+        "change_vs_portrait": -0.2833333333333333,
+        "change_ci95": [
+          -0.3195584699453552,
+          -0.239635549206959
+        ]
+      },
+      "portrait-raw": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.9662037037037037,
+        "change_vs_portrait": 0.012037037037037037,
+        "change_ci95": [
+          0.002407960260805714,
+          0.02334267040149393
+        ]
+      },
+      "portrait-rays": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.9680555555555556,
+        "change_vs_portrait": 0.013888888888888888,
+        "change_ci95": [
+          0.0017682296417928598,
+          0.029661016949152543
+        ]
+      },
+      "portrait-optical": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.9541666666666667,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 360,
+        "decisions": 2160,
+        "people": 11,
+        "accuracy": 0.6037037037037037,
+        "change_vs_portrait": -0.350462962962963,
+        "change_ci95": [
+          -0.3972922502334267,
+          -0.29566633892062305
+        ]
+      }
+    },
+    "vanilla at pose 2": {
+      "portrait": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9948051948051948,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9177489177489178,
+        "change_vs_portrait": -0.07705627705627706,
+        "change_ci95": [
+          -0.11255411255411256,
+          -0.04329004329004329
+        ]
+      },
+      "rays": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9025974025974026,
+        "change_vs_portrait": -0.09220779220779221,
+        "change_ci95": [
+          -0.11948051948051948,
+          -0.06493506493506493
+        ]
+      },
+      "shuffled rays": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.7038961038961039,
+        "change_vs_portrait": -0.2909090909090909,
+        "change_ci95": [
+          -0.312987012987013,
+          -0.26666666666666666
+        ]
+      },
+      "portrait-raw": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9904761904761905,
+        "change_vs_portrait": -0.004329004329004327,
+        "change_ci95": [
+          -0.013419913419913417,
+          0.0034632034632034623
+        ]
+      },
+      "portrait-rays": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9930735930735931,
+        "change_vs_portrait": -0.0017316017316017312,
+        "change_ci95": [
+          -0.006493506493506492,
+          0.0025974025974025965
+        ]
+      },
+      "portrait-optical": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9948051948051948,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.8974025974025974,
+        "change_vs_portrait": -0.09740259740259741,
+        "change_ci95": [
+          -0.12987012987012986,
+          -0.06796536796536796
+        ]
+      }
+    },
+    "vanilla at pose 3": {
+      "portrait": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.9769797421731123,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.7937384898710865,
+        "change_vs_portrait": -0.1832412523020258,
+        "change_ci95": [
+          -0.22069911297852474,
+          -0.13836411174657473
+        ]
+      },
+      "rays": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.7325046040515654,
+        "change_vs_portrait": -0.24447513812154695,
+        "change_ci95": [
+          -0.29224304181752575,
+          -0.19327176704014948
+        ]
+      },
+      "shuffled rays": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.6404235727440147,
+        "change_vs_portrait": -0.3365561694290976,
+        "change_ci95": [
+          -0.38351266856769445,
+          -0.2861109218891916
+        ]
+      },
+      "portrait-raw": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.9834254143646409,
+        "change_vs_portrait": 0.006445672191528545,
+        "change_ci95": [
+          -0.004668861926793188,
+          0.024537397702234807
+        ]
+      },
+      "portrait-rays": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.9732965009208103,
+        "change_vs_portrait": -0.003683241252302024,
+        "change_ci95": [
+          -0.011737918092358291,
+          0.006830601092896175
+        ]
+      },
+      "portrait-optical": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.9769797421731123,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 362,
+        "decisions": 2172,
+        "people": 11,
+        "accuracy": 0.4921731123388582,
+        "change_vs_portrait": -0.48480662983425415,
+        "change_ci95": [
+          -0.5223752925827866,
+          -0.4444406702898551
+        ]
+      }
+    },
+    "vanilla at pose 4": {
+      "portrait": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.8125,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.5208333333333334,
+        "change_vs_portrait": -0.2916666666666667,
+        "change_ci95": [
+          -0.43333333333333335,
+          -0.05555555555555553
+        ]
+      },
+      "rays": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.4375,
+        "change_vs_portrait": -0.375,
+        "change_ci95": [
+          -0.5476190476190477,
+          -0.1111111111111111
+        ]
+      },
+      "shuffled rays": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.3125,
+        "change_vs_portrait": -0.5,
+        "change_ci95": [
+          -0.5555555555555556,
+          -0.4166666666666667
+        ]
+      },
+      "portrait-raw": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.7708333333333334,
+        "change_vs_portrait": -0.041666666666666664,
+        "change_ci95": [
+          -0.09090909090909088,
+          0.0
+        ]
+      },
+      "portrait-rays": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.7916666666666666,
+        "change_vs_portrait": -0.02083333333333333,
+        "change_ci95": [
+          -0.09090909090909088,
+          0.06249999999999998
+        ]
+      },
+      "portrait-optical": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.8125,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 8,
+        "decisions": 48,
+        "people": 4,
+        "accuracy": 0.4166666666666667,
+        "change_vs_portrait": -0.3958333333333333,
+        "change_ci95": [
+          -0.5555555555555556,
+          -0.23809523809523808
+        ]
+      }
+    },
+    "glasses at pose 0": {
+      "portrait": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.6551724137931034,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.3735632183908046,
+        "change_vs_portrait": -0.28160919540229884,
+        "change_ci95": [
+          -0.5897435897435898,
+          -0.20567375886524822
+        ]
+      },
+      "rays": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.39080459770114945,
+        "change_vs_portrait": -0.26436781609195403,
+        "change_ci95": [
+          -0.5740740740740741,
+          -0.1744186046511628
+        ]
+      },
+      "shuffled rays": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.39080459770114945,
+        "change_vs_portrait": -0.26436781609195403,
+        "change_ci95": [
+          -0.5909090909090909,
+          -0.1697465473948526
+        ]
+      },
+      "portrait-raw": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.7183908045977011,
+        "change_vs_portrait": 0.06321839080459771,
+        "change_ci95": [
+          -0.12508012820512826,
+          0.13440860215053763
+        ]
+      },
+      "portrait-rays": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.6724137931034483,
+        "change_vs_portrait": 0.017241379310344827,
+        "change_ci95": [
+          -0.16666666666666666,
+          0.10655737704918032
+        ]
+      },
+      "portrait-optical": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.6551724137931034,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 29,
+        "decisions": 174,
+        "people": 9,
+        "accuracy": 0.5459770114942529,
+        "change_vs_portrait": -0.10919540229885058,
+        "change_ci95": [
+          -0.20005952380952383,
+          -0.026666666666666665
+        ]
+      }
+    },
+    "glasses at pose 1": {
+      "portrait": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.9668534080298786,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.7226890756302521,
+        "change_vs_portrait": -0.2441643323996265,
+        "change_ci95": [
+          -0.27445878977569116,
+          -0.21587743732590528
+        ]
+      },
+      "rays": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.680672268907563,
+        "change_vs_portrait": -0.2861811391223156,
+        "change_ci95": [
+          -0.33428798061132325,
+          -0.24399495006413044
+        ]
+      },
+      "shuffled rays": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.6596638655462185,
+        "change_vs_portrait": -0.30718954248366015,
+        "change_ci95": [
+          -0.33199495068909174,
+          -0.28148071625344356
+        ]
+      },
+      "portrait-raw": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.9761904761904762,
+        "change_vs_portrait": 0.009337068160597572,
+        "change_ci95": [
+          -0.004553734061930784,
+          0.026761627268484182
+        ]
+      },
+      "portrait-rays": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.9701213818860878,
+        "change_vs_portrait": 0.0032679738562091526,
+        "change_ci95": [
+          -0.010752688172043006,
+          0.019493943191311605
+        ]
+      },
+      "portrait-optical": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.9668534080298786,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 357,
+        "decisions": 2142,
+        "people": 11,
+        "accuracy": 0.5256769374416433,
+        "change_vs_portrait": -0.4411764705882353,
+        "change_ci95": [
+          -0.5004655819497259,
+          -0.3839270529640428
+        ]
+      }
+    },
+    "glasses at pose 2": {
+      "portrait": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9913419913419913,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.8722943722943723,
+        "change_vs_portrait": -0.11904761904761904,
+        "change_ci95": [
+          -0.15757575757575756,
+          -0.08484848484848485
+        ]
+      },
+      "rays": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.8480519480519481,
+        "change_vs_portrait": -0.1432900432900433,
+        "change_ci95": [
+          -0.18571428571428572,
+          -0.10735930735930736
+        ]
+      },
+      "shuffled rays": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.6701298701298701,
+        "change_vs_portrait": -0.3212121212121212,
+        "change_ci95": [
+          -0.3497835497835498,
+          -0.29264069264069265
+        ]
+      },
+      "portrait-raw": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9913419913419913,
+        "change_vs_portrait": -4.806160279762582e-19,
+        "change_ci95": [
+          -0.009090909090909089,
+          0.008658008658008656
+        ]
+      },
+      "portrait-rays": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9904761904761905,
+        "change_vs_portrait": -0.0008658008658008654,
+        "change_ci95": [
+          -0.0077922077922077905,
+          0.005627705627705626
+        ]
+      },
+      "portrait-optical": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.9913419913419913,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 385,
+        "decisions": 2310,
+        "people": 11,
+        "accuracy": 0.8497835497835498,
+        "change_vs_portrait": -0.14155844155844155,
+        "change_ci95": [
+          -0.18614718614718614,
+          -0.1012987012987013
+        ]
+      }
+    },
+    "glasses at pose 3": {
+      "portrait": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.9868301544050863,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.6980018165304269,
+        "change_vs_portrait": -0.2888283378746594,
+        "change_ci95": [
+          -0.35624438454627133,
+          -0.23090662881298515
+        ]
+      },
+      "rays": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.6848319709355132,
+        "change_vs_portrait": -0.30199818346957313,
+        "change_ci95": [
+          -0.3494475138121547,
+          -0.2565122199719041
+        ]
+      },
+      "shuffled rays": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.5971843778383288,
+        "change_vs_portrait": -0.3896457765667575,
+        "change_ci95": [
+          -0.4372725282210977,
+          -0.34287011807447776
+        ]
+      },
+      "portrait-raw": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.9750227066303361,
+        "change_vs_portrait": -0.011807447774750226,
+        "change_ci95": [
+          -0.027258127133418304,
+          -0.0018018018018018014
+        ]
+      },
+      "portrait-rays": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.9732061762034514,
+        "change_vs_portrait": -0.013623978201634876,
+        "change_ci95": [
+          -0.02896711673117263,
+          -0.004237288135593219
+        ]
+      },
+      "portrait-optical": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.9868301544050863,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 367,
+        "decisions": 2202,
+        "people": 11,
+        "accuracy": 0.5013623978201635,
+        "change_vs_portrait": -0.4854677565849228,
+        "change_ci95": [
+          -0.5528018544648257,
+          -0.4121364369326326
+        ]
+      }
+    },
+    "glasses at pose 4": {
+      "portrait": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.8452380952380952,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.5952380952380952,
+        "change_vs_portrait": -0.25,
+        "change_ci95": [
+          -0.4117647058823529,
+          3.172065784643304e-17
+        ]
+      },
+      "rays": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.5,
+        "change_vs_portrait": -0.34523809523809523,
+        "change_ci95": [
+          -0.49019607843137253,
+          -0.07575757575757576
+        ]
+      },
+      "shuffled rays": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.5595238095238095,
+        "change_vs_portrait": -0.2857142857142857,
+        "change_ci95": [
+          -0.5098039215686274,
+          0.0625
+        ]
+      },
+      "portrait-raw": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.8809523809523809,
+        "change_vs_portrait": 0.03571428571428572,
+        "change_ci95": [
+          0.0,
+          0.10714285714285716
+        ]
+      },
+      "portrait-rays": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.8095238095238095,
+        "change_vs_portrait": -0.03571428571428571,
+        "change_ci95": [
+          -0.14285714285714285,
+          0.0217391304347826
+        ]
+      },
+      "portrait-optical": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.8452380952380952,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 14,
+        "decisions": 84,
+        "people": 5,
+        "accuracy": 0.4880952380952381,
+        "change_vs_portrait": -0.35714285714285715,
+        "change_ci95": [
+          -0.4696969696969697,
+          -0.17857142857142852
+        ]
+      }
+    },
+    "hat at pose 0": {
+      "portrait": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.8809523809523809,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.047619047619047616,
+        "change_vs_portrait": -0.8333333333333334,
+        "change_ci95": [
+          -0.875,
+          -0.75
+        ]
+      },
+      "rays": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.14285714285714285,
+        "change_vs_portrait": -0.7380952380952381,
+        "change_ci95": [
+          -0.875,
+          -0.5
+        ]
+      },
+      "shuffled rays": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.21428571428571427,
+        "change_vs_portrait": -0.6666666666666666,
+        "change_ci95": [
+          -0.8333333333333334,
+          -0.5833333333333334
+        ]
+      },
+      "portrait-raw": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.7380952380952381,
+        "change_vs_portrait": -0.14285714285714285,
+        "change_ci95": [
+          -0.20833333333333334,
+          0.0
+        ]
+      },
+      "portrait-rays": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.6666666666666666,
+        "change_vs_portrait": -0.21428571428571427,
+        "change_ci95": [
+          -0.3333333333333333,
+          -0.08333333333333331
+        ]
+      },
+      "portrait-optical": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.8809523809523809,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 7,
+        "decisions": 42,
+        "people": 3,
+        "accuracy": 0.42857142857142855,
+        "change_vs_portrait": -0.4523809523809524,
+        "change_ci95": [
+          -0.5,
+          -0.3333333333333333
+        ]
+      }
+    },
+    "hat at pose 1": {
+      "portrait": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.9537037037037037,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.7628600823045267,
+        "change_vs_portrait": -0.19084362139917696,
+        "change_ci95": [
+          -0.24194079484916822,
+          -0.14550942865184352
+        ]
+      },
+      "rays": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.7263374485596708,
+        "change_vs_portrait": -0.2273662551440329,
+        "change_ci95": [
+          -0.30884246335431415,
+          -0.1589713541666667
+        ]
+      },
+      "shuffled rays": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.6080246913580247,
+        "change_vs_portrait": -0.345679012345679,
+        "change_ci95": [
+          -0.40000247279920875,
+          -0.29333333333333333
+        ]
+      },
+      "portrait-raw": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.9614197530864198,
+        "change_vs_portrait": 0.007716049382716049,
+        "change_ci95": [
+          -0.004567439409905163,
+          0.019520214659103544
+        ]
+      },
+      "portrait-rays": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.9552469135802469,
+        "change_vs_portrait": 0.00154320987654321,
+        "change_ci95": [
+          -0.003086658640064212,
+          0.007598784194528875
+        ]
+      },
+      "portrait-optical": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.9537037037037037,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 324,
+        "decisions": 1944,
+        "people": 11,
+        "accuracy": 0.5684156378600823,
+        "change_vs_portrait": -0.3852880658436214,
+        "change_ci95": [
+          -0.4391804888694893,
+          -0.3225802315963606
+        ]
+      }
+    },
+    "hat at pose 2": {
+      "portrait": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.9824810606060606,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.8839962121212122,
+        "change_vs_portrait": -0.09848484848484848,
+        "change_ci95": [
+          -0.1270949720670391,
+          -0.07215913557681443
+        ]
+      },
+      "rays": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.8503787878787878,
+        "change_vs_portrait": -0.13210227272727273,
+        "change_ci95": [
+          -0.1722091737869507,
+          -0.09636560049308893
+        ]
+      },
+      "shuffled rays": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.6567234848484849,
+        "change_vs_portrait": -0.32575757575757575,
+        "change_ci95": [
+          -0.3651252408477842,
+          -0.29030721618357486
+        ]
+      },
+      "portrait-raw": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.9862689393939394,
+        "change_vs_portrait": 0.003787878787878788,
+        "change_ci95": [
+          -0.0010290469597323177,
+          0.008747697974217308
+        ]
+      },
+      "portrait-rays": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.9791666666666666,
+        "change_vs_portrait": -0.0033143939393939386,
+        "change_ci95": [
+          -0.008970727101038713,
+          0.0013812154696132592
+        ]
+      },
+      "portrait-optical": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.9824810606060606,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 352,
+        "decisions": 2112,
+        "people": 11,
+        "accuracy": 0.8517992424242424,
+        "change_vs_portrait": -0.13068181818181818,
+        "change_ci95": [
+          -0.17600571301967116,
+          -0.087718660750714
+        ]
+      }
+    },
+    "hat at pose 3": {
+      "portrait": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.9862938596491229,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.8108552631578947,
+        "change_vs_portrait": -0.17543859649122806,
+        "change_ci95": [
+          -0.20833333333333334,
+          -0.14396133891594232
+        ]
+      },
+      "rays": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.7516447368421053,
+        "change_vs_portrait": -0.23464912280701755,
+        "change_ci95": [
+          -0.28205231930960084,
+          -0.19055160044150116
+        ]
+      },
+      "shuffled rays": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.6617324561403509,
+        "change_vs_portrait": -0.32456140350877194,
+        "change_ci95": [
+          -0.35252192982456143,
+          -0.29977997799779976
+        ]
+      },
+      "portrait-raw": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.981359649122807,
+        "change_vs_portrait": -0.004934210526315789,
+        "change_ci95": [
+          -0.01795815295815296,
+          0.00541169606723352
+        ]
+      },
+      "portrait-rays": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.9786184210526315,
+        "change_vs_portrait": -0.007675438596491228,
+        "change_ci95": [
+          -0.02233198124830337,
+          0.003367003367003367
+        ]
+      },
+      "portrait-optical": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.9862938596491229,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 304,
+        "decisions": 1824,
+        "people": 11,
+        "accuracy": 0.5822368421052632,
+        "change_vs_portrait": -0.40405701754385964,
+        "change_ci95": [
+          -0.4813673245614035,
+          -0.32835533671626405
+        ]
+      }
+    },
+    "hat at pose 4": {
+      "portrait": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 1.0,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "raw": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 0.5,
+        "change_vs_portrait": -0.5,
+        "change_ci95": [
+          -0.5,
+          -0.5
+        ]
+      },
+      "rays": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 0.3333333333333333,
+        "change_vs_portrait": -0.6666666666666666,
+        "change_ci95": [
+          -0.6666666666666666,
+          -0.6666666666666666
+        ]
+      },
+      "shuffled rays": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 0.3333333333333333,
+        "change_vs_portrait": -0.6666666666666666,
+        "change_ci95": [
+          -0.6666666666666666,
+          -0.6666666666666666
+        ]
+      },
+      "portrait-raw": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 1.0,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "portrait-rays": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 1.0,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "portrait-optical": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 1.0,
+        "change_vs_portrait": 0.0,
+        "change_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "optical": {
+        "photos": 1,
+        "decisions": 6,
+        "people": 1,
+        "accuracy": 0.5,
+        "change_vs_portrait": -0.5,
+        "change_ci95": [
+          -0.5,
+          -0.5
+        ]
+      }
+    }
+  },
+  "selection_by_person": {
+    "1": {
+      "development_people": [
+        "2",
+        "3"
+      ],
+      "shading_cutoff": 0.2993031442165375,
+      "portrait": 0.003,
+      "raw": 3.0,
+      "rays": 3.0,
+      "shuffled rays": 3.0,
+      "portrait-raw": 0.03,
+      "portrait-rays": 0.03,
+      "optical_weight": 0.0
+    },
+    "2": {
+      "development_people": [
+        "3",
+        "4"
+      ],
+      "shading_cutoff": 0.2903222441673279,
+      "portrait": 0.03,
+      "raw": 3.0,
+      "rays": 3.0,
+      "shuffled rays": 3.0,
+      "portrait-raw": 3.0,
+      "portrait-rays": 3.0,
+      "optical_weight": 0.0
+    },
+    "3": {
+      "development_people": [
+        "4",
+        "5"
+      ],
+      "shading_cutoff": 0.3164219856262207,
+      "portrait": 0.3,
+      "raw": 0.3,
+      "rays": 3.0,
+      "shuffled rays": 3.0,
+      "portrait-raw": 3.0,
+      "portrait-rays": 0.003,
+      "optical_weight": 0.0
+    },
+    "4": {
+      "development_people": [
+        "5",
+        "6"
+      ],
+      "shading_cutoff": 0.31089654564857483,
+      "portrait": 0.3,
+      "raw": 3.0,
+      "rays": 3.0,
+      "shuffled rays": 3.0,
+      "portrait-raw": 3.0,
+      "portrait-rays": 0.3,
+      "optical_weight": 0.0
+    },
+    "5": {
+      "development_people": [
+        "6",
+        "7"
+      ],
+      "shading_cutoff": 0.3128083348274231,
+      "portrait": 0.03,
+      "raw": 0.3,
+      "rays": 0.3,
+      "shuffled rays": 3.0,
+      "portrait-raw": 0.03,
+      "portrait-rays": 0.03,
+      "optical_weight": 0.0
+    },
+    "6": {
+      "development_people": [
+        "7",
+        "8"
+      ],
+      "shading_cutoff": 0.30610524117946625,
+      "portrait": 0.003,
+      "raw": 0.3,
+      "rays": 3.0,
+      "shuffled rays": 3.0,
+      "portrait-raw": 0.003,
+      "portrait-rays": 0.003,
+      "optical_weight": 0.0
+    },
+    "7": {
+      "development_people": [
+        "8",
+        "9"
+      ],
+      "shading_cutoff": 0.31161344051361084,
+      "portrait": 0.003,
+      "raw": 0.3,
+      "rays": 0.03,
+      "shuffled rays": 3.0,
+      "portrait-raw": 0.003,
+      "portrait-rays": 0.3,
+      "optical_weight": 0.0
+    },
+    "8": {
+      "development_people": [
+        "9",
+        "11"
+      ],
+      "shading_cutoff": 0.3518739491701126,
+      "portrait": 3.0,
+      "raw": 0.03,
+      "rays": 0.03,
+      "shuffled rays": 3.0,
+      "portrait-raw": 0.3,
+      "portrait-rays": 3.0,
+      "optical_weight": 0.0
+    },
+    "9": {
+      "development_people": [
+        "11",
+        "16"
+      ],
+      "shading_cutoff": 0.32668057084083557,
+      "portrait": 3.0,
+      "raw": 0.03,
+      "rays": 3.0,
+      "shuffled rays": 3.0,
+      "portrait-raw": 3.0,
+      "portrait-rays": 3.0,
+      "optical_weight": 0.0
+    },
+    "11": {
+      "development_people": [
+        "16",
+        "1"
+      ],
+      "shading_cutoff": 0.24378633499145508,
+      "portrait": 0.003,
+      "raw": 0.3,
+      "rays": 0.3,
+      "shuffled rays": 3.0,
+      "portrait-raw": 0.03,
+      "portrait-rays": 0.3,
+      "optical_weight": 0.0
+    },
+    "16": {
+      "development_people": [
+        "1",
+        "2"
+      ],
+      "shading_cutoff": 0.24173007905483246,
+      "portrait": 0.003,
+      "raw": 3.0,
+      "rays": 0.3,
+      "shuffled rays": 3.0,
+      "portrait-raw": 0.003,
+      "portrait-rays": 0.003,
+      "optical_weight": 0.0
+    }
+  }
+}

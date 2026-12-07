@@ -1,0 +1,568 @@
+{
+  "handoff_zip": "presentation-assets/reverse-cinematography-presentation-handoff.zip",
+  "handoff_root": "reverse-cinematography-presentation-handoff/",
+  "count": 74,
+  "images": [
+    {
+      "blob": "/_blob/02569012877d2413ca0783cc35ba8f43",
+      "handoff_path": "stills/vivre-sa-vie--primary/eyenerf/view-2-depth.png",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/038b221b5ea7fef905d1cf635d5c107e",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r4.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/077665a457e4b3a1b2c5dbb0ad429e35",
+      "handoff_path": "stills/come-and-see--primary/image-left-recovered.png",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/0821c3b7896dd7dc4480e5cd94bce0ba",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-come-and-see.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/08b693febdf837508d361cccd2516635",
+      "handoff_path": "stills/apocalypse-now--primary/image-left-recovered.png",
+      "used_in": [
+        "slides/ef-fits-3.html"
+      ]
+    },
+    {
+      "blob": "/_blob/0911f744f6c4611e55e81732df223474",
+      "handoff_path": "stills/apocalypse-now--primary/image-right-recovered.png",
+      "used_in": [
+        "slides/ef-fits-3.html"
+      ]
+    },
+    {
+      "blob": "/_blob/154f2a2af9b2163c523488acbca11940",
+      "handoff_path": null,
+      "used_in": [
+        "slides/gallery-1.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/1c724374b9ba3b8f5b0d6107813735eb",
+      "handoff_path": "stills/the-passion-of-joan-of-arc--primary/annotated-still.jpg",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/2317072c56b7e43c6fbfb068f22e41d4",
+      "handoff_path": null,
+      "used_in": [
+        "slides/gallery-2.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/26aa95dd59e826682f0cd4d07421c9c4",
+      "handoff_path": "stills/apocalypse-now--primary/project-stereo-depth.png",
+      "used_in": [
+        "slides/film-geometry.html"
+      ]
+    },
+    {
+      "blob": "/_blob/304b342d91f55f4809786d22a67a4193",
+      "handoff_path": "stills/persona--backup/eyenerf/view-2-rgb.png",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/306db0809640f6c1532feb5f2c444f61",
+      "handoff_path": "stills/vivre-sa-vie--primary/image-right-recovered.png",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/33eb938534f24db001df2a067ea6cfbd",
+      "handoff_path": null,
+      "used_in": [
+        "slides/eyenerf-sequence.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/3fdf1a90c5e269f78749fd97c5be87fe",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/431105e6fbb423466975bb20029e97ab",
+      "handoff_path": "stills/the-passion-of-joan-of-arc--primary/image-left-recovered.png",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/45f6966f8ffcf4299f56d7faff86cfec",
+      "handoff_path": "figures/capture-6-full.png",
+      "used_in": [
+        "slides/eyenerf-replay.html"
+      ]
+    },
+    {
+      "blob": "/_blob/49f69b5e412f46073492174bf12533f8",
+      "handoff_path": "stills/apocalypse-now--primary/eyenerf/view-2-rgb.png",
+      "used_in": [
+        "slides/ef-fits-3.html"
+      ]
+    },
+    {
+      "blob": "/_blob/4b08ab2583e66cad8eeb147ad05dcc23",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-apocalypse.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/50f28fa6d83dfad3fba4efd9cc065af3",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-come-and-see.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/516d307d2d08f9ee84e78283acc9114e",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-apocalypse.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/55ebe95d881ecb597101286044a7e905",
+      "handoff_path": null,
+      "used_in": [
+        "slides/photo-sunbeams.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/5a941a7fb349dd27a6b9a8647c1ec886",
+      "handoff_path": "stills/come-and-see--primary/eyenerf/view-2-depth.png",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/5ba7699455f6dca9ba5f92613bbca43d",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-system.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 1; copied from the 'Corneal Imaging System' paper-presentation deck"
+    },
+    {
+      "blob": "/_blob/5be05ac0ecb66fd14584c447d76f1b80",
+      "handoff_path": "stills/in-the-mood-for-love--primary/still.jpg",
+      "used_in": [
+        "slides/film-geometry.html"
+      ]
+    },
+    {
+      "blob": "/_blob/605e134257cf17454f8111f3e39d9dd2",
+      "handoff_path": "stills/come-and-see--primary/annotated-still.jpg",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/6151e29b3be3ca5fd2381f75aad3067d",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-come-and-see.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/63d111f512320a8bd41d1b535e658fd0",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-apocalypse.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/6b848b621ec1d6bb22ece16936e5fa54",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r5.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/6e9ff5a7691d2dd2fb2fee7a8b8a5e6d",
+      "handoff_path": "stills/in-the-mood-for-love--primary/direction-overlay.png",
+      "used_in": [
+        "slides/r5.html"
+      ]
+    },
+    {
+      "blob": "/_blob/6f1ab1754b678ddf5ac0a3ab33b35d39",
+      "handoff_path": "stills/come-and-see--primary/still.jpg",
+      "used_in": [
+        "slides/film-geometry.html"
+      ]
+    },
+    {
+      "blob": "/_blob/725142edf572ecca04454f413ba5196a",
+      "handoff_path": "stills/persona--backup/image-right-recovered.png",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/731c868c21df77af1afd18983cc84ed8",
+      "handoff_path": null,
+      "used_in": [
+        "slides/hook.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/767c13ac8226f08a864b0e9d2b8be887",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/76f541cb73a54c2cd5841423955a2e3e",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r2.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/7821348cf98e1dd8cc6c0d9cf03cda81",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-apocalypse.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/7cb96d8a9b434dfef4b013da76f057df",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-come-and-see.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/818be54639ae8a14caf521cbb9667218",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r3.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/833fcf2c2dac57d189afb95d0d81e318",
+      "handoff_path": "stills/persona--backup/image-left-recovered.png",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/88fd5d19b7a8901c84759aca71c1cda0",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r5.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/8a6d9a3a83deeaba09bc7616102efb21",
+      "handoff_path": "stills/vivre-sa-vie--primary/eyenerf/view-2-rgb.png",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/8c0ba80692c5348a0e2bc9914f0b4c83",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-come-and-see.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/9141c88ac788a5b57743f0e76da5d189",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r5.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/92af755efb229c6eef84b844f70dca27",
+      "handoff_path": "stills/apocalypse-now--primary/eyenerf/view-2-depth.png",
+      "used_in": [
+        "slides/ef-fits-3.html"
+      ]
+    },
+    {
+      "blob": "/_blob/9474c187b93e60ed3fa85d2079b19706",
+      "handoff_path": null,
+      "used_in": [
+        "slides/photo-caustics.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/970c579568e9057124a30afcd2132e85",
+      "handoff_path": "stills/the-passion-of-joan-of-arc--primary/image-right-recovered.png",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/9a781db6b89739720c5e2c2a28b11798",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-world.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 19; copied from the 'Corneal Imaging System' paper-presentation deck"
+    },
+    {
+      "blob": "/_blob/9c6e3131a47c42274fe297509f808194",
+      "handoff_path": "stills/come-and-see--primary/direction-overlay.png",
+      "used_in": [
+        "slides/film-come-and-see.html"
+      ]
+    },
+    {
+      "blob": "/_blob/9cb6fb7068b0c9785c09a7fa48981571",
+      "handoff_path": null,
+      "used_in": [
+        "slides/gallery-4.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/a08a5e227a13122d0544390c9e3c4a7d",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/a44cbda63ae20cca8852250975393618",
+      "handoff_path": "stills/apocalypse-now--primary/still.jpg",
+      "used_in": [
+        "slides/film-geometry.html"
+      ]
+    },
+    {
+      "blob": "/_blob/a8090f69cadfe5915dc574c976de4961",
+      "handoff_path": "stills/the-passion-of-joan-of-arc--primary/eyenerf/view-2-rgb.png",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/a86a78c1ab40c1963b8b2031ff7e976d",
+      "handoff_path": null,
+      "used_in": [
+        "slides/photo-thin-film.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/af1e492b50bea53e99c5b949a13a929a",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/afbbfdf0721d85b4b94145db11cd94f5",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-cornea.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 3; copied from the 'Corneal Imaging System' paper-presentation deck"
+    },
+    {
+      "blob": "/_blob/b12fb0637ff82ad5bea8683dd8e469ab",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r5.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/b2b4b83e2855e21d29680106ae730c68",
+      "handoff_path": "stills/in-the-mood-for-love--primary/project-stereo-depth.png",
+      "used_in": [
+        "slides/film-geometry.html"
+      ]
+    },
+    {
+      "blob": "/_blob/c72b07699581e0ca8b6e24f64dde0d0b",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-world.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 14; copied from the 'Corneal Imaging System' paper-presentation deck"
+    },
+    {
+      "blob": "/_blob/c74ff734badcbd65086f13bce1fea4a5",
+      "handoff_path": "stills/persona--backup/annotated-still.jpg",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/d009c249a6ed9c3a43ebb2ffb5bf41e1",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html",
+        "slides/r5.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/d59e3c94f0d97b204885e9c23de1895a",
+      "handoff_path": "stills/vivre-sa-vie--primary/image-left-recovered.png",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/d9696d5345479435305118f8e79b10f8",
+      "handoff_path": null,
+      "used_in": [
+        "slides/photo-catadioptric.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/d9d4b1602f3cf954e004e24d434cf33c",
+      "handoff_path": null,
+      "used_in": [
+        "slides/photo-catadioptric.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/dfa8c799799d87cf13c4b262be39a95b",
+      "handoff_path": null,
+      "used_in": [
+        "slides/gallery-3.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/e15d5ac3e417f9e5be6860b9d638e9bc",
+      "handoff_path": null,
+      "used_in": [
+        "slides/photo-interreflection.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/e1dbe062ec2a16125eaf5bb69212edc0",
+      "handoff_path": "stills/apocalypse-now--primary/annotated-still.jpg",
+      "used_in": [
+        "slides/ef-fits-3.html"
+      ]
+    },
+    {
+      "blob": "/_blob/e3da9179c9258138372ab71ba6e7904e",
+      "handoff_path": null,
+      "used_in": [
+        "slides/ci-world.html"
+      ],
+      "note": "Nishino & Nayar, Corneal Imaging System: Environment from Eyes, IJCV 2006, Fig. 17; copied from the 'Corneal Imaging System' paper-presentation deck"
+    },
+    {
+      "blob": "/_blob/e838e4efed2e6f0c7513bb74fae06e68",
+      "handoff_path": "stills/vivre-sa-vie--primary/annotated-still.jpg",
+      "used_in": [
+        "slides/ef-fits-1.html"
+      ]
+    },
+    {
+      "blob": "/_blob/ea2a05e2e3a821572a1fa7040d9cf956",
+      "handoff_path": "stills/come-and-see--primary/project-stereo-depth.png",
+      "used_in": [
+        "slides/film-geometry.html"
+      ]
+    },
+    {
+      "blob": "/_blob/eb7e88a47b7312026fd4b0e17bc84a49",
+      "handoff_path": "stills/come-and-see--primary/image-right-recovered.png",
+      "used_in": [
+        "slides/ef-fits-2.html"
+      ]
+    },
+    {
+      "blob": "/_blob/ec75c637034349bfb54efc2e1b72c43c",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-apocalypse.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/ee5aba7879004f5b659b41005eade61b",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/ee7ec230466514bed0f80e540b91811f",
+      "handoff_path": null,
+      "used_in": [
+        "slides/r1.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    },
+    {
+      "blob": "/_blob/f87c8de08e97cbdab3694ee794e6906b",
+      "handoff_path": "stills/apocalypse-now--primary/direction-overlay.png",
+      "used_in": [
+        "slides/film-apocalypse.html"
+      ]
+    },
+    {
+      "blob": "/_blob/fa0e85361ad8330413727eb9fb25ede3",
+      "handoff_path": null,
+      "used_in": [
+        "slides/film-inputs.html"
+      ],
+      "note": "not from the handoff zip (asset already in the deck before this edit)"
+    }
+  ]
+}

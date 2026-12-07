@@ -1,0 +1,7 @@
+{
+  "completed_fold_seed_suites": 0,
+  "planned_fold_seed_suites": 10,
+  "suites": {},
+  "primary_metric": "Both the key and fill localized within 15 degrees. Confidence threshold set on development null trials.",
+  "paired_gains": {}
+}

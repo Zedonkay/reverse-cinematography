@@ -1,0 +1,684 @@
+{
+  "fold": 3,
+  "known_lamps_per_eye_cap": 8,
+  "rows": 1314,
+  "removed_calibration_direction_rows": 468,
+  "per_eye": {
+    "040": [
+      {
+        "calibration_lamps": [
+          "000065.jpg",
+          "000121.jpg",
+          "000126.jpg",
+          "000047.jpg",
+          "000040.jpg",
+          "000123.jpg",
+          "000088.jpg",
+          "000107.jpg"
+        ],
+        "reserved_lamps": [
+          "000065.jpg",
+          "000121.jpg",
+          "000126.jpg",
+          "000047.jpg",
+          "000040.jpg",
+          "000123.jpg",
+          "000088.jpg",
+          "000107.jpg"
+        ],
+        "shared_pixels": 506,
+        "glint_error": {
+          "shared pose": [
+            29.45934292170645,
+            26.26727708970263,
+            20.116807094983567,
+            20.895720547325826,
+            26.294038852384894,
+            19.74379069009493,
+            17.94990039336337,
+            20.170075787674524,
+            22.849977518426105,
+            19.036583427833968,
+            19.417199140240193,
+            23.947704900826338,
+            22.99566615412693,
+            17.812137084775337,
+            14.42872871310815,
+            13.180296864797288,
+            13.929155760831936,
+            20.138296970742182,
+            10.691488801322578,
+            16.88354612607162,
+            12.058549364521168
+          ],
+          "personal pose": [
+            11.532195696502129,
+            8.616311951547052,
+            2.125235880228773,
+            2.615669753719593,
+            7.916687656504488,
+            2.687273484563745,
+            5.335907478329605,
+            6.304308811012504,
+            6.167586319519297,
+            1.682047761871367,
+            2.1089163448697343,
+            6.693570259774282,
+            7.846685362108585,
+            1.5493026714160738,
+            3.9441132699629153,
+            5.1684088025406485,
+            4.035038010875171,
+            4.732114261898568,
+            7.379968647002073,
+            2.1044130405771027,
+            6.4873078363133905
+          ]
+        }
+      },
+      {
+        "calibration_lamps": [
+          "000065.jpg",
+          "000128.jpg",
+          "000047.jpg",
+          "000123.jpg",
+          "000040.jpg",
+          "000088.jpg",
+          "000107.jpg",
+          "000066.jpg"
+        ],
+        "reserved_lamps": [
+          "000065.jpg",
+          "000128.jpg",
+          "000047.jpg",
+          "000123.jpg",
+          "000040.jpg",
+          "000088.jpg",
+          "000107.jpg",
+          "000066.jpg"
+        ],
+        "shared_pixels": 568,
+        "glint_error": {
+          "shared pose": [
+            13.370181593566796,
+            8.285210279800507,
+            9.753711544070372,
+            12.145408355153673,
+            12.396480478680967,
+            13.678707414486164,
+            12.882112292721983,
+            12.482593496610464,
+            17.283032499353382,
+            14.505656058434257,
+            8.4619351002821,
+            8.807518718162372,
+            20.170687160051894,
+            16.646336541359144,
+            13.743387010392672,
+            12.43367819582116,
+            9.82397472785787,
+            5.378193256219448,
+            18.511715155048016,
+            15.145805498587869,
+            18.48185095758029,
+            11.332486463604019
+          ],
+          "personal pose": [
+            11.576150504776185,
+            4.989296415291419,
+            1.1580112390887873,
+            6.986104105388544,
+            9.276376773252993,
+            3.2596986450657868,
+            2.4384986695711226,
+            3.3762890906557863,
+            10.069305285737885,
+            3.59888201923737,
+            0.8768481529990965,
+            5.665850047956018,
+            10.986035783448084,
+            4.429300073464211,
+            1.420968432671373,
+            4.472157280128983,
+            3.8268637523528017,
+            6.654293181302051,
+            7.252797644834598,
+            5.6942994149864905,
+            4.129286369637742,
+            5.284444077605307
+          ]
+        }
+      }
+    ],
+    "051": [
+      {
+        "calibration_lamps": [
+          "000065.jpg",
+          "000128.jpg",
+          "000121.jpg",
+          "000124.jpg",
+          "000040.jpg",
+          "000088.jpg",
+          "000104.jpg",
+          "000108.jpg"
+        ],
+        "reserved_lamps": [
+          "000065.jpg",
+          "000128.jpg",
+          "000121.jpg",
+          "000124.jpg",
+          "000040.jpg",
+          "000088.jpg",
+          "000104.jpg",
+          "000108.jpg"
+        ],
+        "shared_pixels": 444,
+        "glint_error": {
+          "shared pose": [
+            5.5715845893293885,
+            4.664676345269123,
+            7.68909292910939,
+            4.2802324879769635,
+            1.0446900905163565,
+            3.937295440794075,
+            11.926540634522281,
+            8.234870417360746,
+            8.023290996682393,
+            8.216880306624052,
+            5.9385105187583305,
+            4.523784360301506,
+            9.314964353733131,
+            10.023533878114533,
+            11.260129079758515,
+            9.11515892062905
+          ],
+          "personal pose": [
+            2.8226023333566217,
+            3.8781749544034394,
+            9.097157292798938,
+            1.9992477371632809,
+            0.43534377922259626,
+            4.998378059737994,
+            9.268475640213413,
+            3.116183938945444,
+            3.504137472433688,
+            5.402008236602807,
+            3.9458208972771436,
+            6.7144456071743015,
+            5.921803786530882,
+            5.759517965519254,
+            4.611126153812425,
+            4.315398065819579
+          ]
+        }
+      },
+      {
+        "calibration_lamps": [
+          "000065.jpg",
+          "000128.jpg",
+          "000121.jpg",
+          "000047.jpg",
+          "000124.jpg",
+          "000040.jpg",
+          "000088.jpg",
+          "000104.jpg"
+        ],
+        "reserved_lamps": [
+          "000065.jpg",
+          "000128.jpg",
+          "000121.jpg",
+          "000047.jpg",
+          "000124.jpg",
+          "000040.jpg",
+          "000088.jpg",
+          "000104.jpg"
+        ],
+        "shared_pixels": 566,
+        "glint_error": {
+          "shared pose": [
+            9.93906879172561,
+            13.675301500301813,
+            12.950272075451675,
+            4.988306878796335,
+            9.014087763962376,
+            10.343411859073235,
+            6.79269281080626,
+            12.12411079781519,
+            12.766170395834006,
+            14.889346469254965,
+            15.638338536497805,
+            14.41753152567081,
+            5.515924706634574,
+            14.59670712544772,
+            17.837968403450358,
+            18.707383213268933,
+            16.285638096307743
+          ],
+          "personal pose": [
+            3.9402103555436248,
+            5.991093320562565,
+            3.7775124400972873,
+            9.287873172949066,
+            3.413356175744857,
+            3.884699432080706,
+            2.5401298743390552,
+            8.705386662770247,
+            2.108194987301684,
+            3.2887586452266557,
+            5.494704960203884,
+            5.178520956332205,
+            4.403072814394631,
+            5.961610122392424,
+            6.712221268979655,
+            5.568551747710994,
+            5.887549850076033
+          ]
+        }
+      }
+    ]
+  },
+  "optical_diagnostic_with_known_key": {
+    "positive_trials": 876,
+    "common_support": 852,
+    "results": {
+      "same pixels, shared pose": {
+        "one exposure": {
+          "040": {
+            "0.06": {
+              "attempts": 100,
+              "correct": 4
+            },
+            "0.12": {
+              "attempts": 100,
+              "correct": 6
+            },
+            "0.25": {
+              "attempts": 100,
+              "correct": 9
+            },
+            "0.5": {
+              "attempts": 100,
+              "correct": 9
+            }
+          },
+          "051": {
+            "0.06": {
+              "attempts": 113,
+              "correct": 9
+            },
+            "0.12": {
+              "attempts": 113,
+              "correct": 29
+            },
+            "0.25": {
+              "attempts": 113,
+              "correct": 45
+            },
+            "0.5": {
+              "attempts": 113,
+              "correct": 51
+            }
+          }
+        },
+        "subtracted no-fill exposure": {
+          "040": {
+            "0.06": {
+              "attempts": 100,
+              "correct": 17
+            },
+            "0.12": {
+              "attempts": 100,
+              "correct": 17
+            },
+            "0.25": {
+              "attempts": 100,
+              "correct": 15
+            },
+            "0.5": {
+              "attempts": 100,
+              "correct": 15
+            }
+          },
+          "051": {
+            "0.06": {
+              "attempts": 113,
+              "correct": 50
+            },
+            "0.12": {
+              "attempts": 113,
+              "correct": 50
+            },
+            "0.25": {
+              "attempts": 113,
+              "correct": 50
+            },
+            "0.5": {
+              "attempts": 113,
+              "correct": 50
+            }
+          }
+        }
+      },
+      "same pixels, calibrated personal pose": {
+        "one exposure": {
+          "040": {
+            "0.06": {
+              "attempts": 100,
+              "correct": 19
+            },
+            "0.12": {
+              "attempts": 100,
+              "correct": 71
+            },
+            "0.25": {
+              "attempts": 100,
+              "correct": 81
+            },
+            "0.5": {
+              "attempts": 100,
+              "correct": 81
+            }
+          },
+          "051": {
+            "0.06": {
+              "attempts": 113,
+              "correct": 29
+            },
+            "0.12": {
+              "attempts": 113,
+              "correct": 64
+            },
+            "0.25": {
+              "attempts": 113,
+              "correct": 88
+            },
+            "0.5": {
+              "attempts": 113,
+              "correct": 88
+            }
+          }
+        },
+        "subtracted no-fill exposure": {
+          "040": {
+            "0.06": {
+              "attempts": 100,
+              "correct": 77
+            },
+            "0.12": {
+              "attempts": 100,
+              "correct": 78
+            },
+            "0.25": {
+              "attempts": 100,
+              "correct": 78
+            },
+            "0.5": {
+              "attempts": 100,
+              "correct": 79
+            }
+          },
+          "051": {
+            "0.06": {
+              "attempts": 113,
+              "correct": 87
+            },
+            "0.12": {
+              "attempts": 113,
+              "correct": 88
+            },
+            "0.25": {
+              "attempts": 113,
+              "correct": 88
+            },
+            "0.5": {
+              "attempts": 113,
+              "correct": 88
+            }
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "portrait-rays": {
+      "checkpoint_epoch": 22,
+      "original trained input": {
+        "false alarms": 0.1,
+        "joint sources": 0.08904109589041095,
+        "joint sources without presence gate": 0.16095890410958905,
+        "per_ratio": {
+          "0.06": 0.0821917808219178,
+          "0.12": 0.0867579908675799,
+          "0.25": 0.091324200913242,
+          "0.5": 0.0958904109589041
+        },
+        "per_optical_support": {
+          "in view": {
+            "trials": 852,
+            "joint_sources": 0.0903755868544601
+          },
+          "outside view": {
+            "trials": 24,
+            "joint_sources": 0.041666666666666664
+          }
+        },
+        "per_person_at_shared_cutoff": {
+          "040": {
+            "positive_trials": 420,
+            "no_fill_trials": 105,
+            "false_alarms": 0.2,
+            "joint_sources": 0.0761904761904762,
+            "joint_sources_without_presence_gate": 0.21904761904761905
+          },
+          "051": {
+            "positive_trials": 456,
+            "no_fill_trials": 114,
+            "false_alarms": 0.007894736842105282,
+            "joint_sources": 0.10087719298245613,
+            "joint_sources_without_presence_gate": 0.1074561403508772
+          }
+        },
+        "fixed_cutoff_joint": 0.07990867579908675,
+        "fixed_cutoff_false_alarms": 0.0821917808219178
+      },
+      "same pixels, shared pose": {
+        "false alarms": 0.1,
+        "joint sources": 0.1324200913242009,
+        "joint sources without presence gate": 0.18378995433789955,
+        "per_ratio": {
+          "0.06": 0.1278538812785388,
+          "0.12": 0.136986301369863,
+          "0.25": 0.1232876712328767,
+          "0.5": 0.1415525114155251
+        },
+        "per_optical_support": {
+          "in view": {
+            "trials": 852,
+            "joint_sources": 0.13262910798122066
+          },
+          "outside view": {
+            "trials": 24,
+            "joint_sources": 0.125
+          }
+        },
+        "per_person_at_shared_cutoff": {
+          "040": {
+            "positive_trials": 420,
+            "no_fill_trials": 105,
+            "false_alarms": 0.12380952380952381,
+            "joint_sources": 0.15714285714285714,
+            "joint_sources_without_presence_gate": 0.2571428571428571
+          },
+          "051": {
+            "positive_trials": 456,
+            "no_fill_trials": 114,
+            "false_alarms": 0.07807017543859651,
+            "joint_sources": 0.10964912280701754,
+            "joint_sources_without_presence_gate": 0.1162280701754386
+          }
+        },
+        "fixed_cutoff_joint": 0.09931506849315068,
+        "fixed_cutoff_false_alarms": 0.0091324200913242
+      },
+      "same pixels, calibrated personal pose": {
+        "false alarms": 0.1,
+        "joint sources": 0.30468036529680365,
+        "joint sources without presence gate": 0.3755707762557078,
+        "per_ratio": {
+          "0.06": 0.3059360730593607,
+          "0.12": 0.319634703196347,
+          "0.25": 0.31461187214611874,
+          "0.5": 0.2785388127853881
+        },
+        "per_optical_support": {
+          "in view": {
+            "trials": 852,
+            "joint_sources": 0.30974178403755864
+          },
+          "outside view": {
+            "trials": 24,
+            "joint_sources": 0.125
+          }
+        },
+        "per_person_at_shared_cutoff": {
+          "040": {
+            "positive_trials": 420,
+            "no_fill_trials": 105,
+            "false_alarms": 0.12380952380952381,
+            "joint_sources": 0.44023809523809526,
+            "joint_sources_without_presence_gate": 0.580952380952381
+          },
+          "051": {
+            "positive_trials": 456,
+            "no_fill_trials": 114,
+            "false_alarms": 0.07807017543859651,
+            "joint_sources": 0.17982456140350878,
+            "joint_sources_without_presence_gate": 0.18640350877192982
+          }
+        },
+        "fixed_cutoff_joint": 0.2705479452054795,
+        "fixed_cutoff_false_alarms": 0.0593607305936073
+      }
+    },
+    "rays": {
+      "checkpoint_epoch": 3,
+      "original trained input": {
+        "false alarms": 0.1,
+        "joint sources": 0.2831050228310502,
+        "joint sources without presence gate": 0.3230593607305936,
+        "per_ratio": {
+          "0.06": 0.2557077625570776,
+          "0.12": 0.2831050228310502,
+          "0.25": 0.3013698630136986,
+          "0.5": 0.2922374429223744
+        },
+        "per_optical_support": {
+          "in view": {
+            "trials": 852,
+            "joint_sources": 0.29107981220657275
+          },
+          "outside view": {
+            "trials": 24,
+            "joint_sources": 0.0
+          }
+        },
+        "per_person_at_shared_cutoff": {
+          "040": {
+            "positive_trials": 420,
+            "no_fill_trials": 105,
+            "false_alarms": 0.13333333333333333,
+            "joint_sources": 0.03333333333333333,
+            "joint_sources_without_presence_gate": 0.04523809523809524
+          },
+          "051": {
+            "positive_trials": 456,
+            "no_fill_trials": 114,
+            "false_alarms": 0.06929824561403511,
+            "joint_sources": 0.5131578947368421,
+            "joint_sources_without_presence_gate": 0.5789473684210527
+          }
+        },
+        "fixed_cutoff_joint": 0.2408675799086758,
+        "fixed_cutoff_false_alarms": 0.0502283105022831
+      },
+      "same pixels, shared pose": {
+        "false alarms": 0.1,
+        "joint sources": 0.3429794520547945,
+        "joint sources without presence gate": 0.3938356164383562,
+        "per_ratio": {
+          "0.06": 0.2237442922374429,
+          "0.12": 0.3901826484018265,
+          "0.25": 0.4018264840182648,
+          "0.5": 0.3561643835616438
+        },
+        "per_optical_support": {
+          "in view": {
+            "trials": 852,
+            "joint_sources": 0.35264084507042254
+          },
+          "outside view": {
+            "trials": 24,
+            "joint_sources": 0.0
+          }
+        },
+        "per_person_at_shared_cutoff": {
+          "040": {
+            "positive_trials": 420,
+            "no_fill_trials": 105,
+            "false_alarms": 0.07523809523809526,
+            "joint_sources": 0.19630952380952382,
+            "joint_sources_without_presence_gate": 0.22380952380952382
+          },
+          "051": {
+            "positive_trials": 456,
+            "no_fill_trials": 114,
+            "false_alarms": 0.12280701754385964,
+            "joint_sources": 0.4780701754385965,
+            "joint_sources_without_presence_gate": 0.5504385964912281
+          }
+        },
+        "fixed_cutoff_joint": 0.22031963470319635,
+        "fixed_cutoff_false_alarms": 0.0
+      },
+      "same pixels, calibrated personal pose": {
+        "false alarms": 0.09999999999999999,
+        "joint sources": 0.49748858447488586,
+        "joint sources without presence gate": 0.632420091324201,
+        "per_ratio": {
+          "0.06": 0.4928462709284627,
+          "0.12": 0.55220700152207,
+          "0.25": 0.5614916286149163,
+          "0.5": 0.3834094368340944
+        },
+        "per_optical_support": {
+          "in view": {
+            "trials": 852,
+            "joint_sources": 0.5115023474178404
+          },
+          "outside view": {
+            "trials": 24,
+            "joint_sources": 0.0
+          }
+        },
+        "per_person_at_shared_cutoff": {
+          "040": {
+            "positive_trials": 420,
+            "no_fill_trials": 105,
+            "false_alarms": 0.12380952380952381,
+            "joint_sources": 0.5354761904761904,
+            "joint_sources_without_presence_gate": 0.6190476190476191
+          },
+          "051": {
+            "positive_trials": 456,
+            "no_fill_trials": 114,
+            "false_alarms": 0.07807017543859651,
+            "joint_sources": 0.4625,
+            "joint_sources_without_presence_gate": 0.6447368421052632
+          }
+        },
+        "fixed_cutoff_joint": 0.2054794520547945,
+        "fixed_cutoff_false_alarms": 0.0
+      }
+    }
+  }
+}

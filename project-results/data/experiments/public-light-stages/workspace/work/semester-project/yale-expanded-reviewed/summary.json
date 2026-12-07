@@ -1,0 +1,234 @@
+{
+  "sha256": "d58a471c793b5a9ad249a6e5beba23c049be55ce21463a467c09e8df99657976",
+  "subjects": 38,
+  "frames": 2414,
+  "images_by_subject": {
+    "yaleB01": 64,
+    "yaleB02": 64,
+    "yaleB03": 64,
+    "yaleB04": 64,
+    "yaleB05": 64,
+    "yaleB06": 64,
+    "yaleB07": 64,
+    "yaleB08": 64,
+    "yaleB09": 64,
+    "yaleB10": 64,
+    "yaleB11": 60,
+    "yaleB12": 59,
+    "yaleB13": 60,
+    "yaleB15": 63,
+    "yaleB16": 62,
+    "yaleB17": 63,
+    "yaleB18": 63,
+    "yaleB19": 64,
+    "yaleB20": 64,
+    "yaleB21": 64,
+    "yaleB22": 64,
+    "yaleB23": 64,
+    "yaleB24": 64,
+    "yaleB25": 64,
+    "yaleB26": 64,
+    "yaleB27": 64,
+    "yaleB28": 64,
+    "yaleB29": 64,
+    "yaleB30": 64,
+    "yaleB31": 64,
+    "yaleB32": 64,
+    "yaleB33": 64,
+    "yaleB34": 64,
+    "yaleB35": 64,
+    "yaleB36": 64,
+    "yaleB37": 64,
+    "yaleB38": 64,
+    "yaleB39": 64
+  },
+  "qualified_anchors": 37,
+  "missing_anchors": [
+    "yaleB13"
+  ],
+  "manually_rescued_anchors": [
+    "yaleB04",
+    "yaleB06",
+    "yaleB08",
+    "yaleB15",
+    "yaleB18",
+    "yaleB23",
+    "yaleB30",
+    "yaleB33",
+    "yaleB34"
+  ],
+  "development_subjects": [
+    "yaleB01",
+    "yaleB02",
+    "yaleB05",
+    "yaleB07"
+  ],
+  "linear_gain_deg": 73.76686218892493,
+  "mediapipe": "0.10.21",
+  "candidate_coverage_by_lamp_eccentricity": {
+    "0\u201330": {
+      "attempts": 1182,
+      "traced_candidates": 1182
+    },
+    "30\u201360": {
+      "attempts": 790,
+      "traced_candidates": 782
+    },
+    "60\u201390": {
+      "attempts": 1176,
+      "traced_candidates": 758
+    },
+    "90\u2013181": {
+      "attempts": 978,
+      "traced_candidates": 370
+    }
+  },
+  "central_sweep": {
+    "n_subjects": 33,
+    "n_pairs": 960,
+    "per_subject": {
+      "yaleB03": {
+        "cornea": 12.718016140940298,
+        "linear": 12.01139770176687
+      },
+      "yaleB04": {
+        "cornea": 15.414581014353818,
+        "linear": 14.10437439552613
+      },
+      "yaleB06": {
+        "cornea": 11.148427563349854,
+        "linear": 12.559488013477395
+      },
+      "yaleB08": {
+        "cornea": 7.935293745252999,
+        "linear": 11.289230810722529
+      },
+      "yaleB09": {
+        "cornea": 4.81147560674766,
+        "linear": 7.3947409153616235
+      },
+      "yaleB10": {
+        "cornea": 5.026746512669487,
+        "linear": 9.986306690680678
+      },
+      "yaleB11": {
+        "cornea": 13.461167371199828,
+        "linear": 15.819115432056128
+      },
+      "yaleB12": {
+        "cornea": 12.743142372696418,
+        "linear": 11.69944120750662
+      },
+      "yaleB15": {
+        "cornea": 7.280973424318589,
+        "linear": 8.734371324017811
+      },
+      "yaleB16": {
+        "cornea": 5.698581272783272,
+        "linear": 4.013705071129326
+      },
+      "yaleB17": {
+        "cornea": 15.379066973719729,
+        "linear": 15.069355191391246
+      },
+      "yaleB18": {
+        "cornea": 10.088510079563818,
+        "linear": 14.24237453767816
+      },
+      "yaleB19": {
+        "cornea": 12.218176638913588,
+        "linear": 13.24217742174649
+      },
+      "yaleB20": {
+        "cornea": 5.197980935502102,
+        "linear": 7.692004142472648
+      },
+      "yaleB21": {
+        "cornea": 10.131403754084314,
+        "linear": 11.369186744616693
+      },
+      "yaleB22": {
+        "cornea": 7.5054815972880675,
+        "linear": 9.082513351296456
+      },
+      "yaleB23": {
+        "cornea": 8.247644911552806,
+        "linear": 9.66989212909549
+      },
+      "yaleB24": {
+        "cornea": 9.504535534881203,
+        "linear": 12.238535500660657
+      },
+      "yaleB25": {
+        "cornea": 7.268630749517463,
+        "linear": 7.403086798124647
+      },
+      "yaleB26": {
+        "cornea": 11.855704636062072,
+        "linear": 14.049308307826617
+      },
+      "yaleB27": {
+        "cornea": 12.382925865080523,
+        "linear": 11.871277903388568
+      },
+      "yaleB28": {
+        "cornea": 10.949355862546753,
+        "linear": 11.584802828259845
+      },
+      "yaleB29": {
+        "cornea": 11.415534957007761,
+        "linear": 11.863175476985363
+      },
+      "yaleB30": {
+        "cornea": 12.868647417750486,
+        "linear": 10.363327781889218
+      },
+      "yaleB31": {
+        "cornea": 3.762528093524617,
+        "linear": 6.664305801826249
+      },
+      "yaleB32": {
+        "cornea": 11.527390438900127,
+        "linear": 10.281755964304626
+      },
+      "yaleB33": {
+        "cornea": 1.6958491097139046,
+        "linear": 3.669729708938277
+      },
+      "yaleB34": {
+        "cornea": 6.215642295937073,
+        "linear": 9.76726761864693
+      },
+      "yaleB35": {
+        "cornea": 4.079294097187056,
+        "linear": 3.979693064893814
+      },
+      "yaleB36": {
+        "cornea": 8.823216241294215,
+        "linear": 8.561552204631363
+      },
+      "yaleB37": {
+        "cornea": 17.390689036899516,
+        "linear": 15.980476976935869
+      },
+      "yaleB38": {
+        "cornea": 30.291514249711774,
+        "linear": 27.60079485868167
+      },
+      "yaleB39": {
+        "cornea": 30.371724675940094,
+        "linear": 28.505503821900806
+      }
+    },
+    "median_paired_delta_deg": -1.0240007828329016,
+    "paired_bootstrap_95_percent_deg": [
+      -1.577031754008388,
+      0.261664036662852
+    ],
+    "people_with_lower_corneal_error": 20,
+    "subject_medians": {
+      "linear": 11.369186744616693,
+      "cornea": 10.131403754084314
+    }
+  }
+}

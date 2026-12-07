@@ -1,0 +1,22 @@
+{
+  "test_scenes": 8192,
+  "test": {
+    "left_only": {
+      "psnr_db": 13.467771127820015,
+      "support": 1.0
+    },
+    "two_view_average": {
+      "psnr_db": 13.971833005547523,
+      "support": 1.0
+    },
+    "fixed_one_meter": {
+      "psnr_db": 14.068642608821392,
+      "support": 1.0
+    },
+    "reference_depth_warp": {
+      "psnr_db": 14.132919542491436,
+      "support": 1.0
+    }
+  },
+  "reference_depth_warp": "Uses withheld true depth only for this diagnostic."
+}

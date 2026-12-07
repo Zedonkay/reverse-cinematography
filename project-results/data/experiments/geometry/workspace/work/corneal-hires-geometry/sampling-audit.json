@@ -1,0 +1,18 @@
+{
+  "fov_deg": 69.90085100596043,
+  "definition": "Ideal true-calibration ray centres on the virtual stereo chart",
+  "grids": {
+    "224": {
+      "median_native_samples_in_fov": 6707.5,
+      "median_distinct_bin_capacity_fraction": 1.0
+    },
+    "336": {
+      "median_native_samples_in_fov": 6707.5,
+      "median_distinct_bin_capacity_fraction": 1.0
+    },
+    "448": {
+      "median_native_samples_in_fov": 6707.5,
+      "median_distinct_bin_capacity_fraction": 1.0
+    }
+  }
+}

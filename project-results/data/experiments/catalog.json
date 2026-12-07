@@ -1,0 +1,998 @@
+[
+  {
+    "study": "calibration",
+    "source": "work/semester-project/native-cornea/pose-calibration.json",
+    "file": "data/experiments/calibration/workspace/work/semester-project/native-cornea/pose-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/semester-project/native-cornea/polar-sam-aperture.json",
+    "file": "data/experiments/calibration/workspace/work/semester-project/native-cornea/polar-sam-aperture.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/semester-project/native-cornea/polar-resolution.json",
+    "file": "data/experiments/calibration/workspace/work/semester-project/native-cornea/polar-resolution.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/semester-project/calibration-audit-replay/report.json",
+    "file": "data/experiments/calibration/workspace/work/semester-project/calibration-audit-replay/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/semester-project/calibration-audit-replay/focal-sensitivity.json",
+    "file": "data/experiments/calibration/workspace/work/semester-project/calibration-audit-replay/focal-sensitivity.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/semester-project/calibration-audit-replay/pixel-sensitivity.json",
+    "file": "data/experiments/calibration/workspace/work/semester-project/calibration-audit-replay/pixel-sensitivity.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/semester-project/calibration-radial-operator/matched-comparison.json",
+    "file": "data/experiments/calibration/workspace/work/semester-project/calibration-radial-operator/matched-comparison.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/corneal-paper-scale/eyenerf/native-resolution.json",
+    "file": "data/experiments/calibration/workspace/work/corneal-paper-scale/eyenerf/native-resolution.json",
+    "status": "archived"
+  },
+  {
+    "study": "calibration",
+    "source": "work/faceolat/laval-projection-qualification.json",
+    "file": "data/experiments/calibration/workspace/work/faceolat/laval-projection-qualification.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-study/dataset/protocol.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-study/dataset/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-study/physics-baselines.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-study/physics-baselines.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-study/paper-epipolar-baseline.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-study/paper-epipolar-baseline.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-study/calibrated-depth-gate.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-study/calibrated-depth-gate.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-study/novelview-limits.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-study/novelview-limits.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-study/runs/seed-0-batch-256/protocol.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-study/runs/seed-0-batch-256/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-study/runs/seed-0-batch-256/history.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-study/runs/seed-0-batch-256/history.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-geometry-smoke/runs/seed-0-batch-32/test-report.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-geometry-smoke/runs/seed-0-batch-32/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-hires-geometry/runs/left/protocol.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-hires-geometry/runs/left/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-hires-geometry/runs/left/history.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-hires-geometry/runs/left/history.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-hires-geometry/sampling-audit.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-hires-geometry/sampling-audit.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-depth-ambiguity/dataset/protocol.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-depth-ambiguity/dataset/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-depth-ambiguity/physics-depth-order.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-depth-ambiguity/physics-depth-order.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-stereo-study/stereo-ablation.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-stereo-study/stereo-ablation.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-stereo-study/runs/fold-1/seed-0/protocol.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-stereo-study/runs/fold-1/seed-0/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "geometry",
+    "source": "work/corneal-stereo-study/runs/fold-1/seed-0/history.json",
+    "file": "data/experiments/geometry/workspace/work/corneal-stereo-study/runs/fold-1/seed-0/history.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-sweep/joint-recovery.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-sweep/joint-recovery.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-sweep/matched-false-alarms.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-sweep/matched-false-alarms.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-sweep/paired-effects.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-sweep/paired-effects.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-sweep/protocol.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-sweep/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-sweep/report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-sweep/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-sweep/test-trials.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-sweep/test-trials.json.gz",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-sweep/width-calibration.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-sweep/width-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/budget-audit.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/budget-audit.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/cornea-only-paired-test.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/cornea-only-paired-test.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/cornea-only-registration-diagnostics.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/cornea-only-registration-diagnostics.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/cornea-only-transfer-diagnostics.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/cornea-only-transfer-diagnostics.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/held-out-optical-difference.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/held-out-optical-difference.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/paired-test.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/paired-test.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/test-local-fill-ablation.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/test-local-fill-ablation.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/test-no-fill-ablation.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/test-no-fill-ablation.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/validation-directional-ablation.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/validation-directional-ablation.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/validation-no-fill-ablation-epoch3.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/validation-no-fill-ablation-epoch3.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/validation-no-fill-ablation.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/validation-no-fill-ablation.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/validation-optical-difference.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/validation-optical-difference.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/runs/fold-1/seed-0/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/runs/fold-1/seed-0/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/runs/fold-2/seed-0/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/runs/fold-2/seed-0/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/runs/fold-3/seed-0/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/runs/fold-3/seed-0/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/fill-distillation/fold-1/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/fill-distillation/fold-1/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/fill-distillation/fold-2/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/fill-distillation/fold-2/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/fill-distillation/fold-3/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/fill-distillation/fold-3/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/fill-distillation/fold-4/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/fill-distillation/fold-4/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-source-scale/fill-distillation/fold-5/test-report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-source-scale/fill-distillation/fold-5/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/cornea-only.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/cornea-only.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/layout-physics-fusion.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/layout-physics-fusion.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/layout-resolution.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/layout-resolution.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/measured-panorama-ranking.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/measured-panorama-ranking.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/model-calibration.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/model-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/optical-calibration.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/optical-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/optical-observability.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/optical-observability.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/polar-4k-resolution.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/polar-4k-resolution.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/reliability-gate.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/reliability-gate.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/retrained-calibration.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/retrained-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/weak-fill-seed-0.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/weak-fill-seed-0.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/eye-calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/eye-calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/fixed-budgets.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/fixed-budgets.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/local-fill-interventions.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/local-fill-interventions.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/optical-calibration-4.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/optical-calibration-4.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/optical-calibration-8.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/optical-calibration-8.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/personal-calibration.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/personal-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-1/seed-0/registration-stress.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-1/seed-0/registration-stress.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/eye-calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/eye-calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/fixed-budgets.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/fixed-budgets.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/local-fill-interventions.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/local-fill-interventions.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/optical-calibration-4.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/optical-calibration-4.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/optical-calibration-8.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/optical-calibration-8.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/personal-calibration.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/personal-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-2/seed-0/registration-stress.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-2/seed-0/registration-stress.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/eye-calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/eye-calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/fixed-budgets.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/fixed-budgets.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/local-fill-interventions.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/local-fill-interventions.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/optical-calibration-4.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/optical-calibration-4.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/optical-calibration-8.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/optical-calibration-8.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/personal-calibration.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/personal-calibration.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-3/seed-0/registration-stress.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-3/seed-0/registration-stress.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-4/seed-0/eye-calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-4/seed-0/eye-calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-4/seed-0/optical-calibration-4.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-4/seed-0/optical-calibration-4.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-4/seed-0/optical-calibration-8.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-4/seed-0/optical-calibration-8.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-5/seed-0/eye-calibration-thresholds.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-5/seed-0/eye-calibration-thresholds.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-5/seed-0/optical-calibration-4.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-5/seed-0/optical-calibration-4.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/reports/fold-5/seed-0/optical-calibration-8.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/reports/fold-5/seed-0/optical-calibration-8.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/eye-tasks/summary.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/eye-tasks/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/eye-tasks/fold-1/results.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/eye-tasks/fold-1/results.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/eye-tasks/fold-2/results.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/eye-tasks/fold-2/results.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/eye-tasks/fold-3/results.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/eye-tasks/fold-3/results.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/eye-tasks/fold-4/results.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/eye-tasks/fold-4/results.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/eye-tasks/fold-5/results.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/eye-tasks/fold-5/results.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/gros/report.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/gros/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/corneal-paper-scale/gros/binocular-matched.json",
+    "file": "data/experiments/sources/workspace/work/corneal-paper-scale/gros/binocular-matched.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "work/gros-lighting/report.json",
+    "file": "data/experiments/sources/workspace/work/gros-lighting/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-localized-source-full/summary.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-localized-source-full/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-localized-source/summary.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-localized-source/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-cornea-tasks/study/summary.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-cornea-tasks/study/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-paper-scale/runs/report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-paper-scale/runs/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-appearance/dark/summary.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-appearance/dark/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-appearance/grayscale/summary.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-appearance/grayscale/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-appearance/optical-report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-appearance/optical-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-lighting-ambiguity/calibration/report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-lighting-ambiguity/calibration/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-lighting-ambiguity/expanded/runs/report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-lighting-ambiguity/expanded/runs/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-lighting-ambiguity/measured/report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-lighting-ambiguity/measured/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-lighting-ambiguity/outdoor-native/evaluation/report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-lighting-ambiguity/outdoor-native/evaluation/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-lighting-ambiguity/physics/report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-lighting-ambiguity/physics/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-lighting-ambiguity/runs/report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-lighting-ambiguity/runs/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "sources",
+    "source": "reverse-cinematography-lighting-ambiguity/expanded/runs/native-outdoor-report.json",
+    "file": "data/experiments/sources/datasets/reverse-cinematography-lighting-ambiguity/expanded/runs/native-outdoor-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/yale-expanded/summary.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/yale-expanded/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/yale-expanded-reviewed/summary.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/yale-expanded-reviewed/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/usc-olat/full-grid/summary.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/usc-olat/full-grid/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/polar-audited/report/summary.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/polar-audited/report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/polar-ray-training/take-screen.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/polar-ray-training/take-screen.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/calibration-audit/report.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/calibration-audit/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/polar-runs/study/test-report.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/polar-runs/study/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "public-light-stages",
+    "source": "work/semester-project/polar-runs/study-held-out-lights/test-report.json",
+    "file": "data/experiments/public-light-stages/workspace/work/semester-project/polar-runs/study-held-out-lights/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-lighting-joint/runs/fold-1/seed-0/history.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-lighting-joint/runs/fold-1/seed-0/history.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-lighting-joint/runs/fold-1/seed-0/protocol.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-lighting-joint/runs/fold-1/seed-0/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-lighting-vit/runs/seed-0/paired-report.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-lighting-vit/runs/seed-0/paired-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-lighting-vit/runs/seed-0/test-report.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-lighting-vit/runs/seed-0/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-lighting-vit/runs/seed-0/protocol.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-lighting-vit/runs/seed-0/protocol.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-hires-lightmatch/held-out-comparison.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-hires-lightmatch/held-out-comparison.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-hires-lightmatch/sampling-audit.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-hires-lightmatch/sampling-audit.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/corneal-transfer-study/report.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/corneal-transfer-study/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/lightmatch-calibration/benchmark.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/lightmatch-calibration/benchmark.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/lightmatch-calibration/evaluation-revision.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/lightmatch-calibration/evaluation-revision.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/lightmatch-calibration/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/lightmatch-calibration/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/polar-dinov3-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/polar-dinov3-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/polar-dinov3-scale-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/polar-dinov3-scale-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/yale-dinov3-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/yale-dinov3-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/yale-dinov3-scale-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/yale-dinov3-scale-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/polar-ray-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/polar-ray-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/yale-ray-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/yale-ray-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/polar-synthetic-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/polar-synthetic-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/yale-synthetic-report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/yale-synthetic-report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/dinov3-eye-representation-controls.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/dinov3-eye-representation-controls.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/dinov3-composite-transfer-summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/dinov3-composite-transfer-summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/light-your-face/dinov3-full-results.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/light-your-face/dinov3-full-results.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/full-scale/report/edited-validation.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/full-scale/report/edited-validation.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/full-scale/report/summary.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/full-scale/report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "prior-lighting-and-transfer",
+    "source": "work/semester-project/full-scale/ambient/report.json",
+    "file": "data/experiments/prior-lighting-and-transfer/workspace/work/semester-project/full-scale/ambient/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/semester-project/cornea-ablation/summary.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/semester-project/cornea-ablation/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/semester-project/split-cornea-observability.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/semester-project/split-cornea-observability.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/semester-project/split-glint-fusion/summary.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/semester-project/split-glint-fusion/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/semester-project/split-glint-fusion-replay/summary.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/semester-project/split-glint-fusion-replay/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/real-data-pilot/measured/summary.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/real-data-pilot/measured/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/real-data-pilot/split-only-experiment/outdoor/summary.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/real-data-pilot/split-only-experiment/outdoor/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/real-data-pilot/split-only-experiment/report/summary.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/real-data-pilot/split-only-experiment/report/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "work/real-data-pilot/results/eye-summary.json",
+    "file": "data/experiments/split-real-scenes/workspace/work/real-data-pilot/results/eye-summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "reverse-cinematography-laval-study/native/report.json",
+    "file": "data/experiments/split-real-scenes/datasets/reverse-cinematography-laval-study/native/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "split-real-scenes",
+    "source": "reverse-cinematography-laval-study/faces-audit/report.json",
+    "file": "data/experiments/split-real-scenes/datasets/reverse-cinematography-laval-study/faces-audit/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "auxiliary-and-implementation",
+    "source": "work/gpu-smoke/summary.json",
+    "file": "data/experiments/auxiliary-and-implementation/workspace/work/gpu-smoke/summary.json",
+    "status": "archived"
+  },
+  {
+    "study": "auxiliary-and-implementation",
+    "source": "work/gpu-smoke/training/val-report.json",
+    "file": "data/experiments/auxiliary-and-implementation/workspace/work/gpu-smoke/training/val-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "auxiliary-and-implementation",
+    "source": "work/gpu-smoke/training/test-report.json",
+    "file": "data/experiments/auxiliary-and-implementation/workspace/work/gpu-smoke/training/test-report.json",
+    "status": "archived"
+  },
+  {
+    "study": "auxiliary-and-implementation",
+    "source": "work/semester-project/native-cornea/reflection-view/report.json",
+    "file": "data/experiments/auxiliary-and-implementation/workspace/work/semester-project/native-cornea/reflection-view/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "auxiliary-and-implementation",
+    "source": "work/semester-project/native-cornea/reflection-view-full/report.json",
+    "file": "data/experiments/auxiliary-and-implementation/workspace/work/semester-project/native-cornea/reflection-view-full/report.json",
+    "status": "archived"
+  },
+  {
+    "study": "auxiliary-and-implementation",
+    "source": "reverse-cinematography-controlled-20261123/film/maps/metrics.json",
+    "file": "data/experiments/auxiliary-and-implementation/datasets/reverse-cinematography-controlled-20261123/film/maps/metrics.json",
+    "status": "archived"
+  },
+  {
+    "study": "auxiliary-and-implementation",
+    "source": "GazeFollow test report (summary)",
+    "file": "data/experiments/auxiliary-and-implementation/gazefollow-metrics.json",
+    "status": "archived"
+  }
+]

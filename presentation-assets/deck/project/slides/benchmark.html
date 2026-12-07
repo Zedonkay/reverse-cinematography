@@ -1,0 +1,30 @@
+<section id="benchmark" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Results · three inputs, two regimes</p>
+<h2>Frozen fusion leads on direction; HDR splits</h2>
+</div>
+<div style="display:flex; flex-direction:column; gap:0;">
+<div style="display:flex; padding-bottom:10px;">
+<p class="small" style="width:34%;"></p>
+<p class="small" style="width:33%; text-align:center; font-weight:600; color:#131C26; border-bottom:2px solid #131C26; padding-bottom:6px;">Frozen DINOv3 ViT-B/16</p>
+<p class="small" style="width:33%; text-align:center; font-weight:600; color:#2E6DB4; border-bottom:2px solid #2E6DB4; padding-bottom:6px;">Standalone DeiT-Ti/16</p>
+</div>
+<table class="in" style="--i:0; width:1664px; font-size:26px; color:#3D4652; font-family:'Inter', Arial, sans-serif;">
+<tr><th style="width:34%; text-align:left;">Test · statistic</th><th style="width:11%; text-align:right;">Portrait</th><th style="width:11%; text-align:right;">Eyes</th><th style="width:11%; text-align:right;">Fusion</th><th style="width:11%; text-align:right;">Portrait</th><th style="width:11%; text-align:right;">Eyes</th><th style="width:11%; text-align:right;">Fusion</th></tr>
+<tr><td>Measured lamp · <b>median</b> (°)</td><td style="text-align:right;">13.34</td><td style="text-align:right;">18.75</td><td style="text-align:right; color:#2E6DB4;">9.48</td><td style="text-align:right; color:#2E6DB4;">14.19</td><td style="text-align:right;">24.24</td><td style="text-align:right;">15.06</td></tr>
+<tr><td>Mixed lighting · <b>median</b> (°)</td><td style="text-align:right;">17.23</td><td style="text-align:right;">31.25</td><td style="text-align:right; color:#2E6DB4;">14.99</td><td style="text-align:right; color:#2E6DB4;">17.40</td><td style="text-align:right;">44.57</td><td style="text-align:right;">19.92</td></tr>
+<tr style="background:#E8E3D8;"><td>Matched direction · <b>mean</b> (°)</td><td style="text-align:right;">47.71</td><td style="text-align:right;">45.14</td><td style="text-align:right; color:#2E6DB4;">44.59</td><td style="text-align:right;">49.46</td><td style="text-align:right;">48.42</td><td style="text-align:right; color:#2E6DB4;">46.21</td></tr>
+<tr style="background:#E8E3D8;"><td>HDR peak · <b>mean</b> (°)</td><td style="text-align:right;">44.13</td><td style="text-align:right;">55.87</td><td style="text-align:right; color:#2E6DB4;">42.16</td><td style="text-align:right;">48.11</td><td style="text-align:right;">52.70</td><td style="text-align:right; color:#2E6DB4;">43.51</td></tr>
+<tr style="background:#E8E3D8;"><td>HDR map log-RGB MAE · <b>mean</b></td><td style="text-align:right;">0.5793</td><td style="text-align:right;">0.5733</td><td style="text-align:right; color:#2E6DB4;">0.5720</td><td style="text-align:right; color:#2E6DB4;">0.5585</td><td style="text-align:right;">0.5997</td><td style="text-align:right;">0.5924</td></tr>
+<tr style="background:#E8E3D8;"><td>Relighting probe log MAE · <b>mean</b></td><td style="text-align:right; color:#2E6DB4;">0.4733</td><td style="text-align:right;">0.5681</td><td style="text-align:right;">0.4848</td><td style="text-align:right;">0.4969</td><td style="text-align:right;">0.6135</td><td style="text-align:right; color:#2E6DB4;">0.4815</td></tr>
+<tr><td>BecomingLit transfer · <b>mean</b> (°)</td><td style="text-align:right; color:#2E6DB4;">18.31</td><td style="text-align:right;">42.44</td><td style="text-align:right;">22.11</td><td style="text-align:right; color:#2E6DB4;">37.26</td><td style="text-align:right;">78.76</td><td style="text-align:right;">39.08</td></tr>
+</table>
+</div>
+<div class="in" style="--i:1; display:grid; grid-template-columns:1fr 1fr 1fr; gap:40px;">
+<p class="small"><b>Rows 1–2:</b> expanded FaceOLAT, primary camera, pooled <b>medians</b>.</p>
+<p class="small"><b>Shaded rows:</b> pooled <b>means</b> on the same 7,118 matched FaceOLAT–Laval exposures.</p>
+<p class="small"><b>BecomingLit:</b> person-weighted <b>mean</b>, 5 people, 20 exposures, no refitting. Lower is better; <span class="hl">blue</span> = lowest in its regime.</p>
+</div>
+<p class="source">Source: final report Table 2 (tab:three-inputs), main @ 7a8ee54, project-results/report/generated/three-inputs.tex</p>
+<aside>[12:20–13:35 · 1 min 15 s] Read columns in groups: left three are the frozen DINOv3 regime, right three the standalone DeiT-Ti regime, each always portrait / eyes / fusion. Compare within a regime, not across. Measured single lamp, expanded cohort, primary camera, pooled medians: frozen 13.34 / 18.75 / 9.48°, standalone 14.19 / 24.24 / 15.06°. So eyes alone are worse than the portrait in both regimes, and fusion is the clear winner only when the encoder is frozen. Mixed lighting, same cohort and camera, medians: frozen 17.23 / 31.25 / 14.99°, standalone 17.40 / 44.57 / 19.92°. Then the matched block, these are means, not medians, on exactly the same 7,118 FaceOLAT–Laval exposures for every arm: direction 47.71 / 45.14 / 44.59° frozen and 49.46 / 48.42 / 46.21° standalone. Here eyes only already beats the portrait and fusion is lowest in both regimes. Warn: ~45° is the brightest direction in a full HDR environment, a much harder target; don’t compare it with 9.48°. HDR peak decoded from the dense output: 44.13 / 55.87 / 42.16° and 48.11 / 52.70 / 43.51°. Map log-RGB MAE: 0.5793 / 0.5733 / 0.5720 and 0.5585 / 0.5997 / 0.5924. Relighting probe log MAE: 0.4733 / 0.5681 / 0.4848 and 0.4969 / 0.6135 / 0.4815. Peak, map and probe rank the inputs differently, so report each separately. BecomingLit (expanded models, five people, 20 exposures, person-weighted means, no fitting on BecomingLit): 18.31 / 42.44 / 22.11° frozen and 37.26 / 78.76 / 39.08° standalone; the frozen gain did not transfer. Paired gains and intervals come on the next slides. Source: report Table 2, three-inputs.tex on main. Transition: “Start with the clearest row: one measured lamp.”</aside>
+</section>

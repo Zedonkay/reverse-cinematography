@@ -1,0 +1,20 @@
+{
+  "shared": 326,
+  "methods": {
+    "ellseg": {
+      "crop": 15.01927741822465,
+      "crop_rotation": 12.571584482691131,
+      "limbus": 26.78064261321774,
+      "limbus_rotation": 9.56297178706254,
+      "limbus_rotation_with_known_light_eye_fit": 5.931328957300693
+    },
+    "radial_operator": {
+      "crop": 15.01927741822465,
+      "crop_rotation": 12.571584482691131,
+      "limbus": 32.69111104743823,
+      "limbus_rotation": 33.23606424482354,
+      "limbus_rotation_with_known_light_eye_fit": 12.761300429067973
+    }
+  },
+  "median_absolute_tilt_change_deg": 6.514978275274365
+}

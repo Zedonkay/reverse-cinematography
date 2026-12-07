@@ -1,0 +1,18 @@
+{
+  "code": "be040015d0a2f421138acc2936356216d8c1762c90269f23646df4f2450ffbcc",
+  "data": "27156f23e2d7f0eca3b79aa3a9ea0a1b9c4af17bb3b5c6f874f412cb037183be",
+  "modes": [
+    "left",
+    "independent",
+    "simple",
+    "epipolar",
+    "all"
+  ],
+  "epochs": 48,
+  "effective_batch": 256,
+  "microbatch": 16,
+  "optimizer_updates_per_model": 12288,
+  "seed": 0,
+  "steps_per_update": 16,
+  "train_scenes": 65536
+}

@@ -4,6 +4,8 @@
 
 Directions point from the subject to the light. Positive x is image right, positive y is up, and positive z faces the camera. A rectified OpenCV camera vector converts by multiplying its components by `[1, -1, -1]`. A rig position requires subtraction of the subject position before rotation to camera axes. Preserve any known image rotation as part of calibration. Rectify distortion upstream if material, then supply intrinsics and eye boxes in the oriented native image. Keep frames unmirrored. Calibrate once on left, right, and high development captures with known lights.
 
+The [native-resolution calibration audit](CORNEAL_CALIBRATION.md) records which releases supply usable matrices, the shared and per-person calibration comparisons, and how to export original RGB samples as reflected rays before building a learning input.
+
 All scores use one 32 × 64 grid. Rows run from +90° to −90° elevation and columns from −90° to +90° azimuth. Integrated RGB incident energy is divided by the receiving cell's solid angle to produce reference radiance. The same calibrated weights scale dark-corrected, color-corrected basis images. Apply the scene exposure and tone curve to the finished composite. Avoid rotations of registered HDR maps using labels or expected peaks from individual test images.
 
 ## Select one take
@@ -108,6 +110,8 @@ Supply `{}` as `data/metrics.json` for defaults and choose any changes on valida
 The study defaults to 40 epochs, batch size 32, and paired seeds 0, 1 and 2. To restart interrupted training, rerun the identical command. An atomic checkpoint includes the previous completed epoch, optimizer and scheduler state, and the best validation weights. Small fixtures can use one seed and fewer epochs.
 
 ## Measured rooms and gallery
+
+Use the [SPLiT eye-label qualification procedure](SPLIT_DATA_QUALIFICATION.md) to stage the release, prepare native eye labels, and record visual verification before selecting a measured cohort.
 
 Measured manifests accept the keys in this example. `pano_to_camera` rotates the panorama convention into study camera axes. Latitude-longitude panoramas run north to south, with azimuth −180° to +180° centered at the forward direction. Annotate `sources` only from independent reference HDR analysis. Omit them to report directional map metrics and dominant-direction error without source-group recovery metrics.
 

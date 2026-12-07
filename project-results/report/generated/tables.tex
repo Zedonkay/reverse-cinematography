@@ -1,0 +1,46 @@
+\begin{table}[H]
+\centering
+\caption{Pooled median primary-camera direction error in degrees. A dash marks a result pending at the evidence cutoff.}
+\label{tab:primary}
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Regime} & \textbf{Imaging input} & First direct & First mixed & Expanded direct & Expanded mixed \\
+\midrule
+Frozen & Portrait & 9.65 & 21.86 & 13.34 & 17.23 \\
+Frozen & Independent eyes & 20.34 & 30.08 & 18.75 & 31.25 \\
+Frozen & Portrait + independent & 8.76 & 18.08 & 9.48 & 14.99 \\
+Frozen & Fixed-depth eyes & 32.62 & 51.35 & 24.68 & 48.10 \\
+Frozen & Portrait + fixed depth & 9.37 & 20.67 & 14.32 & 14.37 \\
+Frozen & Epipolar eyes & 30.94 & 45.58 & 24.01 & 62.72 \\
+Frozen & Portrait + epipolar & 10.10 & 32.42 & 14.45 & 16.10 \\
+Frozen & Correspondence eyes & 32.93 & 53.24 & 32.05 & 46.46 \\
+Frozen & Portrait + correspondence & 9.44 & 19.68 & 15.58 & 15.84 \\
+Standalone & Portrait & 21.49 & 20.91 & 14.19 & 17.40 \\
+Standalone & Independent eyes & 29.93 & 58.59 & 24.24 & 44.57 \\
+Standalone & Portrait + independent & 20.67 & 23.07 & 15.06 & 19.92 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[H]
+\centering
+\caption{Pooled mean errors on the same 7,118 matched exposures. Direction and HDR peak are in degrees. The final four columns are HDR metrics.}
+\label{tab:matched}
+\begin{tabular}{llrrrrrr}
+\toprule
+\textbf{Regime} & \textbf{Imaging input} & Direction & HDR peak & Log map & Log probe & Log energy & Native map \\
+\midrule
+Frozen & Portrait & 47.71 & 44.13 & 0.579 & 0.473 & 0.357 & 0.572 \\
+Frozen & Independent eyes & 45.14 & 55.87 & 0.573 & 0.568 & 0.398 & 0.561 \\
+Frozen & Portrait + independent & 44.59 & 42.16 & 0.572 & 0.485 & 0.416 & 0.563 \\
+Frozen & Fixed-depth eyes & 50.19 & 57.32 & 0.611 & 0.601 & 0.420 & 0.599 \\
+Frozen & Portrait + fixed depth & 49.87 & 45.98 & 0.582 & 0.477 & 0.366 & 0.575 \\
+Frozen & Epipolar eyes & 54.81 & 57.88 & 0.596 & 0.572 & 0.416 & 0.584 \\
+Frozen & Portrait + epipolar & 49.58 & 41.99 & 0.567 & 0.510 & 0.364 & 0.559 \\
+Frozen & Correspondence eyes & 52.46 & 53.60 & 0.604 & 0.612 & 0.441 & 0.595 \\
+Frozen & Portrait + correspondence & 50.56 & 43.97 & 0.583 & 0.481 & 0.382 & 0.576 \\
+Standalone & Portrait & 49.46 & 48.11 & 0.558 & 0.497 & 0.338 & 0.553 \\
+Standalone & Independent eyes & 48.42 & 52.70 & 0.600 & 0.613 & 0.442 & 0.587 \\
+Standalone & Portrait + independent & 46.21 & 43.51 & 0.592 & 0.481 & 0.349 & 0.581 \\
+\bottomrule
+\end{tabular}
+\end{table}

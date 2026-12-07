@@ -1,0 +1,27 @@
+{
+  "scope": "Exact matching by person, pose, occlusion and active lamp.",
+  "results": {
+    "portrait-rays": {
+      "matched_cells": 131,
+      "subjects": 11,
+      "glint_photos": 250,
+      "gain_with_agreeing_glint": 0.002666666666666666,
+      "gain_without_agreeing_glint": 0.003166666666666666,
+      "interaction_ci95_subject_bootstrap": [
+        -0.0029621971451504877,
+        0.001522212709284625
+      ]
+    },
+    "portrait-raw": {
+      "matched_cells": 131,
+      "subjects": 11,
+      "glint_photos": 250,
+      "gain_with_agreeing_glint": 0.003999999999999999,
+      "gain_without_agreeing_glint": 0.006166666666666665,
+      "interaction_ci95_subject_bootstrap": [
+        -0.006595815250837191,
+        0.000497656496705902
+      ]
+    }
+  }
+}

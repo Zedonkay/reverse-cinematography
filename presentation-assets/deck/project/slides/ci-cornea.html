@@ -1,0 +1,24 @@
+<section id="ci-cornea" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Corneal optics · background: the corneal imaging system</p>
+<h2>A known mirror: an ellipsoid bounded by the limbus</h2>
+</div>
+<div class="cols" style="gap:72px; align-items:flex-start;">
+<div class="col" style="width:860px; gap:24px;">
+<img class="fig fadein" style="--i:0; width:860px; height:417px;" src="/_blob/afbbfdf0721d85b4b94145db11cd94f5" alt="Geometric model of the cornea: an ellipsoidal cap with apex at the origin, depth t along Z, angle theta, surface point S(t, theta), limbus radius r_L and cap depth t_b.">
+<p class="big in" style="--i:1; font-size:48px; font-weight:600;">p z² − 2R z + r² = 0</p>
+<p class="small in" style="--i:2">r = √(x² + y²) · p = 1 − e², e = eccentricity · R = radius of curvature at the apex</p>
+</div>
+<div class="col" style="width:732px; gap:28px;">
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:28px 40px;">
+<div class="stat in" style="--i:0"><p class="big">0.5</p><p class="stat-label">eccentricity <i>e</i></p></div>
+<div class="stat in" style="--i:1"><p class="big">7.8 mm</p><p class="stat-label">apex radius of curvature <i>R</i></p></div>
+<div class="stat in" style="--i:2"><p class="big">5.5 mm</p><p class="stat-label">limbus radius <i>r</i><sub>L</sub>, the mirror’s edge</p></div>
+<div class="stat in" style="--i:3"><p class="big">2.18 mm</p><p class="stat-label">cap depth <i>t</i><sub>b</sub> at the limbus</p></div>
+</div>
+<div class="callout tight in" style="--i:4"><p class="txt">Nearly the same in <b>healthy adults</b>, so the shape need not be measured per person. The sclera reflects far less, so the <b>limbus bounds the mirror</b>.</p></div>
+</div>
+</div>
+<p class="source">Model and figure: Nishino &amp; Nayar, IJCV 2006, §2, Fig. 3. Our pipeline uses the same constants.</p>
+<aside>[3:25–4:10 · 45 s] An adult cornea is very close to an ellipsoid, p z² − 2R z + r² = 0, with r = √(x² + y²), p = 1 − e², e the eccentricity and R the radius of curvature at the apex. Points on the surface are parameterized by depth t from the apex and angle θ, as in the figure. The useful fact is that these parameters are consistent across healthy adults: e = 0.5 and R = 7.8 mm. The sclera is much less reflective, so the limbus, where cornea meets sclera, is the edge of the mirror: roughly a circle of radius 5.5 mm, which puts it at depth t_b = 2.18 mm. Our pipeline uses exactly these constants (reverse_cinematography/optics.py: LIMBUS 5.5, CURVATURE 7.8, e 0.5). Caveat: disease, injury or young age change the shape; then it would have to be measured, e.g. with structured light. Source: Nishino and Nayar 2006 §2. Transition: “Known shape, unknown pose. The limbus gives us the pose.”</aside>
+</section>

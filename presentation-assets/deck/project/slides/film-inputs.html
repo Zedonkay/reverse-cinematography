@@ -1,0 +1,35 @@
+<section id="film-inputs" data-transition="fade" style="gap:32px;">
+<div class="head">
+<p class="eyebrow">Results · transfer test · film, qualitative</p>
+<h2>One still, six models, one HDR preview exposure</h2>
+</div>
+<div style="display:flex; gap:56px; align-items:flex-start;">
+<div class="col in" style="--i:0; width:376px; gap:16px;">
+<img class="film-img" style="width:376px; height:227px;" src="/_blob/d009c249a6ed9c3a43ebb2ffb5bf41e1" alt="In the Mood for Love (2000) film still with the viewer's-left eye boxed in blue and the viewer's-right eye boxed in orange.">
+<p class="small"><i>In the Mood for Love</i> (2000). Credit: Janus Films.</p>
+<div class="stat" style="padding-top:16px;">
+<p class="big" style="font-size:64px;">19 of 24</p>
+<p class="stat-label">stills support the full lighting comparison</p>
+</div>
+</div>
+<div style="display:grid; grid-template-columns:200px 320px 320px 320px; gap:16px 24px; align-items:center;">
+<p class="small"></p>
+<p class="film-h">Portrait only</p>
+<p class="film-h">Eyes only</p>
+<p class="film-h">Fusion</p>
+<p class="small in" style="--i:1; font-weight:600; color:#131C26;">Frozen DINOv3</p>
+<img class="film-img in" style="--i:1; width:320px; height:160px; object-fit:contain; background:#8A8F96;" src="/_blob/ee5aba7879004f5b659b41005eade61b" alt="Frozen DINOv3, portrait only: relative HDR prediction for the In the Mood for Love still at the 0-stop preview exposure.">
+<img class="film-img in" style="--i:2; width:320px; height:160px; object-fit:contain; background:#8A8F96;" src="/_blob/fa0e85361ad8330413727eb9fb25ede3" alt="Frozen DINOv3, eyes only: relative HDR prediction for the same still at the same 0-stop preview exposure.">
+<img class="film-img in" style="--i:3; width:320px; height:160px; object-fit:contain; background:#8A8F96;" src="/_blob/af1e492b50bea53e99c5b949a13a929a" alt="Frozen DINOv3, portrait plus eyes: relative HDR prediction for the same still at the same 0-stop preview exposure.">
+<p class="small in" style="--i:2; font-weight:600; color:#2E6DB4;">Standalone DeiT-Ti</p>
+<img class="film-img in" style="--i:2; width:320px; height:160px; object-fit:contain; background:#8A8F96;" src="/_blob/767c13ac8226f08a864b0e9d2b8be887" alt="Standalone DeiT-Ti, portrait only: relative HDR prediction for the same still at the same 0-stop preview exposure.">
+<img class="film-img in" style="--i:3; width:320px; height:160px; object-fit:contain; background:#8A8F96;" src="/_blob/3fdf1a90c5e269f78749fd97c5be87fe" alt="Standalone DeiT-Ti, eyes only: relative HDR prediction for the same still at the same 0-stop preview exposure.">
+<img class="film-img in" style="--i:4; width:320px; height:160px; object-fit:contain; background:#8A8F96;" src="/_blob/a08a5e227a13122d0544390c9e3c4a7d" alt="Standalone DeiT-Ti, portrait plus eyes: relative HDR prediction for the same still at the same 0-stop preview exposure.">
+<p class="small"></p>
+<p class="small" style="grid-column:2 / 5;">Relative HDR, same 0-stop preview; gray = no support.</p>
+</div>
+</div>
+<div class="callout tight in" style="--i:5;"><p class="callout-label">Separate result · EyeNeRF scene reconstruction</p><p class="small" style="color:#131C26;">Single-exposure EyeNeRF fits rendered <b>18 of 24</b> stills; 13 of the 18 show no displayed center-view depth (Appendix B).</p></div>
+<p class="source">Still: <i>In the Mood for Love</i> (2000), credit Janus Films (janusfilms.com/films/1021). Outputs: demos/hdr/…/ev+0.png on main. Not scored.</p>
+<aside>[19:55–20:40 · 45 s] Same still as the closing slide, now showing all six lighting models side by side. Rows are the training regime (frozen DINOv3 ViT-B/16 head; standalone DeiT-Ti/16 trained end to end), columns the input, always portrait / eyes / fusion. Every cell is that checkpoint’s relative HDR prediction in camera coordinates, displayed at the same 0-stop preview exposure (the gallery default), so differences in brightness and layout are differences between models, not display settings. Previews are the 128×64 archived maps enlarged without smoothing. Say aloud: film has no measured lights, unknown lens and colour grading, so this is behaviour, not accuracy; nothing here is scored. Coverage: 19 of the 24 archived stills support all three lighting inputs in both regimes; the other five lack qualified binocular inputs and keep portrait-only predictions (report §3, RQ4 in the report’s numbering; predictions.json on main). Keep the EyeNeRF number separate: it is a different method (a scene radiance field fitted per still) and a different count, 18 of 24 stills rendered, with zero displayed center-view depth in 13 of 18 fits (report §3, RQ5; Appendix B). Privacy: copyrighted frame; keep the deck private or limited to the class and keep the credit. Source: project-results/demos/hdr/in-the-mood-for-love--primary on main; credit https://www.janusfilms.com/films/1021. Transition: “Last question, RQ5: can corneal reflections rebuild the scene? Here is our replay of the EyeNeRF paper’s own capture.”</aside>
+</section>

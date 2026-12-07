@@ -1,0 +1,23 @@
+<section id="question" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Introduction · the question</p>
+<h2>The portrait already has the eyes. Does reconstructing their image add predictive power the model didn’t already find?</h2>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:48px;">
+<div class="card in" style="--i:0">
+<p class="callout-label">Already in the portrait</p>
+<h3>The eye pixels are in every input</h3>
+<p class="txt">A strong portrait encoder sees the catchlights too, and may already use them in its internal representation.</p>
+</div>
+<div class="card on in" style="--i:1">
+<p class="callout-label">Added by reconstruction</p>
+<h3>Does the explicit eye image add predictive power?</h3>
+<p class="txt">Give the same model the reconstructed eye views as well, and check whether error drops for new people.</p>
+</div>
+</div>
+<div class="callout in" style="--i:2">
+<p class="txt">Study scope in the final archive: <b>66 scored lighting arms</b>, plus <b>55 direction checkpoints</b> run on <b>24 film stills</b> as qualitative demos.</p>
+</div>
+<p class="source">Source: final report, abstract and §1; project-results/report/edition.json</p>
+<aside>[1:10–1:45 · 35 s] Frame the question the whole talk rests on: the portrait already has the eyes, so the eye pixels are in every input and a strong encoder may already exploit the catchlights in its internal representation. The question is whether reconstructing the reflected image, by making the corneal optics explicit, adds predictive power the model did not already find on its own. Only a drop in error on held-out people, with the same model and same exposures, answers that. Mention the study size as context only: 66 scored lighting arms (every input variant × task × training regime), and 55 direction checkpoints applied to 24 film stills for demos. Caveat: the film stills have no measured lighting, so they never count as evidence. Source: report/edition.json (completed_lighting_runs 66, direction_checkpoints 55, stills 24). Transition: “Here’s the plan.”</aside>
+</section>

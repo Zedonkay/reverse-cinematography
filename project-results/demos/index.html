@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corneal imaging film results</title>
+<link rel="stylesheet" href="style.css">
+<script src="predictions.js" defer></script>
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+  <h1>Corneal imaging film results</h1>
+  <p>Compare lighting and geometry outputs for the same still across checkpoints. Film-lighting and depth estimates are qualitative. Original stills are available from their credited sources.</p>
+  <a href="../README.md">Project archive guide</a> · <a href="predictions.json">Prediction data</a>
+</header>
+<section class="selector">
+  <label for="shot">Film still</label>
+  <select id="shot"></select>
+  <p id="credit"></p>
+</section>
+<section class="comparison" aria-labelledby="comparisonTitle">
+  <h2 id="comparisonTitle">Compare all three lighting inputs</h2>
+  <div class="comparison-controls">
+    <div><label for="directionTask">Direction checkpoint task</label><select id="directionTask"></select></div>
+    <div><label for="exposure">HDR display exposure</label>
+      <select id="exposure">
+        <option value="-4">−4 stops</option><option value="-2">−2 stops</option>
+        <option value="+0" selected>0 stops</option><option value="+2">+2 stops</option><option value="+4">+4 stops</option>
+      </select>
+    </div>
+  </div>
+  <div class="comparison-scroll" tabindex="0" aria-label="Side-by-side comparison">
+    <table>
+      <thead><tr><th scope="col">Training regime</th><th scope="col">Portrait only</th>
+        <th scope="col">Reconstructed eyes only</th><th scope="col">Portrait + eyes</th></tr></thead>
+      <tbody id="comparisonRows"></tbody>
+    </table>
+  </div>
+</section>
+<section class="selector">
+  <label for="lightingInput">Filter individual lighting checkpoints by input</label>
+  <select id="lightingInput">
+    <option value="all">All inputs</option>
+    <option value="portrait">Portrait only</option>
+    <option value="eyes">Reconstructed eyes only</option>
+    <option value="combined">Portrait + reconstructed eyes</option>
+  </select>
+</section>
+<div class="panels">
+  <section>
+    <h2>Light direction</h2>
+    <label for="direction">Checkpoint</label>
+    <select id="direction"></select>
+    <svg viewBox="0 0 280 110" role="img" aria-label="Camera-coordinate lighting azimuth and elevation">
+      <line x1="10" y1="55" x2="270" y2="55"/>
+      <line x1="140" y1="10" x2="140" y2="100"/>
+      <rect x="10" y="10" width="260" height="90"/>
+      <circle id="dot" cx="140" cy="55" r="5"/>
+    </svg>
+    <p id="angle" class="result" aria-live="polite"></p>
+  </section>
+  <section>
+    <h2>HDR lighting</h2>
+    <label for="hdr">Checkpoint</label>
+    <select id="hdr"></select>
+    <img id="hdrImage" alt="Spherical camera-frame HDR model prediction">
+    <p id="hdrInfo" class="result" aria-live="polite"></p>
+  </section>
+  <section>
+    <h2>Scene depth</h2>
+    <label for="scene">Scene estimator</label>
+    <select id="scene"></select>
+    <img id="depthImage" alt="Estimated midpoint depth">
+    <p id="depthInfo" class="result" aria-live="polite"></p>
+  </section>
+</div>
+</main>
+</body>
+</html>

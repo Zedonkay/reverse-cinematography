@@ -1,0 +1,32 @@
+{
+  "protocol": {
+    "code": "a472475c096bac357e88ec1c48d4c7c106e3a819881b9d35059417da1c2f3f14",
+    "stage": "5015793b0c4c4e9e356a37dc79066f1ac45ab02e9a66643f159f1530edac8b20",
+    "epochs": 60,
+    "batch": 128,
+    "updates": 30900,
+    "optical_supervision_coefficient": 0.8,
+    "modes": [
+      "direct",
+      "paired-optics"
+    ]
+  },
+  "methods": {
+    "direct": {
+      "key_direction": 22.993844530276885,
+      "key_width": 5.062674610851782,
+      "weighted_recall": 0.44776138140918015,
+      "joint_recall": 0.3434343434343434,
+      "false_alarm": 0.44107744107744107,
+      "selection": 0.4369517091402926
+    },
+    "paired-optics": {
+      "key_direction": 21.881745697361534,
+      "key_width": 1.5436740825287394,
+      "weighted_recall": 0.4683892685465012,
+      "joint_recall": 0.21801346801346802,
+      "false_alarm": 0.04377104377104377,
+      "selection": 0.31831058717203436
+    }
+  }
+}

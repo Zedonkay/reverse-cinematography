@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\caption{Three-input comparison on matched test rows. First and expanded FaceOLAT direction entries are primary-camera medians. Matched direction and HDR rows are pooled means on 7,118 exposures. BecomingLit reports person-weighted means over five people and 20 exposures. Lower is better in every row.}
+\label{tab:three-inputs}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Frozen DINOv3} & \multicolumn{3}{c}{Standalone DeiT} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Test and metric & Portrait & Eyes & Fusion & Portrait & Eyes & Fusion \\
+\midrule
+First single lamp (\degmark{}) & 9.65 & 20.34 & 8.76 & 21.49 & 29.93 & 20.67 \\
+First mixed lighting (\degmark{}) & 21.86 & 30.08 & 18.08 & 20.91 & 58.59 & 23.07 \\
+Expanded single lamp (\degmark{}) & 13.34 & 18.75 & 9.48 & 14.19 & 24.24 & 15.06 \\
+Expanded mixed lighting (\degmark{}) & 17.23 & 31.25 & 14.99 & 17.40 & 44.57 & 19.92 \\
+Matched direction (\degmark{}) & 47.71 & 45.14 & 44.59 & 49.46 & 48.42 & 46.21 \\
+HDR peak (\degmark{}) & 44.13 & 55.87 & 42.16 & 48.11 & 52.70 & 43.51 \\
+HDR log RGB MAE & 0.5793 & 0.5733 & 0.5720 & 0.5585 & 0.5997 & 0.5924 \\
+HDR log probe MAE & 0.4733 & 0.5681 & 0.4848 & 0.4969 & 0.6135 & 0.4815 \\
+HDR log energy error & 0.3572 & 0.3984 & 0.4156 & 0.3376 & 0.4424 & 0.3487 \\
+HDR native-support log RGB MAE & 0.5718 & 0.5613 & 0.5632 & 0.5535 & 0.5872 & 0.5806 \\
+BecomingLit, first (\degmark{}) & 32.94 & 40.27 & 39.36 & 47.82 & 55.18 & 38.70 \\
+BecomingLit, expanded (\degmark{}) & 18.31 & 42.44 & 22.11 & 37.26 & 78.76 & 39.08 \\
+\bottomrule
+\end{tabular}
+\end{table}

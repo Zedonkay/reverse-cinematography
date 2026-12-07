@@ -1,0 +1,25 @@
+{
+  "attempts": 460,
+  "common_glints": 340,
+  "people": [
+    "028",
+    "030",
+    "031",
+    "033",
+    "038",
+    "040",
+    "042",
+    "043",
+    "051",
+    "053"
+  ],
+  "legacy": {
+    "valid_glints": 340,
+    "median_person_median_error_deg": 4.922387164931876
+  },
+  "sam31": {
+    "valid_glints": 350,
+    "median_person_median_error_deg": 4.857781322854393
+  },
+  "median_mask_iou": 0.7829457364341086
+}

@@ -1,0 +1,1354 @@
+{
+  "scope": "Known reference gallery; room and its reference images excluded from fusion fitting.",
+  "photos": 89,
+  "rooms": 8,
+  "candidates": 16,
+  "results": {
+    "portrait": {
+      "top1": 0.20224719101123595,
+      "top3": 0.5393258426966292,
+      "median_rank": 3.0
+    },
+    "cornea": {
+      "top1": 0.2696629213483146,
+      "top3": 0.5056179775280899,
+      "median_rank": 3.0
+    },
+    "portrait, learned bands": {
+      "top1": 0.21348314606741572,
+      "top3": 0.5056179775280899,
+      "median_rank": 3.0
+    },
+    "portrait + cornea": {
+      "top1": 0.33707865168539325,
+      "top3": 0.5955056179775281,
+      "median_rank": 3.0
+    },
+    "portrait + shuffled cornea": {
+      "top1": 0.21348314606741572,
+      "top3": 0.5056179775280899,
+      "median_rank": 3.0
+    }
+  },
+  "top1_room_bootstrap_vs_portrait": {
+    "portrait, learned bands": {
+      "delta": 0.011235955056179775,
+      "ci95": [
+        -0.03775399129172714,
+        0.035398230088495575
+      ],
+      "rooms": 8
+    },
+    "portrait + cornea": {
+      "delta": 0.1348314606741573,
+      "ci95": [
+        -0.03227128503437335,
+        0.2327648978908603
+      ],
+      "rooms": 8
+    },
+    "portrait + shuffled cornea": {
+      "delta": 0.011235955056179775,
+      "ci95": [
+        -0.03775399129172714,
+        0.035398230088495575
+      ],
+      "rooms": 8
+    }
+  },
+  "development_weights": {
+    "portrait, learned bands": {
+      "indoor-glass-lobby": [
+        1.5394105662338105,
+        0.5652580087364214
+      ],
+      "indoor-metal-lined-corridor": [
+        2.0390686933816395,
+        0.46851419388228666
+      ],
+      "indoor-small-classroom": [
+        2.010005976960277,
+        0.5863119551949985
+      ],
+      "indoor-tiered-lecture-room": [
+        2.0539573422012967,
+        0.5094904970871215
+      ],
+      "indoor-white-atrium-and-gallery": [
+        1.9778666709016193,
+        0.5093456482141571
+      ],
+      "outdoor-open-plaza": [
+        1.83822428916114,
+        0.4813450195741757
+      ],
+      "outdoor-rounded-building-plaza": [
+        1.8531200744756096,
+        0.5386086526361937
+      ],
+      "outdoor-tree-lined-courtyard": [
+        1.6984701032886225,
+        0.704526100560911
+      ]
+    },
+    "portrait + cornea": {
+      "indoor-glass-lobby": [
+        1.4745373540140518,
+        1.3406550370947967,
+        0.5125486161271643,
+        0.5057324510219693
+      ],
+      "indoor-metal-lined-corridor": [
+        1.869201214978875,
+        1.4902742457096232,
+        0.44478640808405306,
+        0.3972126106869339
+      ],
+      "indoor-small-classroom": [
+        1.8357655879553043,
+        1.4686988609114855,
+        0.5665732225450377,
+        0.32538178089094544
+      ],
+      "indoor-tiered-lecture-room": [
+        1.8818548467075022,
+        1.3727379149289913,
+        0.4942245826731225,
+        0.34961035496750326
+      ],
+      "indoor-white-atrium-and-gallery": [
+        1.8096991479026685,
+        1.4776536944821212,
+        0.48685858310387314,
+        0.2729068362032536
+      ],
+      "outdoor-open-plaza": [
+        1.6777352265410215,
+        1.4863895125550588,
+        0.46482440553644033,
+        0.43105978398563266
+      ],
+      "outdoor-rounded-building-plaza": [
+        1.7088561719486082,
+        1.4619890252645542,
+        0.5233645854020399,
+        0.41508039750420084
+      ],
+      "outdoor-tree-lined-courtyard": [
+        1.4884682409587415,
+        1.6450164336615698,
+        0.6503805687741322,
+        0.6743030384400174
+      ]
+    },
+    "portrait + shuffled cornea": {
+      "indoor-glass-lobby": [
+        1.539410603687529,
+        0.0,
+        0.5652580241246733,
+        0.0
+      ],
+      "indoor-metal-lined-corridor": [
+        2.039068720349946,
+        0.0,
+        0.4685141981802957,
+        0.0
+      ],
+      "indoor-small-classroom": [
+        2.0100059966353023,
+        0.0,
+        0.58631196253389,
+        0.0
+      ],
+      "indoor-tiered-lecture-room": [
+        2.0539573775687114,
+        0.0,
+        0.509490504338602,
+        0.0
+      ],
+      "indoor-white-atrium-and-gallery": [
+        1.9778667004761876,
+        0.0,
+        0.5093456546920557,
+        0.0
+      ],
+      "outdoor-open-plaza": [
+        1.8382242935582283,
+        0.0,
+        0.4813450200959531,
+        0.0
+      ],
+      "outdoor-rounded-building-plaza": [
+        1.8531254501562218,
+        0.0,
+        0.5385723647554105,
+        0.007757441458166113
+      ],
+      "outdoor-tree-lined-courtyard": [
+        1.6984540793922986,
+        0.0035111532680053023,
+        0.7044899378417522,
+        0.0016285089870113018
+      ]
+    }
+  },
+  "predictions": [
+    {
+      "id": "I-7378",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 2,
+      "ray_cells": 380,
+      "ranks": {
+        "portrait": 4.0,
+        "cornea": 5.0,
+        "portrait, learned bands": 4.0,
+        "portrait + cornea": 6.0,
+        "portrait + shuffled cornea": 4.0
+      }
+    },
+    {
+      "id": "I-7379",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 2,
+      "ray_cells": 405,
+      "ranks": {
+        "portrait": 6.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 7.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 7.0
+      }
+    },
+    {
+      "id": "I-7390",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 2,
+      "ray_cells": 599,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 4.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "I-7392",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 2,
+      "ray_cells": 462,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 12.0,
+        "portrait, learned bands": 8.0,
+        "portrait + cornea": 11.0,
+        "portrait + shuffled cornea": 8.0
+      }
+    },
+    {
+      "id": "I-7402",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 2,
+      "ray_cells": 402,
+      "ranks": {
+        "portrait": 6.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "I-7412",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 2,
+      "ray_cells": 416,
+      "ranks": {
+        "portrait": 4.0,
+        "cornea": 11.0,
+        "portrait, learned bands": 4.0,
+        "portrait + cornea": 6.0,
+        "portrait + shuffled cornea": 4.0
+      }
+    },
+    {
+      "id": "I-7413",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 2,
+      "ray_cells": 397,
+      "ranks": {
+        "portrait": 12.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 12.0,
+        "portrait + cornea": 6.0,
+        "portrait + shuffled cornea": 12.0
+      }
+    },
+    {
+      "id": "I-7422",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 13,
+      "ray_cells": 407,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 7.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7426",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 13,
+      "ray_cells": 388,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7434",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 13,
+      "ray_cells": 503,
+      "ranks": {
+        "portrait": 4.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 4.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 4.0
+      }
+    },
+    {
+      "id": "I-7437",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 13,
+      "ray_cells": 343,
+      "ranks": {
+        "portrait": 13.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 13.0,
+        "portrait + cornea": 4.0,
+        "portrait + shuffled cornea": 13.0
+      }
+    },
+    {
+      "id": "I-7443",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 13,
+      "ray_cells": 392,
+      "ranks": {
+        "portrait": 8.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 8.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 8.0
+      }
+    },
+    {
+      "id": "I-7446",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 13,
+      "ray_cells": 523,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7448",
+      "room": "indoor-white-atrium-and-gallery",
+      "target": 13,
+      "ray_cells": 488,
+      "ranks": {
+        "portrait": 9.0,
+        "cornea": 14.0,
+        "portrait, learned bands": 9.0,
+        "portrait + cornea": 13.0,
+        "portrait + shuffled cornea": 9.0
+      }
+    },
+    {
+      "id": "I-7454",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 815,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7459",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 501,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 10.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 7.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7461",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 841,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7470",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 868,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 14.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7472",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 714,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 5.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 5.0
+      }
+    },
+    {
+      "id": "I-7473",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 979,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7478",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 873,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "I-7483",
+      "room": "indoor-glass-lobby",
+      "target": 14,
+      "ray_cells": 865,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7486",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 621,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7487",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 529,
+      "ranks": {
+        "portrait": 6.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 7.0,
+        "portrait + cornea": 5.0,
+        "portrait + shuffled cornea": 7.0
+      }
+    },
+    {
+      "id": "I-7491",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 523,
+      "ranks": {
+        "portrait": 4.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 4.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 4.0
+      }
+    },
+    {
+      "id": "I-7495",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 777,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "I-7496",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 590,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7497",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 642,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 5.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-7500",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 457,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "I-7505",
+      "room": "indoor-glass-lobby",
+      "target": 10,
+      "ray_cells": 976,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "I-7699",
+      "room": "indoor-small-classroom",
+      "target": 9,
+      "ray_cells": 930,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "I-7700",
+      "room": "indoor-small-classroom",
+      "target": 9,
+      "ray_cells": 512,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 9.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 9.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "I-7703",
+      "room": "indoor-small-classroom",
+      "target": 9,
+      "ray_cells": 714,
+      "ranks": {
+        "portrait": 10.0,
+        "cornea": 12.0,
+        "portrait, learned bands": 12.0,
+        "portrait + cornea": 15.0,
+        "portrait + shuffled cornea": 12.0
+      }
+    },
+    {
+      "id": "I-7711",
+      "room": "indoor-small-classroom",
+      "target": 9,
+      "ray_cells": 805,
+      "ranks": {
+        "portrait": 9.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 9.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 9.0
+      }
+    },
+    {
+      "id": "I-7713",
+      "room": "indoor-small-classroom",
+      "target": 9,
+      "ray_cells": 750,
+      "ranks": {
+        "portrait": 6.0,
+        "cornea": 8.0,
+        "portrait, learned bands": 5.0,
+        "portrait + cornea": 5.0,
+        "portrait + shuffled cornea": 5.0
+      }
+    },
+    {
+      "id": "I-7719",
+      "room": "indoor-small-classroom",
+      "target": 9,
+      "ray_cells": 934,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 8.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 6.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "I-7731",
+      "room": "indoor-small-classroom",
+      "target": 9,
+      "ray_cells": 727,
+      "ranks": {
+        "portrait": 11.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 11.0,
+        "portrait + cornea": 10.0,
+        "portrait + shuffled cornea": 11.0
+      }
+    },
+    {
+      "id": "I-7739",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 932,
+      "ranks": {
+        "portrait": 13.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 13.0,
+        "portrait + cornea": 13.0,
+        "portrait + shuffled cornea": 13.0
+      }
+    },
+    {
+      "id": "I-7740",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 705,
+      "ranks": {
+        "portrait": 11.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 11.0,
+        "portrait + cornea": 6.0,
+        "portrait + shuffled cornea": 11.0
+      }
+    },
+    {
+      "id": "I-7750",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 874,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "I-7756",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 796,
+      "ranks": {
+        "portrait": 6.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 5.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "I-7765",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 579,
+      "ranks": {
+        "portrait": 8.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 7.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 7.0
+      }
+    },
+    {
+      "id": "I-7768",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 622,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 7.0,
+        "portrait, learned bands": 5.0,
+        "portrait + cornea": 4.0,
+        "portrait + shuffled cornea": 5.0
+      }
+    },
+    {
+      "id": "I-7773",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 774,
+      "ranks": {
+        "portrait": 13.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 12.0,
+        "portrait + cornea": 7.0,
+        "portrait + shuffled cornea": 12.0
+      }
+    },
+    {
+      "id": "I-7778",
+      "room": "indoor-tiered-lecture-room",
+      "target": 11,
+      "ray_cells": 621,
+      "ranks": {
+        "portrait": 12.0,
+        "cornea": 7.0,
+        "portrait, learned bands": 10.0,
+        "portrait + cornea": 10.0,
+        "portrait + shuffled cornea": 10.0
+      }
+    },
+    {
+      "id": "I-7891",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 631,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "I-7893",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 816,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7910",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 505,
+      "ranks": {
+        "portrait": 16.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 16.0,
+        "portrait + cornea": 8.0,
+        "portrait + shuffled cornea": 16.0
+      }
+    },
+    {
+      "id": "I-7911",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 704,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7926",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 982,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 10.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 8.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7930",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 781,
+      "ranks": {
+        "portrait": 9.0,
+        "cornea": 15.0,
+        "portrait, learned bands": 9.0,
+        "portrait + cornea": 12.0,
+        "portrait + shuffled cornea": 9.0
+      }
+    },
+    {
+      "id": "I-7931",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 483,
+      "ranks": {
+        "portrait": 12.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 11.0,
+        "portrait + cornea": 9.0,
+        "portrait + shuffled cornea": 11.0
+      }
+    },
+    {
+      "id": "I-7934",
+      "room": "indoor-metal-lined-corridor",
+      "target": 4,
+      "ray_cells": 666,
+      "ranks": {
+        "portrait": 15.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 15.0,
+        "portrait + cornea": 12.0,
+        "portrait + shuffled cornea": 15.0
+      }
+    },
+    {
+      "id": "I-7973",
+      "room": "indoor-glass-lobby",
+      "target": 12,
+      "ray_cells": 837,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "I-7975",
+      "room": "indoor-glass-lobby",
+      "target": 12,
+      "ray_cells": 476,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7983",
+      "room": "indoor-glass-lobby",
+      "target": 15,
+      "ray_cells": 483,
+      "ranks": {
+        "portrait": 9.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 10.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 10.0
+      }
+    },
+    {
+      "id": "I-7985",
+      "room": "indoor-glass-lobby",
+      "target": 15,
+      "ray_cells": 435,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 7.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-7986",
+      "room": "indoor-glass-lobby",
+      "target": 15,
+      "ray_cells": 461,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 10.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "I-8004",
+      "room": "indoor-glass-lobby",
+      "target": 15,
+      "ray_cells": 444,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "I-8006",
+      "room": "indoor-glass-lobby",
+      "target": 15,
+      "ray_cells": 438,
+      "ranks": {
+        "portrait": 11.0,
+        "cornea": 6.0,
+        "portrait, learned bands": 11.0,
+        "portrait + cornea": 11.0,
+        "portrait + shuffled cornea": 11.0
+      }
+    },
+    {
+      "id": "I-8022",
+      "room": "indoor-glass-lobby",
+      "target": 15,
+      "ray_cells": 540,
+      "ranks": {
+        "portrait": 5.0,
+        "cornea": 16.0,
+        "portrait, learned bands": 4.0,
+        "portrait + cornea": 10.0,
+        "portrait + shuffled cornea": 4.0
+      }
+    },
+    {
+      "id": "I-8030",
+      "room": "indoor-glass-lobby",
+      "target": 15,
+      "ray_cells": 356,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7262",
+      "room": "outdoor-rounded-building-plaza",
+      "target": 5,
+      "ray_cells": 537,
+      "ranks": {
+        "portrait": 5.0,
+        "cornea": 8.0,
+        "portrait, learned bands": 7.0,
+        "portrait + cornea": 5.0,
+        "portrait + shuffled cornea": 7.0
+      }
+    },
+    {
+      "id": "O-7271",
+      "room": "outdoor-rounded-building-plaza",
+      "target": 5,
+      "ray_cells": 683,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 3.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7340",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 6,
+      "ray_cells": 905,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 14.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7343",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 6,
+      "ray_cells": 725,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 12.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "O-7351",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 6,
+      "ray_cells": 813,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 7.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7359",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 6,
+      "ray_cells": 756,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7368",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 6,
+      "ray_cells": 769,
+      "ranks": {
+        "portrait": 9.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 8.0,
+        "portrait + cornea": 5.0,
+        "portrait + shuffled cornea": 8.0
+      }
+    },
+    {
+      "id": "O-7531",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 431,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "O-7537",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 472,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 6.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7543",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 497,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "O-7544",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 538,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 6.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 5.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "O-7545",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 715,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 6.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "O-7552",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 553,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 4.0,
+        "portrait, learned bands": 4.0,
+        "portrait + cornea": 3.0,
+        "portrait + shuffled cornea": 4.0
+      }
+    },
+    {
+      "id": "O-7554",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 492,
+      "ranks": {
+        "portrait": 8.0,
+        "cornea": 13.0,
+        "portrait, learned bands": 8.0,
+        "portrait + cornea": 11.0,
+        "portrait + shuffled cornea": 8.0
+      }
+    },
+    {
+      "id": "O-7559",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 1,
+      "ray_cells": 337,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "O-7574",
+      "room": "outdoor-open-plaza",
+      "target": 0,
+      "ray_cells": 400,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7603",
+      "room": "outdoor-open-plaza",
+      "target": 7,
+      "ray_cells": 347,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7618",
+      "room": "outdoor-open-plaza",
+      "target": 7,
+      "ray_cells": 195,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 10.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    },
+    {
+      "id": "O-7660",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 765,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 16.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 9.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "O-7661",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 797,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 15.0,
+        "portrait, learned bands": 3.0,
+        "portrait + cornea": 6.0,
+        "portrait + shuffled cornea": 3.0
+      }
+    },
+    {
+      "id": "O-7662",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 646,
+      "ranks": {
+        "portrait": 7.0,
+        "cornea": 11.0,
+        "portrait, learned bands": 9.0,
+        "portrait + cornea": 11.0,
+        "portrait + shuffled cornea": 9.0
+      }
+    },
+    {
+      "id": "O-7667",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 576,
+      "ranks": {
+        "portrait": 5.0,
+        "cornea": 10.0,
+        "portrait, learned bands": 7.0,
+        "portrait + cornea": 7.0,
+        "portrait + shuffled cornea": 7.0
+      }
+    },
+    {
+      "id": "O-7671",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 822,
+      "ranks": {
+        "portrait": 3.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 6.0,
+        "portrait + cornea": 2.0,
+        "portrait + shuffled cornea": 6.0
+      }
+    },
+    {
+      "id": "O-7672",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 541,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "O-7684",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 762,
+      "ranks": {
+        "portrait": 2.0,
+        "cornea": 10.0,
+        "portrait, learned bands": 2.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 2.0
+      }
+    },
+    {
+      "id": "O-7695",
+      "room": "outdoor-tree-lined-courtyard",
+      "target": 8,
+      "ray_cells": 459,
+      "ranks": {
+        "portrait": 15.0,
+        "cornea": 2.0,
+        "portrait, learned bands": 16.0,
+        "portrait + cornea": 13.0,
+        "portrait + shuffled cornea": 16.0
+      }
+    },
+    {
+      "id": "O-7844",
+      "room": "outdoor-rounded-building-plaza",
+      "target": 3,
+      "ray_cells": 424,
+      "ranks": {
+        "portrait": 1.0,
+        "cornea": 1.0,
+        "portrait, learned bands": 1.0,
+        "portrait + cornea": 1.0,
+        "portrait + shuffled cornea": 1.0
+      }
+    }
+  ]
+}
