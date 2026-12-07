@@ -1,0 +1,32 @@
+{
+  "film": "Moonlight",
+  "role": "primary",
+  "prior_reading": "A broad high key models the forehead and cheek, with weaker light under the brow. The bright background does not establish a second source on the face.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/moonlight/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      -25.7,
+      43.2
+    ],
+    "LightMatch first-order centroid": [
+      162.6,
+      76.0
+    ],
+    "Gated sparse fusion": [
+      -25.7,
+      43.2
+    ],
+    "Learned HDR face-only": [
+      -24.9,
+      42.4
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/moonlight--primary/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/moonlight--primary/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

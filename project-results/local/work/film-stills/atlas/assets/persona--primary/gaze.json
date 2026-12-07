@@ -1,0 +1,16 @@
+{
+  "in_frame_probability": 0.00029090262250974774,
+  "normalized_heatmap_peak": [
+    0.3828125,
+    0.1953125
+  ],
+  "region": "outside frame",
+  "l2cs_camera_xyz": [
+    0.7793227434158325,
+    0.08815568685531616,
+    -0.620390772819519
+  ],
+  "l2cs_consensus_spread_deg": 25.80080223083496,
+  "code_revision": "2d78f9f3bd2a5db360354954ec1a4c526ee8ab55",
+  "checkpoint_sha256": "451f76e5a1fa14429283d8612785d9aa94362f4754cb8a27d650482e3a2ac00e"
+}

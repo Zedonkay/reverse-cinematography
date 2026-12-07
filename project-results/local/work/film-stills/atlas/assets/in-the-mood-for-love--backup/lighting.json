@@ -1,0 +1,32 @@
+{
+  "film": "In the Mood for Love",
+  "role": "backup",
+  "prior_reading": "Warm light models the face against a darker doorway. Soft cheek transitions suggest an extended source or diffuse bounce.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/in-the-mood-for-love/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      64.8,
+      45.3
+    ],
+    "LightMatch first-order centroid": [
+      56.4,
+      75.0
+    ],
+    "Gated sparse fusion": [
+      64.8,
+      45.3
+    ],
+    "Learned HDR face-only": [
+      64.6,
+      45.1
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/in-the-mood-for-love--backup/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/in-the-mood-for-love--backup/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

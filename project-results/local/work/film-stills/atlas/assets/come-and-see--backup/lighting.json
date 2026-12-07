@@ -1,0 +1,52 @@
+{
+  "film": "Come and See",
+  "role": "backup",
+  "prior_reading": "Broad upper light models the forehead and cheeks. The far cheek remains visible without a sharp shadow boundary.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/come-and-see/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      9.9,
+      62.5
+    ],
+    "Dense corneal projection": [
+      77.3,
+      -78.0
+    ],
+    "Fixed dense fusion": [
+      8.6,
+      62.6
+    ],
+    "LightMatch first-order centroid": [
+      -28.8,
+      81.2
+    ],
+    "Gated sparse fusion": [
+      9.9,
+      62.5
+    ],
+    "Learned HDR face-only": [
+      9.8,
+      62.5
+    ],
+    "Learned HDR face-cornea": [
+      12.2,
+      62.2
+    ],
+    "Learned HDR cornea-only": [
+      0.8,
+      0.7
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/come-and-see--backup/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/come-and-see--backup/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/come-and-see--backup/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/come-and-see--backup/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/come-and-see--backup/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/come-and-see--backup/learned-cornea-only.png"
+  },
+  "glint": {
+    "status": "no compact highlight"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

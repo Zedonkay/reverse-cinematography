@@ -1,0 +1,122 @@
+{
+  "moonlight": {
+    "primary": {
+      "prior_reading": "A broad high key models the forehead and cheek, with weaker light under the brow. The bright background does not establish a second source on the face.",
+      "review_note": "The oblique upward glance pushes the visible iris against the lid on both sides."
+    },
+    "backup": {
+      "prior_reading": "The face has a warm, soft gradient from high image-left, with weaker shaping across the far cheek.",
+      "review_note": "Both eye regions are larger and more legible than in the primary."
+    }
+  },
+  "the-godfather": {
+    "primary": {
+      "prior_reading": "Light on the forehead and nose sits above deeply shadowed eyes. The facial pattern suggests a high key and little frontal fill.",
+      "review_note": "The irises are visible but underexposed."
+    },
+    "backup": {
+      "prior_reading": "Soft daylight models the face against a brighter, dappled background. The surrounding foliage suggests a broad ambient contribution.",
+      "review_note": "The face is clearer than in the restaurant frame. Check both irises for shadow under the brow."
+    }
+  },
+  "get-out": {
+    "primary": {
+      "prior_reading": "A warm front-side source lights the forehead and wet cheeks. Bright tear and corneal reflections coexist, making source size hard to read from highlights alone.",
+      "review_note": "Both iris outlines are visible. Keep tear and lid reflections separate from the iris boundary."
+    },
+    "backup": {
+      "prior_reading": "Broad daylight brightens the face while the hat shades the upper lids. The visible pattern is consistent with a broad source and some directional fill.",
+      "review_note": "Both eye regions are large and clearly defined."
+    }
+  },
+  "the-passion-of-joan-of-arc": {
+    "primary": {
+      "prior_reading": "The forehead, nose, and cheek gradients suggest a broad high light. The eyes have several bright details whose separation is ambiguous in this monochrome transfer.",
+      "review_note": "Both eyes are large. The upward gaze may limit the visible limbus arc."
+    },
+    "backup": {
+      "prior_reading": "The forehead and image-left cheek retain soft tonal detail, while the far cheek and eye sockets are darker.",
+      "review_note": "Moisture and partly closed lids obscure segments of both boundaries."
+    }
+  },
+  "vivre-sa-vie": {
+    "primary": {
+      "prior_reading": "A diffuse frontal or high frontal light brings Nana’s face out of the dark auditorium. Small bright eye points are sharper than the face gradient.",
+      "review_note": "Both eyes have distinct iris borders and small highlights."
+    },
+    "backup": {
+      "prior_reading": "Both sides of the face carry midtones, and the shadow beneath the nose is modest. The visible pattern suggests broad light and relatively strong fill.",
+      "review_note": "The eyes are clear at a smaller pixel scale."
+    }
+  },
+  "persona": {
+    "primary": {
+      "prior_reading": "A strong image-left key produces a clear light-to-shadow division across the center of the face. The dark side gives little evidence of fill.",
+      "review_note": "Only the illuminated iris is visually usable. The shadow-side landmark size is unreliable."
+    },
+    "backup": {
+      "prior_reading": "The face is lit broadly from near camera, with mild shading around the nose and cheek. Both eyes provide visible highlights.",
+      "review_note": "Both eyes are large and sharp. This is an opening-montage image."
+    }
+  },
+  "come-and-see": {
+    "primary": {
+      "prior_reading": "The forehead and nose have gently graded light from above. Weak shadow edges are consistent with overcast daylight.",
+      "review_note": "Both eyes are large, with low contrast at the limbus."
+    },
+    "backup": {
+      "prior_reading": "Broad upper light models the forehead and cheeks. The far cheek remains visible without a sharp shadow boundary.",
+      "review_note": "Both irises are large. Compression and low contrast may limit boundary placement."
+    }
+  },
+  "a-clockwork-orange": {
+    "primary": {
+      "prior_reading": "A near-frontal key models the cheeks. The bowler blocks light from the upper forehead and partly shades the eyes.",
+      "review_note": "The lid and prominent lashes can interfere with the visible iris boundary."
+    },
+    "backup": {
+      "prior_reading": "Bright light on the lower face and shadows around the nose suggest light from low and near camera. Small highlights are visible in the eyes.",
+      "review_note": "Both eyes are larger than in the opening frame. The face is tilted and the expression changes the lid position."
+    }
+  },
+  "casablanca": {
+    "primary": {
+      "prior_reading": "Soft front light models Ilsa’s face. A brighter line around the hair could come from a separate back or edge light.",
+      "review_note": "Both eyes show catchlights. Film grain and transfer softness blur some boundary pixels."
+    },
+    "backup": {
+      "prior_reading": "Soft light reaches the cheek and lower face, while the hat casts a broad shadow across the brow.",
+      "review_note": "The measured iris sizes are adequate for screening, but focus is soft in both eye regions."
+    }
+  },
+  "battleship-potemkin": {
+    "primary": {
+      "prior_reading": "The face is broadly lit with a highlight on the upper cheek and only modest tonal separation between the cheeks.",
+      "review_note": "Both eyes are open. The archived transfer is soft and grainy."
+    },
+    "backup": {
+      "prior_reading": "The open-air face has broadly distributed light with stronger shadow under the brow.",
+      "review_note": "Smaller eyes and noticeable softness make this a lower-priority fit candidate."
+    }
+  },
+  "in-the-mood-for-love": {
+    "primary": {
+      "prior_reading": "Warm high light grazes the forehead and cheek. Violet in the background supplies a plausible second color direction, with little visible proof on the skin.",
+      "review_note": "The downward glance leaves both iris regions partly hidden."
+    },
+    "backup": {
+      "prior_reading": "Warm light models the face against a darker doorway. Soft cheek transitions suggest an extended source or diffuse bounce.",
+      "review_note": "Both eyes are visible, though the archived pixel scale is modest."
+    }
+  },
+  "apocalypse-now": {
+    "primary": {
+      "prior_reading": "A warm source from image-left lights one side of Kurtz’s face while the opposite side falls into black. The boundary suggests a tightly controlled source direction.",
+      "review_note": "Only the lit eye has a discernible iris boundary. The shadow-side landmark size is unreliable."
+    },
+    "backup": {
+      "prior_reading": "The image-right cheek and brow form a narrow island of warm light. The surrounding frame gives little evidence of fill.",
+      "review_note": "The lit eye is large but downcast. The far-eye landmark is in shadow."
+    }
+  }
+}

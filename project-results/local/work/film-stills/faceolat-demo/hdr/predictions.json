@@ -1,0 +1,395 @@
+{
+  "models": {
+    "frozen/combined": 19,
+    "frozen/epipolar-combined": 19,
+    "frozen/epipolar-eyes": 19,
+    "frozen/eyes": 19,
+    "frozen/matched-combined": 19,
+    "frozen/matched-eyes": 19,
+    "frozen/portrait": 19,
+    "frozen/simple-combined": 19,
+    "frozen/simple-eyes": 19,
+    "scratch/combined": 19,
+    "scratch/portrait": 19
+  },
+  "stills": {
+    "in-the-mood-for-love--primary": {
+      "title": "In the Mood for Love",
+      "role": "New selection",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/faceolat-demo/alternates/mood-janus-12.jpg",
+      "models": {
+        "frozen/combined": "assets/in-the-mood-for-love--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/in-the-mood-for-love--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/in-the-mood-for-love--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/in-the-mood-for-love--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/in-the-mood-for-love--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/in-the-mood-for-love--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/in-the-mood-for-love--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/in-the-mood-for-love--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/in-the-mood-for-love--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/in-the-mood-for-love--primary/scratch/combined",
+        "scratch/portrait": "assets/in-the-mood-for-love--primary/scratch/portrait"
+      }
+    },
+    "apocalypse-now--primary": {
+      "title": "Apocalypse Now",
+      "role": "New selection",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/faceolat-demo/alternates/apocalypse-now-44.jpg",
+      "models": {
+        "frozen/combined": "assets/apocalypse-now--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/apocalypse-now--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/apocalypse-now--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/apocalypse-now--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/apocalypse-now--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/apocalypse-now--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/apocalypse-now--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/apocalypse-now--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/apocalypse-now--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/apocalypse-now--primary/scratch/combined",
+        "scratch/portrait": "assets/apocalypse-now--primary/scratch/portrait"
+      }
+    },
+    "moonlight--primary": {
+      "title": "Moonlight",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/moonlight/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/moonlight--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/moonlight--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/moonlight--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/moonlight--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/moonlight--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/moonlight--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/moonlight--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/moonlight--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/moonlight--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/moonlight--primary/scratch/combined",
+        "scratch/portrait": "assets/moonlight--primary/scratch/portrait"
+      }
+    },
+    "moonlight--backup": {
+      "title": "Moonlight",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/moonlight/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/moonlight--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/moonlight--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/moonlight--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/moonlight--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/moonlight--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/moonlight--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/moonlight--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/moonlight--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/moonlight--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/moonlight--backup/scratch/combined",
+        "scratch/portrait": "assets/moonlight--backup/scratch/portrait"
+      }
+    },
+    "the-godfather--primary": {
+      "title": "The Godfather",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-godfather/primary.jpg",
+      "models": {},
+      "reason": "A common corneal field of view could not be fitted."
+    },
+    "the-godfather--backup": {
+      "title": "The Godfather",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-godfather/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/the-godfather--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/the-godfather--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/the-godfather--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/the-godfather--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/the-godfather--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/the-godfather--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/the-godfather--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/the-godfather--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/the-godfather--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/the-godfather--backup/scratch/combined",
+        "scratch/portrait": "assets/the-godfather--backup/scratch/portrait"
+      }
+    },
+    "get-out--primary": {
+      "title": "Get Out",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/get-out/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/get-out--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/get-out--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/get-out--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/get-out--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/get-out--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/get-out--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/get-out--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/get-out--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/get-out--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/get-out--primary/scratch/combined",
+        "scratch/portrait": "assets/get-out--primary/scratch/portrait"
+      }
+    },
+    "get-out--backup": {
+      "title": "Get Out",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/get-out/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/get-out--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/get-out--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/get-out--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/get-out--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/get-out--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/get-out--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/get-out--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/get-out--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/get-out--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/get-out--backup/scratch/combined",
+        "scratch/portrait": "assets/get-out--backup/scratch/portrait"
+      }
+    },
+    "the-passion-of-joan-of-arc--primary": {
+      "title": "The Passion of Joan of Arc",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-passion-of-joan-of-arc/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/the-passion-of-joan-of-arc--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/the-passion-of-joan-of-arc--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/the-passion-of-joan-of-arc--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/the-passion-of-joan-of-arc--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/the-passion-of-joan-of-arc--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/the-passion-of-joan-of-arc--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/the-passion-of-joan-of-arc--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/the-passion-of-joan-of-arc--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/the-passion-of-joan-of-arc--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/the-passion-of-joan-of-arc--primary/scratch/combined",
+        "scratch/portrait": "assets/the-passion-of-joan-of-arc--primary/scratch/portrait"
+      }
+    },
+    "the-passion-of-joan-of-arc--backup": {
+      "title": "The Passion of Joan of Arc",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-passion-of-joan-of-arc/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/the-passion-of-joan-of-arc--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/the-passion-of-joan-of-arc--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/the-passion-of-joan-of-arc--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/the-passion-of-joan-of-arc--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/the-passion-of-joan-of-arc--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/the-passion-of-joan-of-arc--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/the-passion-of-joan-of-arc--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/the-passion-of-joan-of-arc--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/the-passion-of-joan-of-arc--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/the-passion-of-joan-of-arc--backup/scratch/combined",
+        "scratch/portrait": "assets/the-passion-of-joan-of-arc--backup/scratch/portrait"
+      }
+    },
+    "vivre-sa-vie--primary": {
+      "title": "Vivre sa vie",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/vivre-sa-vie/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/vivre-sa-vie--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/vivre-sa-vie--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/vivre-sa-vie--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/vivre-sa-vie--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/vivre-sa-vie--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/vivre-sa-vie--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/vivre-sa-vie--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/vivre-sa-vie--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/vivre-sa-vie--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/vivre-sa-vie--primary/scratch/combined",
+        "scratch/portrait": "assets/vivre-sa-vie--primary/scratch/portrait"
+      }
+    },
+    "vivre-sa-vie--backup": {
+      "title": "Vivre sa vie",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/vivre-sa-vie/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/vivre-sa-vie--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/vivre-sa-vie--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/vivre-sa-vie--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/vivre-sa-vie--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/vivre-sa-vie--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/vivre-sa-vie--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/vivre-sa-vie--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/vivre-sa-vie--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/vivre-sa-vie--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/vivre-sa-vie--backup/scratch/combined",
+        "scratch/portrait": "assets/vivre-sa-vie--backup/scratch/portrait"
+      }
+    },
+    "persona--primary": {
+      "title": "Persona",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/persona/primary.jpg",
+      "models": {},
+      "reason": "A common corneal field of view could not be fitted."
+    },
+    "persona--backup": {
+      "title": "Persona",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/persona/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/persona--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/persona--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/persona--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/persona--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/persona--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/persona--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/persona--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/persona--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/persona--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/persona--backup/scratch/combined",
+        "scratch/portrait": "assets/persona--backup/scratch/portrait"
+      }
+    },
+    "come-and-see--primary": {
+      "title": "Come and See",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/come-and-see/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/come-and-see--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/come-and-see--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/come-and-see--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/come-and-see--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/come-and-see--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/come-and-see--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/come-and-see--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/come-and-see--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/come-and-see--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/come-and-see--primary/scratch/combined",
+        "scratch/portrait": "assets/come-and-see--primary/scratch/portrait"
+      }
+    },
+    "come-and-see--backup": {
+      "title": "Come and See",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/come-and-see/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/come-and-see--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/come-and-see--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/come-and-see--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/come-and-see--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/come-and-see--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/come-and-see--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/come-and-see--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/come-and-see--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/come-and-see--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/come-and-see--backup/scratch/combined",
+        "scratch/portrait": "assets/come-and-see--backup/scratch/portrait"
+      }
+    },
+    "a-clockwork-orange--primary": {
+      "title": "A Clockwork Orange",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/a-clockwork-orange/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/a-clockwork-orange--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/a-clockwork-orange--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/a-clockwork-orange--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/a-clockwork-orange--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/a-clockwork-orange--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/a-clockwork-orange--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/a-clockwork-orange--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/a-clockwork-orange--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/a-clockwork-orange--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/a-clockwork-orange--primary/scratch/combined",
+        "scratch/portrait": "assets/a-clockwork-orange--primary/scratch/portrait"
+      }
+    },
+    "a-clockwork-orange--backup": {
+      "title": "A Clockwork Orange",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/a-clockwork-orange/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/a-clockwork-orange--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/a-clockwork-orange--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/a-clockwork-orange--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/a-clockwork-orange--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/a-clockwork-orange--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/a-clockwork-orange--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/a-clockwork-orange--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/a-clockwork-orange--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/a-clockwork-orange--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/a-clockwork-orange--backup/scratch/combined",
+        "scratch/portrait": "assets/a-clockwork-orange--backup/scratch/portrait"
+      }
+    },
+    "casablanca--primary": {
+      "title": "Casablanca",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/casablanca/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/casablanca--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/casablanca--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/casablanca--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/casablanca--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/casablanca--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/casablanca--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/casablanca--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/casablanca--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/casablanca--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/casablanca--primary/scratch/combined",
+        "scratch/portrait": "assets/casablanca--primary/scratch/portrait"
+      }
+    },
+    "casablanca--backup": {
+      "title": "Casablanca",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/casablanca/backup.jpg",
+      "models": {
+        "frozen/combined": "assets/casablanca--backup/frozen/combined",
+        "frozen/epipolar-combined": "assets/casablanca--backup/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/casablanca--backup/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/casablanca--backup/frozen/eyes",
+        "frozen/matched-combined": "assets/casablanca--backup/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/casablanca--backup/frozen/matched-eyes",
+        "frozen/portrait": "assets/casablanca--backup/frozen/portrait",
+        "frozen/simple-combined": "assets/casablanca--backup/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/casablanca--backup/frozen/simple-eyes",
+        "scratch/combined": "assets/casablanca--backup/scratch/combined",
+        "scratch/portrait": "assets/casablanca--backup/scratch/portrait"
+      }
+    },
+    "battleship-potemkin--primary": {
+      "title": "Battleship Potemkin",
+      "role": "primary",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/battleship-potemkin/primary.jpg",
+      "models": {
+        "frozen/combined": "assets/battleship-potemkin--primary/frozen/combined",
+        "frozen/epipolar-combined": "assets/battleship-potemkin--primary/frozen/epipolar-combined",
+        "frozen/epipolar-eyes": "assets/battleship-potemkin--primary/frozen/epipolar-eyes",
+        "frozen/eyes": "assets/battleship-potemkin--primary/frozen/eyes",
+        "frozen/matched-combined": "assets/battleship-potemkin--primary/frozen/matched-combined",
+        "frozen/matched-eyes": "assets/battleship-potemkin--primary/frozen/matched-eyes",
+        "frozen/portrait": "assets/battleship-potemkin--primary/frozen/portrait",
+        "frozen/simple-combined": "assets/battleship-potemkin--primary/frozen/simple-combined",
+        "frozen/simple-eyes": "assets/battleship-potemkin--primary/frozen/simple-eyes",
+        "scratch/combined": "assets/battleship-potemkin--primary/scratch/combined",
+        "scratch/portrait": "assets/battleship-potemkin--primary/scratch/portrait"
+      }
+    },
+    "battleship-potemkin--backup": {
+      "title": "Battleship Potemkin",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/battleship-potemkin/backup.jpg",
+      "models": {},
+      "reason": "A common corneal field of view could not be fitted."
+    },
+    "in-the-mood-for-love--backup": {
+      "title": "In the Mood for Love",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/in-the-mood-for-love/backup.jpg",
+      "models": {},
+      "reason": "A common corneal field of view could not be fitted."
+    },
+    "apocalypse-now--backup": {
+      "title": "Apocalypse Now",
+      "role": "backup",
+      "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/apocalypse-now/backup.jpg",
+      "models": {},
+      "reason": "A common corneal field of view could not be fitted."
+    }
+  },
+  "radiance": "relative linear RGB OpenEXR with field-of-view alpha"
+}

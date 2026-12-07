@@ -1,0 +1,32 @@
+{
+  "film": "Get Out",
+  "role": "primary",
+  "prior_reading": "A warm front-side source lights the forehead and wet cheeks. Bright tear and corneal reflections coexist, making source size hard to read from highlights alone.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/get-out/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      -71.6,
+      55.3
+    ],
+    "LightMatch first-order centroid": [
+      -87.7,
+      74.5
+    ],
+    "Gated sparse fusion": [
+      -71.6,
+      55.3
+    ],
+    "Learned HDR face-only": [
+      -71.3,
+      55.1
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/get-out--primary/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/get-out--primary/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

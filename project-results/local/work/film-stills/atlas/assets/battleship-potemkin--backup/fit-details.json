@@ -1,0 +1,26 @@
+{
+  "film": "Battleship Potemkin",
+  "role": "backup",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "soft image and lowered lid obscure the arcs"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "soft image and lowered lid obscure the arcs"
+    }
+  },
+  "face": {
+    "azimuth_deg": 0.8588619267448596,
+    "elevation_deg": 45.214181368765125,
+    "half_peak_diameter_deg": 20.40965633207529,
+    "direction": [
+      0.010559416145015143,
+      0.7097451199246775,
+      0.7043794172701114
+    ]
+  },
+  "fused": null
+}

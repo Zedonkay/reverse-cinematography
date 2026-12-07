@@ -1,0 +1,32 @@
+{
+  "film": "Vivre sa vie",
+  "role": "backup",
+  "prior_reading": "Both sides of the face carry midtones, and the shadow beneath the nose is modest. The visible pattern suggests broad light and relatively strong fill.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/vivre-sa-vie/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      -69.1,
+      14.8
+    ],
+    "LightMatch first-order centroid": [
+      29.3,
+      74.5
+    ],
+    "Gated sparse fusion": [
+      -69.1,
+      14.8
+    ],
+    "Learned HDR face-only": [
+      -68.8,
+      14.9
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/vivre-sa-vie--backup/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/vivre-sa-vie--backup/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

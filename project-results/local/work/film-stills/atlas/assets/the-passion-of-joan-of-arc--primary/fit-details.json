@@ -1,0 +1,193 @@
+{
+  "film": "The Passion of Joan of Arc",
+  "role": "primary",
+  "selected_eye": "image-right",
+  "eyes": {
+    "image-left": {
+      "status": "geometry accepted",
+      "label": "2-0",
+      "main": {
+        "radius_px": 16.820609671464616,
+        "rms_px": 0.2590747166227779,
+        "arc": 0.723956274217697,
+        "tilt_deg": 20.576485613895873,
+        "native_pixels": 818,
+        "visible_cells": 526,
+        "solid_angle_fraction": 0.3287087823584579,
+        "gaze_sign": "L2CS crop/flip consensus",
+        "normal_camera_xyz": [
+          -0.3272978616402063,
+          -0.12805644710564787,
+          -0.9362038539337609
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 16.820609677493184,
+          "rms_px": 0.25907471656813824,
+          "arc": 0.7239562741249104,
+          "tilt_deg": 20.576485655902307,
+          "native_pixels": 818,
+          "visible_cells": 520,
+          "solid_angle_fraction": 0.32476387213130165,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.3272978626901709,
+            -0.12805644630585705,
+            -0.9362038536760897
+          ]
+        },
+        "1.5": {
+          "radius_px": 16.820609671464616,
+          "rms_px": 0.2590747166227779,
+          "arc": 0.723956274217697,
+          "tilt_deg": 20.576485613895873,
+          "native_pixels": 818,
+          "visible_cells": 526,
+          "solid_angle_fraction": 0.3287087823584579,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.3272978616402063,
+            -0.12805644710564787,
+            -0.9362038539337609
+          ]
+        },
+        "2.0": {
+          "radius_px": 16.820609671464616,
+          "rms_px": 0.2590747166227779,
+          "arc": 0.723956274217697,
+          "tilt_deg": 20.576485613895873,
+          "native_pixels": 818,
+          "visible_cells": 542,
+          "solid_angle_fraction": 0.33554274173579957,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.3272978616402063,
+            -0.12805644710564787,
+            -0.9362038539337609
+          ]
+        }
+      }
+    },
+    "image-right": {
+      "status": "geometry accepted",
+      "label": "2-0",
+      "main": {
+        "radius_px": 17.14482526813816,
+        "rms_px": 0.40829744065478984,
+        "arc": 0.7567135608470728,
+        "tilt_deg": 15.150893828104289,
+        "native_pixels": 881,
+        "visible_cells": 609,
+        "solid_angle_fraction": 0.37566616394824826,
+        "gaze_sign": "L2CS crop/flip consensus",
+        "normal_camera_xyz": [
+          -0.1446397273582226,
+          -0.21769116870050367,
+          -0.9652408530203992
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 17.144825311561764,
+          "rms_px": 0.4082974421840982,
+          "arc": 0.7567135582943947,
+          "tilt_deg": 15.15089299547769,
+          "native_pixels": 881,
+          "visible_cells": 598,
+          "solid_angle_fraction": 0.368975852269297,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.14463976085106808,
+            -0.21769112960608458,
+            -0.9652408568185314
+          ]
+        },
+        "1.5": {
+          "radius_px": 17.14482526813816,
+          "rms_px": 0.40829744065478984,
+          "arc": 0.7567135608470728,
+          "tilt_deg": 15.150893828104289,
+          "native_pixels": 881,
+          "visible_cells": 609,
+          "solid_angle_fraction": 0.37566616394824826,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.1446397273582226,
+            -0.21769116870050367,
+            -0.9652408530203992
+          ]
+        },
+        "2.0": {
+          "radius_px": 17.144825215608098,
+          "rms_px": 0.4082974387521523,
+          "arc": 0.7567135640150331,
+          "tilt_deg": 15.15089483399256,
+          "native_pixels": 881,
+          "visible_cells": 614,
+          "solid_angle_fraction": 0.3814265899712106,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.14463968558479445,
+            -0.2176912168011734,
+            -0.9652408484319115
+          ]
+        }
+      }
+    }
+  },
+  "face": {
+    "azimuth_deg": 34.06894080337511,
+    "elevation_deg": 34.289816266538665,
+    "half_peak_diameter_deg": 38.58688907272209,
+    "direction": [
+      0.46282813264078726,
+      0.563379209591334,
+      0.6843931515119694
+    ]
+  },
+  "fused": {
+    "azimuth_deg": 38.93467901603435,
+    "elevation_deg": 32.23365377798729,
+    "half_peak_diameter_deg": 47.26911509761145,
+    "direction": [
+      0.5315797544538885,
+      0.533373211950084,
+      0.6579787089479373
+    ]
+  },
+  "geometry_peak": {
+    "azimuth_deg": 7.031250000000002,
+    "elevation_deg": 53.54729454198104,
+    "half_peak_diameter_deg": 5.989640910415745,
+    "direction": [
+      0.07273140977301465,
+      0.8043475804816482,
+      0.589690691639056
+    ]
+  },
+  "map_mean_absolute_delta": 0.08327188342809677,
+  "peak_shift_deg": 4.557880034408673,
+  "sensitivity": {
+    "1.15": {
+      "azimuth_deg": 33.470976600443464,
+      "elevation_deg": 34.07028462576174,
+      "half_peak_diameter_deg": 40.820421403030984,
+      "direction": [
+        0.456847586327221,
+        0.5602094613247729,
+        0.6909816512102185
+      ]
+    },
+    "2.0": {
+      "azimuth_deg": 35.07028662480957,
+      "elevation_deg": 34.19121770885661,
+      "half_peak_diameter_deg": 39.68672423984182,
+      "direction": [
+        0.4752741867043856,
+        0.5619565964249555,
+        0.6769927851808795
+      ]
+    }
+  }
+}

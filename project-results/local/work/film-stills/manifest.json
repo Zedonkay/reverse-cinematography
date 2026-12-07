@@ -1,0 +1,998 @@
+{
+  "moonlight": {
+    "title": "Moonlight",
+    "year": 2016,
+    "source_page": "https://film-grab.com/2019/03/15/moonlight/",
+    "stills": {
+      "primary": {
+        "position": 21,
+        "shot": "Teenage Chiron turns his head and looks up.",
+        "path": "frames/moonlight/primary.jpg",
+        "width": 1280,
+        "height": 546,
+        "archive_frame": "moonlight021",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/moonlight021.jpg?bwg=1551287301",
+        "sha256": "306bae565d1afefa639312c4617b81714bb6555a40d8907fbe2401db415d11a7",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 28.7,
+            "box": [
+              691,
+              173,
+              769,
+              252
+            ],
+            "preview": "eye-previews/moonlight/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 27.9,
+            "box": [
+              835,
+              220,
+              912,
+              296
+            ],
+            "preview": "eye-previews/moonlight/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 28.7,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "A broad high key models the forehead and cheek, with weaker light under the brow. The bright background does not establish a second source on the face.",
+        "review_note": "The oblique upward glance pushes the visible iris against the lid on both sides."
+      },
+      "backup": {
+        "position": 53,
+        "shot": "Adult Chiron in a closer, warm diner reverse shot.",
+        "path": "frames/moonlight/backup.jpg",
+        "width": 1280,
+        "height": 546,
+        "archive_frame": "moonlight053",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/moonlight053.jpg?bwg=1551287301",
+        "sha256": "40f03cb6524f178137b0b69e072f3a8c24d8eda6fa9fc51cdeff6e11b917bb16",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 40.0,
+            "box": [
+              553,
+              102,
+              662,
+              211
+            ],
+            "preview": "eye-previews/moonlight/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 37.8,
+            "box": [
+              771,
+              160,
+              874,
+              263
+            ],
+            "preview": "eye-previews/moonlight/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 40.0,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The face has a warm, soft gradient from high image-left, with weaker shaping across the far cheek.",
+        "review_note": "Both eye regions are larger and more legible than in the primary."
+      }
+    }
+  },
+  "the-godfather": {
+    "title": "The Godfather",
+    "year": 1972,
+    "source_page": "https://film-grab.com/2010/07/27/the-godfather/",
+    "stills": {
+      "primary": {
+        "position": 24,
+        "shot": "Michael in the dim restaurant before the shooting.",
+        "path": "frames/the-godfather/primary.jpg",
+        "width": 998,
+        "height": 574,
+        "archive_frame": "24 (1087)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/24 (1087).jpg?bwg=1547465433",
+        "sha256": "e3683be86b7d2427283d7a05d4eaa8c05ce5e84b64c532ecabfe6610ef58f2bf",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 20.8,
+            "box": [
+              369,
+              188,
+              426,
+              245
+            ],
+            "preview": "eye-previews/the-godfather/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 18.9,
+            "box": [
+              466,
+              212,
+              518,
+              264
+            ],
+            "preview": "eye-previews/the-godfather/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 20.8,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Light on the forehead and nose sits above deeply shadowed eyes. The facial pattern suggests a high key and little frontal fill.",
+        "review_note": "The irises are visible but underexposed."
+      },
+      "backup": {
+        "position": 29,
+        "shot": "Michael in a brighter three-quarter view outdoors in Sicily.",
+        "path": "frames/the-godfather/backup.jpg",
+        "width": 998,
+        "height": 574,
+        "archive_frame": "29 (1086)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/29 (1086).jpg?bwg=1547465432",
+        "sha256": "895d82eaa26a58a48c9111ea5d6e96bb94d35c50bd5037ecd99fa86473d59ee5",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 24.3,
+            "box": [
+              501,
+              165,
+              568,
+              231
+            ],
+            "preview": "eye-previews/the-godfather/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 23.8,
+            "box": [
+              617,
+              147,
+              682,
+              213
+            ],
+            "preview": "eye-previews/the-godfather/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 24.3,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Soft daylight models the face against a brighter, dappled background. The surrounding foliage suggests a broad ambient contribution.",
+        "review_note": "The face is clearer than in the restaurant frame. Check both irises for shadow under the brow."
+      }
+    }
+  },
+  "get-out": {
+    "title": "Get Out",
+    "year": 2017,
+    "source_page": "https://film-grab.com/2019/05/08/get-out/",
+    "stills": {
+      "primary": {
+        "position": 29,
+        "shot": "Chris crying during the hypnosis scene.",
+        "path": "frames/get-out/primary.jpg",
+        "width": 1280,
+        "height": 536,
+        "archive_frame": "getout029",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/getout029.jpg?bwg=1551284864",
+        "sha256": "ef717a0b503eaf77c756ed41a4ff929b3dcd4b73e499568a49f9eb763bbc15af",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 27.4,
+            "box": [
+              528,
+              156,
+              603,
+              231
+            ],
+            "preview": "eye-previews/get-out/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 29.3,
+            "box": [
+              684,
+              147,
+              764,
+              228
+            ],
+            "preview": "eye-previews/get-out/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 29.3,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "A warm front-side source lights the forehead and wet cheeks. Bright tear and corneal reflections coexist, making source size hard to read from highlights alone.",
+        "review_note": "Both iris outlines are visible. Keep tear and lid reflections separate from the iris boundary."
+      },
+      "backup": {
+        "position": 37,
+        "shot": "Chris at the garden party, with stronger eye detail.",
+        "path": "frames/get-out/backup.jpg",
+        "width": 1280,
+        "height": 536,
+        "archive_frame": "getout037",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/getout037.jpg?bwg=1551284864",
+        "sha256": "9b6608f7ddbb7de66a1a6825d6814c9f13fc80ef0e910262e9e6fa1f5c3c9e15",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 34.2,
+            "box": [
+              470,
+              90,
+              563,
+              184
+            ],
+            "preview": "eye-previews/get-out/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 33.0,
+            "box": [
+              644,
+              80,
+              734,
+              170
+            ],
+            "preview": "eye-previews/get-out/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 34.2,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Broad daylight brightens the face while the hat shades the upper lids. The visible pattern is consistent with a broad source and some directional fill.",
+        "review_note": "Both eye regions are large and clearly defined."
+      }
+    }
+  },
+  "the-passion-of-joan-of-arc": {
+    "title": "The Passion of Joan of Arc",
+    "year": 1928,
+    "source_page": "https://film-grab.com/2015/07/14/the-passion-of-joan-of-arc/",
+    "stills": {
+      "primary": {
+        "position": 16,
+        "shot": "Falconetti looks upward in a frontal close-up.",
+        "path": "frames/the-passion-of-joan-of-arc/primary.jpg",
+        "width": 960,
+        "height": 720,
+        "archive_frame": "16 (1156)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/16 (1156).jpg?bwg=1547469144",
+        "sha256": "c22fa290d4624cada3c9ba10e93ac745b0b7f5337a3f3bb6831cb4a4202ed860",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 32.9,
+            "box": [
+              279,
+              149,
+              369,
+              239
+            ],
+            "preview": "eye-previews/the-passion-of-joan-of-arc/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 34.1,
+            "box": [
+              462,
+              98,
+              555,
+              191
+            ],
+            "preview": "eye-previews/the-passion-of-joan-of-arc/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 34.1,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The forehead, nose, and cheek gradients suggest a broad high light. The eyes have several bright details whose separation is ambiguous in this monochrome transfer.",
+        "review_note": "Both eyes are large. The upward gaze may limit the visible limbus arc."
+      },
+      "backup": {
+        "position": 49,
+        "shot": "Falconetti after the haircut, eyes lowered.",
+        "path": "frames/the-passion-of-joan-of-arc/backup.jpg",
+        "width": 960,
+        "height": 720,
+        "archive_frame": "49 (1118)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/49 (1118).jpg?bwg=1547469144",
+        "sha256": "356580df055079b19ad16ef42a0c3f83b1905312536c863932488a0c4417951b",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 29.9,
+            "box": [
+              308,
+              246,
+              390,
+              328
+            ],
+            "preview": "eye-previews/the-passion-of-joan-of-arc/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 27.8,
+            "box": [
+              466,
+              245,
+              542,
+              321
+            ],
+            "preview": "eye-previews/the-passion-of-joan-of-arc/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 29.9,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The forehead and image-left cheek retain soft tonal detail, while the far cheek and eye sockets are darker.",
+        "review_note": "Moisture and partly closed lids obscure segments of both boundaries."
+      }
+    }
+  },
+  "vivre-sa-vie": {
+    "title": "Vivre sa vie",
+    "year": 1962,
+    "source_page": "https://film-grab.com/2013/11/09/vivre-sa-vie/",
+    "stills": {
+      "primary": {
+        "position": 18,
+        "shot": "Nana watches the Falconetti film in a near-frontal dark close-up.",
+        "path": "frames/vivre-sa-vie/primary.jpg",
+        "width": 762,
+        "height": 572,
+        "archive_frame": "18 (1302)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/18 (1302).jpg?bwg=1547479548",
+        "sha256": "e702611b7815c2a60173e4a28cc5c134be6db41bb75c1d070511a88aa8604177",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 33.2,
+            "box": [
+              326,
+              209,
+              416,
+              300
+            ],
+            "preview": "eye-previews/vivre-sa-vie/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 35.5,
+            "box": [
+              505,
+              187,
+              602,
+              284
+            ],
+            "preview": "eye-previews/vivre-sa-vie/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 35.5,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "A diffuse frontal or high frontal light brings Nana’s face out of the dark auditorium. Small bright eye points are sharper than the face gradient.",
+        "review_note": "Both eyes have distinct iris borders and small highlights."
+      },
+      "backup": {
+        "position": 34,
+        "shot": "Nana looks forward in a brighter frontal interior.",
+        "path": "frames/vivre-sa-vie/backup.jpg",
+        "width": 762,
+        "height": 572,
+        "archive_frame": "34 (1299)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/34 (1299).jpg?bwg=1547479547",
+        "sha256": "1ea44030ab3536bca82bf9622533ffed70660ac5b66a4b60d00b9df07f493239",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 23.1,
+            "box": [
+              305,
+              232,
+              369,
+              295
+            ],
+            "preview": "eye-previews/vivre-sa-vie/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 22.0,
+            "box": [
+              429,
+              232,
+              490,
+              292
+            ],
+            "preview": "eye-previews/vivre-sa-vie/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 23.1,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Both sides of the face carry midtones, and the shadow beneath the nose is modest. The visible pattern suggests broad light and relatively strong fill.",
+        "review_note": "The eyes are clear at a smaller pixel scale."
+      }
+    }
+  },
+  "persona": {
+    "title": "Persona",
+    "year": 1966,
+    "source_page": "https://film-grab.com/2014/04/22/persona/",
+    "stills": {
+      "primary": {
+        "position": 53,
+        "shot": "Extremely tight close-up with one side of the face in shadow.",
+        "path": "frames/persona/primary.jpg",
+        "width": 717,
+        "height": 540,
+        "archive_frame": "53 (766)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/53 (766).jpg?bwg=1547295707",
+        "sha256": "2f17cf67ec97433b36dba19a3ba358ee2568e4e3ee1745c16589bc96cdb014f3",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 46.2,
+            "box": [
+              149,
+              55,
+              274,
+              181
+            ],
+            "preview": "eye-previews/persona/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 36.1,
+            "box": [
+              370,
+              120,
+              469,
+              218
+            ],
+            "preview": "eye-previews/persona/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 46.2,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "A strong image-left key produces a clear light-to-shadow division across the center of the face. The dark side gives little evidence of fill.",
+        "review_note": "Only the illuminated iris is visually usable. The shadow-side landmark size is unreliable."
+      },
+      "backup": {
+        "position": 14,
+        "shot": "Frontal face in the opening montage with both eye regions visible.",
+        "path": "frames/persona/backup.jpg",
+        "width": 717,
+        "height": 540,
+        "archive_frame": "14 (816)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/14 (816).jpg?bwg=1547295707",
+        "sha256": "336deb2e0253fec05527265bf9023c6d9c4a005ab65a228889696db2887f82e6",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 55.7,
+            "box": [
+              130,
+              34,
+              282,
+              185
+            ],
+            "preview": "eye-previews/persona/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 57.5,
+            "box": [
+              422,
+              31,
+              578,
+              187
+            ],
+            "preview": "eye-previews/persona/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 57.5,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The face is lit broadly from near camera, with mild shading around the nose and cheek. Both eyes provide visible highlights.",
+        "review_note": "Both eyes are large and sharp. This is an opening-montage image."
+      }
+    }
+  },
+  "come-and-see": {
+    "title": "Come and See",
+    "year": 1985,
+    "source_page": "https://film-grab.com/2021/07/07/come-and-see/",
+    "stills": {
+      "primary": {
+        "position": 59,
+        "shot": "Flyora faces the camera against an open gray backdrop.",
+        "path": "frames/come-and-see/primary.jpg",
+        "width": 1480,
+        "height": 1080,
+        "archive_frame": "Come_and_See_059",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Come_and_See_059.jpg?bwg=1621850571",
+        "sha256": "b236f372453ed4ada5fff93469e6133c2d0544a2616090aa22385b07332706ab",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 56.9,
+            "box": [
+              246,
+              410,
+              401,
+              565
+            ],
+            "preview": "eye-previews/come-and-see/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 59.0,
+            "box": [
+              527,
+              378,
+              687,
+              538
+            ],
+            "preview": "eye-previews/come-and-see/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 59.0,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The forehead and nose have gently graded light from above. Weak shadow edges are consistent with overcast daylight.",
+        "review_note": "Both eyes are large, with low contrast at the limbus."
+      },
+      "backup": {
+        "position": 63,
+        "shot": "Tight late-film frontal view of Flyora.",
+        "path": "frames/come-and-see/backup.jpg",
+        "width": 1480,
+        "height": 1080,
+        "archive_frame": "Come_and_See_063",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/Come_and_See_063.jpg?bwg=1621850571",
+        "sha256": "8c48d0d347efb8c510585120cb51dff18453448c2143571e0872bb9564079f29",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 59.6,
+            "box": [
+              431,
+              344,
+              593,
+              506
+            ],
+            "preview": "eye-previews/come-and-see/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 59.2,
+            "box": [
+              740,
+              312,
+              901,
+              473
+            ],
+            "preview": "eye-previews/come-and-see/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 59.6,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Broad upper light models the forehead and cheeks. The far cheek remains visible without a sharp shadow boundary.",
+        "review_note": "Both irises are large. Compression and low contrast may limit boundary placement."
+      }
+    }
+  },
+  "a-clockwork-orange": {
+    "title": "A Clockwork Orange",
+    "year": 1971,
+    "source_page": "https://film-grab.com/2010/07/07/a-clockwork-orange/",
+    "stills": {
+      "primary": {
+        "position": 1,
+        "shot": "Alex looks into the camera from under his bowler in the opening shot.",
+        "path": "frames/a-clockwork-orange/primary.jpg",
+        "width": 768,
+        "height": 456,
+        "archive_frame": "01 (16)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/01 (16).jpg?bwg=1547139791",
+        "sha256": "a93e31dde75ca96907c92554c77f85391d3d2a78205081ffb8e71069d41a890a",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 21.8,
+            "box": [
+              305,
+              150,
+              364,
+              210
+            ],
+            "preview": "eye-previews/a-clockwork-orange/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 20.8,
+            "box": [
+              422,
+              152,
+              479,
+              210
+            ],
+            "preview": "eye-previews/a-clockwork-orange/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 21.8,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "A near-frontal key models the cheeks. The bowler blocks light from the upper forehead and partly shades the eyes.",
+        "review_note": "The lid and prominent lashes can interfere with the visible iris boundary."
+      },
+      "backup": {
+        "position": 6,
+        "shot": "Closer later shot of Alex with both eyes visible.",
+        "path": "frames/a-clockwork-orange/backup.jpg",
+        "width": 768,
+        "height": 451,
+        "archive_frame": "06 (16)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/06 (16).jpg?bwg=1547139791",
+        "sha256": "c7914dbef3c351fe16352f4947a116d07b31b6dccaa35263344b50aecfd894f8",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 37.3,
+            "box": [
+              265,
+              29,
+              367,
+              131
+            ],
+            "preview": "eye-previews/a-clockwork-orange/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 39.5,
+            "box": [
+              489,
+              60,
+              596,
+              168
+            ],
+            "preview": "eye-previews/a-clockwork-orange/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 39.5,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Bright light on the lower face and shadows around the nose suggest light from low and near camera. Small highlights are visible in the eyes.",
+        "review_note": "Both eyes are larger than in the opening frame. The face is tilted and the expression changes the lid position."
+      }
+    }
+  },
+  "casablanca": {
+    "title": "Casablanca",
+    "year": 1942,
+    "source_page": "https://film-grab.com/2015/05/29/casablanca/",
+    "stills": {
+      "primary": {
+        "position": 41,
+        "shot": "Ilsa in a close-up with visible separation from the background.",
+        "path": "frames/casablanca/primary.jpg",
+        "width": 986,
+        "height": 720,
+        "archive_frame": "41 (224)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/41 (224).jpg?bwg=1547203711",
+        "sha256": "4febbb929de16e595055fc71fdf2feea95f6fc4f3538fecaee0cbee9291f14d7",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 26.7,
+            "box": [
+              475,
+              301,
+              548,
+              374
+            ],
+            "preview": "eye-previews/casablanca/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 23.9,
+            "box": [
+              616,
+              303,
+              682,
+              368
+            ],
+            "preview": "eye-previews/casablanca/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 26.7,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Soft front light models Ilsa’s face. A brighter line around the hair could come from a separate back or edge light.",
+        "review_note": "Both eyes show catchlights. Film grain and transfer softness blur some boundary pixels."
+      },
+      "backup": {
+        "position": 61,
+        "shot": "Ilsa at the airport with a hat shading the forehead.",
+        "path": "frames/casablanca/backup.jpg",
+        "width": 986,
+        "height": 720,
+        "archive_frame": "61 (190)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/61 (190).jpg?bwg=1547203711",
+        "sha256": "43bc36184398665cd535a26a307c75a30819a81115e7bc8a6ca4cf5480c9e9f6",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 30.3,
+            "box": [
+              302,
+              250,
+              385,
+              332
+            ],
+            "preview": "eye-previews/casablanca/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 33.5,
+            "box": [
+              478,
+              232,
+              569,
+              323
+            ],
+            "preview": "eye-previews/casablanca/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 33.5,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Soft light reaches the cheek and lower face, while the hat casts a broad shadow across the brow.",
+        "review_note": "The measured iris sizes are adequate for screening, but focus is soft in both eye regions."
+      }
+    }
+  },
+  "battleship-potemkin": {
+    "title": "Battleship Potemkin",
+    "year": 1925,
+    "source_page": "https://film-grab.com/2014/12/17/battleship-potemkin/",
+    "stills": {
+      "primary": {
+        "position": 49,
+        "shot": "Odessa Steps close-up of the woman in the dark headscarf.",
+        "path": "frames/battleship-potemkin/primary.jpg",
+        "width": 910,
+        "height": 699,
+        "archive_frame": "49 (120)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/49 (120).jpg?bwg=1547149152",
+        "sha256": "1ec9e0c16eca6dabc53559e5fb8443bfcb2f514dfc5ad53305acaf3bb1063635",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 31.7,
+            "box": [
+              415,
+              262,
+              501,
+              349
+            ],
+            "preview": "eye-previews/battleship-potemkin/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 26.3,
+            "box": [
+              563,
+              251,
+              635,
+              323
+            ],
+            "preview": "eye-previews/battleship-potemkin/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 31.7,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The face is broadly lit with a highlight on the upper cheek and only modest tonal separation between the cheeks.",
+        "review_note": "Both eyes are open. The archived transfer is soft and grainy."
+      },
+      "backup": {
+        "position": 45,
+        "shot": "Another Odessa Steps reaction, with both eyes toward the camera.",
+        "path": "frames/battleship-potemkin/backup.jpg",
+        "width": 910,
+        "height": 699,
+        "archive_frame": "45 (124)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/45 (124).jpg?bwg=1547149152",
+        "sha256": "fb044997b3a406af8b4502483213af5da8431542f1d3225766b43cce5f60b526",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 16.9,
+            "box": [
+              405,
+              228,
+              451,
+              274
+            ],
+            "preview": "eye-previews/battleship-potemkin/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 15.5,
+            "box": [
+              492,
+              215,
+              535,
+              258
+            ],
+            "preview": "eye-previews/battleship-potemkin/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 16.9,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The open-air face has broadly distributed light with stronger shadow under the brow.",
+        "review_note": "Smaller eyes and noticeable softness make this a lower-priority fit candidate."
+      }
+    }
+  },
+  "in-the-mood-for-love": {
+    "title": "In the Mood for Love",
+    "year": 2000,
+    "source_page": "https://film-grab.com/2013/03/09/in-the-mood-for-love/",
+    "stills": {
+      "primary": {
+        "position": 40,
+        "shot": "Chow in a warm close-up against a red and violet interior.",
+        "path": "frames/in-the-mood-for-love/primary.jpg",
+        "width": 1200,
+        "height": 720,
+        "archive_frame": "40 (501)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/40 (501).jpg?bwg=1547222276",
+        "sha256": "939e58e4e402ae6180eb5f0201d238d4de16d5688fb5c3d18f1fd82b0d12f218",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 31.8,
+            "box": [
+              346,
+              281,
+              433,
+              368
+            ],
+            "preview": "eye-previews/in-the-mood-for-love/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 30.4,
+            "box": [
+              527,
+              251,
+              610,
+              334
+            ],
+            "preview": "eye-previews/in-the-mood-for-love/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 31.8,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Warm high light grazes the forehead and cheek. Violet in the background supplies a plausible second color direction, with little visible proof on the skin.",
+        "review_note": "The downward glance leaves both iris regions partly hidden."
+      },
+      "backup": {
+        "position": 1,
+        "shot": "Su in a warmly lit interior doorway.",
+        "path": "frames/in-the-mood-for-love/backup.jpg",
+        "width": 1200,
+        "height": 720,
+        "archive_frame": "01 (494)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/01 (494).jpg?bwg=1547222278",
+        "sha256": "8d7425a486807e51f691102934a8942a8e6dfdf600eae933b67cab9d6a478470",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 19.4,
+            "box": [
+              666,
+              227,
+              719,
+              281
+            ],
+            "preview": "eye-previews/in-the-mood-for-love/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 18.7,
+            "box": [
+              763,
+              237,
+              814,
+              289
+            ],
+            "preview": "eye-previews/in-the-mood-for-love/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 19.4,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "Warm light models the face against a darker doorway. Soft cheek transitions suggest an extended source or diffuse bounce.",
+        "review_note": "Both eyes are visible, though the archived pixel scale is modest."
+      }
+    }
+  },
+  "apocalypse-now": {
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "source_page": "https://film-grab.com/2012/11/10/apocalypse-now/",
+    "stills": {
+      "primary": {
+        "position": 47,
+        "shot": "Kurtz emerges into a warm narrow band of light.",
+        "path": "frames/apocalypse-now/primary.jpg",
+        "width": 1920,
+        "height": 816,
+        "archive_frame": "47 (87)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/47 (87).jpg?bwg=1547146676",
+        "sha256": "7842f16571ef8f06ab38e1992a38cb80dd2aac146ee8d5c9c653ae0862599998",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 36.4,
+            "box": [
+              796,
+              272,
+              895,
+              371
+            ],
+            "preview": "eye-previews/apocalypse-now/primary/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 30.8,
+            "box": [
+              977,
+              269,
+              1061,
+              353
+            ],
+            "preview": "eye-previews/apocalypse-now/primary/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 36.4,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "A warm source from image-left lights one side of Kurtz’s face while the opposite side falls into black. The boundary suggests a tightly controlled source direction.",
+        "review_note": "Only the lit eye has a discernible iris boundary. The shadow-side landmark size is unreliable."
+      },
+      "backup": {
+        "position": 54,
+        "shot": "A later close-up of Kurtz surrounded by darkness.",
+        "path": "frames/apocalypse-now/backup.jpg",
+        "width": 1920,
+        "height": 816,
+        "archive_frame": "54 (83)",
+        "image_url": "https://film-grab.com/wp-content/uploads/photo-gallery/54 (83).jpg?bwg=1547146676",
+        "sha256": "5220de898ebb822b17c6969a2d05b75cd071f1ab16d15405c7612a106023dfdb",
+        "timecode": null,
+        "transfer": null,
+        "eyes_screen": {
+          "image-left": {
+            "diameter_px": 65.6,
+            "box": [
+              553,
+              236,
+              731,
+              414
+            ],
+            "preview": "eye-previews/apocalypse-now/backup/image-left.png"
+          },
+          "image-right": {
+            "diameter_px": 50.0,
+            "box": [
+              883,
+              164,
+              1020,
+              300
+            ],
+            "preview": "eye-previews/apocalypse-now/backup/image-right.png"
+          }
+        },
+        "largest_estimated_iris_diameter_px": 65.6,
+        "eye_screen_status": "Iris sizing cue met",
+        "prior_reading": "The image-right cheek and brow form a narrow island of warm light. The surrounding frame gives little evidence of fill.",
+        "review_note": "The lit eye is large but downcast. The far-eye landmark is in shadow."
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "film": "Moonlight",
+  "role": "primary",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "geometry rejected",
+      "reason": "limbus tilt exceeds the frontal cohort limit",
+      "label": "2-0"
+    },
+    "image-right": {
+      "status": "geometry rejected",
+      "reason": "limbus tilt exceeds the frontal cohort limit",
+      "label": "2-0"
+    }
+  },
+  "face": {
+    "azimuth_deg": -25.688484969195315,
+    "elevation_deg": 43.22513915124619,
+    "half_peak_diameter_deg": 14.315762988746187,
+    "direction": [
+      -0.3158616227067484,
+      0.6848668830020126,
+      0.656649669053573
+    ]
+  },
+  "fused": null
+}

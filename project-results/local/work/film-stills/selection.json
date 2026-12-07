@@ -1,0 +1,50 @@
+{
+  "moonlight": {
+    "primary": {"position": 21, "shot": "Teenage Chiron turns his head and looks up."},
+    "backup": {"position": 53, "shot": "Adult Chiron in a closer, warm diner reverse shot."}
+  },
+  "the-godfather": {
+    "primary": {"position": 24, "shot": "Michael in the dim restaurant before the shooting."},
+    "backup": {"position": 29, "shot": "Michael in a brighter three-quarter view outdoors in Sicily."}
+  },
+  "get-out": {
+    "primary": {"position": 29, "shot": "Chris crying during the hypnosis scene."},
+    "backup": {"position": 37, "shot": "Chris at the garden party, with stronger eye detail."}
+  },
+  "the-passion-of-joan-of-arc": {
+    "primary": {"position": 16, "shot": "Falconetti looks upward in a frontal close-up."},
+    "backup": {"position": 49, "shot": "Falconetti after the haircut, eyes lowered."}
+  },
+  "vivre-sa-vie": {
+    "primary": {"position": 18, "shot": "Nana watches the Falconetti film in a near-frontal dark close-up."},
+    "backup": {"position": 34, "shot": "Nana looks forward in a brighter frontal interior."}
+  },
+  "persona": {
+    "primary": {"position": 53, "shot": "Extremely tight close-up with one side of the face in shadow."},
+    "backup": {"position": 14, "shot": "Frontal face in the opening montage with both eye regions visible."}
+  },
+  "come-and-see": {
+    "primary": {"position": 59, "shot": "Flyora faces the camera against an open gray backdrop."},
+    "backup": {"position": 63, "shot": "Tight late-film frontal view of Flyora."}
+  },
+  "a-clockwork-orange": {
+    "primary": {"position": 1, "shot": "Alex looks into the camera from under his bowler in the opening shot."},
+    "backup": {"position": 6, "shot": "Closer later shot of Alex with both eyes visible."}
+  },
+  "casablanca": {
+    "primary": {"position": 41, "shot": "Ilsa in a close-up with visible separation from the background."},
+    "backup": {"position": 61, "shot": "Ilsa at the airport with a hat shading the forehead."}
+  },
+  "battleship-potemkin": {
+    "primary": {"position": 49, "shot": "Odessa Steps close-up of the woman in the dark headscarf."},
+    "backup": {"position": 45, "shot": "Another Odessa Steps reaction, with both eyes toward the camera."}
+  },
+  "in-the-mood-for-love": {
+    "primary": {"position": 40, "shot": "Chow in a warm close-up against a red and violet interior."},
+    "backup": {"position": 1, "shot": "Su in a warmly lit interior doorway."}
+  },
+  "apocalypse-now": {
+    "primary": {"position": 47, "shot": "Kurtz emerges into a warm narrow band of light."},
+    "backup": {"position": 54, "shot": "A later close-up of Kurtz surrounded by darkness."}
+  }
+}

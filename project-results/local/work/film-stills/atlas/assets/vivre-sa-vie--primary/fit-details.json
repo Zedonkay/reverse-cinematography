@@ -1,0 +1,132 @@
+{
+  "film": "Vivre sa vie",
+  "role": "primary",
+  "selected_eye": "image-right",
+  "eyes": {
+    "image-left": {
+      "status": "geometry rejected",
+      "reason": "ambiguous gaze sign; supply a label-blind gaze_xy annotation",
+      "label": "3box"
+    },
+    "image-right": {
+      "status": "geometry accepted",
+      "label": "2-0",
+      "main": {
+        "radius_px": 17.383751205450764,
+        "rms_px": 0.30226566677323213,
+        "arc": 0.6959813526072051,
+        "tilt_deg": 11.104581868559746,
+        "native_pixels": 930,
+        "visible_cells": 745,
+        "solid_angle_fraction": 0.456035861976648,
+        "gaze_sign": "frontal prior",
+        "normal_camera_xyz": [
+          -0.13799636618357372,
+          0.13435747790704608,
+          -0.9812772651246877
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 17.383750865225466,
+          "rms_px": 0.30226566686003964,
+          "arc": 0.6959813644476402,
+          "tilt_deg": 11.104581794777353,
+          "native_pixels": 930,
+          "visible_cells": 778,
+          "solid_angle_fraction": 0.47564913853656066,
+          "gaze_sign": "frontal prior",
+          "normal_camera_xyz": [
+            -0.13799616590875985,
+            0.13435768179431287,
+            -0.9812772653727081
+          ]
+        },
+        "1.5": {
+          "radius_px": 17.383751205450764,
+          "rms_px": 0.30226566677323213,
+          "arc": 0.6959813526072051,
+          "tilt_deg": 11.104581868559746,
+          "native_pixels": 930,
+          "visible_cells": 745,
+          "solid_angle_fraction": 0.456035861976648,
+          "gaze_sign": "frontal prior",
+          "normal_camera_xyz": [
+            -0.13799636618357372,
+            0.13435747790704608,
+            -0.9812772651246877
+          ]
+        },
+        "2.0": {
+          "radius_px": 17.383750962099143,
+          "rms_px": 0.302265666848378,
+          "arc": 0.695981361089245,
+          "tilt_deg": 11.104581822629633,
+          "native_pixels": 930,
+          "visible_cells": 754,
+          "solid_angle_fraction": 0.460992014529405,
+          "gaze_sign": "frontal prior",
+          "normal_camera_xyz": [
+            -0.13799622309581064,
+            0.13435762374237184,
+            -0.9812772652790823
+          ]
+        }
+      }
+    }
+  },
+  "face": {
+    "azimuth_deg": -64.94468071609042,
+    "elevation_deg": 20.054300559834665,
+    "half_peak_diameter_deg": 18.457386933274943,
+    "direction": [
+      -0.8509728901115182,
+      0.3429105584255319,
+      0.39781589864601913
+    ]
+  },
+  "fused": {
+    "azimuth_deg": -65.73295512403466,
+    "elevation_deg": 20.044650760862062,
+    "half_peak_diameter_deg": 17.934248317804403,
+    "direction": [
+      -0.8564179644702455,
+      0.3427523444765892,
+      0.38609467814053455
+    ]
+  },
+  "geometry_peak": {
+    "azimuth_deg": -42.772905200530005,
+    "elevation_deg": -18.132764475318037,
+    "half_peak_diameter_deg": 7.5807913910458335,
+    "direction": [
+      -0.6453690168139998,
+      -0.31121992929741726,
+      0.6975965795104229
+    ]
+  },
+  "map_mean_absolute_delta": 0.14048033952713013,
+  "peak_shift_deg": 0.7405647450908633,
+  "sensitivity": {
+    "1.15": {
+      "azimuth_deg": -64.81555386370155,
+      "elevation_deg": 20.08048837228364,
+      "half_peak_diameter_deg": 18.457386933274943,
+      "direction": [
+        -0.8499322543936424,
+        0.3433398734928959,
+        0.3996659783009095
+      ]
+    },
+    "2.0": {
+      "azimuth_deg": -65.54810786326921,
+      "elevation_deg": 20.02829652074978,
+      "half_peak_diameter_deg": 17.934248317804403,
+      "direction": [
+        -0.8552569176390966,
+        0.3424841851986982,
+        0.38889611430207865
+      ]
+    }
+  }
+}

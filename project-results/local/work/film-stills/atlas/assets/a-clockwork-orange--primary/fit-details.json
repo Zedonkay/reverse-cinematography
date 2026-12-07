@@ -1,0 +1,26 @@
+{
+  "film": "A Clockwork Orange",
+  "role": "primary",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "lowered hat and eyelid leave a short arc"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "upper lid obscures most of the iris"
+    }
+  },
+  "face": {
+    "azimuth_deg": -83.65788053614489,
+    "elevation_deg": 0.6410207585152731,
+    "half_peak_diameter_deg": 13.46122703517059,
+    "direction": [
+      -0.993817817497885,
+      0.011187689413181897,
+      0.11045805189905653
+    ]
+  },
+  "fused": null
+}

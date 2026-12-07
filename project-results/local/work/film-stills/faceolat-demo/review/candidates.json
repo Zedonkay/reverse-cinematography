@@ -1,0 +1,139 @@
+{
+  "apocalypse-now-07": [
+    {
+      "roi": [
+        [
+          695,
+          180
+        ],
+        [
+          1075,
+          612
+        ]
+      ],
+      "native_samples": [
+        452,
+        494
+      ],
+      "matched_pixels": 7,
+      "matching_grid": 96,
+      "calibration": "Approximate focal length and camera-facing gaze"
+    }
+  ],
+  "apocalypse-now-43": [
+    {
+      "roi": [
+        [
+          273,
+          182
+        ],
+        [
+          543,
+          498
+        ]
+      ],
+      "native_samples": [
+        434,
+        360
+      ],
+      "matched_pixels": 2,
+      "matching_grid": 96,
+      "calibration": "Approximate focal length and camera-facing gaze"
+    }
+  ],
+  "apocalypse-now-44": [
+    {
+      "roi": [
+        [
+          710,
+          -75
+        ],
+        [
+          1549,
+          855
+        ]
+      ],
+      "native_samples": [
+        3983,
+        4089
+      ],
+      "matched_pixels": 373,
+      "matching_grid": 96,
+      "calibration": "Approximate focal length and camera-facing gaze"
+    }
+  ],
+  "apocalypse-now-57": [],
+  "in-the-mood-for-love-25": [
+    {
+      "roi": [
+        [
+          593,
+          158
+        ],
+        [
+          782,
+          374
+        ]
+      ],
+      "error": "Too few native pixels across the limbus"
+    }
+  ],
+  "in-the-mood-for-love-30": [
+    {
+      "roi": [
+        [
+          596,
+          150
+        ],
+        [
+          874,
+          467
+        ]
+      ],
+      "error": "Limbus fit disagrees with the iris location"
+    },
+    {
+      "roi": [
+        [
+          153,
+          209
+        ],
+        [
+          440,
+          565
+        ]
+      ],
+      "error": "Limbus fit disagrees with the iris location"
+    }
+  ],
+  "in-the-mood-for-love-42": [
+    {
+      "roi": [
+        [
+          279,
+          138
+        ],
+        [
+          542,
+          456
+        ]
+      ],
+      "error": "Limbus fit disagrees with the iris location"
+    }
+  ],
+  "in-the-mood-for-love-49": [
+    {
+      "roi": [
+        [
+          334,
+          221
+        ],
+        [
+          473,
+          390
+        ]
+      ],
+      "error": "Too few native pixels across the limbus"
+    }
+  ]
+}

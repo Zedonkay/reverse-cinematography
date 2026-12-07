@@ -1,0 +1,18 @@
+{
+  "film": "Persona",
+  "role": "primary",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "half-light leaves too little distinguishable limbus"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "iris lost in black shadow"
+    }
+  },
+  "face": null,
+  "fused": null,
+  "face_failure": "Released SPLiT preprocessing did not find a usable face region"
+}

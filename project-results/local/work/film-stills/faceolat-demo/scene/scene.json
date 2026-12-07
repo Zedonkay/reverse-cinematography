@@ -1,0 +1,739 @@
+{
+  "in-the-mood-for-love--primary": {
+    "title": "In the Mood for Love",
+    "role": "New selection",
+    "credit": "https://www.janusfilms.com/films/1021",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/faceolat-demo/alternates/mood-janus-12.jpg",
+    "native_samples": [
+      1296,
+      1228
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.5499131944444444,
+        "median_depth_m": 2.2092337608337402
+      },
+      "epipolar": {
+        "coverage": 0.5499131944444444,
+        "median_depth_m": 2.420029640197754
+      },
+      "simple": {
+        "coverage": 0.5499131944444444,
+        "median_depth_m": 2.0924317836761475
+      },
+      "independent": {
+        "coverage": 0.5499131944444444,
+        "median_depth_m": 2.6736977100372314
+      },
+      "left": {
+        "coverage": 0.5,
+        "median_depth_m": 2.095327377319336
+      },
+      "vit": {
+        "coverage": 0.0233577806122449,
+        "median_depth_m": 2.2465057373046875
+      },
+      "sweep": {
+        "coverage": 0.049479166666666664,
+        "median_depth_m": 0.9257838726043701
+      }
+    }
+  },
+  "apocalypse-now--primary": {
+    "title": "Apocalypse Now",
+    "role": "New selection",
+    "credit": "https://film-grab.com/2012/11/10/apocalypse-now/",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/faceolat-demo/alternates/apocalypse-now-44.jpg",
+    "native_samples": [
+      4076,
+      4110
+    ],
+    "models": {
+      "all": {
+        "coverage": 1.0,
+        "median_depth_m": 2.1625940799713135
+      },
+      "epipolar": {
+        "coverage": 1.0,
+        "median_depth_m": 2.4252145290374756
+      },
+      "simple": {
+        "coverage": 1.0,
+        "median_depth_m": 1.6006935834884644
+      },
+      "independent": {
+        "coverage": 1.0,
+        "median_depth_m": 2.0597424507141113
+      },
+      "left": {
+        "coverage": 0.7326388888888888,
+        "median_depth_m": 2.3248090744018555
+      },
+      "vit": {
+        "coverage": 0.06297831632653061,
+        "median_depth_m": 2.253612995147705
+      },
+      "sweep": {
+        "coverage": 0.8259548611111112,
+        "median_depth_m": 0.283894419670105
+      }
+    }
+  },
+  "moonlight--primary": {
+    "title": "Moonlight",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/moonlight/primary.jpg",
+    "native_samples": [
+      492,
+      534
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.4505208333333333,
+        "median_depth_m": 2.1428966522216797
+      },
+      "epipolar": {
+        "coverage": 0.4505208333333333,
+        "median_depth_m": 2.3754634857177734
+      },
+      "simple": {
+        "coverage": 0.4505208333333333,
+        "median_depth_m": 2.095742702484131
+      },
+      "independent": {
+        "coverage": 0.4505208333333333,
+        "median_depth_m": 2.5449771881103516
+      },
+      "left": {
+        "coverage": 0.20225694444444445,
+        "median_depth_m": 1.8089256286621094
+      },
+      "vit": {
+        "coverage": 0.00936702806122449,
+        "median_depth_m": 2.2563233375549316
+      }
+    }
+  },
+  "moonlight--backup": {
+    "title": "Moonlight",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/moonlight/backup.jpg",
+    "native_samples": [
+      1078,
+      1055
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.7096354166666666,
+        "median_depth_m": 2.125382661819458
+      },
+      "epipolar": {
+        "coverage": 0.7096354166666666,
+        "median_depth_m": 2.410564661026001
+      },
+      "simple": {
+        "coverage": 0.7096354166666666,
+        "median_depth_m": 2.090106248855591
+      },
+      "independent": {
+        "coverage": 0.7096354166666666,
+        "median_depth_m": 2.750746011734009
+      },
+      "left": {
+        "coverage": 0.4210069444444444,
+        "median_depth_m": 2.394385814666748
+      },
+      "vit": {
+        "coverage": 0.0196109693877551,
+        "median_depth_m": 2.2321038246154785
+      },
+      "sweep": {
+        "coverage": 0.16927083333333334,
+        "median_depth_m": 0.4985603988170624
+      }
+    }
+  },
+  "the-godfather--primary": {
+    "title": "The Godfather",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-godfather/primary.jpg",
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "the-godfather--backup": {
+    "title": "The Godfather",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-godfather/backup.jpg",
+    "native_samples": [
+      452,
+      481
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.3658854166666667,
+        "median_depth_m": 2.1385984420776367
+      },
+      "epipolar": {
+        "coverage": 0.3658854166666667,
+        "median_depth_m": 2.3567583560943604
+      },
+      "simple": {
+        "coverage": 0.3658854166666667,
+        "median_depth_m": 2.138385057449341
+      },
+      "independent": {
+        "coverage": 0.3658854166666667,
+        "median_depth_m": 2.4166033267974854
+      },
+      "left": {
+        "coverage": 0.18055555555555555,
+        "median_depth_m": 1.8732446432113647
+      },
+      "vit": {
+        "coverage": 0.008330676020408163,
+        "median_depth_m": 2.2469120025634766
+      }
+    }
+  },
+  "get-out--primary": {
+    "title": "Get Out",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/get-out/primary.jpg",
+    "native_samples": [
+      702,
+      699
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.5264756944444444,
+        "median_depth_m": 2.148331642150879
+      },
+      "epipolar": {
+        "coverage": 0.5264756944444444,
+        "median_depth_m": 2.3396427631378174
+      },
+      "simple": {
+        "coverage": 0.5264756944444444,
+        "median_depth_m": 2.1698145866394043
+      },
+      "independent": {
+        "coverage": 0.5264756944444444,
+        "median_depth_m": 1.8425540924072266
+      },
+      "left": {
+        "coverage": 0.21571180555555555,
+        "median_depth_m": 2.0135583877563477
+      },
+      "vit": {
+        "coverage": 0.009964923469387755,
+        "median_depth_m": 2.261265516281128
+      },
+      "sweep": {
+        "coverage": 0.00043402777777777775,
+        "median_depth_m": 1.472663402557373
+      }
+    }
+  },
+  "get-out--backup": {
+    "title": "Get Out",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/get-out/backup.jpg",
+    "native_samples": [
+      948,
+      863
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.5481770833333334,
+        "median_depth_m": 2.15399432182312
+      },
+      "epipolar": {
+        "coverage": 0.5481770833333334,
+        "median_depth_m": 2.3996334075927734
+      },
+      "simple": {
+        "coverage": 0.5481770833333334,
+        "median_depth_m": 2.2065045833587646
+      },
+      "independent": {
+        "coverage": 0.5481770833333334,
+        "median_depth_m": 1.6247758865356445
+      },
+      "left": {
+        "coverage": 0.359375,
+        "median_depth_m": 1.9109344482421875
+      },
+      "vit": {
+        "coverage": 0.017020089285714284,
+        "median_depth_m": 2.30584979057312
+      },
+      "sweep": {
+        "coverage": 0.00043402777777777775,
+        "median_depth_m": 0.3658658266067505
+      }
+    }
+  },
+  "the-passion-of-joan-of-arc--primary": {
+    "title": "The Passion of Joan of Arc",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-passion-of-joan-of-arc/primary.jpg",
+    "native_samples": [
+      956,
+      1034
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.5546875,
+        "median_depth_m": 2.10610032081604
+      },
+      "epipolar": {
+        "coverage": 0.5546875,
+        "median_depth_m": 2.2978591918945312
+      },
+      "simple": {
+        "coverage": 0.5546875,
+        "median_depth_m": 2.2005937099456787
+      },
+      "independent": {
+        "coverage": 0.5546875,
+        "median_depth_m": 1.256151795387268
+      },
+      "left": {
+        "coverage": 0.3975694444444444,
+        "median_depth_m": 2.0826258659362793
+      },
+      "vit": {
+        "coverage": 0.01845503826530612,
+        "median_depth_m": 2.2833876609802246
+      },
+      "sweep": {
+        "coverage": 0.040364583333333336,
+        "median_depth_m": 0.3658658266067505
+      }
+    }
+  },
+  "the-passion-of-joan-of-arc--backup": {
+    "title": "The Passion of Joan of Arc",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-passion-of-joan-of-arc/backup.jpg",
+    "native_samples": [
+      561,
+      620
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.25390625,
+        "median_depth_m": 2.0826876163482666
+      },
+      "epipolar": {
+        "coverage": 0.25390625,
+        "median_depth_m": 2.411437749862671
+      },
+      "simple": {
+        "coverage": 0.25390625,
+        "median_depth_m": 2.1265647411346436
+      },
+      "independent": {
+        "coverage": 0.25390625,
+        "median_depth_m": 2.5340254306793213
+      },
+      "left": {
+        "coverage": 0.1267361111111111,
+        "median_depth_m": 1.6925170421600342
+      },
+      "vit": {
+        "coverage": 0.005939094387755102,
+        "median_depth_m": 2.32216215133667
+      }
+    }
+  },
+  "vivre-sa-vie--primary": {
+    "title": "Vivre sa vie",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/vivre-sa-vie/primary.jpg",
+    "native_samples": [
+      788,
+      1017
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.6085069444444444,
+        "median_depth_m": 2.1402761936187744
+      },
+      "epipolar": {
+        "coverage": 0.6085069444444444,
+        "median_depth_m": 2.4288368225097656
+      },
+      "simple": {
+        "coverage": 0.6085069444444444,
+        "median_depth_m": 2.1216988563537598
+      },
+      "independent": {
+        "coverage": 0.6085069444444444,
+        "median_depth_m": 2.2980966567993164
+      },
+      "left": {
+        "coverage": 0.3046875,
+        "median_depth_m": 2.139983654022217
+      },
+      "vit": {
+        "coverage": 0.014229910714285714,
+        "median_depth_m": 2.2376585006713867
+      },
+      "sweep": {
+        "coverage": 0.001736111111111111,
+        "median_depth_m": 0.4739280641078949
+      }
+    }
+  },
+  "vivre-sa-vie--backup": {
+    "title": "Vivre sa vie",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/vivre-sa-vie/backup.jpg",
+    "native_samples": [
+      382,
+      398
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.234375,
+        "median_depth_m": 2.140845775604248
+      },
+      "epipolar": {
+        "coverage": 0.234375,
+        "median_depth_m": 2.368067741394043
+      },
+      "simple": {
+        "coverage": 0.234375,
+        "median_depth_m": 2.059586524963379
+      },
+      "independent": {
+        "coverage": 0.234375,
+        "median_depth_m": 1.612802267074585
+      },
+      "left": {
+        "coverage": 0.13802083333333334,
+        "median_depth_m": 1.915112018585205
+      },
+      "vit": {
+        "coverage": 0.006377551020408163,
+        "median_depth_m": 2.2407379150390625
+      }
+    }
+  },
+  "persona--primary": {
+    "title": "Persona",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/persona/primary.jpg",
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "persona--backup": {
+    "title": "Persona",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/persona/backup.jpg",
+    "native_samples": [
+      2176,
+      2123
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.9817708333333334,
+        "median_depth_m": 2.001081705093384
+      },
+      "epipolar": {
+        "coverage": 0.9817708333333334,
+        "median_depth_m": 2.4335520267486572
+      },
+      "simple": {
+        "coverage": 0.9817708333333334,
+        "median_depth_m": 1.8890206813812256
+      },
+      "independent": {
+        "coverage": 0.9817708333333334,
+        "median_depth_m": 1.7862653732299805
+      },
+      "left": {
+        "coverage": 0.9665798611111112,
+        "median_depth_m": 2.237424850463867
+      },
+      "vit": {
+        "coverage": 0.05022321428571429,
+        "median_depth_m": 2.302304744720459
+      },
+      "sweep": {
+        "coverage": 0.9496527777777778,
+        "median_depth_m": 4.349999904632568
+      }
+    }
+  },
+  "come-and-see--primary": {
+    "title": "Come and See",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/come-and-see/primary.jpg",
+    "native_samples": [
+      2299,
+      2494
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.98828125,
+        "median_depth_m": 2.145399332046509
+      },
+      "epipolar": {
+        "coverage": 0.98828125,
+        "median_depth_m": 2.3953754901885986
+      },
+      "simple": {
+        "coverage": 0.98828125,
+        "median_depth_m": 1.8679858446121216
+      },
+      "independent": {
+        "coverage": 0.98828125,
+        "median_depth_m": 2.331672430038452
+      },
+      "left": {
+        "coverage": 0.72265625,
+        "median_depth_m": 1.7895904779434204
+      },
+      "vit": {
+        "coverage": 0.03946109693877551,
+        "median_depth_m": 2.2249107360839844
+      },
+      "sweep": {
+        "coverage": 0.7339409722222222,
+        "median_depth_m": 0.3823774456977844
+      }
+    }
+  },
+  "come-and-see--backup": {
+    "title": "Come and See",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/come-and-see/backup.jpg",
+    "native_samples": [
+      3002,
+      3079
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.99609375,
+        "median_depth_m": 2.1476762294769287
+      },
+      "epipolar": {
+        "coverage": 0.99609375,
+        "median_depth_m": 2.4108479022979736
+      },
+      "simple": {
+        "coverage": 0.99609375,
+        "median_depth_m": 1.8044239282608032
+      },
+      "independent": {
+        "coverage": 0.99609375,
+        "median_depth_m": 1.6195882558822632
+      },
+      "left": {
+        "coverage": 0.9631076388888888,
+        "median_depth_m": 2.2777233123779297
+      },
+      "vit": {
+        "coverage": 0.06389508928571429,
+        "median_depth_m": 2.3037853240966797
+      },
+      "sweep": {
+        "coverage": 0.9635416666666666,
+        "median_depth_m": 0.5819903016090393
+      }
+    }
+  },
+  "a-clockwork-orange--primary": {
+    "title": "A Clockwork Orange",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/a-clockwork-orange/primary.jpg",
+    "native_samples": [
+      235,
+      254
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.0859375,
+        "median_depth_m": 2.1362733840942383
+      },
+      "epipolar": {
+        "coverage": 0.0859375,
+        "median_depth_m": 2.373917579650879
+      },
+      "simple": {
+        "coverage": 0.0859375,
+        "median_depth_m": 2.206070899963379
+      },
+      "independent": {
+        "coverage": 0.0859375,
+        "median_depth_m": 2.078733205795288
+      }
+    }
+  },
+  "a-clockwork-orange--backup": {
+    "title": "A Clockwork Orange",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/a-clockwork-orange/backup.jpg",
+    "native_samples": [
+      1224,
+      1233
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.8997395833333334,
+        "median_depth_m": 2.207003355026245
+      },
+      "epipolar": {
+        "coverage": 0.8997395833333334,
+        "median_depth_m": 2.4085195064544678
+      },
+      "simple": {
+        "coverage": 0.8997395833333334,
+        "median_depth_m": 1.9691389799118042
+      },
+      "independent": {
+        "coverage": 0.8997395833333334,
+        "median_depth_m": 2.310009002685547
+      },
+      "left": {
+        "coverage": 0.7573784722222222,
+        "median_depth_m": 2.1501874923706055
+      },
+      "vit": {
+        "coverage": 0.03515625,
+        "median_depth_m": 2.312607765197754
+      },
+      "sweep": {
+        "coverage": 0.71484375,
+        "median_depth_m": 0.3658658266067505
+      }
+    }
+  },
+  "casablanca--primary": {
+    "title": "Casablanca",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/casablanca/primary.jpg",
+    "native_samples": [
+      516,
+      409
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.3715277777777778,
+        "median_depth_m": 2.1528258323669434
+      },
+      "epipolar": {
+        "coverage": 0.3715277777777778,
+        "median_depth_m": 2.352694034576416
+      },
+      "simple": {
+        "coverage": 0.3715277777777778,
+        "median_depth_m": 2.0798816680908203
+      },
+      "independent": {
+        "coverage": 0.3715277777777778,
+        "median_depth_m": 2.6020984649658203
+      },
+      "left": {
+        "coverage": 0.20225694444444445,
+        "median_depth_m": 2.1165311336517334
+      },
+      "vit": {
+        "coverage": 0.00932716836734694,
+        "median_depth_m": 2.2267885208129883
+      }
+    }
+  },
+  "casablanca--backup": {
+    "title": "Casablanca",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/casablanca/backup.jpg",
+    "native_samples": [
+      816,
+      915
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.5789930555555556,
+        "median_depth_m": 2.11049747467041
+      },
+      "epipolar": {
+        "coverage": 0.5789930555555556,
+        "median_depth_m": 2.380587100982666
+      },
+      "simple": {
+        "coverage": 0.5789930555555556,
+        "median_depth_m": 2.244601249694824
+      },
+      "independent": {
+        "coverage": 0.5789930555555556,
+        "median_depth_m": 2.441847324371338
+      },
+      "left": {
+        "coverage": 0.1996527777777778,
+        "median_depth_m": 1.639572262763977
+      },
+      "vit": {
+        "coverage": 0.009287308673469387,
+        "median_depth_m": 2.2600996494293213
+      },
+      "sweep": {
+        "coverage": 0.026041666666666668,
+        "median_depth_m": 0.5819903016090393
+      }
+    }
+  },
+  "battleship-potemkin--primary": {
+    "title": "Battleship Potemkin",
+    "role": "primary",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/battleship-potemkin/primary.jpg",
+    "native_samples": [
+      448,
+      455
+    ],
+    "models": {
+      "all": {
+        "coverage": 0.3016493055555556,
+        "median_depth_m": 2.1656763553619385
+      },
+      "epipolar": {
+        "coverage": 0.3016493055555556,
+        "median_depth_m": 2.272157669067383
+      },
+      "simple": {
+        "coverage": 0.3016493055555556,
+        "median_depth_m": 2.1186983585357666
+      },
+      "independent": {
+        "coverage": 0.3016493055555556,
+        "median_depth_m": 2.279595375061035
+      },
+      "left": {
+        "coverage": 0.16927083333333334,
+        "median_depth_m": 1.8568685054779053
+      },
+      "vit": {
+        "coverage": 0.007892219387755101,
+        "median_depth_m": 2.2230687141418457
+      }
+    }
+  },
+  "battleship-potemkin--backup": {
+    "title": "Battleship Potemkin",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/battleship-potemkin/backup.jpg",
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "in-the-mood-for-love--backup": {
+    "title": "In the Mood for Love",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/in-the-mood-for-love/backup.jpg",
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "apocalypse-now--backup": {
+    "title": "Apocalypse Now",
+    "role": "backup",
+    "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/apocalypse-now/backup.jpg",
+    "reason": "Limbus fit disagrees with the iris location"
+  }
+}

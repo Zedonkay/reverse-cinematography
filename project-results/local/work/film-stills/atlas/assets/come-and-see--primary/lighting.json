@@ -1,0 +1,68 @@
+{
+  "film": "Come and See",
+  "role": "primary",
+  "prior_reading": "The forehead and nose have gently graded light from above. Weak shadow edges are consistent with overcast daylight.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/come-and-see/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      3.3,
+      64.1
+    ],
+    "Dense corneal projection": [
+      -5.6,
+      -19.5
+    ],
+    "Fixed dense fusion": [
+      3.3,
+      64.1
+    ],
+    "LightMatch first-order centroid": [
+      -14.3,
+      86.6
+    ],
+    "Sparse corneal glint": [
+      -24.5,
+      -20.0
+    ],
+    "Gated sparse fusion": [
+      3.3,
+      64.1
+    ],
+    "Learned HDR face-only": [
+      4.0,
+      64.6
+    ],
+    "Learned HDR face-cornea": [
+      4.5,
+      64.4
+    ],
+    "Learned HDR cornea-only": [
+      0.7,
+      -0.0
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/come-and-see--primary/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/come-and-see--primary/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/come-and-see--primary/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/come-and-see--primary/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/come-and-see--primary/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/come-and-see--primary/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      599.8566159250025,
+      449.77782246319595
+    ],
+    "contrast": 0.01774751767516136,
+    "direction": [
+      -0.38938443303959813,
+      -0.34135626147968456,
+      0.8554856317057838
+    ],
+    "perturbed_valid_fraction": 1.0,
+    "status": "measured",
+    "spread_deg": 6.078046026470081
+  },
+  "sparse_fusion_gate": "eyes and face disagree"
+}

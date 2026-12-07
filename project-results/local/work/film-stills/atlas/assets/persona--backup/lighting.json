@@ -1,0 +1,43 @@
+{
+  "film": "Persona",
+  "role": "backup",
+  "prior_reading": "The face is lit broadly from near camera, with mild shading around the nose and cheek. Both eyes provide visible highlights.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/persona/backup.jpg",
+  "estimates": {
+    "Dense corneal projection": [
+      16.9,
+      75.9
+    ],
+    "LightMatch first-order centroid": [
+      26.4,
+      73.5
+    ],
+    "Sparse corneal glint": [
+      13.7,
+      77.3
+    ],
+    "Learned HDR cornea-only": [
+      0.6,
+      1.1
+    ]
+  },
+  "images": {
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/persona--backup/cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/persona--backup/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      209.50789398418317,
+      96.39754028898508
+    ],
+    "contrast": 0.33692699670791626,
+    "direction": [
+      0.05230250513099263,
+      0.9753675637761192,
+      0.2142955050635943
+    ],
+    "perturbed_valid_fraction": 1.0,
+    "status": "measured",
+    "spread_deg": 6.1414687364536915
+  }
+}

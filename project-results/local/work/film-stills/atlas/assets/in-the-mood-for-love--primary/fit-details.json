@@ -1,0 +1,26 @@
+{
+  "film": "In the Mood for Love",
+  "role": "primary",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "dim red grade obscures the iris boundary"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "dim red grade obscures the iris boundary"
+    }
+  },
+  "face": {
+    "azimuth_deg": 13.600452906488876,
+    "elevation_deg": 54.807681450365415,
+    "half_peak_diameter_deg": 10.153227284373392,
+    "direction": [
+      0.1355221793394274,
+      0.8172221713121528,
+      0.560162174395007
+    ]
+  },
+  "fused": null
+}

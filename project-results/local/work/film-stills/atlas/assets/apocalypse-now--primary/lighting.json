@@ -1,0 +1,32 @@
+{
+  "film": "Apocalypse Now",
+  "role": "primary",
+  "prior_reading": "A warm source from image-left lights one side of Kurtz\u2019s face while the opposite side falls into black. The boundary suggests a tightly controlled source direction.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/apocalypse-now/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      -81.1,
+      22.8
+    ],
+    "LightMatch first-order centroid": [
+      -68.6,
+      44.0
+    ],
+    "Gated sparse fusion": [
+      -81.1,
+      22.8
+    ],
+    "Learned HDR face-only": [
+      -81.4,
+      22.3
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/apocalypse-now--primary/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/apocalypse-now--primary/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

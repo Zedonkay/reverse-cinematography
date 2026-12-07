@@ -1,0 +1,32 @@
+{
+  "film": "The Godfather",
+  "role": "backup",
+  "prior_reading": "Soft daylight models the face against a brighter, dappled background. The surrounding foliage suggests a broad ambient contribution.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-godfather/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      28.2,
+      45.1
+    ],
+    "LightMatch first-order centroid": [
+      173.6,
+      67.9
+    ],
+    "Gated sparse fusion": [
+      28.2,
+      45.1
+    ],
+    "Learned HDR face-only": [
+      28.2,
+      44.9
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/the-godfather--backup/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/the-godfather--backup/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

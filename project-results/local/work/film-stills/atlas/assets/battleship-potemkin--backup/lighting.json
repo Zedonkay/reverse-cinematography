@@ -1,0 +1,32 @@
+{
+  "film": "Battleship Potemkin",
+  "role": "backup",
+  "prior_reading": "The open-air face has broadly distributed light with stronger shadow under the brow.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/battleship-potemkin/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      0.9,
+      45.2
+    ],
+    "LightMatch first-order centroid": [
+      126.1,
+      81.4
+    ],
+    "Gated sparse fusion": [
+      0.9,
+      45.2
+    ],
+    "Learned HDR face-only": [
+      0.3,
+      45.8
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/battleship-potemkin--backup/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/battleship-potemkin--backup/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

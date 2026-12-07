@@ -1,0 +1,26 @@
+{
+  "film": "The Godfather",
+  "role": "primary",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "shadow blur hides the side limbus"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "shadow blur hides the side limbus"
+    }
+  },
+  "face": {
+    "azimuth_deg": 61.15348291596278,
+    "elevation_deg": 42.81341204421844,
+    "half_peak_diameter_deg": 21.451700697777916,
+    "direction": [
+      0.6425458611808765,
+      0.6796130403092863,
+      0.35392221139806157
+    ]
+  },
+  "fused": null
+}

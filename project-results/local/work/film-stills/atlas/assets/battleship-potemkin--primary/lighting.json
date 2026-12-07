@@ -1,0 +1,64 @@
+{
+  "film": "Battleship Potemkin",
+  "role": "primary",
+  "prior_reading": "The face is broadly lit with a highlight on the upper cheek and only modest tonal separation between the cheeks.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/battleship-potemkin/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      70.7,
+      9.4
+    ],
+    "Dense corneal projection": [
+      15.5,
+      -22.6
+    ],
+    "Fixed dense fusion": [
+      72.6,
+      8.6
+    ],
+    "LightMatch first-order centroid": [
+      70.7,
+      68.9
+    ],
+    "Gated sparse fusion": [
+      70.7,
+      9.4
+    ],
+    "Learned HDR face-only": [
+      72.9,
+      8.6
+    ],
+    "Learned HDR face-cornea": [
+      74.4,
+      8.5
+    ],
+    "Learned HDR cornea-only": [
+      0.7,
+      0.3
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/battleship-potemkin--primary/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/battleship-potemkin--primary/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/battleship-potemkin--primary/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/battleship-potemkin--primary/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/battleship-potemkin--primary/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/battleship-potemkin--primary/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      458.05202876703794,
+      304.00243782932023
+    ],
+    "contrast": 0.5390177965164185,
+    "direction": [
+      0.259354548168805,
+      -0.410021310219171,
+      0.8744242354316977
+    ],
+    "perturbed_valid_fraction": 1.0,
+    "status": "measured",
+    "spread_deg": 10.028222968957103
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

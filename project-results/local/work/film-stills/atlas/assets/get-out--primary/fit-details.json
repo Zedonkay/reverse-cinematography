@@ -1,0 +1,27 @@
+{
+  "film": "Get Out",
+  "role": "primary",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "geometry rejected",
+      "reason": "ambiguous gaze sign; supply a label-blind gaze_xy annotation",
+      "label": "2-0"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "tear reflections and lid interrupt the usable limbus"
+    }
+  },
+  "face": {
+    "azimuth_deg": -71.6003961061495,
+    "elevation_deg": 55.294336053819066,
+    "half_peak_diameter_deg": 15.847170809519538,
+    "direction": [
+      -0.5402540411715574,
+      0.8220877611656805,
+      0.17971445111453876
+    ]
+  },
+  "fused": null
+}

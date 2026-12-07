@@ -1,0 +1,26 @@
+{
+  "film": "Apocalypse Now",
+  "role": "primary",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "flare covers one arc and the other merges with the surround"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "iris lost in black shadow"
+    }
+  },
+  "face": {
+    "azimuth_deg": -81.07321238719327,
+    "elevation_deg": 22.788652574268063,
+    "half_peak_diameter_deg": 15.516820762503315,
+    "direction": [
+      -0.910772815668778,
+      0.3873330039109262,
+      0.14305950622067945
+    ]
+  },
+  "fused": null
+}

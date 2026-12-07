@@ -1,0 +1,64 @@
+{
+  "film": "Get Out",
+  "role": "backup",
+  "prior_reading": "Broad daylight brightens the face while the hat shades the upper lids. The visible pattern is consistent with a broad source and some directional fill.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/get-out/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      85.8,
+      9.3
+    ],
+    "Dense corneal projection": [
+      -8.4,
+      2.1
+    ],
+    "Fixed dense fusion": [
+      85.8,
+      9.1
+    ],
+    "LightMatch first-order centroid": [
+      110.2,
+      57.6
+    ],
+    "Gated sparse fusion": [
+      85.8,
+      9.3
+    ],
+    "Learned HDR face-only": [
+      85.5,
+      8.5
+    ],
+    "Learned HDR face-cornea": [
+      85.5,
+      8.5
+    ],
+    "Learned HDR cornea-only": [
+      -0.5,
+      0.0
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/get-out--backup/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/get-out--backup/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/get-out--backup/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/get-out--backup/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/get-out--backup/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/get-out--backup/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      679.5981775196075,
+      124.39705127186517
+    ],
+    "contrast": 0.03897635638713837,
+    "direction": [
+      -0.1334255871156935,
+      0.01742683782402786,
+      0.9909056050029629
+    ],
+    "perturbed_valid_fraction": 0.9583333333333334,
+    "status": "measured",
+    "spread_deg": 43.291745539234
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

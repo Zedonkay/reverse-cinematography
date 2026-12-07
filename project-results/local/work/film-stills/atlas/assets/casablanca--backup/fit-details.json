@@ -1,0 +1,26 @@
+{
+  "film": "Casablanca",
+  "role": "backup",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "shadow obscures the side boundaries"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "shadow obscures the side boundaries"
+    }
+  },
+  "face": {
+    "azimuth_deg": -10.11421183847701,
+    "elevation_deg": 47.38621015055577,
+    "half_peak_diameter_deg": 26.530992423841838,
+    "direction": [
+      -0.11889792012764606,
+      0.7359341564601605,
+      0.6665314710833931
+    ]
+  },
+  "fused": null
+}

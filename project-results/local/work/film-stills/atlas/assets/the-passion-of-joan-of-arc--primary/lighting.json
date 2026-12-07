@@ -1,0 +1,64 @@
+{
+  "film": "The Passion of Joan of Arc",
+  "role": "primary",
+  "prior_reading": "The forehead, nose, and cheek gradients suggest a broad high light. The eyes have several bright details whose separation is ambiguous in this monochrome transfer.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-passion-of-joan-of-arc/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      34.1,
+      34.3
+    ],
+    "Dense corneal projection": [
+      7.0,
+      53.5
+    ],
+    "Fixed dense fusion": [
+      38.9,
+      32.2
+    ],
+    "LightMatch first-order centroid": [
+      33.1,
+      84.2
+    ],
+    "Gated sparse fusion": [
+      34.1,
+      34.3
+    ],
+    "Learned HDR face-only": [
+      45.3,
+      36.6
+    ],
+    "Learned HDR face-cornea": [
+      38.9,
+      35.7
+    ],
+    "Learned HDR cornea-only": [
+      0.7,
+      -0.3
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/the-passion-of-joan-of-arc--primary/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/the-passion-of-joan-of-arc--primary/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/the-passion-of-joan-of-arc--primary/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/the-passion-of-joan-of-arc--primary/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/the-passion-of-joan-of-arc--primary/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/the-passion-of-joan-of-arc--primary/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      510.1451536658941,
+      138.22755571738753
+    ],
+    "contrast": 0.26013192534446716,
+    "direction": [
+      0.08426843898234197,
+      0.8236502786220294,
+      0.5608021475684026
+    ],
+    "perturbed_valid_fraction": 1.0,
+    "status": "measured",
+    "spread_deg": 22.633563561423
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}
