@@ -1,0 +1,26 @@
+{
+  "film": "The Godfather",
+  "role": "backup",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "iris and surrounding shadow merge"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "iris and surrounding shadow merge"
+    }
+  },
+  "face": {
+    "azimuth_deg": 28.20008533499017,
+    "elevation_deg": 45.090183916994725,
+    "half_peak_diameter_deg": 14.118706427812173,
+    "direction": [
+      0.33361841875174475,
+      0.7082188953171012,
+      0.6221934964184457
+    ]
+  },
+  "fused": null
+}

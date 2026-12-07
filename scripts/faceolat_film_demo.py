@@ -28,13 +28,13 @@ OUTPUT = Path('work/film-stills/faceolat-demo')
 LEGACY = Path('/data/ishayu/datasets/reverse-cinematography-film-analysis')
 
 
-def selected_shots():
+def selected_shots(output=OUTPUT):
     shots = read_json(OLD/'labels/shots.json')
-    selections = OUTPUT/'selections.json'
+    selections = output/'selections.json'
     if selections.is_file():
         for name, replacement in read_json(selections).items():
             shots[name] = {**shots[name], **replacement,
-                           'path': str((OUTPUT/replacement['path']).resolve())}
+                           'path': str((output/replacement['path']).resolve())}
     return shots
 
 
@@ -61,6 +61,15 @@ def match_film_views(views, values, mappings, columns, valid):
     return columns, valid, None
 
 
+def film_eye_intrinsics(width, height, name):
+    prior = OLD/'fits'/f'{name}-source.json'
+    prior_k = read_json(prior).get('K') if name is not None and prior.is_file() else None
+    matrix = np.asarray(prior_k, dtype=float) if prior_k is not None else camera_matrix(width, height)
+    if matrix.shape != (3, 3) or not np.isfinite(matrix).all() or matrix[0, 0] <= 0:
+        matrix = camera_matrix(width, height)
+    return matrix
+
+
 def trace_film_eyes(rgb, box, name, mesh, segment):
     height, width = rgb.shape[:2]
     low, high = np.asarray(box).reshape(2, 2)
@@ -74,11 +83,7 @@ def trace_film_eyes(rgb, box, name, mesh, segment):
     if not detected:
         raise ValueError('The selected portrait has no two-eye landmark fit')
     landmarks = np.asarray([(p.x*w, p.y*h) for p in detected[0].landmark]) + start
-    prior = OLD/'fits'/f'{name}-source.json'
-    prior_k = read_json(prior).get('K') if name is not None and prior.is_file() else None
-    matrix = np.asarray(prior_k, dtype=float) if prior_k is not None else camera_matrix(width, height)
-    if matrix.shape != (3, 3) or not np.isfinite(matrix).all() or matrix[0, 0] <= 0:
-        matrix = camera_matrix(width, height)
+    matrix = film_eye_intrinsics(width, height, name)
     eyes = sorted((fit_eye(rgb, landmarks, *side, matrix, np.zeros(5), segment, True) for side in EYES),
                   key=lambda item: item[0].center[0])
     return eyes

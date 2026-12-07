@@ -1,0 +1,217 @@
+{
+  "inputs": [
+    "portrait",
+    "eyes",
+    "combined"
+  ],
+  "regimes": [
+    "frozen",
+    "scratch"
+  ],
+  "metrics": [
+    {
+      "label": "First single lamp (degrees)",
+      "statistic": "Pooled primary-camera median",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 9.653783522941675,
+          "eyes": 20.3357095384004,
+          "combined": 8.762204368113025
+        },
+        "scratch": {
+          "portrait": 21.48567198269021,
+          "eyes": 29.928152970046625,
+          "combined": 20.67241897330813
+        }
+      }
+    },
+    {
+      "label": "First mixed lighting (degrees)",
+      "statistic": "Pooled primary-camera median",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 21.85641188476221,
+          "eyes": 30.079972001802066,
+          "combined": 18.076112383424043
+        },
+        "scratch": {
+          "portrait": 20.913698199820722,
+          "eyes": 58.59416062961249,
+          "combined": 23.07259427997733
+        }
+      }
+    },
+    {
+      "label": "Expanded single lamp (degrees)",
+      "statistic": "Pooled primary-camera median",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 13.342890191453257,
+          "eyes": 18.753534109171582,
+          "combined": 9.47646069142187
+        },
+        "scratch": {
+          "portrait": 14.194317962075836,
+          "eyes": 24.24466513826226,
+          "combined": 15.057201024855464
+        }
+      }
+    },
+    {
+      "label": "Expanded mixed lighting (degrees)",
+      "statistic": "Pooled primary-camera median",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 17.229274488333907,
+          "eyes": 31.247533380366313,
+          "combined": 14.98506482271827
+        },
+        "scratch": {
+          "portrait": 17.400565767796735,
+          "eyes": 44.56939917694934,
+          "combined": 19.92274828149135
+        }
+      }
+    },
+    {
+      "label": "Matched direction (degrees)",
+      "statistic": "Pooled mean on 7,118 exposures",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 47.7129020690918,
+          "eyes": 45.144222259521484,
+          "combined": 44.58729553222656
+        },
+        "scratch": {
+          "portrait": 49.464141845703125,
+          "eyes": 48.42011260986328,
+          "combined": 46.21221160888672
+        }
+      }
+    },
+    {
+      "label": "HDR peak (degrees)",
+      "statistic": "Pooled mean on 7,118 exposures",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 44.12950134277344,
+          "eyes": 55.87247848510742,
+          "combined": 42.15880584716797
+        },
+        "scratch": {
+          "portrait": 48.11223220825195,
+          "eyes": 52.70243453979492,
+          "combined": 43.51443862915039
+        }
+      }
+    },
+    {
+      "label": "HDR log RGB MAE",
+      "statistic": "Pooled mean on 7,118 exposures",
+      "digits": 4,
+      "values": {
+        "frozen": {
+          "portrait": 0.5793349146842957,
+          "eyes": 0.5732957720756531,
+          "combined": 0.5720376968383789
+        },
+        "scratch": {
+          "portrait": 0.5584875345230103,
+          "eyes": 0.5996702313423157,
+          "combined": 0.5924366116523743
+        }
+      }
+    },
+    {
+      "label": "HDR log probe MAE",
+      "statistic": "Pooled mean on 7,118 exposures",
+      "digits": 4,
+      "values": {
+        "frozen": {
+          "portrait": 0.473320871591568,
+          "eyes": 0.5680913329124451,
+          "combined": 0.48476094007492065
+        },
+        "scratch": {
+          "portrait": 0.49687501788139343,
+          "eyes": 0.6134961843490601,
+          "combined": 0.4814743399620056
+        }
+      }
+    },
+    {
+      "label": "HDR log energy error",
+      "statistic": "Pooled mean on 7,118 exposures",
+      "digits": 4,
+      "values": {
+        "frozen": {
+          "portrait": 0.35716190934181213,
+          "eyes": 0.3983757495880127,
+          "combined": 0.41560277342796326
+        },
+        "scratch": {
+          "portrait": 0.3375834822654724,
+          "eyes": 0.44238045811653137,
+          "combined": 0.34872812032699585
+        }
+      }
+    },
+    {
+      "label": "HDR native-support log RGB MAE",
+      "statistic": "Pooled mean on 7,118 exposures",
+      "digits": 4,
+      "values": {
+        "frozen": {
+          "portrait": 0.5717514753341675,
+          "eyes": 0.5613420605659485,
+          "combined": 0.563168466091156
+        },
+        "scratch": {
+          "portrait": 0.5534806847572327,
+          "eyes": 0.587188720703125,
+          "combined": 0.5805658102035522
+        }
+      }
+    },
+    {
+      "label": "BecomingLit, first (degrees)",
+      "statistic": "Person-weighted mean on 20 exposures from five people",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 32.939993219222345,
+          "eyes": 40.26827296964352,
+          "combined": 39.3645254659044
+        },
+        "scratch": {
+          "portrait": 47.815280206892325,
+          "eyes": 55.176117266844656,
+          "combined": 38.70228824558251
+        }
+      }
+    },
+    {
+      "label": "BecomingLit, expanded (degrees)",
+      "statistic": "Person-weighted mean on 20 exposures from five people",
+      "digits": 2,
+      "values": {
+        "frozen": {
+          "portrait": 18.314306309671924,
+          "eyes": 42.44098403773486,
+          "combined": 22.10757712169291
+        },
+        "scratch": {
+          "portrait": 37.257047706285384,
+          "eyes": 78.75709269481607,
+          "combined": 39.07531729744068
+        }
+      }
+    }
+  ]
+}

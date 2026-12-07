@@ -1,0 +1,28 @@
+{
+  "film": "In the Mood for Love",
+  "role": "backup",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "geometry rejected",
+      "reason": "limbus tilt exceeds the frontal cohort limit",
+      "label": "2-0"
+    },
+    "image-right": {
+      "status": "geometry rejected",
+      "reason": "limbus tilt exceeds the frontal cohort limit",
+      "label": "2-0"
+    }
+  },
+  "face": {
+    "azimuth_deg": 64.80096360393709,
+    "elevation_deg": 45.33928060943325,
+    "half_peak_diameter_deg": 16.838078415978707,
+    "direction": [
+      0.6360145108145194,
+      0.7112815372956481,
+      0.2992726461534813
+    ]
+  },
+  "fused": null
+}

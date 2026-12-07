@@ -19,6 +19,9 @@ from scripts import corneal_source_sweep as sweep
 MODES = ("portrait", "portrait-raw", "portrait-rays", "rays")
 STEREO_MODES = ("portrait-independent", "portrait-simple-stereo",
                 "portrait-epipolar", "portrait-epipolar-matched")
+STEREO_EYES_MODES = tuple("eyes" + mode.removeprefix("portrait") for mode in STEREO_MODES)
+STEREO_INPUTS = {**dict(zip(STEREO_MODES, STEREO_MODES, strict=True)),
+                 **dict(zip(STEREO_EYES_MODES, STEREO_MODES, strict=True))}
 PRE_STEREO_TRAINER = "f3a82ec3d8f0e0ca10b93c97d0001625df4ce73565f29098ed9ff8ba151ba327"
 WIDTH = 160
 PHOTO_SIZE = 224
@@ -60,9 +63,9 @@ class LayoutEstimator(nn.Module):
     def __init__(self, mode, directions):
         super().__init__()
         self.has_photo = mode.startswith("portrait")
-        self.has_raw = mode == "portrait-raw"
+        self.has_raw = mode in ("raw", "portrait-raw")
         self.has_rays = mode.endswith("rays")
-        self.stereo = mode if mode in STEREO_MODES else None
+        self.stereo = mode if mode in STEREO_INPUTS else None
         self.register_buffer("directions", torch.as_tensor(directions, dtype=torch.float32))
         self.direction_embed = nn.Sequential(nn.Linear(15, WIDTH), nn.GELU(), nn.Linear(WIDTH, WIDTH))
         self.camera_queries = nn.Parameter(torch.randn(len(directions), WIDTH) * .025)
@@ -165,7 +168,7 @@ class Batches:
         if self.has_photo:
             self.bases = load_basis(people, device)
             self.brightness = torch.from_numpy(np.load(folder / "illumination.npy")).to(device)
-        if "portrait-raw" in modes:
+        if {"raw", "portrait-raw"}.intersection(modes):
             raw = np.load(folder / "raw.npy")
             raw[:, [0, 3]] *= np.float16(3)
             raw[:, [1, 4]] *= np.float16(30)
@@ -174,8 +177,8 @@ class Batches:
             self.rays = torch.from_numpy(np.load(folder / "rays.npy")).to(device)
         self.stereo = {}
         for mode in modes:
-            if mode in STEREO_MODES:
-                data = np.load(stereo_folder / f"{mode}.npy", mmap_mode="r")
+            if mode in STEREO_INPUTS:
+                data = np.load(stereo_folder / f"{STEREO_INPUTS[mode]}.npy", mmap_mode="r")
                 if data.shape != (len(rows), 12, 32, 32):
                     raise ValueError(f"Stereo cache is incompatible with the split for {mode}")
                 self.stereo[mode] = data
@@ -243,7 +246,7 @@ def evaluate(models, batches, target, indices, rows, directions, distances, size
     return report, predictions
 
 
-def run(root, fold, modes, epochs, size, seed, device, source=None):
+def run(root, fold, modes, epochs, size, seed, device, source=None, *, destination=None):
     folder = (source or root) / "trials" / f"fold-{fold}"
     provenance = read_json(folder / "provenance.json")
     directions = np.array(provenance["inputs"]["directions"])
@@ -252,13 +255,13 @@ def run(root, fold, modes, epochs, size, seed, device, source=None):
     parts = sweep.folds_parts(rows)
     targets = sweep.learning_targets(rows, directions, device)
     stereo_folder = None
-    if any(mode in STEREO_MODES for mode in modes):
+    if any(mode in STEREO_INPUTS for mode in modes):
         stereo_folder = root / "stereo" / f"fold-{fold}"
         stereo_provenance = read_json(stereo_folder / "provenance.json")
         if stereo_provenance["inputs"]["source"] != provenance["signature"]:
             raise ValueError("Stereo raster cache and trial manifest have different provenance")
     batches = Batches(folder, rows, modes, device, stereo_folder)
-    output = root / "runs" / f"fold-{fold}" / f"seed-{seed}"
+    output = (destination or root / "runs") / f"fold-{fold}" / f"seed-{seed}"
     steps = math.ceil(len(parts["train"]) / size)
     # Existing suites lock the original training protocol across resumes.
     code = file_hash(__file__)
@@ -371,8 +374,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--fold", type=int, choices=range(1, 6), default=1)
-    parser.add_argument("--modes", nargs="+", choices=MODES + STEREO_MODES, default=MODES)
+    parser.add_argument("--modes", nargs="+", choices=MODES + ("raw",) + STEREO_MODES + STEREO_EYES_MODES,
+                        default=MODES)
     parser.add_argument("--source", type=Path, help="Use the staged trial split from this study")
+    parser.add_argument("--output", type=Path, help="Write separate run directories while reusing the staged trial inputs.")
     parser.add_argument("--epochs", type=int, default=36)
     parser.add_argument("--batch", type=int, default=64)
     parser.add_argument("--seed", type=int, default=0)
@@ -383,8 +388,9 @@ def main():
     torch.set_float32_matmul_precision("high")
     torch.backends.cudnn.allow_tf32 = True
     torch.backends.cudnn.benchmark = False
-    with workspace_lock(args.root):
-        run(args.root, args.fold, args.modes, args.epochs, args.batch, args.seed, "cuda", args.source)
+    with workspace_lock(args.output or args.root):
+        run(args.root, args.fold, args.modes, args.epochs, args.batch, args.seed, "cuda", args.source,
+            destination=args.output)
 
 
 if __name__ == "__main__":

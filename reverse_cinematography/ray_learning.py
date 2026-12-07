@@ -105,9 +105,11 @@ class DirectionNet(nn.Module):
         return self
 
     def forward(self, face, eyes):
-        face = self.face_projection(self.face((face - self.mean) / self.std))
+        portrait = self.face_projection(self.face((face - self.mean) / self.std)) if face is not None else None
         eye = self.eye(eyes)
-        correction = self.correction(torch.cat((face, eye), dim=1))
+        if portrait is None:
+            portrait = torch.zeros_like(eye)
+        correction = self.correction(torch.cat((portrait, eye), dim=1))
         support = (eyes[:, (2, 5)].amax(dim=(1, 2, 3)) > 0).to(correction.dtype)[:, None]
         blend = torch.sigmoid(correction[:, 3:]) * support
-        return F.normalize(self.base_direction(face) + blend * correction[:, :3], dim=1)
+        return F.normalize(self.base_direction(portrait) + blend * correction[:, :3], dim=1)

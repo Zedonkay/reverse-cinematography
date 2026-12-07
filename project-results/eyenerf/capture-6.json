@@ -1,0 +1,156 @@
+{
+  "capture": "capture_6",
+  "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+  "data_provenance_sha256": "8d1d1eda1cd412a1f209f3f758140f7ea41fa70d9fd1f08a84c2b5901f9d9673",
+  "photos": 10,
+  "masked_eye_observations": 20,
+  "train_test_identical": true,
+  "native_center_crop": {
+    "width": 4484,
+    "height": 1508,
+    "rgb_bit_depth": 16
+  },
+  "full_run": {
+    "training_steps": 30000,
+    "checkpoint_step": 29999,
+    "rays_per_step": 4096,
+    "seed": 42,
+    "pose_mode": "depth",
+    "iris_texture": true,
+    "radial_weight": 0.1,
+    "packages": {
+      "torch": "2.2.1",
+      "nerfstudio": "1.0.2",
+      "tinycudann": "1.7"
+    }
+  },
+  "pilot": {
+    "full": {
+      "training_steps": 1200,
+      "checkpoint_step": 1199,
+      "rays_per_step": 1024,
+      "seed": 42,
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.7.1+cu128",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      }
+    },
+    "fixed-pose": {
+      "training_steps": 1200,
+      "checkpoint_step": 1199,
+      "rays_per_step": 1024,
+      "seed": 42,
+      "pose_mode": "off",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.7.1+cu128",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      }
+    },
+    "no-texture": {
+      "training_steps": 1200,
+      "checkpoint_step": 1199,
+      "rays_per_step": 1024,
+      "seed": 42,
+      "pose_mode": "depth",
+      "iris_texture": false,
+      "radial_weight": 0.0,
+      "packages": {
+        "torch": "2.7.1+cu128",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      }
+    },
+    "no-radial": {
+      "training_steps": 1200,
+      "checkpoint_step": 1199,
+      "rays_per_step": 1024,
+      "seed": 42,
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.0,
+      "packages": {
+        "torch": "2.7.1+cu128",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      }
+    }
+  },
+  "render_views": {
+    "camera_to_worlds": [
+      [
+        [
+          0.9941021766079947,
+          0.0,
+          0.1084475101754176,
+          0.057091364577819464
+        ],
+        [
+          0.1084475101754176,
+          0.0,
+          -0.9941021766079947,
+          -1.3424387406973803
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          -0.0002554122935509709
+        ]
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0029086354221805315
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -1.3424387406973803
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          -0.0002554122935509709
+        ]
+      ],
+      [
+        [
+          0.9941021766079947,
+          -0.0,
+          -0.1084475101754176,
+          -0.06290863542218053
+        ],
+        [
+          -0.1084475101754176,
+          0.0,
+          -0.9941021766079947,
+          -1.3424387406973803
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          -0.0002554122935509709
+        ]
+      ]
+    ],
+    "focal_px": 251.14969233879845,
+    "width": 320,
+    "height": 240
+  },
+  "figures": {
+    "capture-6-full.png": "8cfee6dab1ed56d35550f2d35a7c6b5598ecb0ca6df4b3e4171ebdd2c6e561cf",
+    "capture-6-ablations.png": "e5674d3776dd9c3581355131303252df83381291cf3e7ce896cb80f4e59a6ef6"
+  }
+}

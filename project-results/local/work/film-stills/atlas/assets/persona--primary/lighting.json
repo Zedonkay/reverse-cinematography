@@ -1,0 +1,16 @@
+{
+  "film": "Persona",
+  "role": "primary",
+  "prior_reading": "A strong image-left key produces a clear light-to-shadow division across the center of the face. The dark side gives little evidence of fill.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/persona/primary.jpg",
+  "estimates": {
+    "LightMatch first-order centroid": [
+      -76.7,
+      46.1
+    ]
+  },
+  "images": {},
+  "glint": {
+    "status": "no qualified limbus"
+  }
+}

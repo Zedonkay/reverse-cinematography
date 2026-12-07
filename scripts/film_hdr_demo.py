@@ -1,5 +1,6 @@
 """Preview estimated and reference HDR panoramas at multiple exposures."""
 
+import argparse
 from html import escape
 import os
 from pathlib import Path
@@ -31,7 +32,7 @@ def previews(radiance, folder, fov):
         Image.fromarray(np.uint8(np.round(rgba*255))).save(folder/f'ev{ev:+}.png')
 
 
-def html(records, models, reference):
+def html(records, models, reference, output):
     parts = ['''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
       <title>HDR lighting through the eyes</title><style>
       :root{color-scheme:dark}body{margin:0 auto;max-width:1100px;padding:40px 24px 70px;background:#101113;color:#edeae5;font:16px/1.5 system-ui}
@@ -52,7 +53,7 @@ def html(records, models, reference):
         parts.append('<article><h2>Film predictions pending</h2><p>The dense-map runs are waiting for full-cohort FaceOLAT bases and the verified Laval indoor catalogue. Film predictions will appear here as each full-cohort run finishes.</p></article>')
     for key, shot in records.items():
         title = escape(f"{shot['title']} · {shot['role']}")
-        src = escape(os.path.relpath(shot['source'], hdr.DEMO.resolve()))
+        src = escape(os.path.relpath(shot['source'], output.resolve()))
         mapping = shot['models']
         parts.append(f'<article><h2>{title}</h2><div class="grid"><img class="still" src="{src}" alt="{title}" loading="lazy">')
         if mapping:
@@ -83,24 +84,24 @@ def html(records, models, reference):
         refresh()
       }))
       </script></html>''')
-    with atomic_file(hdr.DEMO/'index.html') as temp:
+    with atomic_file(output/'index.html') as temp:
         temp.write_text(''.join(parts))
 
 
 @torch.inference_mode()
-def run(root=hdr.RUN):
+def run(root=hdr.RUN, output=hdr.DEMO):
     sources = sorted(root.glob('runs/hdr/*/*/test-report.json'))
     smoke = Path('work/faceolat/training-task-fov-verification/runs/hdr/frozen/combined/held-out-example.npz')
     reference = smoke.is_file()
     if reference:
         with np.load(smoke) as sample:
-            previews(sample['reference'], hdr.DEMO/'reference', sample['fov'])
+            previews(sample['reference'], output/'reference', sample['fov'])
     if not sources:
-        html({}, {}, reference)
+        html({}, {}, reference, output)
         return
     shots = film.selected_shots()
     fov_masks = {}
-    images, prepared = film.prepare(shots, hdr.DEMO, fov_masks=fov_masks)
+    images, prepared = film.prepare(shots, output, fov_masks=fov_masks)
     encoder = lighting.backbone()
     with torch.autocast('cuda', dtype=torch.bfloat16):
         features = {}
@@ -130,7 +131,7 @@ def run(root=hdr.RUN):
             if not np.isfinite(linear).all():
                 raise ValueError(f'Invalid film HDR output from {name} for {key}')
             relative = f'assets/{key}/{regime}/{mode}'
-            previews(linear, hdr.DEMO/relative, fov_masks[key])
+            previews(linear, output/relative, fov_masks[key])
             records[key]['models'][name] = relative
             counts[name] += 1
         print(f'HDR film stills · {name} · {counts[name]}/{len(records)}', flush=True)
@@ -138,10 +139,14 @@ def run(root=hdr.RUN):
         if not row['models']:
             row['reason'] = ('A common corneal field of view could not be fitted.' if key not in fov_masks else
                              'The available checkpoints require eye inputs this frame could not provide.')
-    write_json(hdr.DEMO/'predictions.json', {'models': counts, 'stills': records,
-                                           'radiance': 'relative linear RGB OpenEXR with field-of-view alpha'})
-    html(records, counts, reference)
+    write_json(output/'predictions.json', {'models': counts, 'stills': records,
+                                         'radiance': 'relative linear RGB OpenEXR with field-of-view alpha'})
+    html(records, counts, reference, output)
 
 
 if __name__ == '__main__':
-    run()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', type=Path, default=hdr.RUN)
+    parser.add_argument('--output', type=Path, default=hdr.DEMO)
+    args = parser.parse_args()
+    run(args.root, args.output)

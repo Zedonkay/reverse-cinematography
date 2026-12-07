@@ -1,0 +1,64 @@
+{
+  "film": "A Clockwork Orange",
+  "role": "backup",
+  "prior_reading": "Bright light on the lower face and shadows around the nose suggest light from low and near camera. Small highlights are visible in the eyes.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/a-clockwork-orange/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      -23.2,
+      17.2
+    ],
+    "Dense corneal projection": [
+      -64.4,
+      -53.5
+    ],
+    "Fixed dense fusion": [
+      -23.5,
+      17.5
+    ],
+    "LightMatch first-order centroid": [
+      -15.3,
+      77.1
+    ],
+    "Gated sparse fusion": [
+      -23.2,
+      17.2
+    ],
+    "Learned HDR face-only": [
+      -22.8,
+      16.9
+    ],
+    "Learned HDR face-cornea": [
+      -22.8,
+      17.0
+    ],
+    "Learned HDR cornea-only": [
+      0.5,
+      0.3
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/a-clockwork-orange--backup/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/a-clockwork-orange--backup/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/a-clockwork-orange--backup/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/a-clockwork-orange--backup/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/a-clockwork-orange--backup/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/a-clockwork-orange--backup/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      539.0544742556291,
+      125.10937896994048
+    ],
+    "contrast": 0.6585872769355774,
+    "direction": [
+      -0.5306121731644616,
+      -0.7945121069640781,
+      0.29529854990701876
+    ],
+    "perturbed_valid_fraction": 0.9166666666666666,
+    "status": "measured",
+    "spread_deg": 11.217321515512415
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

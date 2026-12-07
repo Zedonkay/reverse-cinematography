@@ -1,0 +1,193 @@
+{
+  "film": "Casablanca",
+  "role": "primary",
+  "selected_eye": "image-left",
+  "eyes": {
+    "image-left": {
+      "status": "geometry accepted",
+      "label": "2-0",
+      "main": {
+        "radius_px": 13.948639994049621,
+        "rms_px": 0.32904508417604816,
+        "arc": 0.6589635829263256,
+        "tilt_deg": 19.640318739112594,
+        "native_pixels": 527,
+        "visible_cells": 404,
+        "solid_angle_fraction": 0.25483055046015923,
+        "gaze_sign": "L2CS crop/flip consensus",
+        "normal_camera_xyz": [
+          0.12943615864140698,
+          0.31019215944280676,
+          -0.9418211640520534
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 13.948639989280402,
+          "rms_px": 0.3290450852042536,
+          "arc": 0.6589635835311782,
+          "tilt_deg": 19.640318967511405,
+          "native_pixels": 527,
+          "visible_cells": 399,
+          "solid_angle_fraction": 0.251499765274008,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.12943615229775435,
+            0.3101921661580098,
+            -0.9418211627121967
+          ]
+        },
+        "1.5": {
+          "radius_px": 13.948639994049621,
+          "rms_px": 0.32904508417604816,
+          "arc": 0.6589635829263256,
+          "tilt_deg": 19.640318739112594,
+          "native_pixels": 527,
+          "visible_cells": 404,
+          "solid_angle_fraction": 0.25483055046015923,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.12943615864140698,
+            0.31019215944280676,
+            -0.9418211640520534
+          ]
+        },
+        "2.0": {
+          "radius_px": 13.948639971750532,
+          "rms_px": 0.3290450928295185,
+          "arc": 0.6589635867963215,
+          "tilt_deg": 19.640320305927794,
+          "native_pixels": 527,
+          "visible_cells": 406,
+          "solid_angle_fraction": 0.2560095117177157,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.12943612965248838,
+            0.3101921994466562,
+            -0.9418211548606402
+          ]
+        }
+      }
+    },
+    "image-right": {
+      "status": "geometry accepted",
+      "label": "2-0",
+      "main": {
+        "radius_px": 15.245663415081946,
+        "rms_px": 0.29396059799414925,
+        "arc": 0.6102821893398034,
+        "tilt_deg": 33.43365180274038,
+        "native_pixels": 513,
+        "visible_cells": 297,
+        "solid_angle_fraction": 0.18663398138334875,
+        "gaze_sign": "L2CS crop/flip consensus",
+        "normal_camera_xyz": [
+          0.5026802438346122,
+          0.22556948722056316,
+          -0.8345244028148171
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 15.245663455897478,
+          "rms_px": 0.2939605967417844,
+          "arc": 0.610282188488386,
+          "tilt_deg": 33.43365200000662,
+          "native_pixels": 513,
+          "visible_cells": 290,
+          "solid_angle_fraction": 0.18362558181191155,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.502680248047779,
+            0.22556948484961384,
+            -0.8345244009178541
+          ]
+        },
+        "1.5": {
+          "radius_px": 15.245663415081946,
+          "rms_px": 0.29396059799414925,
+          "arc": 0.6102821893398034,
+          "tilt_deg": 33.43365180274038,
+          "native_pixels": 513,
+          "visible_cells": 297,
+          "solid_angle_fraction": 0.18663398138334875,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.5026802438346122,
+            0.22556948722056316,
+            -0.8345244028148171
+          ]
+        },
+        "2.0": {
+          "radius_px": 15.24566338485696,
+          "rms_px": 0.29396059896066135,
+          "arc": 0.6102821899750781,
+          "tilt_deg": 33.433651661775805,
+          "native_pixels": 513,
+          "visible_cells": 304,
+          "solid_angle_fraction": 0.19092487682009782,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.5026802407595713,
+            0.225569489058229,
+            -0.8345244041703688
+          ]
+        }
+      }
+    }
+  },
+  "face": {
+    "azimuth_deg": 46.725398992770316,
+    "elevation_deg": 29.543354428780145,
+    "half_peak_diameter_deg": 38.63102775554629,
+    "direction": [
+      0.6334142417430755,
+      0.49308199766547384,
+      0.5963694676417216
+    ]
+  },
+  "fused": {
+    "azimuth_deg": 43.527500046507896,
+    "elevation_deg": 30.598774192938514,
+    "half_peak_diameter_deg": 41.028096327639794,
+    "direction": [
+      0.592802816678967,
+      0.5090230006011472,
+      0.6240836525630901
+    ]
+  },
+  "geometry_peak": {
+    "azimuth_deg": 29.53125,
+    "elevation_deg": -0.552776097896319,
+    "half_peak_diameter_deg": 6.342844958311433,
+    "direction": [
+      0.4928752530910574,
+      -0.009647613267429396,
+      0.8700464978658716
+    ]
+  },
+  "map_mean_absolute_delta": 0.06187678873538971,
+  "peak_shift_deg": 2.961739834341334,
+  "sensitivity": {
+    "1.15": {
+      "azimuth_deg": 43.467282298739555,
+      "elevation_deg": 30.648103282092684,
+      "half_peak_diameter_deg": 40.80086193052845,
+      "direction": [
+        0.5918448723196497,
+        0.509763881402204,
+        0.6243880462714652
+      ]
+    },
+    "2.0": {
+      "azimuth_deg": 43.694939158649404,
+      "elevation_deg": 30.716387568799735,
+      "half_peak_diameter_deg": 41.028096327639794,
+      "direction": [
+        0.5939009990225419,
+        0.5107888294202213,
+        0.6215918074585176
+      ]
+    }
+  }
+}

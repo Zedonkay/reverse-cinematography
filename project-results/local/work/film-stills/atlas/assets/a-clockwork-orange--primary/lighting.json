@@ -1,0 +1,32 @@
+{
+  "film": "A Clockwork Orange",
+  "role": "primary",
+  "prior_reading": "A near-frontal key models the cheeks. The bowler blocks light from the upper forehead and partly shades the eyes.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/a-clockwork-orange/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      -83.7,
+      0.6
+    ],
+    "LightMatch first-order centroid": [
+      45.8,
+      64.1
+    ],
+    "Gated sparse fusion": [
+      -83.7,
+      0.6
+    ],
+    "Learned HDR face-only": [
+      -83.6,
+      0.6
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/a-clockwork-orange--primary/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/a-clockwork-orange--primary/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

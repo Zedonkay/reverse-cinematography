@@ -1,0 +1,1686 @@
+{
+  "primary": "training-full/frozen",
+  "calibration": "Released camera and lamps; eye geometry from fully lit tracking images.",
+  "qualification_sha256": "83b6afad572d441a405cb6659e998be083571658e315045f8f322905af144a6b",
+  "checkpoints": {
+    "training-full/frozen": {
+      "portrait": {
+        "path": "work/faceolat/training-full/direct/runs/frozen/portrait/best-base.pt",
+        "sha256": "8dcf577aa90c3ee2c3355460aa750f3714355fe45ceae49b0c0754a2175f981b"
+      },
+      "combined": {
+        "path": "work/faceolat/training-full/direct/runs/frozen/combined/best-base.pt",
+        "sha256": "9084ad3683089315e306be2243d4f257e1ff78ee719671700e4ea48babf28e17"
+      }
+    },
+    "training-v1/frozen": {
+      "portrait": {
+        "path": "work/faceolat/training-v1/direct/runs/frozen/portrait/best-base.pt",
+        "sha256": "04cbae14733aa73c6affb9262c5ab6116af035e1b163364be49c5d3d0dfa45b6"
+      },
+      "combined": {
+        "path": "work/faceolat/training-v1/direct/runs/frozen/combined/best-base.pt",
+        "sha256": "c24a1e69c2147b4d7f6cf5d213554a1e0e8943a867b3d4cb1af79721b8e69371"
+      }
+    },
+    "training-v1/scratch": {
+      "portrait": {
+        "path": "work/faceolat/training-v1/direct/runs/scratch/portrait/best-scratch.pt",
+        "sha256": "c01e202d3484100965d065bc4a93ac5f4fdcbbc1cb323f2154452b2375ab4e27"
+      },
+      "combined": {
+        "path": "work/faceolat/training-v1/direct/runs/scratch/combined/best-scratch.pt",
+        "sha256": "361009e7328fe3f428a80532700aaaec1b4c1246c77c83318162c1b0b707cd2e"
+      }
+    }
+  },
+  "sample_definition": "Same tracked, open-eye exposures for both arms. One independently recovered 336-pixel chart per eye.",
+  "excluded_after_tracking": [],
+  "summary": {
+    "training-full/frozen": {
+      "people": 5,
+      "exposures": 20,
+      "subject_weighted_mean_deg": {
+        "portrait": 18.314306309671924,
+        "combined": 22.10757712169291
+      },
+      "pooled_median_deg": {
+        "portrait": 16.7983089505157,
+        "combined": 19.78555890094715
+      },
+      "mean_paired_gain_deg": -3.7932708120209853,
+      "people_improved": 1,
+      "per_person": {
+        "1020": {
+          "portrait_deg": 24.072224956574217,
+          "combined_deg": 24.62242689238137,
+          "exposures": 4
+        },
+        "1010": {
+          "portrait_deg": 14.411059141544943,
+          "combined_deg": 12.514996855890537,
+          "exposures": 4
+        },
+        "1021": {
+          "portrait_deg": 22.410656386182566,
+          "combined_deg": 25.49910330038206,
+          "exposures": 4
+        },
+        "1058": {
+          "portrait_deg": 14.8830394380376,
+          "combined_deg": 24.657339838380935,
+          "exposures": 4
+        },
+        "1059": {
+          "portrait_deg": 15.794551626020295,
+          "combined_deg": 23.244018721429644,
+          "exposures": 4
+        }
+      }
+    },
+    "training-v1/frozen": {
+      "people": 5,
+      "exposures": 20,
+      "subject_weighted_mean_deg": {
+        "portrait": 32.939993219222345,
+        "combined": 39.3645254659044
+      },
+      "pooled_median_deg": {
+        "portrait": 31.472191498971842,
+        "combined": 38.393554316738765
+      },
+      "mean_paired_gain_deg": -6.4245322466820625,
+      "people_improved": 0,
+      "per_person": {
+        "1020": {
+          "portrait_deg": 34.57018127107598,
+          "combined_deg": 36.05333349101153,
+          "exposures": 4
+        },
+        "1010": {
+          "portrait_deg": 29.743529116632253,
+          "combined_deg": 31.34786221451541,
+          "exposures": 4
+        },
+        "1021": {
+          "portrait_deg": 36.26177094408553,
+          "combined_deg": 45.38489023018859,
+          "exposures": 4
+        },
+        "1058": {
+          "portrait_deg": 29.894958903513768,
+          "combined_deg": 38.297853243074556,
+          "exposures": 4
+        },
+        "1059": {
+          "portrait_deg": 34.22952586080417,
+          "combined_deg": 45.73868815073193,
+          "exposures": 4
+        }
+      }
+    },
+    "training-v1/scratch": {
+      "people": 5,
+      "exposures": 20,
+      "subject_weighted_mean_deg": {
+        "portrait": 47.815280206892325,
+        "combined": 38.70228824558251
+      },
+      "pooled_median_deg": {
+        "portrait": 47.913118307614425,
+        "combined": 36.4469481163962
+      },
+      "mean_paired_gain_deg": 9.11299196130982,
+      "people_improved": 5,
+      "per_person": {
+        "1020": {
+          "portrait_deg": 48.99153761483086,
+          "combined_deg": 42.50673551102879,
+          "exposures": 4
+        },
+        "1010": {
+          "portrait_deg": 40.00173893399488,
+          "combined_deg": 32.827166534738566,
+          "exposures": 4
+        },
+        "1021": {
+          "portrait_deg": 51.81726221985287,
+          "combined_deg": 43.420129039821,
+          "exposures": 4
+        },
+        "1058": {
+          "portrait_deg": 50.17893861045054,
+          "combined_deg": 36.95881004247411,
+          "exposures": 4
+        },
+        "1059": {
+          "portrait_deg": 48.0869236553325,
+          "combined_deg": 37.79860009985007,
+          "exposures": 4
+        }
+      }
+    }
+  },
+  "exposures": [
+    {
+      "person": "1020",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 351,
+      "lamp": 16,
+      "truth_vector": [
+        -0.6942131383183915,
+        0.303518837788888,
+        0.6526441861331584
+      ],
+      "truth_az_el_deg": [
+        -46.76779652724652,
+        17.66907581527438
+      ],
+      "native_samples": [
+        3708,
+        3036
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.6336581021457542,
+        "nose_offset": 0.11827195501031497,
+        "maximum_eye_motion_px": 1.4221517911970887
+      },
+      "capture_sha256": "3476dceb98a38e62ca01ccaf904fc917eb359aa2bffd7e2d0e799bd644e47434",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -33.725216744002275,
+              -11.745999442035167
+            ],
+            "error_deg": 32.111100667866005
+          },
+          "combined": {
+            "az_el_deg": [
+              -28.116202218337982,
+              -8.30189848148777
+            ],
+            "error_deg": 31.842804848213824
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -15.772435048386232,
+              0.016568066473317992
+            ],
+            "error_deg": 35.22848063582309
+          },
+          "combined": {
+            "az_el_deg": [
+              -25.801153995391765,
+              -17.38125142928381
+            ],
+            "error_deg": 40.67304822749546
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -30.89988167306982,
+              -22.27064564436428
+            ],
+            "error_deg": 42.851330370225995
+          },
+          "combined": {
+            "az_el_deg": [
+              -38.21102544367819,
+              -18.37993595257928
+            ],
+            "error_deg": 37.01775547403534
+          }
+        }
+      }
+    },
+    {
+      "person": "1020",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 765,
+      "lamp": 12,
+      "truth_vector": [
+        0.7545106421232554,
+        0.28047447852972796,
+        0.5933361254939986
+      ],
+      "truth_az_el_deg": [
+        51.819007710402296,
+        16.288525102160847
+      ],
+      "native_samples": [
+        3481,
+        3133
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.658222377336095,
+        "nose_offset": 0.09053589125864292,
+        "maximum_eye_motion_px": 2.100771358143018
+      },
+      "capture_sha256": "2639f831a829f7fa0693a85fc8ba8edb581e8f3a1596fe4210c5e5e20688de9d",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              49.49715489612639,
+              3.964538517745252
+            ],
+            "error_deg": 12.53327102234301
+          },
+          "combined": {
+            "az_el_deg": [
+              45.31308687850871,
+              4.3639145102551575
+            ],
+            "error_deg": 13.52771571867869
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              30.121820673767818,
+              -5.881863668998
+            ],
+            "error_deg": 30.86055127445795
+          },
+          "combined": {
+            "az_el_deg": [
+              38.26951576863559,
+              -4.395964859633909
+            ],
+            "error_deg": 24.64576345116709
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              7.956838265116463,
+              -18.540225499680066
+            ],
+            "error_deg": 55.46092913361977
+          },
+          "combined": {
+            "az_el_deg": [
+              9.200399708243284,
+              -8.760092546371695
+            ],
+            "error_deg": 49.05115263358541
+          }
+        }
+      }
+    },
+    {
+      "person": "1020",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 1005,
+      "lamp": 12,
+      "truth_vector": [
+        0.7672296376315512,
+        0.2860747444087262,
+        0.5740382598322524
+      ],
+      "truth_az_el_deg": [
+        53.196305619344145,
+        16.62310193182548
+      ],
+      "native_samples": [
+        3630,
+        3232
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7031450392905957,
+        "nose_offset": 0.0800135321003177,
+        "maximum_eye_motion_px": 1.1496500983828388
+      },
+      "capture_sha256": "f0a964aa87b50f732400616e0218ac60090fe72315c1a41d6a9fd68ec43e90fe",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              54.352978848803986,
+              2.8928334597923078
+            ],
+            "error_deg": 13.777262192954746
+          },
+          "combined": {
+            "az_el_deg": [
+              48.81407450742258,
+              4.6498119431992855
+            ],
+            "error_deg": 12.721412355169685
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              30.18788226342018,
+              -8.15894899260564
+            ],
+            "error_deg": 33.64849885296903
+          },
+          "combined": {
+            "az_el_deg": [
+              38.5789404135101,
+              -8.734549356961965
+            ],
+            "error_deg": 29.191173883460376
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              9.768831102860194,
+              -20.749684939122474
+            ],
+            "error_deg": 56.67389872438687
+          },
+          "combined": {
+            "az_el_deg": [
+              10.823010183322777,
+              -11.630820726553848
+            ],
+            "error_deg": 50.52918490840725
+          }
+        }
+      }
+    },
+    {
+      "person": "1020",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 1011,
+      "lamp": 16,
+      "truth_vector": [
+        -0.7247190783354772,
+        0.31730078609436635,
+        0.6116391653912245
+      ],
+      "truth_az_el_deg": [
+        -49.836730148277965,
+        18.49976616388575
+      ],
+      "native_samples": [
+        3971,
+        3225
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.658123541776279,
+        "nose_offset": 0.09866345518374321,
+        "maximum_eye_motion_px": 0.7531641704068511
+      },
+      "capture_sha256": "bf2d3523296e160a461e034aaa6b6af2a32b0712bb295f4b9abfa2d21a69c5b4",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -31.744537016779447,
+              -14.911139513193323
+            ],
+            "error_deg": 37.867265943133106
+          },
+          "combined": {
+            "az_el_deg": [
+              -25.352040029159454,
+              -13.898113389421288
+            ],
+            "error_deg": 40.39777464746328
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -15.614676461579155,
+              -0.3578922870166593
+            ],
+            "error_deg": 38.54319432105385
+          },
+          "combined": {
+            "az_el_deg": [
+              -22.408197761032692,
+              -23.37543922814707
+            ],
+            "error_deg": 49.703348401923186
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -29.759643062838723,
+              -17.411501162392742
+            ],
+            "error_deg": 40.979992231090826
+          },
+          "combined": {
+            "az_el_deg": [
+              -36.41337088054961,
+              -12.195671816497516
+            ],
+            "error_deg": 33.42884902808717
+          }
+        }
+      }
+    },
+    {
+      "person": "1010",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 106,
+      "lamp": 12,
+      "truth_vector": [
+        0.7853741273445086,
+        0.25605092056622214,
+        0.5635826524788017
+      ],
+      "truth_az_el_deg": [
+        54.33686590623247,
+        14.835866048422176
+      ],
+      "native_samples": [
+        4896,
+        4730
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7244767158612859,
+        "nose_offset": 0.10991733680498117,
+        "maximum_eye_motion_px": 1.5103064001233295
+      },
+      "capture_sha256": "4f46d5222e028b145d96122099864000227ace20cac4a9dfe1b1f2ce3a938f54",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              61.48727536142239,
+              9.703301927949104
+            ],
+            "error_deg": 8.667319737539788
+          },
+          "combined": {
+            "az_el_deg": [
+              56.789669325773545,
+              12.46349766391272
+            ],
+            "error_deg": 3.362787262883046
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              46.12330099332855,
+              -15.126256998576714
+            ],
+            "error_deg": 31.042648325072584
+          },
+          "combined": {
+            "az_el_deg": [
+              45.16704035858091,
+              -8.673769292799362
+            ],
+            "error_deg": 25.20624204506684
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              10.353320272215804,
+              -27.740370958356305
+            ],
+            "error_deg": 60.236136370366744
+          },
+          "combined": {
+            "az_el_deg": [
+              30.146703052914173,
+              -16.401528616069925
+            ],
+            "error_deg": 39.32191472924582
+          }
+        }
+      }
+    },
+    {
+      "person": "1010",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 112,
+      "lamp": 16,
+      "truth_vector": [
+        -0.7852582550497287,
+        0.2607701523848631,
+        0.5615767093651859
+      ],
+      "truth_az_el_deg": [
+        -54.4295807146899,
+        15.115765159987381
+      ],
+      "native_samples": [
+        4728,
+        4389
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7059995220332632,
+        "nose_offset": 0.10749303666763697,
+        "maximum_eye_motion_px": 1.0772493832833758
+      },
+      "capture_sha256": "f5b5ed2976b51b94ebae5cee52cb8560ecbe1c51745d212cfa2a3ca638deed5d",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -36.869897309578676,
+              4.7856957976703125
+            ],
+            "error_deg": 20.121820902228485
+          },
+          "combined": {
+            "az_el_deg": [
+              -40.49911832506495,
+              4.81649703422108
+            ],
+            "error_deg": 17.138772463262136
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -28.116200510790687,
+              1.2383980854179195
+            ],
+            "error_deg": 29.447951659030608
+          },
+          "combined": {
+            "az_el_deg": [
+              -30.160059487836133,
+              -11.748742875651343
+            ],
+            "error_deg": 36.04598891890057
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -53.28940228181711,
+              -8.044561062927192
+            ],
+            "error_deg": 23.187882316554397
+          },
+          "combined": {
+            "az_el_deg": [
+              -58.16105519789622,
+              -10.859149173556398
+            ],
+            "error_deg": 26.236632532448876
+          }
+        }
+      }
+    },
+    {
+      "person": "1010",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 286,
+      "lamp": 12,
+      "truth_vector": [
+        0.7947139020921461,
+        0.25260583030865585,
+        0.5519240059243206
+      ],
+      "truth_az_el_deg": [
+        55.22025462976263,
+        14.631765542087907
+      ],
+      "native_samples": [
+        4036,
+        4194
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.6495164243921058,
+        "nose_offset": 0.1201436150356902,
+        "maximum_eye_motion_px": 2.973820444615586
+      },
+      "capture_sha256": "fca63e31c34fbffccda996018309b79322ec8f4726ccc23ae710ed7b5fe532fe",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              55.557967652366806,
+              14.708657889158241
+            ],
+            "error_deg": 0.3356313525389895
+          },
+          "combined": {
+            "az_el_deg": [
+              56.309933913944775,
+              13.882708190936913
+            ],
+            "error_deg": 1.2947770765379623
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              49.12390896364729,
+              -13.7884329772781
+            ],
+            "error_deg": 29.053497806593192
+          },
+          "combined": {
+            "az_el_deg": [
+              53.5139857319163,
+              -10.439688381656488
+            ],
+            "error_deg": 25.128440578184126
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              22.02649776190841,
+              -27.441937376030975
+            ],
+            "error_deg": 52.97490624500286
+          },
+          "combined": {
+            "az_el_deg": [
+              31.634471933399276,
+              -15.653476567416607
+            ],
+            "error_deg": 38.21503900423307
+          }
+        }
+      }
+    },
+    {
+      "person": "1010",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 592,
+      "lamp": 16,
+      "truth_vector": [
+        -0.7866725448818068,
+        0.2673310812829247,
+        0.5564893530960714
+      ],
+      "truth_az_el_deg": [
+        -54.72454789952248,
+        15.505512162691717
+      ],
+      "native_samples": [
+        5125,
+        4648
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.6962538115827103,
+        "nose_offset": 0.0911240686515213,
+        "maximum_eye_motion_px": 1.5147853180901303
+      },
+      "capture_sha256": "f110a95fba98d16751905fd5a4fb182124d14172b8c7c37d2ca2594b279bb1c9",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -36.14204161577085,
+              -6.278337062068647
+            ],
+            "error_deg": 28.519464573872504
+          },
+          "combined": {
+            "az_el_deg": [
+              -35.17094581014595,
+              -5.082737075763313
+            ],
+            "error_deg": 28.263650620879005
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -27.884488050745297,
+              2.5795888172676866
+            ],
+            "error_deg": 29.43001867583263
+          },
+          "combined": {
+            "az_el_deg": [
+              -27.474430813734415,
+              -12.687541139762411
+            ],
+            "error_deg": 39.0107773159101
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -58.17255040626935,
+              -7.854067856834618
+            ],
+            "error_deg": 23.60803080405552
+          },
+          "combined": {
+            "az_el_deg": [
+              -64.23067548307137,
+              -10.370039702188006
+            ],
+            "error_deg": 27.535079873026483
+          }
+        }
+      }
+    },
+    {
+      "person": "1021",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 165,
+      "lamp": 12,
+      "truth_vector": [
+        0.7946091492799283,
+        0.30484351631808143,
+        0.525039741771474
+      ],
+      "truth_az_el_deg": [
+        56.545178468982314,
+        17.748749724213866
+      ],
+      "native_samples": [
+        4322,
+        4227
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7257254936257608,
+        "nose_offset": 0.0783063455273608,
+        "maximum_eye_motion_px": 0.427782720550363
+      },
+      "capture_sha256": "9111f510313ac199570fcc3807ef8db6ee42e2a83a544745f64aff4a2edaa0bc",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              62.473097054897835,
+              10.824326283007794
+            ],
+            "error_deg": 8.994339839118124
+          },
+          "combined": {
+            "az_el_deg": [
+              57.49247530080035,
+              5.313982260275188
+            ],
+            "error_deg": 12.469207955305388
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              49.509261406430234,
+              -16.358573508778232
+            ],
+            "error_deg": 34.80423768816924
+          },
+          "combined": {
+            "az_el_deg": [
+              54.77081225618493,
+              -16.64407114581617
+            ],
+            "error_deg": 34.437175868705616
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              14.396136562703031,
+              -23.886757183505896
+            ],
+            "error_deg": 58.52058621643585
+          },
+          "combined": {
+            "az_el_deg": [
+              14.67978748874449,
+              -11.488755164344596
+            ],
+            "error_deg": 50.628964602158554
+          }
+        }
+      }
+    },
+    {
+      "person": "1021",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 171,
+      "lamp": 16,
+      "truth_vector": [
+        -0.7485188598523694,
+        0.33354353288911326,
+        0.5731214776233375
+      ],
+      "truth_az_el_deg": [
+        -52.55965617770348,
+        19.48399524915076
+      ],
+      "native_samples": [
+        4207,
+        4398
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7206400945583956,
+        "nose_offset": 0.08296285697959747,
+        "maximum_eye_motion_px": 1.644110406378837
+      },
+      "capture_sha256": "022cb0b6a407503e044f512d64d29068355bc158444b4e617718bff75c06f028",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -45.00000125223908,
+              -2.7135973057811213
+            ],
+            "error_deg": 23.407620573466193
+          },
+          "combined": {
+            "az_el_deg": [
+              -35.18383437710976,
+              -5.16632993662346
+            ],
+            "error_deg": 30.000097428665917
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -25.873386660959234,
+              -5.620455319077802
+            ],
+            "error_deg": 36.33199124333951
+          },
+          "combined": {
+            "az_el_deg": [
+              -32.039478245518936,
+              -28.817466719212646
+            ],
+            "error_deg": 52.20765530974944
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -32.658146535254936,
+              -17.521659378457493
+            ],
+            "error_deg": 41.85057443218806
+          },
+          "combined": {
+            "az_el_deg": [
+              -38.43729936559696,
+              -8.833921124044469
+            ],
+            "error_deg": 31.55100763720547
+          }
+        }
+      }
+    },
+    {
+      "person": "1021",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 945,
+      "lamp": 12,
+      "truth_vector": [
+        0.8115012571384237,
+        0.31617177779521705,
+        0.49142763107966353
+      ],
+      "truth_az_el_deg": [
+        58.8018080267087,
+        18.431567444481818
+      ],
+      "native_samples": [
+        4347,
+        4531
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7185699397679112,
+        "nose_offset": 0.13219526868405676,
+        "maximum_eye_motion_px": 0.3555341379279922
+      },
+      "capture_sha256": "1470a53a28b078023d76117a15f1efadcabc8ac093505aefa2894231fb4f6931",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              63.54965781149691,
+              0.04809195789753463
+            ],
+            "error_deg": 18.965992866815984
+          },
+          "combined": {
+            "az_el_deg": [
+              60.255116065341255,
+              -1.933539963246408
+            ],
+            "error_deg": 20.41526430517589
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              42.739498920004586,
+              -20.515649812164106
+            ],
+            "error_deg": 42.00912017196225
+          },
+          "combined": {
+            "az_el_deg": [
+              52.25319428283448,
+              -18.2354087749541
+            ],
+            "error_deg": 37.22737426297072
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              11.366717146917887,
+              -27.269321849289252
+            ],
+            "error_deg": 64.8148683730258
+          },
+          "combined": {
+            "az_el_deg": [
+              10.344857667834157,
+              -18.959130332832185
+            ],
+            "error_deg": 60.50755981747252
+          }
+        }
+      }
+    },
+    {
+      "person": "1021",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 951,
+      "lamp": 16,
+      "truth_vector": [
+        -0.7492783526717014,
+        0.33506275746766817,
+        0.5712397909597546
+      ],
+      "truth_az_el_deg": [
+        -52.67858759048171,
+        19.576354237604207
+      ],
+      "native_samples": [
+        4653,
+        4514
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7524632096482754,
+        "nose_offset": 0.12654837308401953,
+        "maximum_eye_motion_px": 1.2375227251830498
+      },
+      "capture_sha256": "9939d7df83eae43450a4ef9c1ec0eb512b6c7ade1c9f5c52ae53b9859deed49d",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -47.4787930152526,
+              -18.35662530655352
+            ],
+            "error_deg": 38.274672265329976
+          },
+          "combined": {
+            "az_el_deg": [
+              -35.88213584237894,
+              -15.877898375590329
+            ],
+            "error_deg": 39.11184351238106
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -25.4417477337184,
+              2.008473271005962
+            ],
+            "error_deg": 31.9017346728711
+          },
+          "combined": {
+            "az_el_deg": [
+              -25.261452937744867,
+              -31.7545316333115
+            ],
+            "error_deg": 57.66735547932857
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -32.46148489848276,
+              -17.52898139845223
+            ],
+            "error_deg": 42.08301985776176
+          },
+          "combined": {
+            "az_el_deg": [
+              -38.948269232500195,
+              -8.31060179369741
+            ],
+            "error_deg": 30.992984102447448
+          }
+        }
+      }
+    },
+    {
+      "person": "1058",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 105,
+      "lamp": 12,
+      "truth_vector": [
+        0.8286894824440236,
+        0.3211651277110812,
+        0.45839579233341715
+      ],
+      "truth_az_el_deg": [
+        61.05049647625383,
+        18.733401506522632
+      ],
+      "native_samples": [
+        4946,
+        4982
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.8857259198909149,
+        "nose_offset": 0.1728103333324541,
+        "maximum_eye_motion_px": 1.6496040052482714
+      },
+      "capture_sha256": "dea5823e5200e8f637eea6f5c897e1561bd6282230981e3b7bab03666a1a426e",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              49.509261406430234,
+              18.21689204216276
+            ],
+            "error_deg": 10.956679789706234
+          },
+          "combined": {
+            "az_el_deg": [
+              42.65586666871237,
+              11.501776865326036
+            ],
+            "error_deg": 19.155853496718418
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              39.289406445691064,
+              -7.422433185680344
+            ],
+            "error_deg": 33.831657058576475
+          },
+          "combined": {
+            "az_el_deg": [
+              45.49821232577274,
+              -12.200842034217935
+            ],
+            "error_deg": 34.52622026797125
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              10.446589920426913,
+              -28.815324900756607
+            ],
+            "error_deg": 68.17129443197743
+          },
+          "combined": {
+            "az_el_deg": [
+              23.096820848247962,
+              -10.349085462113917
+            ],
+            "error_deg": 47.39877977630153
+          }
+        }
+      }
+    },
+    {
+      "person": "1058",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 111,
+      "lamp": 16,
+      "truth_vector": [
+        -0.6513386640709216,
+        0.3668601141422406,
+        0.664207498706428
+      ],
+      "truth_az_el_deg": [
+        -44.43954350236586,
+        21.52210222377052
+      ],
+      "native_samples": [
+        5230,
+        5014
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.8885556648901399,
+        "nose_offset": 0.17690196986932158,
+        "maximum_eye_motion_px": 1.8556499501090602
+      },
+      "capture_sha256": "c9f4ef4339cb38334eb94e1d0e72857ad144fef94eac5832358f9cec5b9ef090",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -26.929601991568127,
+              8.163747129862045
+            ],
+            "error_deg": 21.52207390629981
+          },
+          "combined": {
+            "az_el_deg": [
+              -25.47383596243912,
+              -2.4688555554484637
+            ],
+            "error_deg": 30.327322697177635
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -21.945128010778753,
+              7.597859483228149
+            ],
+            "error_deg": 25.78169236511106
+          },
+          "combined": {
+            "az_el_deg": [
+              -25.497552086784697,
+              -14.717995292347146
+            ],
+            "error_deg": 40.72733362180677
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -45.53881438529388,
+              -13.041333780171474
+            ],
+            "error_deg": 34.580278100003994
+          },
+          "combined": {
+            "az_el_deg": [
+              -46.70473109170964,
+              -11.879275147631459
+            ],
+            "error_deg": 33.475341871961156
+          }
+        }
+      }
+    },
+    {
+      "person": "1058",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 525,
+      "lamp": 12,
+      "truth_vector": [
+        0.8326995849442375,
+        0.32402551335490437,
+        0.4490198970299481
+      ],
+      "truth_az_el_deg": [
+        61.66494623802911,
+        18.906546467890912
+      ],
+      "native_samples": [
+        5147,
+        4961
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.9078583841421776,
+        "nose_offset": 0.1672202466729159,
+        "maximum_eye_motion_px": 2.8033230858940157
+      },
+      "capture_sha256": "89690f680afecb171866d482bf42207836a694bc16e4962d4efa857f0243b61e",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              56.89316376717217,
+              18.16740090426409
+            ],
+            "error_deg": 4.584026346192295
+          },
+          "combined": {
+            "az_el_deg": [
+              46.97493337527535,
+              9.284141507331825
+            ],
+            "error_deg": 17.1742064548168
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              40.49509192854923,
+              -3.971339332072124
+            ],
+            "error_deg": 30.946955483368217
+          },
+          "combined": {
+            "az_el_deg": [
+              44.32596403399638,
+              -12.20377003465802
+            ],
+            "error_deg": 35.496058032014886
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              10.664575407787868,
+              -21.743802177649044
+            ],
+            "error_deg": 64.34412803931035
+          },
+          "combined": {
+            "az_el_deg": [
+              28.290703306348053,
+              3.9076728305268635
+            ],
+            "error_deg": 35.87614075875707
+          }
+        }
+      }
+    },
+    {
+      "person": "1058",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 711,
+      "lamp": 16,
+      "truth_vector": [
+        -0.6474091593406398,
+        0.36332877955776677,
+        0.6699653560796333
+      ],
+      "truth_az_el_deg": [
+        -44.01907271717723,
+        21.3047690771739
+      ],
+      "native_samples": [
+        4897,
+        4624
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.8570709773283041,
+        "nose_offset": 0.17424841691977946,
+        "maximum_eye_motion_px": 1.7054636249841286
+      },
+      "capture_sha256": "9596c46f3a5298949df7fd7b7012ca4c82946ce20d3550906961477ff2378380",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -24.97560781343254,
+              8.346202225639919
+            ],
+            "error_deg": 22.469377709952056
+          },
+          "combined": {
+            "az_el_deg": [
+              -22.949983733923737,
+              -3.120890852354991
+            ],
+            "error_deg": 31.971976704810885
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -18.004161793647462,
+              6.813042124766658
+            ],
+            "error_deg": 29.019530706999312
+          },
+          "combined": {
+            "az_el_deg": [
+              -23.0704136293694,
+              -15.830811029656667
+            ],
+            "error_deg": 42.44180105050532
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -50.02610865111427,
+              -11.79350063476214
+            ],
+            "error_deg": 33.62005387051037
+          },
+          "combined": {
+            "az_el_deg": [
+              -52.37376761225271,
+              -8.677910523124293
+            ],
+            "error_deg": 31.08497776287668
+          }
+        }
+      }
+    },
+    {
+      "person": "1059",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 104,
+      "lamp": 12,
+      "truth_vector": [
+        0.8791770220148253,
+        0.2855164221083184,
+        0.38148150239245904
+      ],
+      "truth_az_el_deg": [
+        66.5436165311694,
+        16.589720083134722
+      ],
+      "native_samples": [
+        4478,
+        4818
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7794482313180278,
+        "nose_offset": 0.08512176276853323,
+        "maximum_eye_motion_px": 2.900954732588144
+      },
+      "capture_sha256": "6e1b362078a71f6aa687e350d2fa0d1dfae211fc7a9767c6d774fc72c3ddcda9",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              53.015682450828855,
+              9.285945258368141
+            ],
+            "error_deg": 15.0619596373726
+          },
+          "combined": {
+            "az_el_deg": [
+              51.12136705056625,
+              6.798547499513015
+            ],
+            "error_deg": 17.979347264196544
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              31.429566258298895,
+              -7.204666901446571
+            ],
+            "error_deg": 42.10130331407302
+          },
+          "combined": {
+            "az_el_deg": [
+              49.28915173023741,
+              -17.144616467398485
+            ],
+            "error_deg": 37.77633131756743
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              15.799764342802746,
+              -23.054453580405358
+            ],
+            "error_deg": 63.499677702257976
+          },
+          "combined": {
+            "az_el_deg": [
+              28.358964216913158,
+              -8.425567218879868
+            ],
+            "error_deg": 45.30457908596004
+          }
+        }
+      }
+    },
+    {
+      "person": "1059",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 230,
+      "lamp": 16,
+      "truth_vector": [
+        -0.6727602699230548,
+        0.3345322122451602,
+        0.6599104622472791
+      ],
+      "truth_az_el_deg": [
+        -45.55243723341439,
+        19.544094530698693
+      ],
+      "native_samples": [
+        4231,
+        4704
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7831057751017871,
+        "nose_offset": 0.0967842039108382,
+        "maximum_eye_motion_px": 1.5393672315966593
+      },
+      "capture_sha256": "306469297517c34fad14d4bd915ae64c63bd896c15036d5ecf0397b0d336ee4a",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -34.210925156260224,
+              10.008960047753177
+            ],
+            "error_deg": 14.51962896567718
+          },
+          "combined": {
+            "az_el_deg": [
+              -24.94662902833147,
+              -0.8076291124110446
+            ],
+            "error_deg": 28.682685844512147
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -23.962489268939134,
+              1.6522421435215116
+            ],
+            "error_deg": 27.6808551815282
+          },
+          "combined": {
+            "az_el_deg": [
+              -16.520892300278106,
+              -22.639482508773703
+            ],
+            "error_deg": 50.82338723495108
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -36.3044976651796,
+              -9.740517919629923
+            ],
+            "error_deg": 30.66901123461874
+          },
+          "combined": {
+            "az_el_deg": [
+              -40.85537416198365,
+              -9.230771971745435
+            ],
+            "error_deg": 29.14452841513334
+          }
+        }
+      }
+    },
+    {
+      "person": "1059",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 284,
+      "lamp": 12,
+      "truth_vector": [
+        0.878985370162542,
+        0.2861420229761983,
+        0.3814544032087031
+      ],
+      "truth_az_el_deg": [
+        66.5405413785071,
+        16.627124880044985
+      ],
+      "native_samples": [
+        4372,
+        4741
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7902801429862317,
+        "nose_offset": 0.07565126515796125,
+        "maximum_eye_motion_px": 1.3443453884231717
+      },
+      "capture_sha256": "0b4ef686917c52fd5ec4bc8e160a25452dcdaab16ae2e9df1c80b66e5118f72b",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              52.5876003445983,
+              7.343446311798112
+            ],
+            "error_deg": 16.491586510392082
+          },
+          "combined": {
+            "az_el_deg": [
+              53.61564626752277,
+              7.111482919422448
+            ],
+            "error_deg": 15.814147111422496
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              32.07052487039123,
+              -9.887657327928594
+            ],
+            "error_deg": 43.19050837111329
+          },
+          "combined": {
+            "az_el_deg": [
+              51.02617811919837,
+              -22.308936758704842
+            ],
+            "error_deg": 41.79381670568506
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              12.665064391151025,
+              -24.592960438100086
+            ],
+            "error_deg": 66.76112913928318
+          },
+          "combined": {
+            "az_el_deg": [
+              28.89971200105036,
+              -11.16439388267707
+            ],
+            "error_deg": 46.450412177234945
+          }
+        }
+      }
+    },
+    {
+      "person": "1059",
+      "sequence": "SEN-1",
+      "camera": "222200041",
+      "frame": 890,
+      "lamp": 16,
+      "truth_vector": [
+        -0.6837486999872854,
+        0.34374954346121916,
+        0.6436800188260475
+      ],
+      "truth_az_el_deg": [
+        -46.72895870839783,
+        20.105481932710195
+      ],
+      "native_samples": [
+        4111,
+        4536
+      ],
+      "quality": {
+        "minimum_eye_opening": 0.7194249835997478,
+        "nose_offset": 0.07741043910247311,
+        "maximum_eye_motion_px": 0.9187869508995392
+      },
+      "capture_sha256": "b04a19a59582f8c4e69ff2394cd27fa0d3723dd142f6510bad01f3d63ea984e5",
+      "models": {
+        "training-full/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -37.68378606617198,
+              5.433613767194959
+            ],
+            "error_deg": 17.10503139063932
+          },
+          "combined": {
+            "az_el_deg": [
+              -29.11477416744655,
+              -5.005246028736947
+            ],
+            "error_deg": 30.499894665587387
+          }
+        },
+        "training-v1/frozen": {
+          "portrait": {
+            "az_el_deg": [
+              -28.40524899382375,
+              4.1390207120583
+            ],
+            "error_deg": 23.94543657650219
+          },
+          "combined": {
+            "az_el_deg": [
+              -23.58928944023693,
+              -27.443511255231876
+            ],
+            "error_deg": 52.56121734472416
+          }
+        },
+        "training-v1/scratch": {
+          "portrait": {
+            "az_el_deg": [
+              -37.93890387695571,
+              -10.097718569732265
+            ],
+            "error_deg": 31.417876545170095
+          },
+          "combined": {
+            "az_el_deg": [
+              -41.31937964815388,
+              -9.717852087309288
+            ],
+            "error_deg": 30.294880721071955
+          }
+        }
+      }
+    }
+  ]
+}

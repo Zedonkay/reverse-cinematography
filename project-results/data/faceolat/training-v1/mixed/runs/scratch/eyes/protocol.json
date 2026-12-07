@@ -1,0 +1,17 @@
+{
+  "task": "mixed",
+  "mode": "eyes",
+  "regime": "scratch",
+  "batch": 256,
+  "micro": 8,
+  "checkpoint": null,
+  "phases": [
+    [
+      "scratch",
+      300,
+      0.00025
+    ]
+  ],
+  "plan": "999f573b97b59132e6530cb8d8d20315f024152796b854980b14414547de1262",
+  "code": "2e02717c8f65da2730811b95ae44731d2024cd95b072a6e6f998dc5c65fb8271"
+}

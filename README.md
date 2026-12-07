@@ -1,7 +1,8 @@
 # Reverse Cinematography
 
-This course project tests when images recovered from eye reflections improve lighting estimation. The imaging pipeline fits each cornea, back-projects native eye pixels into RGB scene views, and uses corneal epipolar curves to align the two eyes. EyeNeRF supplies native-resolution image examples, and POLAR supplies measured two-eye correspondences and lighting targets.
+This course project tests when images recovered from eye reflections improve lighting estimation and what they reveal about scene structure. The imaging pipeline fits each cornea, back-projects native eye pixels into RGB scene views, and uses corneal epipolar curves to align the two eyes. POLAR supplies measured two-eye correspondences and lighting targets. An EyeNeRF replay demonstrates novel-view scene rendering from a sequence of corneal reflections, with a separate test on single film stills.
 
+- [Project results, expanded SIGGRAPH report, and portable demos](project-results/README.md)
 - [Recovered corneal images and paper-scale stereo ablation](docs/CORNEAL_STEREO.md)
 - [Joint lighting, metric depth, and novel-view recovery](docs/CORNEAL_EXPANDED_STUDY.md)
 - [High-resolution lighting and geometry with ViTs](docs/CORNEAL_HIGH_RESOLUTION.md)
@@ -19,6 +20,7 @@ This course project tests when images recovered from eye reflections improve lig
 - [POLAR benchmark, scratch models and release access](docs/POLAR_STUDY.md)
 - [Scientific protocol](PROJECT_PLAN.md)
 - [Data formats and full runbook](docs/WORKFLOW.md)
+- [Measured SPLiT data qualification](docs/SPLIT_DATA_QUALIFICATION.md)
 - [Verification and audit evidence](docs/AUDIT.md)
 
 ## Reproduce the CPU smoke

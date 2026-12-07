@@ -1,0 +1,152 @@
+{
+  "film": "Persona",
+  "role": "backup",
+  "selected_eye": "image-left",
+  "eyes": {
+    "image-left": {
+      "status": "geometry accepted",
+      "label": "3box",
+      "main": {
+        "radius_px": 29.103286681742198,
+        "rms_px": 0.5561908573692371,
+        "arc": 0.7324489998090484,
+        "tilt_deg": 28.764812198379115,
+        "native_pixels": 2220,
+        "visible_cells": 833,
+        "solid_angle_fraction": 0.4765663720068827,
+        "gaze_sign": "L2CS crop/flip consensus",
+        "normal_camera_xyz": [
+          -0.07077313563991307,
+          -0.47598259414650307,
+          -0.8766023804104457
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 29.10328668272235,
+          "rms_px": 0.5561908572735158,
+          "arc": 0.7324489997574597,
+          "tilt_deg": 28.764812196023335,
+          "native_pixels": 2220,
+          "visible_cells": 816,
+          "solid_angle_fraction": 0.46027980269645985,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.07077313713576522,
+            -0.47598259388764835,
+            -0.8766023804302314
+          ]
+        },
+        "1.5": {
+          "radius_px": 29.103286681742198,
+          "rms_px": 0.5561908573692371,
+          "arc": 0.7324489998090484,
+          "tilt_deg": 28.764812198379115,
+          "native_pixels": 2220,
+          "visible_cells": 833,
+          "solid_angle_fraction": 0.4765663720068827,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.07077313563991307,
+            -0.47598259414650307,
+            -0.8766023804104457
+          ]
+        },
+        "2.0": {
+          "radius_px": 29.10328667917001,
+          "rms_px": 0.5561908574178831,
+          "arc": 0.7324489996626218,
+          "tilt_deg": 28.764812136239026,
+          "native_pixels": 2220,
+          "visible_cells": 860,
+          "solid_angle_fraction": 0.4953798980306002,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.07077313670706256,
+            -0.47598259302666,
+            -0.8766023809323474
+          ]
+        }
+      }
+    },
+    "image-right": {
+      "status": "geometry accepted",
+      "label": "3box",
+      "main": {
+        "radius_px": 29.50337258840662,
+        "rms_px": 0.6976298423047044,
+        "arc": 0.7301082809638422,
+        "tilt_deg": 36.08377789505797,
+        "native_pixels": 2157,
+        "visible_cells": 732,
+        "solid_angle_fraction": 0.3955440324731172,
+        "gaze_sign": "L2CS crop/flip consensus",
+        "normal_camera_xyz": [
+          -0.04709298197482137,
+          -0.5870818064868908,
+          -0.8081566701703378
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 29.50337258408244,
+          "rms_px": 0.6976298418876518,
+          "arc": 0.7301082809493746,
+          "tilt_deg": 36.083777882632354,
+          "native_pixels": 2157,
+          "visible_cells": 699,
+          "solid_angle_fraction": 0.37537840886161505,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.047092982359752907,
+            -0.587081806280187,
+            -0.8081566702980659
+          ]
+        },
+        "1.5": {
+          "radius_px": 29.50337258840662,
+          "rms_px": 0.6976298423047044,
+          "arc": 0.7301082809638422,
+          "tilt_deg": 36.08377789505797,
+          "native_pixels": 2157,
+          "visible_cells": 732,
+          "solid_angle_fraction": 0.3955440324731172,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.04709298197482137,
+            -0.5870818064868908,
+            -0.8081566701703378
+          ]
+        },
+        "2.0": {
+          "radius_px": 29.50337258711828,
+          "rms_px": 0.6976298417603325,
+          "arc": 0.7301082809407463,
+          "tilt_deg": 36.08377788289809,
+          "native_pixels": 2157,
+          "visible_cells": 738,
+          "solid_angle_fraction": 0.40374383181046025,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            -0.04709298162802841,
+            -0.587081806342643,
+            -0.8081566702953343
+          ]
+        }
+      }
+    }
+  },
+  "face": null,
+  "fused": null,
+  "face_failure": "Released SPLiT preprocessing did not find a usable face region",
+  "geometry_peak": {
+    "azimuth_deg": 16.85344054891176,
+    "elevation_deg": 75.94156642599147,
+    "half_peak_diameter_deg": 3.1281623409895176,
+    "direction": [
+      0.07042596542245276,
+      0.9700484956677041,
+      0.23247816982921152
+    ]
+  }
+}

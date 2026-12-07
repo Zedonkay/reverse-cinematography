@@ -1,0 +1,32 @@
+{
+  "film": "In the Mood for Love",
+  "role": "primary",
+  "prior_reading": "Warm high light grazes the forehead and cheek. Violet in the background supplies a plausible second color direction, with little visible proof on the skin.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/in-the-mood-for-love/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      13.6,
+      54.8
+    ],
+    "LightMatch first-order centroid": [
+      47.6,
+      71.5
+    ],
+    "Gated sparse fusion": [
+      13.6,
+      54.8
+    ],
+    "Learned HDR face-only": [
+      13.9,
+      54.4
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/in-the-mood-for-love--primary/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/in-the-mood-for-love--primary/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

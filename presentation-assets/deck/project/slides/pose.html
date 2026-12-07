@@ -1,0 +1,36 @@
+<section id="pose" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Corneal optics · eye pose</p>
+<h2>The limbus tells us where the mirror sits</h2>
+</div>
+<div class="cols">
+<div class="col" style="width:760px;">
+<div class="step in" style="--i:0"><p class="num">1</p><p class="txt">Fit an ellipse to the <b>limbus</b>, the dark ring where the iris meets the white of the eye.</p></div>
+<div class="step in" style="--i:1"><p class="num">2</p><p class="txt">A circle of known size seen as an ellipse gives its <b>3D position</b> and <b>two possible tilts</b>.</p></div>
+<div class="step in" style="--i:2"><p class="num">3</p><p class="txt">Glints from <b>reserved calibration lamps</b> refine the tilt and pick the right one. Fewer than 8 per eye: fall back to a pose prior.</p></div>
+<div class="callout in" style="--i:3"><p class="txt">Result: a fitted ellipsoidal corneal cap in camera coordinates.</p></div>
+</div>
+<div class="diagram fadein" style="--i:1; width:840px; height:600px;">
+<svg aria-label="Left: an eye with a dashed ellipse fitted to the limbus. Right: the two candidate 3D tilts of the limbus circle; calibration glints select one." style="position:absolute; left:0; top:0;" width="840" height="600" viewBox="0 0 840 600" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 300 Q200 150 380 300 Q200 450 20 300 Z" fill="#FBFAF7" stroke="#131C26" stroke-width="5"/>
+<ellipse cx="200" cy="300" rx="70" ry="90" fill="#E4ECF5" stroke="#3D4652" stroke-width="3"/>
+<ellipse cx="200" cy="300" rx="70" ry="90" fill="none" stroke="#2E6DB4" stroke-width="6" stroke-dasharray="14 9"/>
+<circle cx="200" cy="300" r="30" fill="#131C26"/>
+<line x1="410" y1="300" x2="490" y2="300" stroke="#8A8F96" stroke-width="6"/>
+<polygon points="490,286 516,300 490,314" fill="#8A8F96"/>
+<ellipse cx="660" cy="170" rx="60" ry="100" transform="rotate(-25 660 170)" fill="#E4ECF5" stroke="#2E6DB4" stroke-width="6"/>
+<line x1="660" y1="170" x2="760" y2="125" stroke="#2E6DB4" stroke-width="4"/>
+<ellipse cx="660" cy="430" rx="60" ry="100" transform="rotate(25 660 430)" fill="#FBFAF7" stroke="#8A8F96" stroke-width="5" stroke-dasharray="10 8"/>
+<line x1="660" y1="430" x2="760" y2="475" stroke="#8A8F96" stroke-width="4" stroke-dasharray="8 6"/>
+<circle cx="636" cy="150" r="9" fill="#C9731F"/>
+<circle cx="680" cy="200" r="9" fill="#C9731F"/>
+</svg>
+<p class="lbl b" style="left:90px; top:440px; width:240px; text-align:center;">Fitted limbus ellipse</p>
+<p class="lbl b" style="left:560px; top:20px; width:280px;">Tilt A · kept</p>
+<p class="lbl g" style="left:560px; top:548px; width:280px;">Tilt B · rejected</p>
+<p class="lbl o" style="left:740px; top:210px; width:100px;">Glints</p>
+</div>
+</div>
+<p class="source">Source: final report §2.1 (corneal calibration); model after Nishino &amp; Nayar 2006</p>
+<aside>[4:10–4:45 · 35 s] Before bouncing rays we need the mirror’s pose. The limbus, the iris boundary, is roughly a circle of known size, so its image ellipse gives a 3D position and two tilt solutions. On FaceOLAT, 96 of the 331 lamps are reserved for calibration only; their glints refine the tilt and pick the branch. With fewer than eight usable calibration glints per eye the method falls back to the limbus pose prior. Caveat to say aloud: test eyes use these reserved calibration lamps, which are distinct from the lamps we score, but it means the strongest result has calibration that ordinary photos don’t. Source: report §2.1 (paper.tex, “Corneal calibration and recovered inputs”). Diagram is drawn for this talk. Transition: “Now that we know where the mirror is, bounce one ray off it.”</aside>
+</section>

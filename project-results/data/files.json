@@ -1,8 +1,13 @@
 [
   {
     "file": "data/becominglit/paired-transfer.json",
-    "bytes": 39912,
-    "sha256": "2b84698ade953e9d310ecc67fe7fefe76de6ea31b4d1faa486bbace8aaa0f6a9"
+    "bytes": 66711,
+    "sha256": "4117d109552daba8a2169ca441c3a3680f2b6705272380129303b07627e5b898"
+  },
+  {
+    "file": "data/becominglit/raw-camera-control.json",
+    "bytes": 2570,
+    "sha256": "a71ba168b636d10a5d5d6f03410ee503599e73034b7486fb0cd8fa0599d1cca9"
   },
   {
     "file": "data/experiments/auxiliary-and-implementation/datasets/reverse-cinematography-controlled-20261123/film/maps/metrics.json",
@@ -88,6 +93,11 @@
     "file": "data/experiments/catalog.json",
     "bytes": 42300,
     "sha256": "e87afb1ce4ab2977a94391333a4daad836e8eb93868da531e44ce9096fb9c144"
+  },
+  {
+    "file": "data/experiments/eyes-only-follow-up.json",
+    "bytes": 52698,
+    "sha256": "6153ce65a57b1c55aec7a3309eca0c4b7afb2ea17e9e5437741c580b1d259ed4"
   },
   {
     "file": "data/experiments/geometry/workspace/work/corneal-depth-ambiguity/dataset/protocol.json",
@@ -841,8 +851,33 @@
   },
   {
     "file": "data/faceolat/run-index.json",
-    "bytes": 28679,
-    "sha256": "5bfff1cb84852d687161f7e3660033e358097661f55100ee5668863f9ce55628"
+    "bytes": 31143,
+    "sha256": "7852645e565aaa6c228c9041a2713b5cf3ed522659e29d4325d3a140c2391537"
+  },
+  {
+    "file": "data/faceolat/training-full/ablation-runs.json",
+    "bytes": 86591,
+    "sha256": "9d8639ebe9d51d9db37924169c57001e47594411e9ca0ac583bd3a7428a80aab"
+  },
+  {
+    "file": "data/faceolat/training-full/angular-mask-control.json.gz",
+    "bytes": 46602,
+    "sha256": "bb46d0bd8df0329d47b844754afbe355222898c9311e5e8599e8fd774a52a8f0"
+  },
+  {
+    "file": "data/faceolat/training-full/angular-shuffle-control.json.gz",
+    "bytes": 90620,
+    "sha256": "afebf5b56775d1d11d802f95d54998a8179176c481c41dce018a7bd59967af2e"
+  },
+  {
+    "file": "data/faceolat/training-full/camera-lamp-negative-sector-holdout.json.gz",
+    "bytes": 134508,
+    "sha256": "afc97a4a306f3dc77812d6e25c64f72945afd01576ae6356456e57bf7848e2ae"
+  },
+  {
+    "file": "data/faceolat/training-full/camera-lamp-sector-holdout.json.gz",
+    "bytes": 179444,
+    "sha256": "9eafb0d7e7b066be0a79ac1e7ef3a3fa3e8db1a25dca70cccdcdf4285b40afa9"
   },
   {
     "file": "data/faceolat/training-full/complete.json",
@@ -1000,6 +1035,21 @@
     "sha256": "cf03e4b5bd84c984383c168a24b3337840b7815256eb2d7a26893e1bd6aa2f72"
   },
   {
+    "file": "data/faceolat/training-full/direct/runs/scratch/eyes/history.json",
+    "bytes": 43459,
+    "sha256": "e5c73188a1b059f2d578436d0235ec2522970cc57b0a9020b8d3c8113118d179"
+  },
+  {
+    "file": "data/faceolat/training-full/direct/runs/scratch/eyes/protocol.json",
+    "bytes": 346,
+    "sha256": "11ec8896bf20cd8ad67b620ad59a884a537ed5dd03a49fa85e9eabe174fcf1a2"
+  },
+  {
+    "file": "data/faceolat/training-full/direct/runs/scratch/eyes/test-report.json",
+    "bytes": 294,
+    "sha256": "ef72b1c126d555ecd106b144ac805b4bd665f1ef99127c20465d3943fbd88d27"
+  },
+  {
     "file": "data/faceolat/training-full/direct/runs/scratch/portrait/history.json",
     "bytes": 43640,
     "sha256": "7b3dc5d4b5cd84af8e12af5cac7a996e5804c0155172ed7f1c71ef86540ce8b1"
@@ -1016,8 +1066,13 @@
   },
   {
     "file": "data/faceolat/training-full/direct/scores.json.gz",
-    "bytes": 2303312,
-    "sha256": "47f3165ebfa1aadff6784bd1d9a7d65a62c0351a53158ce1723dbcb4b8a54358"
+    "bytes": 2454439,
+    "sha256": "d9e3520b2edbf83ba036e02a8888274202701cc4bedb6740453aba72a827c034"
+  },
+  {
+    "file": "data/faceolat/training-full/limbus-prior-control.json.gz",
+    "bytes": 46629,
+    "sha256": "182f882e1c90e60c21fa615657812da71a53a3eafa1f5dbed799f4e102822166"
   },
   {
     "file": "data/faceolat/training-full/mixed/runs/frozen/combined/history.json",
@@ -1170,6 +1225,21 @@
     "sha256": "e45f1189c8bbface8dc91c331db8a6d92d83df8767086706881df62f90ba3197"
   },
   {
+    "file": "data/faceolat/training-full/mixed/runs/scratch/eyes/history.json",
+    "bytes": 43030,
+    "sha256": "ca7f1697bc9107b31562f525e696ca2fcda2f9aac7882d0980a7c51c80c414fe"
+  },
+  {
+    "file": "data/faceolat/training-full/mixed/runs/scratch/eyes/protocol.json",
+    "bytes": 345,
+    "sha256": "7a73bb674061b655c3b1f4029a23cf5013ea7d8e77da6999c7fbcfbdd21c4663"
+  },
+  {
+    "file": "data/faceolat/training-full/mixed/runs/scratch/eyes/test-report.json",
+    "bytes": 292,
+    "sha256": "0904e44a27a0a877addad8693ca7849429d72c248ecfce296bbbfa1c9442f8fe"
+  },
+  {
     "file": "data/faceolat/training-full/mixed/runs/scratch/portrait/history.json",
     "bytes": 43205,
     "sha256": "3d814162c9882778865ab84bf507491c9a3560c437defbfb2235f8cbbd6fb9be"
@@ -1186,18 +1256,33 @@
   },
   {
     "file": "data/faceolat/training-full/mixed/scores.json.gz",
-    "bytes": 393967,
-    "sha256": "59f4d9fcc71972b0b757f3443ccebed7beb3dd7d4f55895a9476a9892f834ea9"
+    "bytes": 418570,
+    "sha256": "9a8d3d3d109c44362b94a689f5c67796443d3ee5caf6636cc5cc87b6137e98e0"
+  },
+  {
+    "file": "data/faceolat/training-full/optical-limbus-prior.json.gz",
+    "bytes": 73957,
+    "sha256": "d9742ce2045fc2184acdaa312920388c75bf626ac54fbc845916481e29c03ab6"
   },
   {
     "file": "data/faceolat/training-full/paired-lighting-gains.json",
-    "bytes": 425303,
-    "sha256": "49b5a9a08717f2c66698ddd6910fe871633b316b7252091466649615c1986a5f"
+    "bytes": 472598,
+    "sha256": "13e8ad239f36881dc0d28e6cdd0a466d1d236505bab1b8a36f24390d311e4f3e"
+  },
+  {
+    "file": "data/faceolat/training-full/raw-camera-control.json.gz",
+    "bytes": 157203,
+    "sha256": "d74ae9227cd6f17648a6f9861994053caac3e1dec4764d50a3664bbf6f9edaa6"
+  },
+  {
+    "file": "data/faceolat/training-full/representation-seeds.json.gz",
+    "bytes": 1065238,
+    "sha256": "0c377c82aef8d81a55e59db10c0bc50982c8d50b2ab615a47a54f311530b0634"
   },
   {
     "file": "data/faceolat/training-hdr/complete.json",
-    "bytes": 6699,
-    "sha256": "baafd1e251f0479296babcd109d2beda0032718151cab8409c5ed2aefc5d61e0"
+    "bytes": 7173,
+    "sha256": "63011ad6196b08eee867980bca73b7e6297005c38ccb07d4d906d29170b41880"
   },
   {
     "file": "data/faceolat/training-hdr/direction/runs/frozen/combined/history.json",
@@ -1350,6 +1435,21 @@
     "sha256": "5f1adeecb965f76bafa5c19235937682279b88e8f4accc4ae8d1d5e609285946"
   },
   {
+    "file": "data/faceolat/training-hdr/direction/runs/scratch/eyes/history.json",
+    "bytes": 45668,
+    "sha256": "3669d603d38e6d0243f8b0af8de6346bf7d9dba8aac45b49606bacc7a08b8244"
+  },
+  {
+    "file": "data/faceolat/training-hdr/direction/runs/scratch/eyes/protocol.json",
+    "bytes": 390,
+    "sha256": "ee234274febdd4cb4ed3ae6a006e42a47f4fc82ada3087d85558eb80a88a7a06"
+  },
+  {
+    "file": "data/faceolat/training-hdr/direction/runs/scratch/eyes/test-report.json",
+    "bytes": 2930,
+    "sha256": "6dec6e0a09bc3cacaf15f8e24b396fb93061fc9aa082e376f4dba8dc4fb43954"
+  },
+  {
     "file": "data/faceolat/training-hdr/direction/runs/scratch/portrait/history.json",
     "bytes": 45756,
     "sha256": "29d92c422fa8e4a8efec4f7be0892074f478eac301bd443f8a6a390ff094dbb4"
@@ -1366,8 +1466,8 @@
   },
   {
     "file": "data/faceolat/training-hdr/direction/scores.json.gz",
-    "bytes": 688703,
-    "sha256": "2b7787abb3d9539196fc49fca10e73d711bff7c53e1ab8bf7a7d785f667c6100"
+    "bytes": 741517,
+    "sha256": "e71c8bb85db4a60bcc2786cd29ee541679f7012ff8c123715561231438619593"
   },
   {
     "file": "data/faceolat/training-hdr/hdr/runs/frozen/combined/history.json",
@@ -1520,6 +1620,21 @@
     "sha256": "25bccb9615d8ba0c9d5b399bcaf975d5f4af1478a8404a24c7482f4d4a23565d"
   },
   {
+    "file": "data/faceolat/training-hdr/hdr/runs/scratch/eyes/history.json",
+    "bytes": 96832,
+    "sha256": "4c55e7a0ec45e9ec316a23dde793959065e2440592e7217bb330af30119ed3a8"
+  },
+  {
+    "file": "data/faceolat/training-hdr/hdr/runs/scratch/eyes/protocol.json",
+    "bytes": 384,
+    "sha256": "ac77e257ff233d62c44997229e837bc5d7df491eaa5572b54fab8c68990a9d14"
+  },
+  {
+    "file": "data/faceolat/training-hdr/hdr/runs/scratch/eyes/test-report.json",
+    "bytes": 7906,
+    "sha256": "d876f54bcb74ab14592397d855172b4645019844f5a5b121f349217b90478e8c"
+  },
+  {
     "file": "data/faceolat/training-hdr/hdr/runs/scratch/portrait/history.json",
     "bytes": 96863,
     "sha256": "f372f3dcc9a156a84320f3aa060c42544ef218778f7ae347056e7d273acc2df5"
@@ -1536,18 +1651,23 @@
   },
   {
     "file": "data/faceolat/training-hdr/hdr/scores.json.gz",
-    "bytes": 3218890,
-    "sha256": "464cba530129eb62ae3e956c9389c271565e1ddc9d2cc605fa2f230695cec815"
+    "bytes": 3499842,
+    "sha256": "d6457129fb487c4f0892adf2840668cac0ad8fdd439811bd140f84cdedf58a64"
+  },
+  {
+    "file": "data/faceolat/training-hdr/hdr-represented-energy-quartiles.json",
+    "bytes": 7662,
+    "sha256": "ec312c27a8d19e1ed28233a1939c3effa1165d56dabc37e94b14cea936de0c87"
   },
   {
     "file": "data/faceolat/training-hdr/matrix.json",
-    "bytes": 6699,
-    "sha256": "baafd1e251f0479296babcd109d2beda0032718151cab8409c5ed2aefc5d61e0"
+    "bytes": 7173,
+    "sha256": "63011ad6196b08eee867980bca73b7e6297005c38ccb07d4d906d29170b41880"
   },
   {
     "file": "data/faceolat/training-hdr/paired-comparisons.json",
-    "bytes": 208062,
-    "sha256": "2044faa7ae3a6e70aba2ab08aac8c8bf41d3908225bc9cc059c237db3d6ab4ac"
+    "bytes": 230300,
+    "sha256": "7c01ecf6f06b9686757e0e1982a64953665e0f6ce49111100f9cd31ee9a23087"
   },
   {
     "file": "data/faceolat/training-v1/direct/runs/frozen/combined/history.json",
@@ -1700,6 +1820,21 @@
     "sha256": "b7252bee6bfd9351bdf70cc902ee902e547f9fbab274b08267414e3c00cecf72"
   },
   {
+    "file": "data/faceolat/training-v1/direct/runs/scratch/eyes/history.json",
+    "bytes": 43331,
+    "sha256": "f20a719c328077bf05fe8d9287d1b0255ed9769a107bb549c9721a2c79e8eed4"
+  },
+  {
+    "file": "data/faceolat/training-v1/direct/runs/scratch/eyes/protocol.json",
+    "bytes": 345,
+    "sha256": "38002eb5578721824c50930692d50a3fff2829de4e440465e23d17d54fa26105"
+  },
+  {
+    "file": "data/faceolat/training-v1/direct/runs/scratch/eyes/test-report.json",
+    "bytes": 294,
+    "sha256": "7660b753d30333323cddf0cd3b5caf0ded441f65a0649c6767dfbf32e4f19bf8"
+  },
+  {
     "file": "data/faceolat/training-v1/direct/runs/scratch/portrait/history.json",
     "bytes": 36936,
     "sha256": "6dc58d16e43275b120991b237dd1da0e1ce3eaa12583bb96d0f27dd58185b794"
@@ -1716,8 +1851,8 @@
   },
   {
     "file": "data/faceolat/training-v1/direct/scores.json.gz",
-    "bytes": 537084,
-    "sha256": "1d7bebae2bf03507eb2932791adda5cffbc565b50d7bc873b96546f96f393397"
+    "bytes": 572430,
+    "sha256": "b1f4c9bb24e939679362453cf585d8dd69b3d0a4d1366c78bbbacb444914e1c9"
   },
   {
     "file": "data/faceolat/training-v1/mixed/runs/frozen/combined/history.json",
@@ -1870,6 +2005,21 @@
     "sha256": "b016b4db5f871d9359273d754aafe5c7cce9e31dc07820091c06375bc30aa8f4"
   },
   {
+    "file": "data/faceolat/training-v1/mixed/runs/scratch/eyes/history.json",
+    "bytes": 42721,
+    "sha256": "73fbfb80796c25943c9e611ad1fd3e5f131fbe145b50b6f04e198f990e828709"
+  },
+  {
+    "file": "data/faceolat/training-v1/mixed/runs/scratch/eyes/protocol.json",
+    "bytes": 344,
+    "sha256": "4fb9831431f7e44d730220cd1ce9c086419f207da48a21a2909a8ca90a2a88c9"
+  },
+  {
+    "file": "data/faceolat/training-v1/mixed/runs/scratch/eyes/test-report.json",
+    "bytes": 292,
+    "sha256": "ed5108bdaf4566bd4778bb26e48b418bc3a57fe74f85ff7e54651a73018d365b"
+  },
+  {
     "file": "data/faceolat/training-v1/mixed/runs/scratch/portrait/history.json",
     "bytes": 36538,
     "sha256": "bc90892a3ea43ec81ee01b8ced543862453f5c559eae2df4ee6788736bd6d944"
@@ -1886,23 +2036,23 @@
   },
   {
     "file": "data/faceolat/training-v1/mixed/scores.json.gz",
-    "bytes": 414665,
-    "sha256": "e7400bfd6a04b756558e5b72dc973b2a3f39a28ad657a613aeddd42984ad6757"
+    "bytes": 438720,
+    "sha256": "81a150ccd912a008fe1be72aa497357ac2dde830f2bf971530d3eff6c42fe094"
   },
   {
     "file": "data/faceolat/training-v1/paired-lighting-gains.json",
-    "bytes": 92646,
-    "sha256": "d79020335e5ac2873762b8863c8cd2f792a704b96124e955690b2e50b2a59055"
+    "bytes": 102940,
+    "sha256": "3d64b638cc0c15ca3187368de03bfad4855910344d4254d6d01f0e8f5faf5286"
   },
   {
     "file": "data/figure_inputs/becominglit.json",
-    "bytes": 39912,
-    "sha256": "2b84698ade953e9d310ecc67fe7fefe76de6ea31b4d1faa486bbace8aaa0f6a9"
+    "bytes": 66711,
+    "sha256": "4117d109552daba8a2169ca441c3a3680f2b6705272380129303b07627e5b898"
   },
   {
     "file": "data/figure_inputs/camera-and-people.json",
-    "bytes": 425303,
-    "sha256": "49b5a9a08717f2c66698ddd6910fe871633b316b7252091466649615c1986a5f"
+    "bytes": 472598,
+    "sha256": "13e8ad239f36881dc0d28e6cdd0a466d1d236505bab1b8a36f24390d311e4f3e"
   },
   {
     "file": "data/figure_inputs/depth-ambiguity-test-pair.json.gz",
@@ -1916,13 +2066,13 @@
   },
   {
     "file": "data/figure_inputs/held-out-model-radiance.json.gz",
-    "bytes": 266395,
-    "sha256": "0534fceba8e08555fba955bc40044451cead155a641166f9613e668828574d68"
+    "bytes": 480745,
+    "sha256": "635f4d1da6dbdda01d4ed822be37a23e72874414caa8e6e389b2705cfc4dd22e"
   },
   {
     "file": "data/figure_inputs/matched-scores.json",
-    "bytes": 208062,
-    "sha256": "2044faa7ae3a6e70aba2ab08aac8c8bf41d3908225bc9cc059c237db3d6ab4ac"
+    "bytes": 230300,
+    "sha256": "7c01ecf6f06b9686757e0e1982a64953665e0f6ce49111100f9cd31ee9a23087"
   },
   {
     "file": "data/figure_inputs/sampling.json",
@@ -1936,8 +2086,8 @@
   },
   {
     "file": "data/figure_inputs/training.json",
-    "bytes": 426036,
-    "sha256": "4bc65811ed8d740f8c3bb3ebfab19d969c24167390330b9b9e274988992e7a8e"
+    "bytes": 639028,
+    "sha256": "4c1d1ffd4c79774d2a21ef1ce0bce6f6d059ebfb3c9b42bcc3066d7a4f572d48"
   },
   {
     "file": "data/figure_inputs/weak-fill.json",
@@ -1947,12 +2097,17 @@
   {
     "file": "data/status.json",
     "bytes": 417,
-    "sha256": "a78d8bdc303856927b500e36afe1d3021d625b8e4f00451d96ba3f1d0ef37dd6"
+    "sha256": "2085cc0fd064b4e8bdfe6db07ce84a20d960278a6e46b7f8d44cc102f87b0811"
+  },
+  {
+    "file": "data/three-input-comparison.json",
+    "bytes": 5653,
+    "sha256": "e05f3ada017e74770afc5cf108c6e3c40e230707d24e27dae938f995dd6431e1"
   },
   {
     "file": "demos/gallery.js",
-    "bytes": 3642,
-    "sha256": "848ef782804ff60ac2390736cae009fede87cb65cdb3188993e1e18d759af272"
+    "bytes": 6310,
+    "sha256": "d90aa74bde1a597d5942e87f29781df87ff67fba4af0c5299bae86f610b3944e"
   },
   {
     "file": "demos/hdr/a-clockwork-orange--backup/frozen/combined/ev+0.png",
@@ -2253,6 +2408,36 @@
     "file": "demos/hdr/a-clockwork-orange--backup/scratch/combined/radiance.json.gz",
     "bytes": 60845,
     "sha256": "c25a18a4ae1c6e113366267a5e787c0e2514b3d14e9255224eb5a32a96c87ef9"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--backup/scratch/eyes/ev+0.png",
+    "bytes": 7043,
+    "sha256": "454a65df39164fde94a82eb3a05af86d1308828cb89b3bb11eab1dbec090e9d9"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--backup/scratch/eyes/ev+2.png",
+    "bytes": 7910,
+    "sha256": "d1804470378edeb9a5136128f6a83c3057c8b5919527d8733e61613d998eb222"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--backup/scratch/eyes/ev+4.png",
+    "bytes": 8163,
+    "sha256": "1745626af7407c11e18c8d6a3611b8baf40488e2a71e90eed4323d9ac132b950"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--backup/scratch/eyes/ev-2.png",
+    "bytes": 5976,
+    "sha256": "de9835ce840848cd4ed0794e4acb2b256085a9ee68a862d1ac3158b9b723f1ba"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--backup/scratch/eyes/ev-4.png",
+    "bytes": 4817,
+    "sha256": "2e902662769fb7f535c1b9127972aed05e7fc0cf95fc8001f0f5255d676b994a"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 51742,
+    "sha256": "c2e08b9cba2a7fe6bd6dc27b17705b353ee747767735cdfbe9fd811a44094a88"
   },
   {
     "file": "demos/hdr/a-clockwork-orange--backup/scratch/portrait/ev+0.png",
@@ -2585,6 +2770,36 @@
     "sha256": "fbf775e7d0810b294bb61048499452805c9267909b82bd01d8590fcd54fe347b"
   },
   {
+    "file": "demos/hdr/a-clockwork-orange--primary/scratch/eyes/ev+0.png",
+    "bytes": 7446,
+    "sha256": "685aca629f564a90d7d6285e8f2644159c266d3d7ec83347a82e01b75d1eec2b"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--primary/scratch/eyes/ev+2.png",
+    "bytes": 8624,
+    "sha256": "cb338819a522c205faee950794bb682ab20b0b5c10bf582b27234ef10a0b0ec6"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--primary/scratch/eyes/ev+4.png",
+    "bytes": 9533,
+    "sha256": "21f79454a14e9edeeb70c627f754a8053bf7aa2f0801bb194e0fb359b95cc8f6"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--primary/scratch/eyes/ev-2.png",
+    "bytes": 6147,
+    "sha256": "a5298878da62baa5f90cf93ef7d3adf2b256a668e21b4034d0e17c7a80c2b01d"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--primary/scratch/eyes/ev-4.png",
+    "bytes": 4900,
+    "sha256": "483862d111e23b53a252116bcef21ce3606876c5af1fe1c884b35e2c027c8c43"
+  },
+  {
+    "file": "demos/hdr/a-clockwork-orange--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 60750,
+    "sha256": "52549371e024b8f2c8571d0a9bd24e2300278bd769d052173bc1146f4972e33d"
+  },
+  {
     "file": "demos/hdr/a-clockwork-orange--primary/scratch/portrait/ev+0.png",
     "bytes": 7710,
     "sha256": "962ac3b677d1ff7548d05eb2dbc8355396e99fec91b378ba29a85c6ef46563de"
@@ -2646,63 +2861,63 @@
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-combined/ev+0.png",
-    "bytes": 7969,
-    "sha256": "23f6742d3cae17e003c7f0092096ae4fc9f599c908e37e0ed9a3232d354d6def"
+    "bytes": 7972,
+    "sha256": "f0a9d393f370f2c6153240a8ed278ca0fff49caeb9071b7f109e368752d3e15c"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-combined/ev+2.png",
-    "bytes": 9525,
-    "sha256": "7136ba0045f60763569f10313f3feb397cce4ee7605f73f30f3c361b86cd101c"
+    "bytes": 9528,
+    "sha256": "b6e6518e2f707389eaba6d738cc1314da30b51aec0a0c7ece924b8c8b3204f0a"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-combined/ev+4.png",
-    "bytes": 10941,
-    "sha256": "39bcc5cd095285ef70b5b2ddbdf5a0d9c2b8b62806d6efefe369758fd9828096"
+    "bytes": 10928,
+    "sha256": "e4515a4e1373724931389daac8a80e30283364013b23f1f3072a5bd8aee70009"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-combined/ev-2.png",
-    "bytes": 6570,
-    "sha256": "be925544c9bfa143d706acaed47cb4c981393f6dd5c604073683eb29609a5954"
+    "bytes": 6542,
+    "sha256": "1a85b04163c960b584de54cad019d01157a41c30e0529a2ad0d844145fb54c52"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-combined/ev-4.png",
-    "bytes": 5157,
-    "sha256": "3ef0cbc245a9ee2978362e6d31b205a234e45dc4bad0a57ae0d8db718228e528"
+    "bytes": 5161,
+    "sha256": "505bf58de05faad634f51799d9817ae4bb51d3bc3692b5b83d4ec5ff0169a633"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-combined/radiance.json.gz",
-    "bytes": 48595,
-    "sha256": "14f288d9be9e873462e4617b713dfe47d75def83c0eda0a0426503dde6f3097b"
+    "bytes": 48326,
+    "sha256": "6776ce3d4d0f50e53c164a853a87a8ff6d9c6d6132123c8ad31b99d99dc291ce"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-eyes/ev+0.png",
-    "bytes": 8474,
-    "sha256": "dfd497473e904841427a8dab8bf56790afd48458e17fb2e9818ef12d9c266c18"
+    "bytes": 8450,
+    "sha256": "869885541d75fdbb85e01592f27193e8e1c01471f07e6380220455127a7591ac"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-eyes/ev+2.png",
-    "bytes": 9183,
-    "sha256": "267cb18115d38c1d3f4c9f0c1a4582284bbf0a3ff6b92cbfdfde6a876bb6b1f3"
+    "bytes": 9191,
+    "sha256": "814fd5640496a0f49ed0a73b87b16699239dc39033a04f2a51bee0c0037af348"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-eyes/ev+4.png",
-    "bytes": 8894,
-    "sha256": "ceb1afc74a49bbac365e431cd826aa85fbfdd155020226a1bf495783eaabbc4f"
+    "bytes": 8922,
+    "sha256": "4590ae8136df718c1aef50c88708efcd828801bbb517e3e8f63e8facf29cd3f1"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-eyes/ev-2.png",
-    "bytes": 7218,
-    "sha256": "bce3bb3e4e65b3a2ba12fa57a179ceecdad2fbef1ed8fc0c35bb7aa6c3e3b4e7"
+    "bytes": 7191,
+    "sha256": "69738988e5c94d3a527e9730cf24198964409b396e72fabfce04df101ef4e3ad"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-eyes/ev-4.png",
-    "bytes": 5716,
-    "sha256": "69729e60ae8fbb6bae15d5d55ab31c3922483c78e4f0366b15d2ebaf5b97a3a2"
+    "bytes": 5690,
+    "sha256": "7f626eb14fcf03b904ce347abff355da672e6e613b2f8f2c5c99af8e5256a289"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/epipolar-eyes/radiance.json.gz",
-    "bytes": 41155,
-    "sha256": "cca2074a713f49de2ec4c275e36665112f14cbaf2243c86c84177cb22286c880"
+    "bytes": 41192,
+    "sha256": "9a716061226bc2bab4d2cbe9e9a7fc1c83479fb46ad22f112971342f32587fbf"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/eyes/ev+0.png",
@@ -2736,63 +2951,63 @@
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-combined/ev+0.png",
-    "bytes": 8238,
-    "sha256": "52ce381ecbee9f738b0ee0bfeb74d249765f5a7b7021e3a33b450a034814e54b"
+    "bytes": 8232,
+    "sha256": "18ebe3f4aba9514415b78060dba0aee68874c07e26a03acd5f5e2708f6feefa0"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-combined/ev+2.png",
-    "bytes": 9508,
-    "sha256": "1222b5e471c9702be0cb70f2ab0fcc6817f58c48ee1b98b3c62875375e1e631c"
+    "bytes": 9519,
+    "sha256": "4e3873d86c09e7604376b42066f771b58d1b16af075b5675587a199c5696ab5c"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-combined/ev+4.png",
-    "bytes": 10422,
-    "sha256": "40e4099b47734214cd11e6f1c5a9b7623d5d2b51e505f9ce064f281141fb39d1"
+    "bytes": 10432,
+    "sha256": "5311bc8948d5e09a263740b6615b5dcc36d8198c564e588cf682035272a62667"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-combined/ev-2.png",
-    "bytes": 6771,
-    "sha256": "58862e84d0a9bb363051a1b46b923ee021c817fda92c909541c4c9a6b1a890d3"
+    "bytes": 6758,
+    "sha256": "623b277378d869c4dbff7cdf765595d5dc1c77fe48cbf4ae9058e64be3bf8a63"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-combined/ev-4.png",
-    "bytes": 5346,
-    "sha256": "12fd51b22b1f41459ef0a04fc71a1c65b700ccd3626810a8f4a81f2b60f170f1"
+    "bytes": 5382,
+    "sha256": "44e4d6ae1d1f6e9eb85f019c52b10e900d153ccfb1c22641954b3bb4f360152e"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-combined/radiance.json.gz",
-    "bytes": 58653,
-    "sha256": "164f699ccf97efc226cf4e12185950a22c2ecad3d82fad6826f3225bb348e48e"
+    "bytes": 59044,
+    "sha256": "1398b93041e326baf4d963607276deb47790f3a94ca87ec85d82e4192e51b5b1"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-eyes/ev+0.png",
-    "bytes": 8611,
-    "sha256": "a88e84cfbaa3207df6f3ca3d1fb7b0dcc5ac558b332dbe22f13cf97f559566c3"
+    "bytes": 8607,
+    "sha256": "7c94c959a7efffa7cfd687d2174176939f97bf59860bb7bb2dc39afe20f7f569"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-eyes/ev+2.png",
-    "bytes": 9493,
-    "sha256": "d649478050b94dfe3a764d1556badf7f76a15d770b1d0abe62b5184bff1859ed"
+    "bytes": 9481,
+    "sha256": "300c3889ba6406c5e3f0709e6071f6ade6642090b4befb2ca03deac7092d94ca"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-eyes/ev+4.png",
-    "bytes": 9441,
-    "sha256": "398987d07d8c362981f5d8b8af953ebb66ae881e4869fe1a0f4ecd3eedd901c9"
+    "bytes": 9418,
+    "sha256": "de2f82f50400edf08ab020cef4d78484b5625b4059929667370c7bfae2c9fd6c"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-eyes/ev-2.png",
-    "bytes": 7262,
-    "sha256": "c92d4d5a2e03027866c4fd5070162d26af0ea5aaf437dccb390a26d8d2ea82dc"
+    "bytes": 7274,
+    "sha256": "a52a52d6463c4eaa914b4b49909070abfaa15a1fa716fdd62e648c7cd2d9dcbc"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-eyes/ev-4.png",
-    "bytes": 5865,
-    "sha256": "40554afa14082af170d6cb676ee8da7e36be78009f1a6c08afc8326d672be4b1"
+    "bytes": 5796,
+    "sha256": "c2bbdf0f82266bc1e8c9b7a2f086e1167bde0b248aedecab4156de8138570fcc"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/matched-eyes/radiance.json.gz",
-    "bytes": 40298,
-    "sha256": "fa5f0eeb2dc9c0cef8467d761ae8f1dd599175415abd02856f0e998d4680ae01"
+    "bytes": 40247,
+    "sha256": "2cafb1edb899939f96f79467fb81f104c7a106b717f42ca168495690482a3a84"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/frozen/portrait/ev+0.png",
@@ -2913,6 +3128,36 @@
     "file": "demos/hdr/apocalypse-now--primary/scratch/combined/radiance.json.gz",
     "bytes": 67889,
     "sha256": "744056ce0a556c84eff765b08594fa64f125382e582370687b987bcb637a4fc1"
+  },
+  {
+    "file": "demos/hdr/apocalypse-now--primary/scratch/eyes/ev+0.png",
+    "bytes": 8051,
+    "sha256": "89cac3c1aa8ad05d307663116e45cafe478b4162042d4bf65d8ac8bc0daca37e"
+  },
+  {
+    "file": "demos/hdr/apocalypse-now--primary/scratch/eyes/ev+2.png",
+    "bytes": 8894,
+    "sha256": "2f77386a8efe7c6f93031571753f1e7b165584203db1a82a2d7859fbb276a364"
+  },
+  {
+    "file": "demos/hdr/apocalypse-now--primary/scratch/eyes/ev+4.png",
+    "bytes": 8766,
+    "sha256": "9dbfebefd33a091cf4e7262441eb42f985dd82914a62dc8dcc98887ccff74359"
+  },
+  {
+    "file": "demos/hdr/apocalypse-now--primary/scratch/eyes/ev-2.png",
+    "bytes": 6682,
+    "sha256": "86ff0ceb844c21241b2da09231e026ac99827eeee9b6c6585a70684a8423789e"
+  },
+  {
+    "file": "demos/hdr/apocalypse-now--primary/scratch/eyes/ev-4.png",
+    "bytes": 5191,
+    "sha256": "916a6d7953d8df60f169f957a9040967155e11af0830a578a8b68b28e8b27d05"
+  },
+  {
+    "file": "demos/hdr/apocalypse-now--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 42904,
+    "sha256": "9b66234722444646c5fc7c5ddfe5ed7e6d2695dc9d39ea2db2c9b5bae07294dd"
   },
   {
     "file": "demos/hdr/apocalypse-now--primary/scratch/portrait/ev+0.png",
@@ -3245,6 +3490,36 @@
     "sha256": "95f5b658f0e1d0f642273e3a64406b272c0a94572f7971f6834da1c9e0c82b79"
   },
   {
+    "file": "demos/hdr/battleship-potemkin--primary/scratch/eyes/ev+0.png",
+    "bytes": 8803,
+    "sha256": "8922158812172d1b6f3f100c7aa06fcac70d3e2f9318759d4dd536fb4da7ef21"
+  },
+  {
+    "file": "demos/hdr/battleship-potemkin--primary/scratch/eyes/ev+2.png",
+    "bytes": 10106,
+    "sha256": "394ed448982bba66a0211f2b86855573ca8feb8a033831c88a51962cf5b8957b"
+  },
+  {
+    "file": "demos/hdr/battleship-potemkin--primary/scratch/eyes/ev+4.png",
+    "bytes": 10992,
+    "sha256": "a3269b0e59adb2fb801a3671c6ad1a0361903f873cdf7278de4b2901e5db71cc"
+  },
+  {
+    "file": "demos/hdr/battleship-potemkin--primary/scratch/eyes/ev-2.png",
+    "bytes": 7376,
+    "sha256": "55e3d43ae6a535160fd8c03609c7fe63f19eaac15663fbc038e0238fedfb5958"
+  },
+  {
+    "file": "demos/hdr/battleship-potemkin--primary/scratch/eyes/ev-4.png",
+    "bytes": 5796,
+    "sha256": "d5259814ace65fc2efb4802ed333a7eba3b4b1b7ae33b6839035eb9e5720939e"
+  },
+  {
+    "file": "demos/hdr/battleship-potemkin--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 72498,
+    "sha256": "4da47e5ed85c52292b52c52a586bee88cd8229cc2b7f6554d312cb3230343f8c"
+  },
+  {
     "file": "demos/hdr/battleship-potemkin--primary/scratch/portrait/ev+0.png",
     "bytes": 9626,
     "sha256": "c2cbe09ac0cdd9089a0822c84318cc2ba755667d00fce843cdeeac0170e903f0"
@@ -3573,6 +3848,36 @@
     "file": "demos/hdr/casablanca--backup/scratch/combined/radiance.json.gz",
     "bytes": 57703,
     "sha256": "cd95564f140a0bd36a5c300c80726c1ac7d570ff1cff3c2130d4f58b388a49cb"
+  },
+  {
+    "file": "demos/hdr/casablanca--backup/scratch/eyes/ev+0.png",
+    "bytes": 8008,
+    "sha256": "bbde35d0f9983c2e838b573da153a411c56c50c0ed0eafeffb3e40b6bf7ec89f"
+  },
+  {
+    "file": "demos/hdr/casablanca--backup/scratch/eyes/ev+2.png",
+    "bytes": 9045,
+    "sha256": "aca43cf932c892b29a5b10273e1d6e8e26f3cc05a0aa805a50f6d52929245d19"
+  },
+  {
+    "file": "demos/hdr/casablanca--backup/scratch/eyes/ev+4.png",
+    "bytes": 9443,
+    "sha256": "679c8f04ac45c95afed56b6f0b1faad52ffc2e20208da31c4efb22870bce518b"
+  },
+  {
+    "file": "demos/hdr/casablanca--backup/scratch/eyes/ev-2.png",
+    "bytes": 6709,
+    "sha256": "4dc65a600b37660975baf8dbeb2b20790c5b3e4dc62c0d10205b506336ebe72f"
+  },
+  {
+    "file": "demos/hdr/casablanca--backup/scratch/eyes/ev-4.png",
+    "bytes": 5277,
+    "sha256": "b49f418e0cdc8adecb15e5f90ab441475edede65746f140db3477dd496e4223b"
+  },
+  {
+    "file": "demos/hdr/casablanca--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 55894,
+    "sha256": "9c1c329e0adcc1f1173875a4ae9afea190a7e5084166840cc2625af62358d33c"
   },
   {
     "file": "demos/hdr/casablanca--backup/scratch/portrait/ev+0.png",
@@ -3905,6 +4210,36 @@
     "sha256": "27fff2149fb346cf89d3e82f6036722907393308ed9125c62d5042a8cae472a1"
   },
   {
+    "file": "demos/hdr/casablanca--primary/scratch/eyes/ev+0.png",
+    "bytes": 9767,
+    "sha256": "f0492322ae2791941c2551a4705e2a7eb1e6cf2ab5d25866afe36be8815eb288"
+  },
+  {
+    "file": "demos/hdr/casablanca--primary/scratch/eyes/ev+2.png",
+    "bytes": 11347,
+    "sha256": "842b0e006435f906f15bd43ab94170ae393e679b598882d90adb63d617b33a3d"
+  },
+  {
+    "file": "demos/hdr/casablanca--primary/scratch/eyes/ev+4.png",
+    "bytes": 12197,
+    "sha256": "3688320a16aaa19781385cb5d0d4d0e9676bd775752af2302da789edd13ff238"
+  },
+  {
+    "file": "demos/hdr/casablanca--primary/scratch/eyes/ev-2.png",
+    "bytes": 8077,
+    "sha256": "9a0e5d89e8ada79cd78e5bf47711bcc978aa60b6f286d6b5e94f36bf625a7a9b"
+  },
+  {
+    "file": "demos/hdr/casablanca--primary/scratch/eyes/ev-4.png",
+    "bytes": 6312,
+    "sha256": "d991d3f995bcdc962c5f478028ee776915e59b8f3e675cb08e7d6455f4415186"
+  },
+  {
+    "file": "demos/hdr/casablanca--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 76227,
+    "sha256": "4e762e49780ad8268eebf8610b4fc475b815c1e4838bbb2723ca99239ddc72ec"
+  },
+  {
     "file": "demos/hdr/casablanca--primary/scratch/portrait/ev+0.png",
     "bytes": 10591,
     "sha256": "397c4b3c7038e64d6850268c931a41d97e4e2464f43fe989f0baa165902c8a13"
@@ -4233,6 +4568,36 @@
     "file": "demos/hdr/come-and-see--backup/scratch/combined/radiance.json.gz",
     "bytes": 69913,
     "sha256": "2dfd55ddc9cbdd73d098f54a0e7910d0d146c2b70b06c5ac4dac63bdb5a5accf"
+  },
+  {
+    "file": "demos/hdr/come-and-see--backup/scratch/eyes/ev+0.png",
+    "bytes": 8082,
+    "sha256": "f007e917b57b38c50921171705bbbdc8bde8cebe6c372e2789ff24da3aa447a1"
+  },
+  {
+    "file": "demos/hdr/come-and-see--backup/scratch/eyes/ev+2.png",
+    "bytes": 9141,
+    "sha256": "43ac21c9d4041cbd968717cc0a4ac5f403fd110d500ddbf03550cd074d36bcbd"
+  },
+  {
+    "file": "demos/hdr/come-and-see--backup/scratch/eyes/ev+4.png",
+    "bytes": 9532,
+    "sha256": "d51c1821d86e0f4295052b490e69b058d3759ca6cb54fff7d06d0e41884d9586"
+  },
+  {
+    "file": "demos/hdr/come-and-see--backup/scratch/eyes/ev-2.png",
+    "bytes": 6623,
+    "sha256": "3f8ea1ad009557da6670a1c23795e561b4702e3d26b98520c4d92b93aac5509d"
+  },
+  {
+    "file": "demos/hdr/come-and-see--backup/scratch/eyes/ev-4.png",
+    "bytes": 5196,
+    "sha256": "8fc72fe2a3ce6c812af1100e228215cef1035675484b43cfa00eae995674da76"
+  },
+  {
+    "file": "demos/hdr/come-and-see--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 46961,
+    "sha256": "60559ea5c5da9d7d606bfdadf37d86dfdab04ddb3e19db8c1d9487c76daab1a5"
   },
   {
     "file": "demos/hdr/come-and-see--backup/scratch/portrait/ev+0.png",
@@ -4565,6 +4930,36 @@
     "sha256": "a9602dfe26423ebb7b74a87be9168a8b4f899e580f40ddcee307df3395b58619"
   },
   {
+    "file": "demos/hdr/come-and-see--primary/scratch/eyes/ev+0.png",
+    "bytes": 9122,
+    "sha256": "d718f14a7a57063be1f3e16b5707d4caa242e31d64b28bb1976204197722d955"
+  },
+  {
+    "file": "demos/hdr/come-and-see--primary/scratch/eyes/ev+2.png",
+    "bytes": 10229,
+    "sha256": "675a607141e12f20b324717bd348af22ca494a93dfc9f030cecaf21e2b300bfc"
+  },
+  {
+    "file": "demos/hdr/come-and-see--primary/scratch/eyes/ev+4.png",
+    "bytes": 10541,
+    "sha256": "63ef96672217a2f3479fb620d730d5a3e024474da1c5e450d945ced1cc6eef57"
+  },
+  {
+    "file": "demos/hdr/come-and-see--primary/scratch/eyes/ev-2.png",
+    "bytes": 7528,
+    "sha256": "458b309a08c49d38a5baa9293bea5fb639143049549f0fa6074827da4a855049"
+  },
+  {
+    "file": "demos/hdr/come-and-see--primary/scratch/eyes/ev-4.png",
+    "bytes": 5899,
+    "sha256": "29282cb30d05c60612d62e2e8538703c08d2946ddfff0b00023f508fd1c8ace3"
+  },
+  {
+    "file": "demos/hdr/come-and-see--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 56561,
+    "sha256": "e6dd2f412563a789c2e7c816349ca77c3ee7a45a537526e6ecaa79495ef96238"
+  },
+  {
     "file": "demos/hdr/come-and-see--primary/scratch/portrait/ev+0.png",
     "bytes": 10160,
     "sha256": "22de5c6ba14b560016431bca104ca9af47da40a1ab67fc5c90d4634a6a862bb0"
@@ -4893,6 +5288,36 @@
     "file": "demos/hdr/get-out--backup/scratch/combined/radiance.json.gz",
     "bytes": 61691,
     "sha256": "6846aaad0e798aa713ca897b046073d5767dd48e90eb753c941418f9ed51cee7"
+  },
+  {
+    "file": "demos/hdr/get-out--backup/scratch/eyes/ev+0.png",
+    "bytes": 8755,
+    "sha256": "4b7739df4d97d5ec2eb2fe7b60ed9fc72ff289783e74e217f5b2cb4925be4670"
+  },
+  {
+    "file": "demos/hdr/get-out--backup/scratch/eyes/ev+2.png",
+    "bytes": 9853,
+    "sha256": "8f516463053e31aafddc48c450c96ec3cea494150500152698a2862b988b3838"
+  },
+  {
+    "file": "demos/hdr/get-out--backup/scratch/eyes/ev+4.png",
+    "bytes": 10309,
+    "sha256": "1cf2f620082fe51d7a53110bf0cb9b9f050686b0a694fa100c63b8c0eb1c4964"
+  },
+  {
+    "file": "demos/hdr/get-out--backup/scratch/eyes/ev-2.png",
+    "bytes": 7258,
+    "sha256": "c05515bb830332efcc92b46624ec900ffdfe8797134a307c002926c491989085"
+  },
+  {
+    "file": "demos/hdr/get-out--backup/scratch/eyes/ev-4.png",
+    "bytes": 5842,
+    "sha256": "e1880f6fa521a6dbf9044c06882c0dc7ed2390a494bc2988745ca1c557ca7f1c"
+  },
+  {
+    "file": "demos/hdr/get-out--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 62517,
+    "sha256": "50756a77d8b5fa2b043d3165251ec348034dd4b24a09de4b6067cd60e60430f3"
   },
   {
     "file": "demos/hdr/get-out--backup/scratch/portrait/ev+0.png",
@@ -5225,6 +5650,36 @@
     "sha256": "d6eec35513cfe1f5c3f78feff732f955eb0957728b04b016b012cbf17af3e084"
   },
   {
+    "file": "demos/hdr/get-out--primary/scratch/eyes/ev+0.png",
+    "bytes": 9870,
+    "sha256": "095a905ce79dcfffa4a4e270a550b4251dacb6c035a7009f0d2a257f7268fa32"
+  },
+  {
+    "file": "demos/hdr/get-out--primary/scratch/eyes/ev+2.png",
+    "bytes": 10691,
+    "sha256": "a483779ba03e282451d52d40a47d0a144bc9c0071f1ecf1e6bc1252ac78e7131"
+  },
+  {
+    "file": "demos/hdr/get-out--primary/scratch/eyes/ev+4.png",
+    "bytes": 10307,
+    "sha256": "d4c8d06e10162aa10cb3c3cd7fb0f602b3e3ddcb10780a9680a38fd0a09bbc9c"
+  },
+  {
+    "file": "demos/hdr/get-out--primary/scratch/eyes/ev-2.png",
+    "bytes": 8403,
+    "sha256": "5427f4237e9e164b388dd9ee86eae543f3c71cf2c3978d5258c65fa6697344c2"
+  },
+  {
+    "file": "demos/hdr/get-out--primary/scratch/eyes/ev-4.png",
+    "bytes": 6747,
+    "sha256": "944ef1ca3aec158b75a87d412294742a3837641ffd852734385ccbb25b1a9a99"
+  },
+  {
+    "file": "demos/hdr/get-out--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 57384,
+    "sha256": "ff1ca1659389cd822754d1d55b542dcbc12cfc2a9f08545c975908aa87c7b474"
+  },
+  {
     "file": "demos/hdr/get-out--primary/scratch/portrait/ev+0.png",
     "bytes": 8537,
     "sha256": "a703239c3577370c3b2352da6645505d2402bf0e44b2422aa8288e2b632290a2"
@@ -5553,6 +6008,36 @@
     "file": "demos/hdr/in-the-mood-for-love--primary/scratch/combined/radiance.json.gz",
     "bytes": 82040,
     "sha256": "2c2319d44e11c2b4f79bc146b3d6cfc3b3034d2304b93f142aaf812f42bbc75f"
+  },
+  {
+    "file": "demos/hdr/in-the-mood-for-love--primary/scratch/eyes/ev+0.png",
+    "bytes": 10854,
+    "sha256": "e70996d4da4472858893fad9a1bcb5ae8f40a00489074475dd5a1b5b51b608d9"
+  },
+  {
+    "file": "demos/hdr/in-the-mood-for-love--primary/scratch/eyes/ev+2.png",
+    "bytes": 12575,
+    "sha256": "5b0d2ef98552c7133ab5a9ee1fa695323104c8c3afbcd6c5e4d520fcb9156185"
+  },
+  {
+    "file": "demos/hdr/in-the-mood-for-love--primary/scratch/eyes/ev+4.png",
+    "bytes": 13525,
+    "sha256": "7b31cd3a53d1bf2972b927ced2ee66ba91940fe0dcf5b7c79d7faedab80888e6"
+  },
+  {
+    "file": "demos/hdr/in-the-mood-for-love--primary/scratch/eyes/ev-2.png",
+    "bytes": 8743,
+    "sha256": "361b94a7d72b6690a0e251ec4af649d4a5dc63d0686f255e248a58fbb5a65a9d"
+  },
+  {
+    "file": "demos/hdr/in-the-mood-for-love--primary/scratch/eyes/ev-4.png",
+    "bytes": 6724,
+    "sha256": "df7ee3d455187ddc5e2a001964aca33055b6c98f483a40e0b6a8cc65ddc542a2"
+  },
+  {
+    "file": "demos/hdr/in-the-mood-for-love--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 77754,
+    "sha256": "b631e01961b73360712448ab3dc8e023f6c0449ade4bbb2aefe79724b2fcf080"
   },
   {
     "file": "demos/hdr/in-the-mood-for-love--primary/scratch/portrait/ev+0.png",
@@ -5885,6 +6370,36 @@
     "sha256": "648129e0521371c074c76e34e6d309a6fb673d8d3532ffe95826ee22351af402"
   },
   {
+    "file": "demos/hdr/moonlight--backup/scratch/eyes/ev+0.png",
+    "bytes": 6923,
+    "sha256": "11984da7d6e1f70bd0d4188dd455284c8406d135073658dc48f40d4772b80b03"
+  },
+  {
+    "file": "demos/hdr/moonlight--backup/scratch/eyes/ev+2.png",
+    "bytes": 8154,
+    "sha256": "3755653c2545e21f345fcca0c76f061146453373e423aa8b6ee7cf4ba9ad9827"
+  },
+  {
+    "file": "demos/hdr/moonlight--backup/scratch/eyes/ev+4.png",
+    "bytes": 9157,
+    "sha256": "a81a1e2c1d579e210ad37e5c59bf9e49b7a4054bab35b42bf68a402496738755"
+  },
+  {
+    "file": "demos/hdr/moonlight--backup/scratch/eyes/ev-2.png",
+    "bytes": 5509,
+    "sha256": "f32df6dea7399cdf02549ae71625ebefa34bd246bb37d69e3aeb363bc1f093e9"
+  },
+  {
+    "file": "demos/hdr/moonlight--backup/scratch/eyes/ev-4.png",
+    "bytes": 4236,
+    "sha256": "234b1df500c38b6692f0e98686fe219cd3b4f544b9671dc70921827be630d0a3"
+  },
+  {
+    "file": "demos/hdr/moonlight--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 51445,
+    "sha256": "57005c82af3edf408debc4cc518177da48eb29967abf891d852c9ac891e64d27"
+  },
+  {
     "file": "demos/hdr/moonlight--backup/scratch/portrait/ev+0.png",
     "bytes": 7167,
     "sha256": "e9d0f93c5ad19e059ed5b742bdab2c58b16a5e2a086d5d4549a87bc471ab9c2d"
@@ -6215,6 +6730,36 @@
     "sha256": "de1d2c2b6b2516ab4000314b296358dccbbf9826767641da32d1de17a1681e23"
   },
   {
+    "file": "demos/hdr/moonlight--primary/scratch/eyes/ev+0.png",
+    "bytes": 8378,
+    "sha256": "80d3082b35d13b665090a7e747f8dec263d53ec6ef709d5248ba570153309bf3"
+  },
+  {
+    "file": "demos/hdr/moonlight--primary/scratch/eyes/ev+2.png",
+    "bytes": 9887,
+    "sha256": "adb60d7eb2fca2cb1cfcc7600021eab0fe589e45a467ee9e86c922a5a2eb6e16"
+  },
+  {
+    "file": "demos/hdr/moonlight--primary/scratch/eyes/ev+4.png",
+    "bytes": 10898,
+    "sha256": "197555a4ac3601ce88b022fd4eb134ce6ca8c6998bd75f274865bc66f9fb28e8"
+  },
+  {
+    "file": "demos/hdr/moonlight--primary/scratch/eyes/ev-2.png",
+    "bytes": 6846,
+    "sha256": "b5a2832d3e9b9ebc545cc1522dca4721c731c1a66468683f1cdf39e0496d7ae0"
+  },
+  {
+    "file": "demos/hdr/moonlight--primary/scratch/eyes/ev-4.png",
+    "bytes": 5479,
+    "sha256": "8d4bbb6a3a3ba0141cd20d3473ddc78907807f22c596d1bd2ede955ddb56181d"
+  },
+  {
+    "file": "demos/hdr/moonlight--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 59018,
+    "sha256": "fdffb2d499ba865b4b97d527f4b0a96d20fbe47d74c2dae2b2cb49977f911b73"
+  },
+  {
     "file": "demos/hdr/moonlight--primary/scratch/portrait/ev+0.png",
     "bytes": 9296,
     "sha256": "f533f1524c05900a11119f374d468af9f4365cc811c5df6ec9bcbaa7132faa6e"
@@ -6246,33 +6791,33 @@
   },
   {
     "file": "demos/hdr/persona--backup/frozen/combined/ev+0.png",
-    "bytes": 7892,
-    "sha256": "bbd1da0677d0c7da99d4ae32984c8895e12b0ac3350540657d497cdf75a64904"
+    "bytes": 7913,
+    "sha256": "6f735c65296e6fd5960af746c0cf79577a5da32e79f1bd1106e676047a0fcc40"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/combined/ev+2.png",
-    "bytes": 8656,
-    "sha256": "53828b6a0aaad1967788c929b60fc15532a6f5e981b02ca7dfba08b427978cad"
+    "bytes": 8680,
+    "sha256": "1fa8c6fbbcb29c7dabb46e698f8db5f7dbc3b1465e6713533281e255cefaa082"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/combined/ev+4.png",
-    "bytes": 9012,
-    "sha256": "25ba6dddbed5d480d2ca82a09c4e8a847636dda067de650c362f7c696e52489b"
+    "bytes": 8998,
+    "sha256": "df46cb6875c1daf6020af0a25e4cca408b334e7555c27b2559f13323d595bf0e"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/combined/ev-2.png",
-    "bytes": 6798,
-    "sha256": "fec30600bc748dc14081d647049ffa0f83f61e0649076fa82eb6580d12e70fa6"
+    "bytes": 6803,
+    "sha256": "18a3e0e249fafa9ae413f97aea39a9cf4ef7df2f961be017e586b0b7a5c2dd21"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/combined/ev-4.png",
-    "bytes": 5520,
-    "sha256": "b84e4514e01032f4e559928e7dab6e0a8ea7af69edcbfa90ddbc89ed7d83f880"
+    "bytes": 5534,
+    "sha256": "5c3d3398ca38032315e31b8d7d9d63b37d23c23875367a45e75319d053540426"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/combined/radiance.json.gz",
-    "bytes": 53545,
-    "sha256": "14fb93bf20a8715cab06295ea65a5670dee1829ebe3a241301ec99a5f42bc153"
+    "bytes": 53193,
+    "sha256": "c1961506cd419c7562fa0a5f099b0d4835c082251f4a21503ea1fe9508ccaa63"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/epipolar-combined/ev+0.png",
@@ -6336,33 +6881,33 @@
   },
   {
     "file": "demos/hdr/persona--backup/frozen/eyes/ev+0.png",
-    "bytes": 7547,
-    "sha256": "399813976f9bd7ab66fa02b720c02c36fda623e584b4be4537015e23bc12fcc9"
+    "bytes": 7538,
+    "sha256": "d8a415983711040c3d469a52454a50d67888bf23d543c055e7502cdb64510d4f"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/eyes/ev+2.png",
     "bytes": 8555,
-    "sha256": "2fd6bcd0fa6a963c1eb4d79cdbfbd8b7eec4cf3edd8fda55d645d7c792c4523d"
+    "sha256": "5cfb3a68e0579184f6bf3d05fc752067c73d073694cc83e862b35d68c4eff8f3"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/eyes/ev+4.png",
-    "bytes": 9146,
-    "sha256": "78bad3f12d660c43f1ce54bb18ebe9974efd57f85cbd058f8f9ea3fca81168c9"
+    "bytes": 9136,
+    "sha256": "63d55b8ae3096db591b07a6f21c3fe21106c0091a9856c9263b2c9f45e264427"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/eyes/ev-2.png",
-    "bytes": 6326,
-    "sha256": "eb0c8c27f2d78effe1886bd195ebf0a99712ce5baa85277b7f7b6ce3d1a86857"
+    "bytes": 6310,
+    "sha256": "c124d0d221d20cfe7ab246f539d545564daf430502f9f2c8cdcc250ad3d052df"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/eyes/ev-4.png",
-    "bytes": 5071,
-    "sha256": "280d2007626b56ea11b346307634310ea0987b42f91059baffd51703b7ae980a"
+    "bytes": 5068,
+    "sha256": "b07f49d8e0db44b6f79d732a074cd238120b377df1b70b41c2665d92fa6ee6d5"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/eyes/radiance.json.gz",
-    "bytes": 55584,
-    "sha256": "5e0a78197693d4302d5ce850e7a5bf7e7e6d306c758408cae6fbd496c7317510"
+    "bytes": 55617,
+    "sha256": "6fba7a5beb623e9a3449eafdadf2d259b04e240c5ddafe6e4d62bc8ce120f570"
   },
   {
     "file": "demos/hdr/persona--backup/frozen/matched-combined/ev+0.png",
@@ -6516,33 +7061,63 @@
   },
   {
     "file": "demos/hdr/persona--backup/scratch/combined/ev+0.png",
-    "bytes": 7644,
-    "sha256": "b11c457333ca04ec3ef7dbb8cf1d8351ae753d7c2eb90e17a82c3bf11a236b15"
+    "bytes": 7634,
+    "sha256": "b010bedf1cf4c90e929ab63b03d9e1e1fc537de6031efb74ccaff5123a22842b"
   },
   {
     "file": "demos/hdr/persona--backup/scratch/combined/ev+2.png",
-    "bytes": 8254,
-    "sha256": "a0e7db74779b8deae4c29231c84d0729bc85447b1c1e8cf2c0402ababf07d24c"
+    "bytes": 8253,
+    "sha256": "a173b4fe0096557da9b4a7d2a7307531164f71841ab4ab5554886800f1928126"
   },
   {
     "file": "demos/hdr/persona--backup/scratch/combined/ev+4.png",
-    "bytes": 8097,
-    "sha256": "aaa5373d8bd19254d14d06947f365e9de9b5a156986e113293687bb6de0001aa"
+    "bytes": 8106,
+    "sha256": "aad9be974ae744434450e84c4169160537659a52c18a5f4181fd988ab1482fa8"
   },
   {
     "file": "demos/hdr/persona--backup/scratch/combined/ev-2.png",
-    "bytes": 6603,
-    "sha256": "527b2bfdc072312f2fbb1991a81699ac615c25ba835a0f366787917ee125fdbf"
+    "bytes": 6614,
+    "sha256": "e5c4b142fb446da010f6ec8995d40734d42748b8ff62680e7054801088a722f1"
   },
   {
     "file": "demos/hdr/persona--backup/scratch/combined/ev-4.png",
-    "bytes": 5423,
-    "sha256": "64326803b14025cb8a7f697a62de60ffc8a7164a0edfc7e47d6c74bc62709d86"
+    "bytes": 5407,
+    "sha256": "3074a5f35748b7f2adeac19ab6ac3d295b79effec8d9f13bb5feb6ae9f480d9e"
   },
   {
     "file": "demos/hdr/persona--backup/scratch/combined/radiance.json.gz",
-    "bytes": 51197,
-    "sha256": "3169d8d608d4013ca6a906565bf44a703f6b89f823a8c65ce1829d8d2e5a5666"
+    "bytes": 51207,
+    "sha256": "dce3dac2d5f5c6ce0daf0341c5bea1b9676d017e444ee1844ebc64986741e5bc"
+  },
+  {
+    "file": "demos/hdr/persona--backup/scratch/eyes/ev+0.png",
+    "bytes": 7175,
+    "sha256": "f04207bf062ca0b3ded4442dc49e2d4c24b5258670c5f71af9242e713ddf3006"
+  },
+  {
+    "file": "demos/hdr/persona--backup/scratch/eyes/ev+2.png",
+    "bytes": 8105,
+    "sha256": "61cdae9936d5b18c3e7ab6f9274dfb67212ab32d7af0d7eb9994a35b2bd83087"
+  },
+  {
+    "file": "demos/hdr/persona--backup/scratch/eyes/ev+4.png",
+    "bytes": 8364,
+    "sha256": "f01ff32c7791c8f06e57d7698725fe2a6ef12309e57a10503afd8ee40ef93a4b"
+  },
+  {
+    "file": "demos/hdr/persona--backup/scratch/eyes/ev-2.png",
+    "bytes": 6009,
+    "sha256": "428d37d73c3d12fcf347e4c20f3f4d309eaf67c4f42ebefddaca483fe3b87956"
+  },
+  {
+    "file": "demos/hdr/persona--backup/scratch/eyes/ev-4.png",
+    "bytes": 4795,
+    "sha256": "e0308f28ecf9122ac3d0c5039290c309607c5815910a8d1268c4565c104ef944"
+  },
+  {
+    "file": "demos/hdr/persona--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 48950,
+    "sha256": "4e314ffa1c5c72d0e4bd771a46308594c8f23e1d76bf3ab64c9d4caeb004b8ec"
   },
   {
     "file": "demos/hdr/persona--backup/scratch/portrait/ev+0.png",
@@ -6875,6 +7450,36 @@
     "sha256": "f19e47501cdf8911d120bd8fde9f671423664114f830a99f6de61a548d14d4b7"
   },
   {
+    "file": "demos/hdr/the-godfather--backup/scratch/eyes/ev+0.png",
+    "bytes": 7997,
+    "sha256": "478309c2497c196b594d7a96de84a1b973d54507d9a5f40d7d0ea6de6ee9e969"
+  },
+  {
+    "file": "demos/hdr/the-godfather--backup/scratch/eyes/ev+2.png",
+    "bytes": 9313,
+    "sha256": "7b52003f6d5dcaf29f56fdbbbecd4b6b74ff69e09f57571284e3d870b1e83625"
+  },
+  {
+    "file": "demos/hdr/the-godfather--backup/scratch/eyes/ev+4.png",
+    "bytes": 10230,
+    "sha256": "f6ee9ed250981c60c7314d7b69545c346fda9eb94ba43079f80b81a10ad99ff7"
+  },
+  {
+    "file": "demos/hdr/the-godfather--backup/scratch/eyes/ev-2.png",
+    "bytes": 6644,
+    "sha256": "1cdf12759a124f62d266fb6b9187d6fd03908b2bd476b65654b77d18f1e9d19b"
+  },
+  {
+    "file": "demos/hdr/the-godfather--backup/scratch/eyes/ev-4.png",
+    "bytes": 5265,
+    "sha256": "2a9a2ab59a5a429183e961f701181096652a183d32a7017073f45c229985fdd9"
+  },
+  {
+    "file": "demos/hdr/the-godfather--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 57525,
+    "sha256": "be78573bb5a502cffd401af2164fc7e20bbefea67b185051443375699e45388e"
+  },
+  {
     "file": "demos/hdr/the-godfather--backup/scratch/portrait/ev+0.png",
     "bytes": 7939,
     "sha256": "19094eadeb20b9075a96c1b201c0f888e72da01b5fdcdf35bcc737268e807d0c"
@@ -7203,6 +7808,36 @@
     "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/combined/radiance.json.gz",
     "bytes": 77059,
     "sha256": "ab96bc4673b082ccee3901c24d66d0ea0567f6aa0f1cf45d7e6a774015f96e8b"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/eyes/ev+0.png",
+    "bytes": 9814,
+    "sha256": "74ae5891981755a0cd4b85dc010dfbb38f12f01f9623da9e750546c7c26c1df4"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/eyes/ev+2.png",
+    "bytes": 11317,
+    "sha256": "52a57296e42a8b4019ffaf3be3d593910bae17001125801f14c12180340e18ba"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/eyes/ev+4.png",
+    "bytes": 12067,
+    "sha256": "d10b65db15fd2ae85cc36e1358050fb4d4ff236839be0e51151cafa282f5f41c"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/eyes/ev-2.png",
+    "bytes": 8220,
+    "sha256": "9ce48fc063d3539e77eb4099aedec2c41cfddb6d099008c68918959d9df4fa89"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/eyes/ev-4.png",
+    "bytes": 6571,
+    "sha256": "f3bbe8287af4a84b2f90e8a88f9c49a2a74c1f64e616b675656c3beb5f762a18"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 77343,
+    "sha256": "8bcb2b6055174df77d76fd34287796663789f4ba26c6b91e5d8baa6038cb2052"
   },
   {
     "file": "demos/hdr/the-passion-of-joan-of-arc--backup/scratch/portrait/ev+0.png",
@@ -7535,6 +8170,36 @@
     "sha256": "67c32ced31dd63642d6b3586eb8a339cbdfe2be496924e11592dc78f0dc3067f"
   },
   {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--primary/scratch/eyes/ev+0.png",
+    "bytes": 7110,
+    "sha256": "34ec6adcc194b9daf458b666e68ec9d9a17077d47e3b8c3b9363a1d70cc386a5"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--primary/scratch/eyes/ev+2.png",
+    "bytes": 7838,
+    "sha256": "72ae57b389d2a312c67bd9cc56d09f7493996b2aa1917ba9a37f2e5626aa142d"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--primary/scratch/eyes/ev+4.png",
+    "bytes": 7910,
+    "sha256": "a142a4c6be059a2fe0e6245cf93b936aa7bc238a46e73970ff44e3bfb7a9d3b9"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--primary/scratch/eyes/ev-2.png",
+    "bytes": 6000,
+    "sha256": "44795dedd78f502519fb4a08534b8d5ba891868761ac708ef4c2cfbaabb67988"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--primary/scratch/eyes/ev-4.png",
+    "bytes": 4811,
+    "sha256": "3c88ac9cc4852eb172d890c06c7e393d4ca3715dd9f7b4e437941c4368b4220c"
+  },
+  {
+    "file": "demos/hdr/the-passion-of-joan-of-arc--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 47583,
+    "sha256": "cd4909d6ff13bd2295a4a508307cd89d8917912440548c6cd79e1e73866addeb"
+  },
+  {
     "file": "demos/hdr/the-passion-of-joan-of-arc--primary/scratch/portrait/ev+0.png",
     "bytes": 8416,
     "sha256": "b19cb536d3e58fcd69f0da2c5f9b729a690434b84f414fe1a06e7befcdb1d463"
@@ -7863,6 +8528,36 @@
     "file": "demos/hdr/vivre-sa-vie--backup/scratch/combined/radiance.json.gz",
     "bytes": 67759,
     "sha256": "0f6cb5e06fc01573b170a0546c9a2311b9d9a6c729716703a524f444e8a78386"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--backup/scratch/eyes/ev+0.png",
+    "bytes": 9821,
+    "sha256": "14bb3fe62a3939699f856063925f155950488a3bb40774eec32ca1336aeb831c"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--backup/scratch/eyes/ev+2.png",
+    "bytes": 11119,
+    "sha256": "f12d334b76276b9d7eea729bbbcadcb2ecc21f88de736dafa69c5e03c12ae62b"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--backup/scratch/eyes/ev+4.png",
+    "bytes": 11637,
+    "sha256": "baa565890e4eef3e45a5f2b07713b8c8d21ddadb7a7cd521eb779b38de375b6b"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--backup/scratch/eyes/ev-2.png",
+    "bytes": 8227,
+    "sha256": "b32d451f34eff9f5bff3441a75a542887e160b7529588a0709c147617672447e"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--backup/scratch/eyes/ev-4.png",
+    "bytes": 6664,
+    "sha256": "9e1fc20f27e5721f6527283d36ad38e86dc9cfe0debd925d2424c7c1f77f1899"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--backup/scratch/eyes/radiance.json.gz",
+    "bytes": 68337,
+    "sha256": "61602818b1bdf5b11baa02d86923b22e9a18647112589d8ce9b370b4ef071e23"
   },
   {
     "file": "demos/hdr/vivre-sa-vie--backup/scratch/portrait/ev+0.png",
@@ -8195,6 +8890,36 @@
     "sha256": "0aad15c10d2b34e556f9926f743d112766701e2bf71bcab0430feddcb2f1cee8"
   },
   {
+    "file": "demos/hdr/vivre-sa-vie--primary/scratch/eyes/ev+0.png",
+    "bytes": 6852,
+    "sha256": "946af85f97f698202837846ba7728412acfa83caae30f099ba2a20bd11fa9022"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--primary/scratch/eyes/ev+2.png",
+    "bytes": 7845,
+    "sha256": "034efcde50c63c85229cb5f0aad92fedc09a06eca24e9b97888085baedb67f98"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--primary/scratch/eyes/ev+4.png",
+    "bytes": 8392,
+    "sha256": "017fb17fde0497ab3b3f60ee92b651d2f2fcb22125aa9a4c844940f7f1dc8837"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--primary/scratch/eyes/ev-2.png",
+    "bytes": 5567,
+    "sha256": "1b4c57256263de452456de7528300a200ecdb05f8e702c07f0a9378f4f3c107a"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--primary/scratch/eyes/ev-4.png",
+    "bytes": 4349,
+    "sha256": "ab86c1eaa5b6b3d2b1f2a1b5d0a8d490a913622729b498e3e0d73fa2ae81b960"
+  },
+  {
+    "file": "demos/hdr/vivre-sa-vie--primary/scratch/eyes/radiance.json.gz",
+    "bytes": 54169,
+    "sha256": "bf279afadc8dffb4313a3572835517d3ace6f991a3eddeffa358fdb04a7347a2"
+  },
+  {
     "file": "demos/hdr/vivre-sa-vie--primary/scratch/portrait/ev+0.png",
     "bytes": 8046,
     "sha256": "4403aee5037e615c039940331f2dd099e366c7a0ecb70838af958ccb8e95555f"
@@ -8226,18 +8951,18 @@
   },
   {
     "file": "demos/index.html",
-    "bytes": 2169,
-    "sha256": "0d058dfe6c69e76489e8b9e22916fb253051266eabe796714f58687db4203f75"
+    "bytes": 3231,
+    "sha256": "9897ebf7fa79960f190fa3778f9b589b80c1ef9d57e66f85504b5193717cf5d1"
   },
   {
     "file": "demos/predictions.js",
-    "bytes": 229530,
-    "sha256": "de4533d9f904ab84dc3cd8dff83c783d1644f6b3f0f0cf03ae0e458b6b8e2fc5"
+    "bytes": 247003,
+    "sha256": "a9098c9c23f708c23826e8e6ef8c7be615a95b1c8483c779e9e4f360a77343ff"
   },
   {
     "file": "demos/predictions.json",
-    "bytes": 458535,
-    "sha256": "7f99c265447d580db785835e9cbd8ca899628accea2c51224840717fbf31b8ab"
+    "bytes": 494611,
+    "sha256": "d009b99ed4d45508a2bf632714e97b1e5f704251e31f53d389a20bf188d539d8"
   },
   {
     "file": "demos/scene/a-clockwork-orange--backup/all/depth.json.gz",
@@ -9481,8 +10206,693 @@
   },
   {
     "file": "demos/style.css",
-    "bytes": 1113,
-    "sha256": "d1b57b16f55dba54a4bf04c86649213926c0004c06b7bfac88347f0f0b36a46a"
+    "bytes": 1873,
+    "sha256": "f5843e192420ba4d365250bb99d6b67136ba425c1652c752be48cca7234ae6da"
+  },
+  {
+    "file": "eyenerf/README.md",
+    "bytes": 4536,
+    "sha256": "36f83bdf579753581a7dc4914e7ef9b83a6876d653785c73dc196683e2028152"
+  },
+  {
+    "file": "eyenerf/capture-6-ablations.png",
+    "bytes": 1334448,
+    "sha256": "e5674d3776dd9c3581355131303252df83381291cf3e7ce896cb80f4e59a6ef6"
+  },
+  {
+    "file": "eyenerf/capture-6-full.png",
+    "bytes": 1210724,
+    "sha256": "8cfee6dab1ed56d35550f2d35a7c6b5598ecb0ca6df4b3e4171ebdd2c6e561cf"
+  },
+  {
+    "file": "eyenerf/capture-6.json",
+    "bytes": 3429,
+    "sha256": "10d346790a3825aae56dfc193b662a5deeeefeea88d0888e442c738b10d1408f"
+  },
+  {
+    "file": "eyenerf/film/a-clockwork-orange--backup/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/a-clockwork-orange--backup/view-1-rgb.png",
+    "bytes": 11285,
+    "sha256": "1b7887fa98f409de5c75ed1706949af899519dc8d536a67aabbbcfd2bb5e7528"
+  },
+  {
+    "file": "eyenerf/film/a-clockwork-orange--backup/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/a-clockwork-orange--backup/view-2-rgb.png",
+    "bytes": 12917,
+    "sha256": "4b02129912b63d40edd2c47d156e24c05003972602d35aafdbf2fb635ed6bcec"
+  },
+  {
+    "file": "eyenerf/film/a-clockwork-orange--backup/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/a-clockwork-orange--backup/view-3-rgb.png",
+    "bytes": 13609,
+    "sha256": "2bb06be36c4a76edb9326cc14474b4c4c890b9daecb17e86a1adf4cca31694e8"
+  },
+  {
+    "file": "eyenerf/film/apocalypse-now--primary/view-1-depth.png",
+    "bytes": 10835,
+    "sha256": "d293be6ca76c96b5d5c876ea61a6b0b8be3f124462243aac3ec9db39e6de984d"
+  },
+  {
+    "file": "eyenerf/film/apocalypse-now--primary/view-1-rgb.png",
+    "bytes": 38052,
+    "sha256": "385d8fc94c0369c338f2ff461d3fb78dca97e289cc79e52ab73bea845230892e"
+  },
+  {
+    "file": "eyenerf/film/apocalypse-now--primary/view-2-depth.png",
+    "bytes": 11141,
+    "sha256": "92e9b7624868b7f72240b98c39242f60fa9b3fd1b4b410840a9c65b7852f6434"
+  },
+  {
+    "file": "eyenerf/film/apocalypse-now--primary/view-2-rgb.png",
+    "bytes": 37666,
+    "sha256": "397f79217db09368c29bb027b4d53f98ffb19740398e4d27ba0ab16bc8c21247"
+  },
+  {
+    "file": "eyenerf/film/apocalypse-now--primary/view-3-depth.png",
+    "bytes": 10736,
+    "sha256": "45519a6c947f9b0446af30716b22dae649e923b7ba0aaf43c120948d06c5059e"
+  },
+  {
+    "file": "eyenerf/film/apocalypse-now--primary/view-3-rgb.png",
+    "bytes": 36148,
+    "sha256": "f8b8c299f5a5669cccbf49106028da3ef6ef78c5c59a11b948abcd810fdc6b03"
+  },
+  {
+    "file": "eyenerf/film/battleship-potemkin--primary/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/battleship-potemkin--primary/view-1-rgb.png",
+    "bytes": 16844,
+    "sha256": "f3a0154bd447905bac5a28da8c372b4a0b2dea689bd699a0af1d51918ab06f3d"
+  },
+  {
+    "file": "eyenerf/film/battleship-potemkin--primary/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/battleship-potemkin--primary/view-2-rgb.png",
+    "bytes": 18068,
+    "sha256": "7930a551eca648cef0f3342ef898621bacae74bc1f1fcfdcf1cbb3db6785ea42"
+  },
+  {
+    "file": "eyenerf/film/battleship-potemkin--primary/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/battleship-potemkin--primary/view-3-rgb.png",
+    "bytes": 19472,
+    "sha256": "f6a4b025682960c4abb98de145026060c0f5667056cd3bf7eace7f4d96ce39fb"
+  },
+  {
+    "file": "eyenerf/film/casablanca--backup/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/casablanca--backup/view-1-rgb.png",
+    "bytes": 451,
+    "sha256": "dfbb75102d7f3f3dcf9b6f395bb8e6287c84e4e432e26ef85ab0440948e06c22"
+  },
+  {
+    "file": "eyenerf/film/casablanca--backup/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/casablanca--backup/view-2-rgb.png",
+    "bytes": 402,
+    "sha256": "30504d36d8a8aea6b4bb4738f374dd22617c6ae4bf60bead8e7ecce3bc182475"
+  },
+  {
+    "file": "eyenerf/film/casablanca--backup/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/casablanca--backup/view-3-rgb.png",
+    "bytes": 313,
+    "sha256": "8cc310d73a8ecbdeb0d1f9536c86e40c0df3d1f5dc70f71d80e29571589184ab"
+  },
+  {
+    "file": "eyenerf/film/casablanca--primary/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/casablanca--primary/view-1-rgb.png",
+    "bytes": 12613,
+    "sha256": "1a5e01b55338e63addec5fae440aeaddfdaf4123fd199e3e0998855eb27fe4ba"
+  },
+  {
+    "file": "eyenerf/film/casablanca--primary/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/casablanca--primary/view-2-rgb.png",
+    "bytes": 13167,
+    "sha256": "661cf70535ebf2fe805ee4f3f945fca1adb2e5427daf80509c4f92c5278fdcb5"
+  },
+  {
+    "file": "eyenerf/film/casablanca--primary/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/casablanca--primary/view-3-rgb.png",
+    "bytes": 13988,
+    "sha256": "3e257d3719e63a6ef3f89edd4a86b86280515d3d2ea548abddf0ea10231d8e1d"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--backup/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--backup/view-1-rgb.png",
+    "bytes": 4068,
+    "sha256": "a055a6d1c3db0f4e951f549e17a6e9245386514bffb52b249146af11a164989c"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--backup/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--backup/view-2-rgb.png",
+    "bytes": 4062,
+    "sha256": "42962e05533a0a7d33095f120671085519309fef0a181fe1a4433df4b4ff4d6b"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--backup/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--backup/view-3-rgb.png",
+    "bytes": 3776,
+    "sha256": "f4490db15b023694e8687d7c0b1ab84026f9a2944857e0c39d168f8e5bf2823c"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--primary/view-1-depth.png",
+    "bytes": 6921,
+    "sha256": "5c4ed1cfb6b5815ce29c33d272286c2e5a7958b6075374bb97d8084438973c42"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--primary/view-1-rgb.png",
+    "bytes": 13695,
+    "sha256": "63a3713117383684d4748059a29c9aebac092fadcf587592ea26d13e84e95e3a"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--primary/view-2-depth.png",
+    "bytes": 5994,
+    "sha256": "0f054cb25fb21866145dffc22444d7a0089ced1543dfa2ccd39245bc1e5b50ac"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--primary/view-2-rgb.png",
+    "bytes": 13145,
+    "sha256": "f84ea6ee732e14195134fbf66535b467818c25275186186a4d5940eb0b84d3dc"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--primary/view-3-depth.png",
+    "bytes": 5046,
+    "sha256": "c86c50b447d03da43905a0d8eab620e15806bf0e62696aa63493c16d9aabd892"
+  },
+  {
+    "file": "eyenerf/film/come-and-see--primary/view-3-rgb.png",
+    "bytes": 12302,
+    "sha256": "5d02d37276b3f24066a5589ed413c2290793317e685c9ec7bccb77bdb1cf6728"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/longer-fit-check/apocalypse-now--primary/view-1-depth.png",
+    "bytes": 6725,
+    "sha256": "db480618e09073e0254ff3f257a72e985da4942f52e659a8b429a440c64cef47"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/longer-fit-check/apocalypse-now--primary/view-1-rgb.png",
+    "bytes": 51671,
+    "sha256": "7347e6068accc9092263fd4e82c1d6112fd52e819ccf9cde8d1861faabd72751"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/longer-fit-check/apocalypse-now--primary/view-2-depth.png",
+    "bytes": 6863,
+    "sha256": "6b6b0c96c8d7ce84a857229e8c3276fb6bc88b3b667cff5a0f7817bd4dbd9afa"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/longer-fit-check/apocalypse-now--primary/view-2-rgb.png",
+    "bytes": 52390,
+    "sha256": "6a226b9406a7fc6379e0c6ea5388fa747ec186d8ae0892d75e0073d19fb014e0"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/longer-fit-check/apocalypse-now--primary/view-3-depth.png",
+    "bytes": 6442,
+    "sha256": "17e7f0c56644cafbb384073c36b8bdfb4d598bc20e338b248e9b6f5e46864242"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/longer-fit-check/apocalypse-now--primary/view-3-rgb.png",
+    "bytes": 51797,
+    "sha256": "01eca5373bc70d7ec3145f6e302cd35fefbe251fe78edbcdabef9ecbba11060c"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/no-texture-check/in-the-mood-for-love--primary/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/no-texture-check/in-the-mood-for-love--primary/view-1-rgb.png",
+    "bytes": 32634,
+    "sha256": "3f7a774218627eec8d74f25f230248aab99fa0884cadfc65c30bf11c815c361a"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/no-texture-check/in-the-mood-for-love--primary/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/no-texture-check/in-the-mood-for-love--primary/view-2-rgb.png",
+    "bytes": 32929,
+    "sha256": "bcaeb97651e866cae7f6100ea491078e8076b05a7aa5496734a606b0e2136ce2"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/no-texture-check/in-the-mood-for-love--primary/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/diagnostics/no-texture-check/in-the-mood-for-love--primary/view-3-rgb.png",
+    "bytes": 33772,
+    "sha256": "0c2209e138e62a7b3b76df0940fc2ee4653c39a8a46457fc8ae00c25684841de"
+  },
+  {
+    "file": "eyenerf/film/get-out--backup/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/get-out--backup/view-1-rgb.png",
+    "bytes": 7398,
+    "sha256": "f170e84f5e54e0e3034cc8a2ac31c0aa187f8560b3b7279c42232f604a50bc4e"
+  },
+  {
+    "file": "eyenerf/film/get-out--backup/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/get-out--backup/view-2-rgb.png",
+    "bytes": 7482,
+    "sha256": "4f6573a90f5f9a82f56c0679cf269cc8f23a3728ea1ed091b559d775a76e612d"
+  },
+  {
+    "file": "eyenerf/film/get-out--backup/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/get-out--backup/view-3-rgb.png",
+    "bytes": 7595,
+    "sha256": "a62f64e2e8a45c1702ba242fbcb0433975b726230126a79e289815bf4e3c331c"
+  },
+  {
+    "file": "eyenerf/film/get-out--primary/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/get-out--primary/view-1-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/get-out--primary/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/get-out--primary/view-2-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/get-out--primary/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/get-out--primary/view-3-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/in-the-mood-for-love--primary/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/in-the-mood-for-love--primary/view-1-rgb.png",
+    "bytes": 2761,
+    "sha256": "ba9cae0a9119eab37d61d31f7fd7b4f3e5eca9cbdf54bb1de981db629c3dc03b"
+  },
+  {
+    "file": "eyenerf/film/in-the-mood-for-love--primary/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/in-the-mood-for-love--primary/view-2-rgb.png",
+    "bytes": 2730,
+    "sha256": "5bdd6ecb2712a48ef8f2fc08ad6cf18527128c0a9617405c83081faba1bc466e"
+  },
+  {
+    "file": "eyenerf/film/in-the-mood-for-love--primary/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/in-the-mood-for-love--primary/view-3-rgb.png",
+    "bytes": 2592,
+    "sha256": "d36ac04aabc8d4c9f03c1bf2f3342b68c6d07a2b21277d5239b9eb70b4a1bbde"
+  },
+  {
+    "file": "eyenerf/film/index.json",
+    "bytes": 73347,
+    "sha256": "6ebba54867c3c964310e47ca837f912f1579347cca79a328aa4c952560125dea"
+  },
+  {
+    "file": "eyenerf/film/moonlight--backup/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/moonlight--backup/view-1-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/moonlight--backup/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/moonlight--backup/view-2-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/moonlight--backup/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/moonlight--backup/view-3-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/moonlight--primary/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/moonlight--primary/view-1-rgb.png",
+    "bytes": 4749,
+    "sha256": "ca68745384167d510623c7114b42e3349387e6edec3c37cb5a85dde17bf43024"
+  },
+  {
+    "file": "eyenerf/film/moonlight--primary/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/moonlight--primary/view-2-rgb.png",
+    "bytes": 4721,
+    "sha256": "d1e5873fa76130a06b534e6a7adb9701a7798415ea68a5573fb816a363cb28c8"
+  },
+  {
+    "file": "eyenerf/film/moonlight--primary/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/moonlight--primary/view-3-rgb.png",
+    "bytes": 4934,
+    "sha256": "a35827a420d52f3aed7db3d3e78de93359d9b691bce873368ea284406dbeb7c2"
+  },
+  {
+    "file": "eyenerf/film/persona--backup/view-1-depth.png",
+    "bytes": 2291,
+    "sha256": "fb409e059e53b9641cf59ea41477564613a8aa05687dbbf7b2589b8a7696e2bf"
+  },
+  {
+    "file": "eyenerf/film/persona--backup/view-1-rgb.png",
+    "bytes": 31602,
+    "sha256": "4a9a9854e8af873dca0bb5b42b6e29db0b43350bf35c56fbaf3a82e7f91fb6c2"
+  },
+  {
+    "file": "eyenerf/film/persona--backup/view-2-depth.png",
+    "bytes": 2157,
+    "sha256": "53f82e141e3084d4249406c44feb6d003637503de7423eff7c4c49688a717c46"
+  },
+  {
+    "file": "eyenerf/film/persona--backup/view-2-rgb.png",
+    "bytes": 30774,
+    "sha256": "8c3fd728983b27f449d4b5a04d27e39aa1ad83704c21ddf28af7a0569b21ca1b"
+  },
+  {
+    "file": "eyenerf/film/persona--backup/view-3-depth.png",
+    "bytes": 1700,
+    "sha256": "293345a099c33c9784e6d4e41cae405b3eceebb5ac77d2a455ff5283e03b9ffa"
+  },
+  {
+    "file": "eyenerf/film/persona--backup/view-3-rgb.png",
+    "bytes": 29576,
+    "sha256": "c47a0c66d1c2607118b194d3b3d7cdb97de9c7f3693bfcf5cc91e700ad9ca3c9"
+  },
+  {
+    "file": "eyenerf/film/the-godfather--backup/view-1-depth.png",
+    "bytes": 905,
+    "sha256": "1144b8e8615f8b4701c8070abe4d1875f7bfd187b7b82a703043ce42d13564ba"
+  },
+  {
+    "file": "eyenerf/film/the-godfather--backup/view-1-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/the-godfather--backup/view-2-depth.png",
+    "bytes": 898,
+    "sha256": "cd73aad1151101c43980b79122240399139ddbf5b54c4e831bdd3f726913a4e6"
+  },
+  {
+    "file": "eyenerf/film/the-godfather--backup/view-2-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/the-godfather--backup/view-3-depth.png",
+    "bytes": 1045,
+    "sha256": "d1dafe77db7c1c3adecffce4d64261fe7a0f96b6af2a119f172be9ee287e30af"
+  },
+  {
+    "file": "eyenerf/film/the-godfather--backup/view-3-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--backup/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--backup/view-1-rgb.png",
+    "bytes": 16094,
+    "sha256": "7ae9e90a6a69c208f06347171cf196ee1c08a09da36e5878adf796a8aed6fdf9"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--backup/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--backup/view-2-rgb.png",
+    "bytes": 16034,
+    "sha256": "f9ce3305fe8220d4f57c6580aeeddb624305bc837f05611da588b350a19d1f5a"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--backup/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--backup/view-3-rgb.png",
+    "bytes": 16169,
+    "sha256": "5d86a6dd333b76779a46652d0bca99db47f4300cbd5ea7fd2fa4e0bc07502433"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--primary/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--primary/view-1-rgb.png",
+    "bytes": 33824,
+    "sha256": "b6953f1cb70edb78a05452adbae30bb0aaf389b45145675b6633e9b6ae349406"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--primary/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--primary/view-2-rgb.png",
+    "bytes": 32620,
+    "sha256": "cd9413d654cf8ac0d6d486b6da7b2c055cf13ea859716e05ab6d161d6f2d9e32"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--primary/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/the-passion-of-joan-of-arc--primary/view-3-rgb.png",
+    "bytes": 31847,
+    "sha256": "1d4aaceb19d8076fa3a14655e7ae5269f7e0e893833f3d927df43e2dc749da0d"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--backup/view-1-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--backup/view-1-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--backup/view-2-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--backup/view-2-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--backup/view-3-depth.png",
+    "bytes": 868,
+    "sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--backup/view-3-rgb.png",
+    "bytes": 302,
+    "sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--primary/view-1-depth.png",
+    "bytes": 6915,
+    "sha256": "86dd7bdbbfe3dccffe2f023a203f54e5656d691055741fc43bf45f09346b3ce7"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--primary/view-1-rgb.png",
+    "bytes": 13856,
+    "sha256": "42aec567cb71cb1f8edc489f8295ea4a0ba5113e452a355169849e833cd9ab19"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--primary/view-2-depth.png",
+    "bytes": 6707,
+    "sha256": "29231432c5a528d0c69cf503284591cb21bc0ea73e2a1f0ab84e8bb1846f49d8"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--primary/view-2-rgb.png",
+    "bytes": 14056,
+    "sha256": "8d82291420c119ee5968a14e8a9d1ca476d95c9d47ee118fe322e11d0048996c"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--primary/view-3-depth.png",
+    "bytes": 6317,
+    "sha256": "0fd1cbf4ed6d0a31ac5ed93c2d736f2f91715bc51dfe74c7ad40422d4492a111"
+  },
+  {
+    "file": "eyenerf/film/vivre-sa-vie--primary/view-3-rgb.png",
+    "bytes": 13756,
+    "sha256": "60005af071dc08868702364dc09b8c0acb0ff8f0782d16c7a2f988d0a7fd1277"
+  },
+  {
+    "file": "eyenerf/film-comparison.png",
+    "bytes": 202515,
+    "sha256": "f25608677b78b3645ffb748b5c55dd734cca678c3d9cacdc2a69d9f6a74e1faf"
+  },
+  {
+    "file": "eyenerf/film-sequence/2400/sequence/center-depth.png",
+    "bytes": 10235,
+    "sha256": "e53a777dd5a55da5730d796d7f0e875968fbf11d2ac93ff80b4d4c9aac85d205"
+  },
+  {
+    "file": "eyenerf/film-sequence/2400/sequence/center-rgb.png",
+    "bytes": 58042,
+    "sha256": "6658ed88e9750437d768419a331acaa9d113628679fc5a595214066aa7386ee9"
+  },
+  {
+    "file": "eyenerf/film-sequence/2400/single-frame/center-depth.png",
+    "bytes": 17966,
+    "sha256": "65cf04cae40d73f6579076dafdc3ca10e8c83810c2f2a27f45f2d0d80b4c6ac1"
+  },
+  {
+    "file": "eyenerf/film-sequence/2400/single-frame/center-rgb.png",
+    "bytes": 48259,
+    "sha256": "b207491f5d014055c411e861535f9de7e7e09a95c241b5dccf7e61e2c1eb16b8"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/sequence/center-depth.png",
+    "bytes": 67646,
+    "sha256": "44638362d5fbaf7648a3201a770f46355adff448a750421bd8be3b19a910cdf6"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/sequence/center-rgb.png",
+    "bytes": 58573,
+    "sha256": "19e86b91aac97bd6fb5eac113a071afa879a7e3902ec11320a2f611f020ad321"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/single-frame/center-depth.png",
+    "bytes": 21484,
+    "sha256": "d24a114dacabfd48f840d0cbce7cb187b49641f5cf663852bcd802ace9c29885"
+  },
+  {
+    "file": "eyenerf/film-sequence/800/single-frame/center-rgb.png",
+    "bytes": 40895,
+    "sha256": "57c9c2e24384bd0c241a0920bb10142800b457289d6dbe786db0bc0fe1ce00e1"
+  },
+  {
+    "file": "eyenerf/film-sequence/comparison.png",
+    "bytes": 544072,
+    "sha256": "2293103c429ec32c8e18c21f6c4b3b29809803f30fa33cbbeeb244e540fb8915"
+  },
+  {
+    "file": "eyenerf/film-sequence/index.json",
+    "bytes": 7683,
+    "sha256": "f8fce295c67b230071c4cccfb1bfe63f7b519953a65ffab05805ceef2af3ad1c"
+  },
+  {
+    "file": "eyenerf/render_film_comparison.py",
+    "bytes": 1946,
+    "sha256": "66a2dee0091b0de55bca08ef3da6ea3dc9361b44f8dc2ef27bd1cfe8ac224c62"
   },
   {
     "file": "figures/camera.png",
@@ -9496,8 +10906,8 @@
   },
   {
     "file": "figures/external.png",
-    "bytes": 113085,
-    "sha256": "9afe31f458f012c49b650c0a5bf970bbc0d8e4eb37b8492b2faa086158c276c4"
+    "bytes": 201352,
+    "sha256": "53323c31735b6f3bb055b84cd764cf8bcde450fdecacb758966b732bc7fd5f6b"
   },
   {
     "file": "figures/eyenerf-coverage.png",
@@ -9511,13 +10921,13 @@
   },
   {
     "file": "figures/film-catalog-2.png",
-    "bytes": 235577,
-    "sha256": "92510307c96dd9ffb2384740c2e7e2586e3b6e56dfe4dca531649afde243b599"
+    "bytes": 235600,
+    "sha256": "5b5d73d857b5c646f01fa69ceff09e986b04d4260f57b0bf4bb7119f472ab843"
   },
   {
     "file": "figures/film-same-exposure-hdr.png",
-    "bytes": 123591,
-    "sha256": "67e67c21cb89c64debf79011108b373f37cffd1a98b48d1b624670af30178183"
+    "bytes": 253552,
+    "sha256": "7e16dbe6191a82b2cba266fd6901bd1f8825c3ad2b43fa860166efd3cbe91bb6"
   },
   {
     "file": "figures/film-scene-depth-modes.png",
@@ -9526,13 +10936,13 @@
   },
   {
     "file": "figures/held-out-model-hdr.png",
-    "bytes": 60941,
-    "sha256": "3c0d96b0ef6b206ebef39bd45102c22e4cc58f79d98cdcc5c1d8e87fde5b70cb"
+    "bytes": 120149,
+    "sha256": "4e736b886edb6c2fe6062b7f64b9a5a5a55a2fe185cbb45fccc316a171e0c686"
   },
   {
     "file": "figures/matched.png",
-    "bytes": 239120,
-    "sha256": "bc6e385c6d2cb304340ee8c869e4ead0d92050e1d3770a221154dde20bb8fb5a"
+    "bytes": 221052,
+    "sha256": "16931c471602809c3aa6a0b29cbc670937c37661a08c65fe47377f5e85cd99d1"
   },
   {
     "file": "figures/people.png",
@@ -9541,13 +10951,13 @@
   },
   {
     "file": "figures/report_figures.py",
-    "bytes": 5272,
-    "sha256": "b2fc607938f89cf674930bd71889cb2a4cdb6e90e3457ec7b389497a2986d612"
+    "bytes": 5571,
+    "sha256": "a4e037f09ee45277e99e19da1eafa98c12598532843f5698abf536e9da73b8e1"
   },
   {
     "file": "figures/reproduce.py",
-    "bytes": 13195,
-    "sha256": "2940c3d222485d13c3c172640e9250f9258d0712d2e3905334000a9b94d043b2"
+    "bytes": 14205,
+    "sha256": "692835ee7bf7650f16502e9d98074f5492f283427c78e43c07daa920c81d9ced"
   },
   {
     "file": "figures/sampling.png",
@@ -9561,8 +10971,8 @@
   },
   {
     "file": "figures/training.png",
-    "bytes": 271955,
-    "sha256": "6188f968f21809f24104f3c89c4914b23c40afa072c5d44594217ae0c463716d"
+    "bytes": 331993,
+    "sha256": "f5493c66a0e44a4edbd969b2aa2dac4137fa1b6d0a73d12063bae97617d9a9ed"
   },
   {
     "file": "figures/weakfill.png",
@@ -9601,28 +11011,38 @@
   },
   {
     "file": "report/corneal-imaging-siggraph-report.pdf",
-    "bytes": 2338668,
-    "sha256": "367aebca32df01859827413254ab10d165263f968c0b344e1447b00a6ab534c9"
+    "bytes": 5248349,
+    "sha256": "8eddcce2e781390dfe3a5d0e0e9942b5bc948878ecfa636d69171d5acbb6cf6d"
   },
   {
     "file": "report/demo-index.tex",
-    "bytes": 3073,
-    "sha256": "0f5a751b482d3f50ca7f0c142b57a06cf0ebf816254e9067701a53e7cbf2fa0f"
+    "bytes": 3830,
+    "sha256": "7bd8a797d19bf78a397631e41d492d56d4b8195fcd32236ce4535d29c72a4930"
   },
   {
     "file": "report/edition.json",
-    "bytes": 1144,
-    "sha256": "314cf8b5743ed23a338b8f8722640b1ddc73dc04a2c1b9b736fd0d90585b1444"
+    "bytes": 2531,
+    "sha256": "c2fa016124822aff91dbdbb75c4d768f5703ec731444829a44f1f5354362568e"
   },
   {
     "file": "report/extended-methods.tex",
-    "bytes": 4845,
-    "sha256": "91d0d947ca16c064a538901fb6fb539859fb9879e623b848f1aa9f51f64a3cb9"
+    "bytes": 3199,
+    "sha256": "ef403baba5cf90768634051be1f7312d14024156f2c600e675a3fb9e7ea3c068"
   },
   {
     "file": "report/extended-results.tex",
-    "bytes": 16495,
-    "sha256": "6cbf7960cee9e9c69dc034312ff6598c6a1ef0b20ff68e0f7df4b85fab320f02"
+    "bytes": 2497,
+    "sha256": "c7ce773f3374340be61abf286e2c6dec4c0f94da1b31558e4d52a8ee837b2e4f"
+  },
+  {
+    "file": "report/figures/apocalypse-now-center-depth.png",
+    "bytes": 11141,
+    "sha256": "92e9b7624868b7f72240b98c39242f60fa9b3fd1b4b410840a9c65b7852f6434"
+  },
+  {
+    "file": "report/figures/apocalypse-now-center-rgb.png",
+    "bytes": 37666,
+    "sha256": "397f79217db09368c29bb027b4d53f98ffb19740398e4d27ba0ab16bc8c21247"
   },
   {
     "file": "report/figures/camera.png",
@@ -9630,9 +11050,19 @@
     "sha256": "32bb04d8d088af9c41c3df54350fdfcfed95e0567def601b4359f5ca29814ff8"
   },
   {
+    "file": "report/figures/capture-6-full.png",
+    "bytes": 1210724,
+    "sha256": "8cfee6dab1ed56d35550f2d35a7c6b5598ecb0ca6df4b3e4171ebdd2c6e561cf"
+  },
+  {
     "file": "report/figures/catadioptric-rays.png",
     "bytes": 75574,
     "sha256": "1ea7a71692f7cbd849df1c220a56638b2a211e5758b62110b75c90532960dc3e"
+  },
+  {
+    "file": "report/figures/come-and-see-center-depth.png",
+    "bytes": 5994,
+    "sha256": "0f054cb25fb21866145dffc22444d7a0089ced1543dfa2ccd39245bc1e5b50ac"
   },
   {
     "file": "report/figures/depth-ambiguity.png",
@@ -9641,8 +11071,8 @@
   },
   {
     "file": "report/figures/external.png",
-    "bytes": 113085,
-    "sha256": "9afe31f458f012c49b650c0a5bf970bbc0d8e4eb37b8492b2faa086158c276c4"
+    "bytes": 201352,
+    "sha256": "53323c31735b6f3bb055b84cd764cf8bcde450fdecacb758966b732bc7fd5f6b"
   },
   {
     "file": "report/figures/eyenerf-coverage.png",
@@ -9656,13 +11086,18 @@
   },
   {
     "file": "report/figures/film-catalog-2.png",
-    "bytes": 235577,
-    "sha256": "92510307c96dd9ffb2384740c2e7e2586e3b6e56dfe4dca531649afde243b599"
+    "bytes": 235600,
+    "sha256": "5b5d73d857b5c646f01fa69ceff09e986b04d4260f57b0bf4bb7119f472ab843"
+  },
+  {
+    "file": "report/figures/film-comparison.png",
+    "bytes": 202515,
+    "sha256": "f25608677b78b3645ffb748b5c55dd734cca678c3d9cacdc2a69d9f6a74e1faf"
   },
   {
     "file": "report/figures/film-same-exposure-hdr.png",
-    "bytes": 123591,
-    "sha256": "67e67c21cb89c64debf79011108b373f37cffd1a98b48d1b624670af30178183"
+    "bytes": 253552,
+    "sha256": "7e16dbe6191a82b2cba266fd6901bd1f8825c3ad2b43fa860166efd3cbe91bb6"
   },
   {
     "file": "report/figures/film-scene-depth-modes.png",
@@ -9670,19 +11105,34 @@
     "sha256": "f9e8389bc14f4e596d5f6c0e8f8f3ba9cd5fe660606df5d8441867928868c8f3"
   },
   {
+    "file": "report/figures/film-sequence-comparison.png",
+    "bytes": 544072,
+    "sha256": "2293103c429ec32c8e18c21f6c4b3b29809803f30fa33cbbeeb244e540fb8915"
+  },
+  {
     "file": "report/figures/held-out-model-hdr.png",
-    "bytes": 60941,
-    "sha256": "3c0d96b0ef6b206ebef39bd45102c22e4cc58f79d98cdcc5c1d8e87fde5b70cb"
+    "bytes": 120149,
+    "sha256": "4e736b886edb6c2fe6062b7f64b9a5a5a55a2fe185cbb45fccc316a171e0c686"
+  },
+  {
+    "file": "report/figures/joan-of-arc-center-rgb.png",
+    "bytes": 32620,
+    "sha256": "cd9413d654cf8ac0d6d486b6da7b2c055cf13ea859716e05ab6d161d6f2d9e32"
   },
   {
     "file": "report/figures/matched.png",
-    "bytes": 239120,
-    "sha256": "bc6e385c6d2cb304340ee8c869e4ead0d92050e1d3770a221154dde20bb8fb5a"
+    "bytes": 221052,
+    "sha256": "16931c471602809c3aa6a0b29cbc670937c37661a08c65fe47377f5e85cd99d1"
   },
   {
     "file": "report/figures/people.png",
     "bytes": 96756,
     "sha256": "9b8f93fc0b5f3d717793292745577529c34ac64ede8a48d26252ca424098eab2"
+  },
+  {
+    "file": "report/figures/persona-center-rgb.png",
+    "bytes": 30774,
+    "sha256": "8c3fd728983b27f449d4b5a04d27e39aa1ad83704c21ddf28af7a0569b21ca1b"
   },
   {
     "file": "report/figures/sampling.png",
@@ -9696,8 +11146,18 @@
   },
   {
     "file": "report/figures/training.png",
-    "bytes": 271955,
-    "sha256": "6188f968f21809f24104f3c89c4914b23c40afa072c5d44594217ae0c463716d"
+    "bytes": 331993,
+    "sha256": "f5493c66a0e44a4edbd969b2aa2dac4137fa1b6d0a73d12063bae97617d9a9ed"
+  },
+  {
+    "file": "report/figures/vivre-sa-vie-center-depth.png",
+    "bytes": 6707,
+    "sha256": "29231432c5a528d0c69cf503284591cb21bc0ea73e2a1f0ab84e8bb1846f49d8"
+  },
+  {
+    "file": "report/figures/vivre-sa-vie-center-rgb.png",
+    "bytes": 14056,
+    "sha256": "8d82291420c119ee5968a14e8a9d1ca476d95c9d47ee118fe322e11d0048996c"
   },
   {
     "file": "report/figures/weakfill.png",
@@ -9706,37 +11166,52 @@
   },
   {
     "file": "report/figures.tex",
-    "bytes": 8444,
-    "sha256": "d548b783792f8aff35c97a9240e78c2ee3203634bb92356a6470baeb3902a6fc"
+    "bytes": 9078,
+    "sha256": "f4b76e09d5635599af744d4ee61406721d62f283ce72f9ace303c95e9e451706"
+  },
+  {
+    "file": "report/generated/degradation.tex",
+    "bytes": 1384,
+    "sha256": "c3640185294b4f4cf804d07dd1cd1f6d7eb7a2edb103e72499d5c9dcff289a1e"
   },
   {
     "file": "report/generated/extended-tables.tex",
-    "bytes": 6733,
-    "sha256": "309fd6db5b00d635fdac4809a1aa9edaad1939c417cc8dc46b6b8ad5961029b9"
+    "bytes": 7020,
+    "sha256": "29d21c5a876ff25bc530ac51ed76df994648c73f9879a017ce8881e713357488"
   },
   {
     "file": "report/generated/film-table.tex",
     "bytes": 1744,
-    "sha256": "9d83feffff732f4e813eb5f0bf6df2d6c5bffce4e973e47a9193ed6b8068f7c0"
+    "sha256": "52d84fdf81f16515b85146bd879f6eeeaf8e7a72ebabe8f89411b6c9cb266150"
   },
   {
     "file": "report/generated/status.tex",
-    "bytes": 545,
-    "sha256": "e66df6ba0c192ef94cde89dc649f3ddaf43f1096bf402bee7c8645ccdcabb90f"
+    "bytes": 255,
+    "sha256": "d1fd95dc166020c61fbfb5524c3f0fe8a6af980b75e1a2de6770a5a3eb9fcfef"
   },
   {
     "file": "report/generated/tables.tex",
-    "bytes": 2304,
-    "sha256": "0127ed1bffca3da70c0926817b2f922b77c12ce9e3c616581ec01aa771726eeb"
+    "bytes": 2450,
+    "sha256": "76f8b0db71066c44a4e392978a85febf8b2b1e9aa0e3a6fc4eb462543ced093c"
+  },
+  {
+    "file": "report/generated/three-inputs.tex",
+    "bytes": 1607,
+    "sha256": "2ae21272d8a8868727b98689a0a523dc8b93df0b97209642a466175dbb0acd30"
   },
   {
     "file": "report/paper.tex",
-    "bytes": 29261,
-    "sha256": "42b56cfa4e4557ec6999341e2e8d50d94ffab99aabf9b3e6e784800f47c31333"
+    "bytes": 69375,
+    "sha256": "ec69d192db22540ffa3d080dacbe50a4674bfc84338e0419ff524c971318e156"
   },
   {
     "file": "report/references.bib",
-    "bytes": 5112,
-    "sha256": "119c720c95ba177e888e507f89d4c48e59b09c565fc32e47d63e419c14aa10cb"
+    "bytes": 17113,
+    "sha256": "80b0c963ffc40c50ed10651bc0f070d166065361314391e4c8de018dc334d9e6"
+  },
+  {
+    "file": "report/related-work.tex",
+    "bytes": 13154,
+    "sha256": "2383051bf9a06ff57925c649e7c924d97b899d43be7ba160c2ca93cecfdb452e"
   }
 ]

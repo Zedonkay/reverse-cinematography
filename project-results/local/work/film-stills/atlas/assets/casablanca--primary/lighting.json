@@ -1,0 +1,64 @@
+{
+  "film": "Casablanca",
+  "role": "primary",
+  "prior_reading": "Soft front light models Ilsa\u2019s face. A brighter line around the hair could come from a separate back or edge light.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/casablanca/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      46.7,
+      29.5
+    ],
+    "Dense corneal projection": [
+      29.5,
+      -0.6
+    ],
+    "Fixed dense fusion": [
+      43.5,
+      30.6
+    ],
+    "LightMatch first-order centroid": [
+      64.1,
+      72.1
+    ],
+    "Gated sparse fusion": [
+      46.7,
+      29.5
+    ],
+    "Learned HDR face-only": [
+      69.3,
+      19.0
+    ],
+    "Learned HDR face-cornea": [
+      70.2,
+      20.1
+    ],
+    "Learned HDR cornea-only": [
+      0.9,
+      0.5
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/casablanca--primary/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/casablanca--primary/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/casablanca--primary/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/casablanca--primary/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/casablanca--primary/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/casablanca--primary/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      514.312438379684,
+      330.3391436051671
+    ],
+    "contrast": 0.6513944864273071,
+    "direction": [
+      0.44830281583669723,
+      -0.07324762662705257,
+      0.8908756201100086
+    ],
+    "perturbed_valid_fraction": 1.0,
+    "status": "measured",
+    "spread_deg": 22.896884740855636
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

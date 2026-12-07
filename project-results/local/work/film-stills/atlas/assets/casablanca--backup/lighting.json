@@ -1,0 +1,32 @@
+{
+  "film": "Casablanca",
+  "role": "backup",
+  "prior_reading": "Soft light reaches the cheek and lower face, while the hat casts a broad shadow across the brow.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/casablanca/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      -10.1,
+      47.4
+    ],
+    "LightMatch first-order centroid": [
+      38.5,
+      67.2
+    ],
+    "Gated sparse fusion": [
+      -10.1,
+      47.4
+    ],
+    "Learned HDR face-only": [
+      -9.4,
+      47.2
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/casablanca--backup/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/casablanca--backup/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

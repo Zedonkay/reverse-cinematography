@@ -71,7 +71,8 @@ def run(catalog, output):
     targets = np.asarray([r["target"] for r in rows])
     raw = values[:, :, 0]
     scores = {"portrait": raw, "cornea": values[:, :, 1]}
-    methods = {"portrait, learned bands": (0, 3), "portrait + cornea": (0, 1, 3, 4),
+    methods = {"portrait, learned bands": (0, 3), "cornea, learned bands": (1, 4),
+               "portrait + cornea": (0, 1, 3, 4),
                "portrait + shuffled cornea": (0, 2, 3, 5)}
     coefficients = {}
     for method, columns in methods.items():

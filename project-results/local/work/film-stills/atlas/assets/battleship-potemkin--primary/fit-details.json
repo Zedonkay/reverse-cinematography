@@ -1,0 +1,132 @@
+{
+  "film": "Battleship Potemkin",
+  "role": "primary",
+  "selected_eye": "image-left",
+  "eyes": {
+    "image-left": {
+      "status": "geometry accepted",
+      "label": "3box",
+      "main": {
+        "radius_px": 12.95479465166591,
+        "rms_px": 0.5832649575472006,
+        "arc": 0.7494283488074367,
+        "tilt_deg": 31.360475278575986,
+        "native_pixels": 473,
+        "visible_cells": 311,
+        "solid_angle_fraction": 0.19147610253459235,
+        "gaze_sign": "L2CS crop/flip consensus",
+        "normal_camera_xyz": [
+          0.18190732075255808,
+          0.4875935078967657,
+          -0.8539100056291369
+        ]
+      },
+      "sensitivity": {
+        "1.15": {
+          "radius_px": 12.954794634312043,
+          "rms_px": 0.5832649565037773,
+          "arc": 0.7494283516824292,
+          "tilt_deg": 31.360475778858987,
+          "native_pixels": 473,
+          "visible_cells": 308,
+          "solid_angle_fraction": 0.1898160592070805,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.18190730393265736,
+            0.4875935221297556,
+            -0.853910001085039
+          ]
+        },
+        "1.5": {
+          "radius_px": 12.95479465166591,
+          "rms_px": 0.5832649575472006,
+          "arc": 0.7494283488074367,
+          "tilt_deg": 31.360475278575986,
+          "native_pixels": 473,
+          "visible_cells": 311,
+          "solid_angle_fraction": 0.19147610253459235,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.18190732075255808,
+            0.4875935078967657,
+            -0.8539100056291369
+          ]
+        },
+        "2.0": {
+          "radius_px": 12.954794644181556,
+          "rms_px": 0.5832649574592683,
+          "arc": 0.749428350124538,
+          "tilt_deg": 31.360475502787494,
+          "native_pixels": 473,
+          "visible_cells": 309,
+          "solid_angle_fraction": 0.1907725904774982,
+          "gaze_sign": "L2CS crop/flip consensus",
+          "normal_camera_xyz": [
+            0.1819073120131603,
+            0.48759351472370194,
+            -0.8539100035926115
+          ]
+        }
+      }
+    },
+    "image-right": {
+      "status": "geometry rejected",
+      "reason": "limbus tilt exceeds the frontal cohort limit",
+      "label": "3box"
+    }
+  },
+  "face": {
+    "azimuth_deg": 70.67129561945742,
+    "elevation_deg": 9.39888968926124,
+    "half_peak_diameter_deg": 19.436729783761546,
+    "direction": [
+      0.9309672548964235,
+      0.16330684384526017,
+      0.3265437873607729
+    ]
+  },
+  "fused": {
+    "azimuth_deg": 72.56018968882275,
+    "elevation_deg": 8.587892077043849,
+    "half_peak_diameter_deg": 16.71326491400454,
+    "direction": [
+      0.9433356691310363,
+      0.14932639302181797,
+      0.29634345562572106
+    ]
+  },
+  "geometry_peak": {
+    "azimuth_deg": 15.468749999999998,
+    "elevation_deg": -22.637640694483185,
+    "half_peak_diameter_deg": 6.096597832430269,
+    "direction": [
+      0.24616455413652663,
+      -0.3849017463799244,
+      0.8895243998454732
+    ]
+  },
+  "map_mean_absolute_delta": 0.06471116095781326,
+  "peak_shift_deg": 2.0343012664932436,
+  "sensitivity": {
+    "1.15": {
+      "azimuth_deg": 72.53930378448534,
+      "elevation_deg": 8.587780394702593,
+      "half_peak_diameter_deg": 16.71326491400454,
+      "direction": [
+        0.9432278586878702,
+        0.14932446565174834,
+        0.2966873953387888
+      ]
+    },
+    "2.0": {
+      "azimuth_deg": 72.56024617694699,
+      "elevation_deg": 8.587891955204238,
+      "half_peak_diameter_deg": 16.71326491400454,
+      "direction": [
+        0.9433359615996502,
+        0.14932639091915803,
+        0.29634252568256586
+      ]
+    }
+  }
+}

@@ -1,22 +1,22 @@
 {
-  "snapshot_time": "2026-12-03T16:04-05:00",
+  "snapshot_time": "2026-12-04T09:26-05:00",
   "lighting_runs": {
-    "planned": 66,
-    "scored": 66,
+    "planned": 72,
+    "scored": 72,
     "by_cohort": {
-      "training-v1": 22,
-      "training-full": 22,
-      "training-hdr": 22
+      "training-v1": 24,
+      "training-full": 24,
+      "training-hdr": 24
     }
   },
   "pending": [],
   "demos": {
-    "hdr_maps": 209,
-    "scene_maps": 124,
-    "direction_predictions": 1095,
     "stills": 24,
-    "direction_models": 55,
-    "hdr_models": 11,
+    "direction_models": 60,
+    "direction_predictions": 1190,
+    "hdr_maps": 228,
+    "scene_maps": 124,
+    "hdr_models": 12,
     "scene_models": 7
   }
 }

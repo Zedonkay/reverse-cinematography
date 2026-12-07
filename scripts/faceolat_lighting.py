@@ -25,6 +25,7 @@ ARMS = {'portrait': (0,), 'eyes': (1, 2), 'combined': (0, 1, 2),
         'simple-eyes': (3, 4), 'simple-combined': (0, 3, 4),
         'epipolar-eyes': (5, 6), 'epipolar-combined': (0, 5, 6),
         'matched-eyes': (5, 7), 'matched-combined': (0, 5, 7)}
+STANDALONE_ARMS = ('portrait', 'eyes', 'combined')
 
 
 def people_split(snapshot):
@@ -321,7 +322,7 @@ def report(data, ids, estimates, directory):
                                         for cam in cameras}, 'unresolved': int(unresolved.sum())})
 
 
-def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume=False):
+def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume=False, seed=607):
     directory = data.experiment/data.task/'runs'/regime/mode
     if (directory/'test-report.json').exists():
         return
@@ -332,6 +333,8 @@ def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume
     spec = {'task': data.task, 'mode': mode, 'regime': regime, 'batch': BATCH, 'micro': micro,
             'checkpoint': None if scratch else REVISION, 'phases': [list(p) for p in phases],
             'plan': read_json(data.plan/'provenance.json')['signature'], 'code': file_hash(__file__)}
+    if seed != 607:
+        spec['seed'] = seed
     if resume_at_new_micro:
         protocol = read_json(directory/'protocol.json')
         ignored = {'code', 'micro'}
@@ -341,9 +344,11 @@ def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume
             raise ValueError('The existing run has no resumable checkpoint')
     else:
         lock(directory/'protocol.json', spec)
-    torch.manual_seed(607)
+    torch.manual_seed(seed)
     model = Estimator(scratch).cuda()
     batch = Batches(data, mode, not scratch)
+    first_eye = int(batch.views[0] == 0)
+    mirrored_views = (*range(first_eye), *reversed(range(first_eye, len(batch.views))))
     targets = torch.from_numpy(data.targets).cuda()
     fresh = data.indices['adaptation']
     combined = np.r_[data.indices['base'], fresh]
@@ -385,7 +390,7 @@ def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume
             model.load_state_dict(torch.load(directory/'best-base.pt', weights_only=True, map_location='cpu'))
         for epoch in range(done, epochs):
             start = monotonic()
-            rng = np.random.default_rng([607, epoch])
+            rng = np.random.default_rng([seed, epoch])
             order = rng.permutation(train_ids)
             if scratch:
                 opt.param_groups[0]['lr'] = float(lr*((epoch+1)/5 if epoch < 5 else .01+.99*(1+np.cos(np.pi*(epoch-5)/(epochs-5)))/2))
@@ -399,9 +404,8 @@ def train(data, regime, mode, micro, *, resume_at_new_micro=False, verify_resume
                     truth = targets[ids]
                     if scratch:
                         mirror = rng.random(len(ids)) < .5
-                        reflect = [0] if mode == 'portrait' else [0, 2, 1]
                         unmirrored = [image[mirror].flip(-1) for image in images]
-                        for image, source in zip(images, reflect, strict=True):
+                        for image, source in zip(images, mirrored_views, strict=True):
                             image[mirror] = unmirrored[source]
                         truth[mirror] *= truth.new_tensor([1, -1, 1, 1, -1, 1, 1, -1, 1])
                     with torch.autocast('cuda', dtype=torch.bfloat16):
@@ -457,15 +461,17 @@ def main():
             cache_direct(bases, args.experiment, snapshot, args.follow)
             write_json(args.experiment/'direct/cache-complete.json', {'ready': True})
             return
-        direct = Examples(bases, args.experiment, 'direct', snapshot)
+        direct = Examples(bases, args.experiment, 'direct', snapshot,
+                          reuse_plan=(args.experiment/'direct/plan/provenance.json').is_file())
         for mode in ARMS:
             train(direct, 'frozen', mode, 16)
-        mixed = Examples(bases, args.experiment, 'mixed', snapshot)
+        mixed = Examples(bases, args.experiment, 'mixed', snapshot,
+                         reuse_plan=(args.experiment/'mixed/plan/provenance.json').is_file())
         cache_mixed(mixed)
         for mode in ARMS:
             train(mixed, 'frozen', mode, 16)
         for data in (direct, mixed):
-            for mode in ('portrait', 'combined'):
+            for mode in STANDALONE_ARMS:
                 train(data, 'scratch', mode, 8)
 
 

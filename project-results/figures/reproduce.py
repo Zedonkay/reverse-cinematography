@@ -104,15 +104,16 @@ def matched():
     for i, (task, metric, label, limits) in enumerate(metrics):
         for j, regime in enumerate(('frozen', 'scratch')):
             ax = axes[i, j]
-            arms = frozen if j == 0 else frozen[:1]
-            v = [scores[task][regime][key]['overall'][metric] for key, _ in arms]
+            positions, v = zip(*[(position, scores[task][regime][key]['overall'][metric])
+                                 for position, (key, _) in enumerate(frozen)
+                                 if key in scores[task][regime]], strict=True)
             estimates = [(a['mean_gain'], *a['bootstrap_95']) for a in v]
-            coefficients(ax, range(len(arms)), estimates)
+            coefficients(ax, positions, estimates)
             ax.set(xlabel=label, xlim=limits, ylim=(7.6, -.6))
             if j == 0:
                 ax.set_yticks(range(len(frozen)), [lab for _, lab in frozen])
-            else:
-                ax.text(.04, .08, 'Independent fusion only', color=INK, fontsize=8.4, transform=ax.transAxes)
+            elif 'eyes' not in scores[task][regime]:
+                ax.text(.04, .08, 'Eyes-only score unavailable', color=INK, fontsize=8.4, transform=ax.transAxes)
     for ax, title in zip(axes[0], ['Frozen DINOv3', 'Standalone DeiT'], strict=True):
         ax.set_title(title, pad=9)
     fig.subplots_adjust(left=.24, right=.987, top=.93, bottom=.078, hspace=.53, wspace=.14)
@@ -127,8 +128,11 @@ def training():
     ]):
         for j, regime in enumerate(('frozen', 'scratch')):
             ax = axes[i, j]
-            for arm, name, color in [('portrait', 'Portrait only', GREY), ('combined', 'Portrait + eyes', BLUE)]:
-                history = data[f'{task}/{regime}/{arm}']
+            for arm, name, color in [('portrait', 'Portrait only', GREY), ('eyes', 'Eyes only', ORANGE),
+                                     ('combined', 'Portrait + eyes', BLUE)]:
+                history = data.get(f'{task}/{regime}/{arm}')
+                if not history:
+                    continue
                 values = [row['objective'] for row in history]
                 epochs = [row['epoch'] for row in history]
                 best = min(history, key=lambda row: row['objective'])
@@ -141,31 +145,35 @@ def training():
             if i == 0:
                 ax.set_title('Frozen DINOv3' if j == 0 else 'Standalone DeiT')
     handles, labels = axes[0, 0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc='lower center', ncol=2, bbox_to_anchor=(.53, .005), frameon=False)
+    fig.legend(handles, labels, loc='lower center', ncol=len(labels), bbox_to_anchor=(.53, .005), frameon=False)
     fig.subplots_adjust(left=.13, right=.99, top=.91, bottom=.17, hspace=.41, wspace=.13)
     save(fig, 'training')
 
 
 def external():
     s = read(DATA / 'becominglit.json')['summary']
-    fig, axes = plt.subplots(1, 3, figsize=(7.6, 2.8), sharey=True)
-    for ax, (regime, label) in zip(axes, [
-        ('training-full/frozen', 'Expanded frozen'), ('training-v1/frozen', 'First cohort frozen'),
-        ('training-v1/scratch', 'First cohort scratch'),
-    ], strict=True):
+    groups = [(regime, label) for regime, label in (
+        ('training-full/frozen', 'Expanded frozen'), ('training-full/scratch', 'Expanded standalone'),
+        ('training-v1/frozen', 'First cohort frozen'), ('training-v1/scratch', 'First cohort standalone'),
+    ) if regime in s]
+    fig, axes = plt.subplots(1, len(groups), figsize=(2.65 * len(groups), 2.8), sharey=True, squeeze=False)
+    for ax, (regime, label) in zip(axes[0], groups, strict=True):
         group = s[regime]
+        means = group['subject_weighted_mean_deg']
+        inputs = [(mode, label) for mode, label in (('portrait', 'Portrait'), ('eyes', 'Eyes only'),
+                                                     ('combined', 'Fusion')) if mode in means]
+        bins = range(len(inputs))
         for p in group['per_person'].values():
-            ax.plot([0, 1], [p['portrait_deg'], p['combined_deg']],
+            ax.plot(bins, [p[f'{mode}_deg'] for mode, _ in inputs],
                     color=BLUE if p['portrait_deg'] > p['combined_deg'] else ORANGE, alpha=.6,
                     marker='o', lw=1.1, markersize=3)
-        means = group['subject_weighted_mean_deg']
-        ax.plot([0, 1], [means['portrait'], means['combined']], marker='s',
+        ax.plot(bins, [means[mode] for mode, _ in inputs], marker='s',
                 color=INK, linewidth=2.4, markersize=4)
-        ax.set(title=label, ylim=(5, 65), xlim=(-.15, 1.15))
-        ax.set_xticks([0, 1], ['Portrait', '+ two eyes'])
+        ax.set(title=label, xlim=(-.15, len(inputs) - .85))
+        ax.set_xticks(bins, [label for _, label in inputs])
         ax.grid(axis='y')
-    axes[0].set_ylabel('Mean error (degrees)')
-    fig.text(.5, .042, 'Blue improves   •   Orange worsens   •   Dark line is the mean',
+    axes[0, 0].set_ylabel('Mean error (degrees)')
+    fig.text(.5, .042, 'Blue favors fusion   •   Orange favors portrait   •   Dark line is the mean',
              ha='center', fontsize=9, color=INK)
     fig.subplots_adjust(left=.095, right=.985, top=.83, bottom=.21, wspace=.16)
     save(fig, 'external')
@@ -253,18 +261,24 @@ def depth_pair():
 
 def model_hdr():
     samples = read(DATA / 'held-out-model-radiance.json.gz')
-    fig, axes = plt.subplots(1, 3, figsize=(8.0, 2.25))
-    for ax, (mode, label) in zip(axes, (('portrait', 'Portrait only'),
-                                      ('combined', 'Independent fusion'),
-                                      ('epipolar-combined', 'Epipolar fusion')), strict=True):
-        sample = samples[mode]
-        raw = np.asarray(sample['estimate']) * .18
-        alpha = np.asarray(sample['fov'])[..., None]
-        tone = np.clip((raw / (1 + raw)) ** (1 / 2.2), 0., 1.)
-        ax.imshow(tone * alpha + (1-alpha)*.94, interpolation='nearest')
-        ax.set(title=label)
-        ax.set_axis_off()
-    fig.subplots_adjust(left=.015, right=.987, top=.88, bottom=.045, wspace=.15)
+    inputs = (('portrait', 'Portrait only'), ('eyes', 'Eyes only'), ('combined', 'Portrait + eyes'))
+    regimes = (('frozen', 'Frozen DINOv3'), ('scratch', 'Standalone DeiT'))
+    fig, axes = plt.subplots(2, 3, figsize=(9.8, 4.3))
+    for i, (regime, title) in enumerate(regimes):
+        for j, (mode, label) in enumerate(inputs):
+            ax = axes[i, j]
+            sample = samples[f'{regime}/{mode}']
+            raw = np.asarray(sample['estimate']) * .18
+            alpha = np.asarray(sample['fov'])[..., None]
+            tone = np.clip((raw / (1 + raw)) ** (1 / 2.2), 0., 1.)
+            ax.imshow(tone * alpha + (1 - alpha) * .94, interpolation='nearest')
+            if i == 0:
+                ax.set(title=label)
+            if j == 0:
+                ax.text(-.07, .5, title, transform=ax.transAxes, ha='right', va='center',
+                        rotation=90, fontsize=10)
+            ax.set_axis_off()
+    fig.subplots_adjust(left=.08, right=.987, top=.91, bottom=.04, wspace=.12, hspace=.13)
     save(fig, 'held-out-model-hdr')
 
 

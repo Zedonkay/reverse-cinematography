@@ -1,0 +1,26 @@
+{
+  "film": "The Passion of Joan of Arc",
+  "role": "backup",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "limbus rejected",
+      "reason": "lowered lids hide the limbus"
+    },
+    "image-right": {
+      "status": "limbus rejected",
+      "reason": "lowered lids hide the limbus"
+    }
+  },
+  "face": {
+    "azimuth_deg": -51.3217833227068,
+    "elevation_deg": 23.430493503301832,
+    "half_peak_diameter_deg": 47.47005039031422,
+    "direction": [
+      -0.7162966165290929,
+      0.3976362744209316,
+      0.5734148153070474
+    ]
+  },
+  "fused": null
+}

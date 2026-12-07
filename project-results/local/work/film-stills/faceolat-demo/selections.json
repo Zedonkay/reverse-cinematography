@@ -1,0 +1,36 @@
+{
+  "in-the-mood-for-love--primary": {
+    "role": "New selection",
+    "path": "alternates/mood-janus-12.jpg",
+    "roi": [
+      [
+        362,
+        290
+      ],
+      [
+        888,
+        908
+      ]
+    ],
+    "credit": "https://www.janusfilms.com/films/1021",
+    "archive_frame": "198id_ITMFLfg_277_0003_198id_ITMFLfg_627.jpg",
+    "sha256": "3d589ec068f43032649d45073bca204bbc1a54f74c631b573ef25a77681dffc0"
+  },
+  "apocalypse-now--primary": {
+    "role": "New selection",
+    "path": "alternates/apocalypse-now-44.jpg",
+    "roi": [
+      [
+        710,
+        0
+      ],
+      [
+        1549,
+        816
+      ]
+    ],
+    "credit": "https://film-grab.com/2012/11/10/apocalypse-now/",
+    "archive_frame": "44 (91)",
+    "sha256": "018ee47c87bd7dfd1a27b3dd5592da794130d1501cabc6e6ade5acf23d63c8bb"
+  }
+}

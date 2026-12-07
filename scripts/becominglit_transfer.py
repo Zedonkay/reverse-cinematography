@@ -159,7 +159,7 @@ def qualify(root):
                'screened':screening,'included':included,'excluded_frames':rejected})
 
 
-def model_inputs(rgb, row, K, ccm):
+def model_inputs(rgb, row, K, ccm, *, camera_space=False):
     # The BecomingLit loader linearizes RGB before applying the released camera color matrix.
     lut = srgb_to_linear(np.linspace(0.,1.,256,dtype=np.float32))
     def linear(values):
@@ -174,10 +174,17 @@ def model_inputs(rgb, row, K, ccm):
         view = stereo.trace(raw+offset,K,center,np.asarray(eye['outward']))
         if len(view.indices)<MIN_RAYS:
             raise ValueError('Tracking warp left insufficient native rays')
-        values = linear(sample_pixels(rgb, raw[view.indices], offset))
-        coordinates = stereo.spherical_coordinates(view.directions*AXES)
-        project, _ = stereo.raster_weights(coordinates,(SIZE,SIZE),(np.pi,np.pi/2),wrap=True)
-        charts.append((project@values).reshape(SIZE,SIZE,3))
+        pixels = raw[view.indices]
+        values = linear(sample_pixels(rgb, pixels, offset))
+        if camera_space:
+            x, y = (pixels - pixels.min(axis=0)).T
+            lens = np.zeros((y.max() + 1, x.max() + 1, 3), np.float32)
+            lens[y, x] = values
+            charts.append(letterbox(lens))
+        else:
+            coordinates = stereo.spherical_coordinates(view.directions*AXES)
+            project, _ = stereo.raster_weights(coordinates,(SIZE,SIZE),(np.pi,np.pi/2),wrap=True)
+            charts.append((project@values).reshape(SIZE,SIZE,3))
         centers.append(center)
         native_counts.append(len(values))
     rgb = torch.from_numpy(np.stack(charts)).cuda()[:,None]
@@ -190,8 +197,10 @@ def checkpoints():
     for experiment in ('training-full','training-v1'):
         for regime,phase in (('frozen','base'),('scratch','scratch')):
             root = Path('work/faceolat')/experiment/'direct/runs'/regime
-            modes = {name:root/name/f'best-{phase}.pt' for name in ('portrait','combined')}
-            if all(path.is_file() and (path.parent/'test-report.json').is_file() for path in modes.values()):
+            candidates = {name: root/name/f'best-{phase}.pt' for name in lighting.STANDALONE_ARMS}
+            modes = {name: path for name, path in candidates.items()
+                     if path.is_file() and (path.parent/'test-report.json').is_file()}
+            if {'portrait', 'combined'} <= modes.keys():
                 yield f'{experiment}/{regime}', regime, modes
 
 
@@ -199,18 +208,27 @@ def summary(rows, pairs):
     output = {}
     for pair in pairs:
         people = defaultdict(list)
+        modes = tuple(rows[0]['models'][pair])
         for row in rows:
             estimates = row['models'][pair]
-            people[row['person']].append([estimates[m]['error_deg'] for m in ('portrait','combined')])
+            if estimates.keys() != set(modes):
+                raise ValueError(f'Inconsistent input arms across held-out exposures for {pair}')
+            people[row['person']].append([estimates[mode]['error_deg'] for mode in modes])
         per_subject={p:np.mean(v,axis=0) for p,v in people.items()}
         values=np.stack(list(per_subject.values()))
-        gains=values[:,0]-values[:,1]
+        gains = {mode: values[:, modes.index('portrait')] - values[:, i]
+                 for i, mode in enumerate(modes) if mode != 'portrait'}
         per_shot=np.concatenate([v for v in people.values()])
         output[pair]={'people':len(people),'exposures':len(rows),
-               'subject_weighted_mean_deg':dict(zip(('portrait','combined'),values.mean(0).tolist())),
-               'pooled_median_deg':dict(zip(('portrait','combined'),np.median(per_shot,axis=0).tolist())),
-               'mean_paired_gain_deg':float(gains.mean()),'people_improved':int((gains>0).sum()),
-               'per_person':{p:{'portrait_deg':float(v[0]),'combined_deg':float(v[1]),'exposures':len(people[p])}
+               'subject_weighted_mean_deg':dict(zip(modes, values.mean(0).tolist(), strict=True)),
+               'pooled_median_deg':dict(zip(modes, np.median(per_shot, axis=0).tolist(), strict=True)),
+               'mean_paired_gain_deg':float(gains['combined'].mean()),
+               'people_improved':int((gains['combined'] > 0).sum()),
+               'paired_against_portrait':{mode: {'mean_gain_deg': float(delta.mean()),
+                                                'people_improved': int((delta > 0).sum())}
+                                          for mode, delta in gains.items()},
+               'per_person':{p:{**{f'{mode}_deg': float(x) for mode, x in zip(modes, v, strict=True)},
+                                'exposures':len(people[p])}
                              for p,v in per_subject.items()}}
     return output
 
@@ -221,15 +239,20 @@ def plot_comparison(result, path):
     from matplotlib import pyplot as plt
 
     entries = result['per_person']
-    left = [p['portrait_deg'] for p in entries.values()]
-    right = [p['combined_deg'] for p in entries.values()]
+    styles = {'portrait': ('Portrait only', '#2d4f86', 'o'),
+              'eyes': ('Reconstructed eyes only', '#186c65', 's'),
+              'combined': ('Portrait + eyes', '#b94d36', 'D')}
+    series = {k: [p[f'{k}_deg'] for p in entries.values()]
+              for k in styles if k in result['subject_weighted_mean_deg']}
     people = list(entries)
     height = max(3.6, .57*len(people)+1.8)
     fig, ax = plt.subplots(figsize=(8.4,height))
     y = np.arange(len(people))
-    ax.hlines(y, left, right, colors='#a7b2bb', linewidth=2, zorder=1)
-    ax.scatter(left, y, color='#2d4f86', s=66, label='Portrait only', zorder=2)
-    ax.scatter(right, y, color='#b94d36', s=60, marker='D', label='Portrait + eyes', zorder=2)
+    ax.hlines(y, np.min(list(series.values()), axis=0), np.max(list(series.values()), axis=0),
+              colors='#a7b2bb', linewidth=2, zorder=1)
+    for mode, scores in series.items():
+        label, color, marker = styles[mode]
+        ax.scatter(scores, y, color=color, s=62, marker=marker, label=label, zorder=2)
     ax.set_yticks(y, [f'{p}  ({entries[p]["exposures"]} exposures)' for p in people])
     ax.invert_yaxis()
     ax.set_xlim(left=0)
@@ -237,7 +260,7 @@ def plot_comparison(result, path):
     ax.grid(axis='x', color='#dde3e8')
     ax.set_axisbelow(True)
     ax.spines[['top','right','left']].set_visible(False)
-    ax.legend(loc='lower center', bbox_to_anchor=(.5,1.015), ncol=2, frameon=False)
+    ax.legend(loc='lower center', bbox_to_anchor=(.5,1.015), ncol=len(series), frameon=False)
     fig.suptitle('FaceOLAT direction models on BecomingLit', y=.985, fontsize=16, weight='semibold')
     fig.subplots_adjust(left=.25,right=.95,top=.76,bottom=.16)
     fig.savefig(path, dpi=180, facecolor='white')
@@ -245,7 +268,8 @@ def plot_comparison(result, path):
 
 
 @torch.inference_mode()
-def evaluate(root):
+def evaluate(root, *, output=None):
+    output_dir = output or root
     manifest = read_json(root/'qualification.json')
     inputs, rows, excluded = [], [], []
     pairs=list(checkpoints())
@@ -295,14 +319,14 @@ def evaluate(root):
                 del model
     result=summary(rows,[x[0] for x in pairs])
     primary = 'training-full/frozen'
-    write_json(root/'paired-transfer.json',{
+    write_json(output_dir/'paired-transfer.json',{
         'primary':primary,'calibration':'Released camera and lamps; eye geometry from fully lit tracking images.',
         'qualification_sha256':file_hash(root/'qualification.json'),
         'checkpoints':{p:{m:{'path':str(f),'sha256':file_hash(f)} for m,f in modes.items()} for p,_,modes in pairs},
-        'sample_definition':'Same tracked, open-eye exposures for both arms. One independently recovered 336-pixel chart per eye.',
+        'sample_definition':'All input arms use the same tracked, open-eye exposures. One independently recovered 336-pixel chart per eye.',
         'excluded_after_tracking':excluded,'summary':result,'exposures':rows})
     if primary in result:
-        plot_comparison(result[primary], root/'paired-transfer.png')
+        plot_comparison(result[primary], output_dir/'paired-transfer.png')
     for key,value in result.items():
         print(key,value['subject_weighted_mean_deg'],value['people_improved'],'/',value['people'],'people improved',flush=True)
 
@@ -311,11 +335,15 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('phase',choices=('qualify','evaluate'))
     parser.add_argument('--root',type=Path,default=ROOT)
+    parser.add_argument('--output', type=Path, help='Write the evaluation without replacing the original transfer report.')
     args=parser.parse_args()
     cv2.setNumThreads(1)
     torch.set_num_threads(2)
     torch.set_float32_matmul_precision('high')
-    {'qualify':qualify,'evaluate':evaluate}[args.phase](args.root)
+    if args.phase == 'qualify':
+        qualify(args.root)
+    else:
+        evaluate(args.root, output=args.output)
 
 
 if __name__=='__main__':

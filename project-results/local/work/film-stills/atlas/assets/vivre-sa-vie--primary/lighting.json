@@ -1,0 +1,64 @@
+{
+  "film": "Vivre sa vie",
+  "role": "primary",
+  "prior_reading": "A diffuse frontal or high frontal light brings Nana\u2019s face out of the dark auditorium. Small bright eye points are sharper than the face gradient.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/vivre-sa-vie/primary.jpg",
+  "estimates": {
+    "SPLiT": [
+      -64.9,
+      20.1
+    ],
+    "Dense corneal projection": [
+      -42.8,
+      -18.1
+    ],
+    "Fixed dense fusion": [
+      -65.7,
+      20.0
+    ],
+    "LightMatch first-order centroid": [
+      32.4,
+      28.6
+    ],
+    "Gated sparse fusion": [
+      -64.9,
+      20.1
+    ],
+    "Learned HDR face-only": [
+      -65.6,
+      20.4
+    ],
+    "Learned HDR face-cornea": [
+      -64.2,
+      20.2
+    ],
+    "Learned HDR cornea-only": [
+      0.8,
+      0.7
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/vivre-sa-vie--primary/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/vivre-sa-vie--primary/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/vivre-sa-vie--primary/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/vivre-sa-vie--primary/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/vivre-sa-vie--primary/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/vivre-sa-vie--primary/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      545.0,
+      233.59191734809383
+    ],
+    "contrast": 0.4800294041633606,
+    "direction": [
+      -0.6591938774371296,
+      -0.32889578579356593,
+      0.6762329436197523
+    ],
+    "perturbed_valid_fraction": 1.0,
+    "status": "measured",
+    "spread_deg": 20.1981543085536
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

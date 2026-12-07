@@ -1,0 +1,188 @@
+{
+  "moonlight--primary": {
+    "native_samples": [
+      492,
+      534
+    ],
+    "matched_pixels": 12,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "moonlight--backup": {
+    "native_samples": [
+      1078,
+      1055
+    ],
+    "matched_pixels": 328,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "the-godfather--primary": {
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "the-godfather--backup": {
+    "native_samples": [
+      452,
+      481
+    ],
+    "matched_pixels": 2,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "get-out--primary": {
+    "native_samples": [
+      702,
+      699
+    ],
+    "matched_pixels": 52,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "get-out--backup": {
+    "native_samples": [
+      948,
+      863
+    ],
+    "matched_pixels": 103,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "the-passion-of-joan-of-arc--primary": {
+    "native_samples": [
+      956,
+      1034
+    ],
+    "matched_pixels": 258,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "the-passion-of-joan-of-arc--backup": {
+    "native_samples": [
+      561,
+      620
+    ],
+    "matched_pixels": 34,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "vivre-sa-vie--primary": {
+    "native_samples": [
+      788,
+      1017
+    ],
+    "matched_pixels": 143,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "vivre-sa-vie--backup": {
+    "native_samples": [
+      382,
+      398
+    ],
+    "matched_pixels": 18,
+    "matching_grid": 64,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "persona--primary": {
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "persona--backup": {
+    "native_samples": [
+      2176,
+      2123
+    ],
+    "matched_pixels": 440,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "come-and-see--primary": {
+    "native_samples": [
+      2299,
+      2494
+    ],
+    "matched_pixels": 369,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "come-and-see--backup": {
+    "native_samples": [
+      3002,
+      3079
+    ],
+    "matched_pixels": 423,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "a-clockwork-orange--primary": {
+    "native_samples": [
+      235,
+      254
+    ],
+    "matched_pixels": 11,
+    "matching_grid": 64,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "a-clockwork-orange--backup": {
+    "native_samples": [
+      1224,
+      1233
+    ],
+    "matched_pixels": 322,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "casablanca--primary": {
+    "native_samples": [
+      516,
+      409
+    ],
+    "matched_pixels": 33,
+    "matching_grid": 64,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "casablanca--backup": {
+    "native_samples": [
+      816,
+      915
+    ],
+    "matched_pixels": 199,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "battleship-potemkin--primary": {
+    "native_samples": [
+      448,
+      455
+    ],
+    "matched_pixels": 4,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "battleship-potemkin--backup": {
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "in-the-mood-for-love--primary": {
+    "native_samples": [
+      1296,
+      1228
+    ],
+    "matched_pixels": 315,
+    "matching_grid": 96,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "in-the-mood-for-love--backup": {
+    "reason": "Limbus fit disagrees with the iris location"
+  },
+  "apocalypse-now--primary": {
+    "native_samples": [
+      4076,
+      4110
+    ],
+    "matched_pixels": 4,
+    "matching_grid": 336,
+    "calibration": "Approximate focal length and camera-facing gaze"
+  },
+  "apocalypse-now--backup": {
+    "reason": "Limbus fit disagrees with the iris location"
+  }
+}

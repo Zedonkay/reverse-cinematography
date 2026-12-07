@@ -1,0 +1,2718 @@
+{
+  "depth_opacity_threshold": 0.5,
+  "stills": {
+    "a-clockwork-orange--backup": {
+      "title": "A Clockwork Orange",
+      "year": 1971,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2010/07/07/a-clockwork-orange/",
+      "native_samples": [
+        1224,
+        1233
+      ],
+      "status": "rendered",
+      "source_sha256": "c7914dbef3c351fe16352f4947a116d07b31b6dccaa35263344b50aecfd894f8",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        413,
+        422
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          290,
+          70,
+          340,
+          100
+        ],
+        "right": [
+          518,
+          100,
+          564,
+          132
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "a-clockwork-orange--backup/view-1-rgb.png",
+          "depth": "a-clockwork-orange--backup/view-1-depth.png",
+          "rgb_sha256": "1b7887fa98f409de5c75ed1706949af899519dc8d536a67aabbbcfd2bb5e7528",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 31.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "a-clockwork-orange--backup/view-2-rgb.png",
+          "depth": "a-clockwork-orange--backup/view-2-depth.png",
+          "rgb_sha256": "4b02129912b63d40edd2c47d156e24c05003972602d35aafdbf2fb635ed6bcec",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 34.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "a-clockwork-orange--backup/view-3-rgb.png",
+          "depth": "a-clockwork-orange--backup/view-3-depth.png",
+          "rgb_sha256": "2bb06be36c4a76edb9326cc14474b4c4c890b9daecb17e86a1adf4cca31694e8",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 35.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.048525027239680434
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.2649600996331155
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.029764812820654244
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.011474972760319564
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.2649600996331155
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.029764812820654244
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.10844751017541758,
+            -0.07147497276031956
+          ],
+          [
+            -0.10844751017541758,
+            0.0,
+            -0.9941021766079947,
+            -0.2649600996331155
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.029764812820654244
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "a-clockwork-orange--primary": {
+      "title": "A Clockwork Orange",
+      "year": 1971,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2010/07/07/a-clockwork-orange/",
+      "native_samples": [
+        235,
+        254
+      ],
+      "status": "unavailable",
+      "reason": "The left corneal mask is empty after the author's erosion."
+    },
+    "apocalypse-now--backup": {
+      "title": "Apocalypse Now",
+      "year": 1979,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2012/11/10/apocalypse-now/",
+      "native_samples": null,
+      "status": "unavailable",
+      "reason": "The archived gallery has no qualified binocular fit."
+    },
+    "apocalypse-now--primary": {
+      "title": "Apocalypse Now",
+      "year": 1979,
+      "role": "New selection",
+      "source_credit": "https://film-grab.com/2012/11/10/apocalypse-now/",
+      "native_samples": [
+        4076,
+        4110
+      ],
+      "status": "rendered",
+      "source_sha256": "018ee47c87bd7dfd1a27b3dd5592da794130d1501cabc6e6ade5acf23d63c8bb",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        2495,
+        2474
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          854,
+          194,
+          924,
+          268
+        ],
+        "right": [
+          1237,
+          214,
+          1314,
+          279
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": [
+        0.7525567889213562,
+        1.1246843338012695
+      ],
+      "views": [
+        {
+          "rgb": "apocalypse-now--primary/view-1-rgb.png",
+          "depth": "apocalypse-now--primary/view-1-depth.png",
+          "rgb_sha256": "385d8fc94c0369c338f2ff461d3fb78dca97e289cc79e52ab73bea845230892e",
+          "depth_sha256": "d293be6ca76c96b5d5c876ea61a6b0b8be3f124462243aac3ec9db39e6de984d",
+          "rgb_p99_8bit": 141.0,
+          "depth_visible_fraction": 0.08436197916666667
+        },
+        {
+          "rgb": "apocalypse-now--primary/view-2-rgb.png",
+          "depth": "apocalypse-now--primary/view-2-depth.png",
+          "rgb_sha256": "397f79217db09368c29bb027b4d53f98ffb19740398e4d27ba0ab16bc8c21247",
+          "depth_sha256": "92e9b7624868b7f72240b98c39242f60fa9b3fd1b4b410840a9c65b7852f6434",
+          "rgb_p99_8bit": 139.0,
+          "depth_visible_fraction": 0.08204427083333334
+        },
+        {
+          "rgb": "apocalypse-now--primary/view-3-rgb.png",
+          "depth": "apocalypse-now--primary/view-3-depth.png",
+          "rgb_sha256": "f8b8c299f5a5669cccbf49106028da3ef6ef78c5c59a11b948abcd810fdc6b03",
+          "depth_sha256": "45519a6c947f9b0446af30716b22dae649e923b7ba0aaf43c120948d06c5059e",
+          "rgb_p99_8bit": 137.0,
+          "depth_visible_fraction": 0.0792578125
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.043164681282389386
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4123302582593915
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.024815502930656992
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.01683531871761061
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.4123302582593915
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.024815502930656992
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.07683531871761061
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4123302582593915
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.024815502930656992
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "battleship-potemkin--backup": {
+      "title": "Battleship Potemkin",
+      "year": 1925,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2014/12/17/battleship-potemkin/",
+      "native_samples": null,
+      "status": "unavailable",
+      "reason": "The archived gallery has no qualified binocular fit."
+    },
+    "battleship-potemkin--primary": {
+      "title": "Battleship Potemkin",
+      "year": 1925,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2014/12/17/battleship-potemkin/",
+      "native_samples": [
+        448,
+        455
+      ],
+      "status": "rendered",
+      "source_sha256": "1ec9e0c16eca6dabc53559e5fb8443bfcb2f514dfc5ad53305acaf3bb1063635",
+      "training_steps": 800,
+      "rays_per_step": 63,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        22,
+        41
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          442,
+          297,
+          472,
+          318
+        ],
+        "right": [
+          584,
+          281,
+          611,
+          302
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "battleship-potemkin--primary/view-1-rgb.png",
+          "depth": "battleship-potemkin--primary/view-1-depth.png",
+          "rgb_sha256": "f3a0154bd447905bac5a28da8c372b4a0b2dea689bd699a0af1d51918ab06f3d",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 111.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "battleship-potemkin--primary/view-2-rgb.png",
+          "depth": "battleship-potemkin--primary/view-2-depth.png",
+          "rgb_sha256": "7930a551eca648cef0f3342ef898621bacae74bc1f1fcfdcf1cbb3db6785ea42",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 111.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "battleship-potemkin--primary/view-3-rgb.png",
+          "depth": "battleship-potemkin--primary/view-3-depth.png",
+          "rgb_sha256": "f6a4b025682960c4abb98de145026060c0f5667056cd3bf7eace7f4d96ce39fb",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 111.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.03445645481099269
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4731660378547594
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.019192858802169116
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.02554354518900731
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.4731660378547594
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.019192858802169116
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.08554354518900731
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4731660378547594
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.019192858802169116
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "casablanca--backup": {
+      "title": "Casablanca",
+      "year": 1942,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2015/05/29/casablanca/",
+      "native_samples": [
+        816,
+        915
+      ],
+      "status": "rendered",
+      "source_sha256": "43bc36184398665cd535a26a307c75a30819a81115e7bc8a6ca4cf5480c9e9f6",
+      "training_steps": 800,
+      "rays_per_step": 456,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        214,
+        242
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          328,
+          281,
+          362,
+          310
+        ],
+        "right": [
+          505,
+          262,
+          545,
+          291
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "casablanca--backup/view-1-rgb.png",
+          "depth": "casablanca--backup/view-1-depth.png",
+          "rgb_sha256": "dfbb75102d7f3f3dcf9b6f395bb8e6287c84e4e432e26ef85ab0440948e06c22",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "casablanca--backup/view-2-rgb.png",
+          "depth": "casablanca--backup/view-2-depth.png",
+          "rgb_sha256": "30504d36d8a8aea6b4bb4738f374dd22617c6ae4bf60bead8e7ecce3bc182475",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "casablanca--backup/view-3-rgb.png",
+          "depth": "casablanca--backup/view-3-depth.png",
+          "rgb_sha256": "8cc310d73a8ecbdeb0d1f9536c86e40c0df3d1f5dc70f71d80e29571589184ab",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.10844751017541758,
+            0.07709438483411796
+          ],
+          [
+            0.10844751017541758,
+            0.0,
+            -0.9941021766079947,
+            -0.4150875789066639
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.021820317998395733
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.017094384834117966
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.4150875789066639
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.021820317998395733
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.04290561516588203
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4150875789066639
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.021820317998395733
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "casablanca--primary": {
+      "title": "Casablanca",
+      "year": 1942,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2015/05/29/casablanca/",
+      "native_samples": [
+        516,
+        409
+      ],
+      "status": "rendered",
+      "source_sha256": "4febbb929de16e595055fc71fdf2feea95f6fc4f3538fecaee0cbee9291f14d7",
+      "training_steps": 800,
+      "rays_per_step": 69,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        51,
+        18
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          497,
+          327,
+          528,
+          349
+        ],
+        "right": [
+          634,
+          326,
+          664,
+          344
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "casablanca--primary/view-1-rgb.png",
+          "depth": "casablanca--primary/view-1-depth.png",
+          "rgb_sha256": "1a5e01b55338e63addec5fae440aeaddfdaf4123fd199e3e0998855eb27fe4ba",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 20.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "casablanca--primary/view-2-rgb.png",
+          "depth": "casablanca--primary/view-2-depth.png",
+          "rgb_sha256": "661cf70535ebf2fe805ee4f3f945fca1adb2e5427daf80509c4f92c5278fdcb5",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 22.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "casablanca--primary/view-3-rgb.png",
+          "depth": "casablanca--primary/view-3-depth.png",
+          "rgb_sha256": "3e257d3719e63a6ef3f89edd4a86b86280515d3d2ea548abddf0ea10231d8e1d",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 22.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.02742319047344966
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.5387079877663853
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.010269902094388689
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.032576809526550336
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.5387079877663853
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010269902094388689
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.10844751017541761,
+            -0.09257680952655034
+          ],
+          [
+            -0.10844751017541761,
+            0.0,
+            -0.9941021766079947,
+            -0.5387079877663853
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010269902094388689
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "come-and-see--backup": {
+      "title": "Come and See",
+      "year": 1985,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2021/07/07/come-and-see/",
+      "native_samples": [
+        3002,
+        3079
+      ],
+      "status": "rendered",
+      "source_sha256": "8c48d0d347efb8c510585120cb51dff18453448c2143571e0872bb9564079f29",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        1680,
+        1752
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          477,
+          400,
+          545,
+          452
+        ],
+        "right": [
+          789,
+          364,
+          854,
+          421
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "come-and-see--backup/view-1-rgb.png",
+          "depth": "come-and-see--backup/view-1-depth.png",
+          "rgb_sha256": "a055a6d1c3db0f4e951f549e17a6e9245386514bffb52b249146af11a164989c",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 8.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "come-and-see--backup/view-2-rgb.png",
+          "depth": "come-and-see--backup/view-2-depth.png",
+          "rgb_sha256": "42962e05533a0a7d33095f120671085519309fef0a181fe1a4433df4b4ff4d6b",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 8.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "come-and-see--backup/view-3-rgb.png",
+          "depth": "come-and-see--backup/view-3-depth.png",
+          "rgb_sha256": "f4490db15b023694e8687d7c0b1ab84026f9a2944857e0c39d168f8e5bf2823c",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 8.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.10844751017541758,
+            0.07194199711385524
+          ],
+          [
+            0.10844751017541758,
+            0.0,
+            -0.9941021766079947,
+            -0.35970569049325607
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.021380689814544118
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.011941997113855247
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.35970569049325607
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.021380689814544118
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.04805800288614475
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.35970569049325607
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.021380689814544118
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "come-and-see--primary": {
+      "title": "Come and See",
+      "year": 1985,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2021/07/07/come-and-see/",
+      "native_samples": [
+        2299,
+        2494
+      ],
+      "status": "rendered",
+      "source_sha256": "b236f372453ed4ada5fff93469e6133c2d0544a2616090aa22385b07332706ab",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        1125,
+        1310
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          292,
+          465,
+          353,
+          513
+        ],
+        "right": [
+          579,
+          436,
+          640,
+          487
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": [
+        1.4122835636138915,
+        1.768765276670456
+      ],
+      "views": [
+        {
+          "rgb": "come-and-see--primary/view-1-rgb.png",
+          "depth": "come-and-see--primary/view-1-depth.png",
+          "rgb_sha256": "63a3713117383684d4748059a29c9aebac092fadcf587592ea26d13e84e95e3a",
+          "depth_sha256": "5c4ed1cfb6b5815ce29c33d272286c2e5a7958b6075374bb97d8084438973c42",
+          "rgb_p99_8bit": 22.0,
+          "depth_visible_fraction": 0.021197916666666667
+        },
+        {
+          "rgb": "come-and-see--primary/view-2-rgb.png",
+          "depth": "come-and-see--primary/view-2-depth.png",
+          "rgb_sha256": "f84ea6ee732e14195134fbf66535b467818c25275186186a4d5940eb0b84d3dc",
+          "depth_sha256": "0f054cb25fb21866145dffc22444d7a0089ced1543dfa2ccd39245bc1e5b50ac",
+          "rgb_p99_8bit": 22.0,
+          "depth_visible_fraction": 0.0156640625
+        },
+        {
+          "rgb": "come-and-see--primary/view-3-rgb.png",
+          "depth": "come-and-see--primary/view-3-depth.png",
+          "rgb_sha256": "5d02d37276b3f24066a5589ed413c2290793317e685c9ec7bccb77bdb1cf6728",
+          "depth_sha256": "c86c50b447d03da43905a0d8eab620e15806bf0e62696aa63493c16d9aabd892",
+          "rgb_p99_8bit": 22.0,
+          "depth_visible_fraction": 0.012200520833333334
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.10844751017541758,
+            0.1091929792053638
+          ],
+          [
+            0.10844751017541758,
+            0.0,
+            -0.9941021766079947,
+            -0.39616848354156775
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.012275034397286468
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.049192979205363814
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.39616848354156775
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.012275034397286468
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.010807020794636184
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.39616848354156775
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.012275034397286468
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "get-out--backup": {
+      "title": "Get Out",
+      "year": 2017,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2019/05/08/get-out/",
+      "native_samples": [
+        948,
+        863
+      ],
+      "status": "rendered",
+      "source_sha256": "9b6608f7ddbb7de66a1a6825d6814c9f13fc80ef0e910262e9e6fa1f5c3c9e15",
+      "training_steps": 800,
+      "rays_per_step": 498,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        272,
+        226
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          499,
+          122,
+          534,
+          155
+        ],
+        "right": [
+          672,
+          110,
+          705,
+          142
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "get-out--backup/view-1-rgb.png",
+          "depth": "get-out--backup/view-1-depth.png",
+          "rgb_sha256": "f170e84f5e54e0e3034cc8a2ac31c0aa187f8560b3b7279c42232f604a50bc4e",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 24.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "get-out--backup/view-2-rgb.png",
+          "depth": "get-out--backup/view-2-depth.png",
+          "rgb_sha256": "4f6573a90f5f9a82f56c0679cf269cc8f23a3728ea1ed091b559d775a76e612d",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 27.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "get-out--backup/view-3-rgb.png",
+          "depth": "get-out--backup/view-3-depth.png",
+          "rgb_sha256": "a62f64e2e8a45c1702ba242fbcb0433975b726230126a79e289815bf4e3c331c",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 30.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.07158955533571876
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6121370325770793
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.0435109109266608
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.011589555335718758
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.6121370325770793
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.0435109109266608
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.04841044466428124
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6121370325770793
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.0435109109266608
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "get-out--primary": {
+      "title": "Get Out",
+      "year": 2017,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2019/05/08/get-out/",
+      "native_samples": [
+        702,
+        699
+      ],
+      "status": "rendered",
+      "source_sha256": "ef717a0b503eaf77c756ed41a4ff929b3dcd4b73e499568a49f9eb763bbc15af",
+      "training_steps": 800,
+      "rays_per_step": 314,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        151,
+        163
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          548,
+          179,
+          579,
+          208
+        ],
+        "right": [
+          707,
+          175,
+          739,
+          200
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "get-out--primary/view-1-rgb.png",
+          "depth": "get-out--primary/view-1-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "get-out--primary/view-2-rgb.png",
+          "depth": "get-out--primary/view-2-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "get-out--primary/view-3-rgb.png",
+          "depth": "get-out--primary/view-3-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.06028478666890745
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6577197491276288
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.026495314284942645
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.0002847866689074507
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.6577197491276288
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.026495314284942645
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.059715213331092545
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6577197491276288
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.026495314284942645
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "in-the-mood-for-love--backup": {
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2013/03/09/in-the-mood-for-love/",
+      "native_samples": null,
+      "status": "unavailable",
+      "reason": "The archived gallery has no qualified binocular fit."
+    },
+    "in-the-mood-for-love--primary": {
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "role": "New selection",
+      "source_credit": "https://www.janusfilms.com/films/1021",
+      "native_samples": [
+        1296,
+        1228
+      ],
+      "status": "rendered",
+      "source_sha256": "3d589ec068f43032649d45073bca204bbc1a54f74c631b573ef25a77681dffc0",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": null,
+      "eye_boxes_xyxy": {
+        "left": [
+          451,
+          495,
+          495,
+          532
+        ],
+        "right": [
+          684,
+          462,
+          733,
+          497
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "in-the-mood-for-love--primary/view-1-rgb.png",
+          "depth": "in-the-mood-for-love--primary/view-1-depth.png",
+          "rgb_sha256": "ba9cae0a9119eab37d61d31f7fd7b4f3e5eca9cbdf54bb1de981db629c3dc03b",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 5.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "in-the-mood-for-love--primary/view-2-rgb.png",
+          "depth": "in-the-mood-for-love--primary/view-2-depth.png",
+          "rgb_sha256": "5bdd6ecb2712a48ef8f2fc08ad6cf18527128c0a9617405c83081faba1bc466e",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 4.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "in-the-mood-for-love--primary/view-3-rgb.png",
+          "depth": "in-the-mood-for-love--primary/view-3-depth.png",
+          "rgb_sha256": "d36ac04aabc8d4c9f03c1bf2f3342b68c6d07a2b21277d5239b9eb70b4a1bbde",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 4.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.1331297146788372
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6260829168989734
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.010744334374280289
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.0731297146788372
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.6260829168989734
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010744334374280289
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            0.013129714678837195
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6260829168989734
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010744334374280289
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "moonlight--backup": {
+      "title": "Moonlight",
+      "year": 2016,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2019/03/15/moonlight/",
+      "native_samples": [
+        1078,
+        1055
+      ],
+      "status": "rendered",
+      "source_sha256": "40f03cb6524f178137b0b69e072f3a8c24d8eda6fa9fc51cdeff6e11b917bb16",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": null,
+      "eye_boxes_xyxy": {
+        "left": [
+          588,
+          140,
+          630,
+          174
+        ],
+        "right": [
+          802,
+          198,
+          844,
+          230
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "moonlight--backup/view-1-rgb.png",
+          "depth": "moonlight--backup/view-1-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "moonlight--backup/view-2-rgb.png",
+          "depth": "moonlight--backup/view-2-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "moonlight--backup/view-3-rgb.png",
+          "depth": "moonlight--backup/view-3-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.03993466588669041
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.506256832056224
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.023980920118310718
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.020065334113309588
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.506256832056224
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.023980920118310718
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.08006533411330959
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.506256832056224
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.023980920118310718
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "moonlight--primary": {
+      "title": "Moonlight",
+      "year": 2016,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2019/03/15/moonlight/",
+      "native_samples": [
+        492,
+        534
+      ],
+      "status": "rendered",
+      "source_sha256": "306bae565d1afefa639312c4617b81714bb6555a40d8907fbe2401db415d11a7",
+      "training_steps": 800,
+      "rays_per_step": 92,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        40,
+        52
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          717,
+          201,
+          747,
+          223
+        ],
+        "right": [
+          860,
+          250,
+          892,
+          271
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "moonlight--primary/view-1-rgb.png",
+          "depth": "moonlight--primary/view-1-depth.png",
+          "rgb_sha256": "ca68745384167d510623c7114b42e3349387e6edec3c37cb5a85dde17bf43024",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 26.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "moonlight--primary/view-2-rgb.png",
+          "depth": "moonlight--primary/view-2-depth.png",
+          "rgb_sha256": "d1e5873fa76130a06b534e6a7adb9701a7798415ea68a5573fb816a363cb28c8",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 27.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "moonlight--primary/view-3-rgb.png",
+          "depth": "moonlight--primary/view-3-depth.png",
+          "rgb_sha256": "a35827a420d52f3aed7db3d3e78de93359d9b691bce873368ea284406dbeb7c2",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 28.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.0022693926054224017
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6818936220695713
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.014756335526097637
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.057730607394577596
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.6818936220695713
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.014756335526097637
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.1177306073945776
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6818936220695713
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.014756335526097637
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "persona--backup": {
+      "title": "Persona",
+      "year": 1966,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2014/04/22/persona/",
+      "native_samples": [
+        2176,
+        2123
+      ],
+      "status": "rendered",
+      "source_sha256": "336deb2e0253fec05527265bf9023c6d9c4a005ab65a228889696db2887f82e6",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        1031,
+        985
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          172,
+          91,
+          234,
+          135
+        ],
+        "right": [
+          466,
+          87,
+          526,
+          132
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": [
+        0.7303725779056549,
+        1.302085095643997
+      ],
+      "views": [
+        {
+          "rgb": "persona--backup/view-1-rgb.png",
+          "depth": "persona--backup/view-1-depth.png",
+          "rgb_sha256": "4a9a9854e8af873dca0bb5b42b6e29db0b43350bf35c56fbaf3a82e7f91fb6c2",
+          "depth_sha256": "fb409e059e53b9641cf59ea41477564613a8aa05687dbbf7b2589b8a7696e2bf",
+          "rgb_p99_8bit": 89.0,
+          "depth_visible_fraction": 0.007278645833333333
+        },
+        {
+          "rgb": "persona--backup/view-2-rgb.png",
+          "depth": "persona--backup/view-2-depth.png",
+          "rgb_sha256": "8c3fd728983b27f449d4b5a04d27e39aa1ad83704c21ddf28af7a0569b21ca1b",
+          "depth_sha256": "53f82e141e3084d4249406c44feb6d003637503de7423eff7c4c49688a717c46",
+          "rgb_p99_8bit": 88.0,
+          "depth_visible_fraction": 0.005013020833333334
+        },
+        {
+          "rgb": "persona--backup/view-3-rgb.png",
+          "depth": "persona--backup/view-3-depth.png",
+          "rgb_sha256": "c47a0c66d1c2607118b194d3b3d7cdb97de9c7f3693bfcf5cc91e700ad9ca3c9",
+          "depth_sha256": "293345a099c33c9784e6d4e41cae405b3eceebb5ac77d2a455ff5283e03b9ffa",
+          "rgb_p99_8bit": 89.0,
+          "depth_visible_fraction": 0.002942708333333333
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.061664236342602034
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.19406016889087646
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.03017944258601331
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.0016642363426020365
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.19406016889087646
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.03017944258601331
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.05833576365739796
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.19406016889087646
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.03017944258601331
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "persona--primary": {
+      "title": "Persona",
+      "year": 1966,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2014/04/22/persona/",
+      "native_samples": null,
+      "status": "unavailable",
+      "reason": "The archived gallery has no qualified binocular fit."
+    },
+    "the-godfather--backup": {
+      "title": "The Godfather",
+      "year": 1972,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2010/07/27/the-godfather/",
+      "native_samples": [
+        452,
+        481
+      ],
+      "status": "rendered",
+      "source_sha256": "895d82eaa26a58a48c9111ea5d6e96bb94d35c50bd5037ecd99fa86473d59ee5",
+      "training_steps": 800,
+      "rays_per_step": 82,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        37,
+        45
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          520,
+          189,
+          547,
+          210
+        ],
+        "right": [
+          636,
+          171,
+          665,
+          192
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": [
+        1.8937304496765137,
+        2.035883092880249
+      ],
+      "views": [
+        {
+          "rgb": "the-godfather--backup/view-1-rgb.png",
+          "depth": "the-godfather--backup/view-1-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "1144b8e8615f8b4701c8070abe4d1875f7bfd187b7b82a703043ce42d13564ba",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 3.90625e-05
+        },
+        {
+          "rgb": "the-godfather--backup/view-2-rgb.png",
+          "depth": "the-godfather--backup/view-2-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "cd73aad1151101c43980b79122240399139ddbf5b54c4e831bdd3f726913a4e6",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 2.604166666666667e-05
+        },
+        {
+          "rgb": "the-godfather--backup/view-3-rgb.png",
+          "depth": "the-godfather--backup/view-3-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "d1dafe77db7c1c3adecffce4d64261fe7a0f96b6af2a119f172be9ee287e30af",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0003125
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.024955724417851217
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.5779642703524821
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.038456003107324596
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.03504427558214878
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.5779642703524821
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.038456003107324596
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.10844751017541761,
+            -0.09504427558214879
+          ],
+          [
+            -0.10844751017541761,
+            0.0,
+            -0.9941021766079947,
+            -0.5779642703524821
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.038456003107324596
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "the-godfather--primary": {
+      "title": "The Godfather",
+      "year": 1972,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2010/07/27/the-godfather/",
+      "native_samples": null,
+      "status": "unavailable",
+      "reason": "The archived gallery has no qualified binocular fit."
+    },
+    "the-passion-of-joan-of-arc--backup": {
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2015/07/14/the-passion-of-joan-of-arc/",
+      "native_samples": [
+        561,
+        620
+      ],
+      "status": "rendered",
+      "source_sha256": "356580df055079b19ad16ef42a0c3f83b1905312536c863932488a0c4417951b",
+      "training_steps": 800,
+      "rays_per_step": 192,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        98,
+        94
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          330,
+          277,
+          359,
+          299
+        ],
+        "right": [
+          489,
+          271,
+          525,
+          293
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "the-passion-of-joan-of-arc--backup/view-1-rgb.png",
+          "depth": "the-passion-of-joan-of-arc--backup/view-1-depth.png",
+          "rgb_sha256": "7ae9e90a6a69c208f06347171cf196ee1c08a09da36e5878adf796a8aed6fdf9",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 66.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "the-passion-of-joan-of-arc--backup/view-2-rgb.png",
+          "depth": "the-passion-of-joan-of-arc--backup/view-2-depth.png",
+          "rgb_sha256": "f9ce3305fe8220d4f57c6580aeeddb624305bc837f05611da588b350a19d1f5a",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 68.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "the-passion-of-joan-of-arc--backup/view-3-rgb.png",
+          "depth": "the-passion-of-joan-of-arc--backup/view-3-depth.png",
+          "rgb_sha256": "5d86a6dd333b76779a46652d0bca99db47f4300cbd5ea7fd2fa4e0bc07502433",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 70.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.07817597994477757
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.45655926595240115
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.02439245772577707
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.018175979944777567
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.45655926595240115
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.02439245772577707
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.04182402005522243
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.45655926595240115
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.02439245772577707
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "the-passion-of-joan-of-arc--primary": {
+      "title": "The Passion of Joan of Arc",
+      "year": 1928,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2015/07/14/the-passion-of-joan-of-arc/",
+      "native_samples": [
+        956,
+        1034
+      ],
+      "status": "rendered",
+      "source_sha256": "c22fa290d4624cada3c9ba10e93ac745b0b7f5337a3f3bb6831cb4a4202ed860",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        274,
+        331
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          306,
+          179,
+          342,
+          213
+        ],
+        "right": [
+          489,
+          129,
+          524,
+          165
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "the-passion-of-joan-of-arc--primary/view-1-rgb.png",
+          "depth": "the-passion-of-joan-of-arc--primary/view-1-depth.png",
+          "rgb_sha256": "b6953f1cb70edb78a05452adbae30bb0aaf389b45145675b6633e9b6ae349406",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 175.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "the-passion-of-joan-of-arc--primary/view-2-rgb.png",
+          "depth": "the-passion-of-joan-of-arc--primary/view-2-depth.png",
+          "rgb_sha256": "cd9413d654cf8ac0d6d486b6da7b2c055cf13ea859716e05ab6d161d6f2d9e32",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 176.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "the-passion-of-joan-of-arc--primary/view-3-rgb.png",
+          "depth": "the-passion-of-joan-of-arc--primary/view-3-depth.png",
+          "rgb_sha256": "1d4aaceb19d8076fa3a14655e7ae5269f7e0e893833f3d927df43e2dc749da0d",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 177.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.07982391716050947
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4188085084240114
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.054869597712729104
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.01982391716050948
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.4188085084240114
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.054869597712729104
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.04017608283949052
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4188085084240114
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.054869597712729104
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "vivre-sa-vie--backup": {
+      "title": "Vivre sa vie",
+      "year": 1962,
+      "role": "backup",
+      "source_credit": "https://film-grab.com/2013/11/09/vivre-sa-vie/",
+      "native_samples": [
+        382,
+        398
+      ],
+      "status": "rendered",
+      "source_sha256": "1ea44030ab3536bca82bf9622533ffed70660ac5b66a4b60d00b9df07f493239",
+      "training_steps": 800,
+      "rays_per_step": 41,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        19,
+        22
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          325,
+          256,
+          352,
+          274
+        ],
+        "right": [
+          448,
+          253,
+          472,
+          273
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "vivre-sa-vie--backup/view-1-rgb.png",
+          "depth": "vivre-sa-vie--backup/view-1-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "vivre-sa-vie--backup/view-2-rgb.png",
+          "depth": "vivre-sa-vie--backup/view-2-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "vivre-sa-vie--backup/view-3-rgb.png",
+          "depth": "vivre-sa-vie--backup/view-3-depth.png",
+          "rgb_sha256": "f8919e417f3af6aa277c1c6f802130118bd9ca3f43a3fbe95f0378872be6df12",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 0.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.05049873358253001
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4857457562562707
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.010615392082597576
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.009501266417469989
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.4857457562562707
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010615392082597576
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.10844751017541758,
+            -0.06950126641746998
+          ],
+          [
+            -0.10844751017541758,
+            0.0,
+            -0.9941021766079947,
+            -0.4857457562562707
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010615392082597576
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    },
+    "vivre-sa-vie--primary": {
+      "title": "Vivre sa vie",
+      "year": 1962,
+      "role": "primary",
+      "source_credit": "https://film-grab.com/2013/11/09/vivre-sa-vie/",
+      "native_samples": [
+        788,
+        1017
+      ],
+      "status": "rendered",
+      "source_sha256": "e702611b7815c2a60173e4a28cc5c134be6db41bb75c1d070511a88aa8604177",
+      "training_steps": 800,
+      "rays_per_step": 477,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        188,
+        289
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          355,
+          240,
+          389,
+          269
+        ],
+        "right": [
+          535,
+          216,
+          572,
+          250
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": [
+        0.7309573233127594,
+        1.0384020209312437
+      ],
+      "views": [
+        {
+          "rgb": "vivre-sa-vie--primary/view-1-rgb.png",
+          "depth": "vivre-sa-vie--primary/view-1-depth.png",
+          "rgb_sha256": "42aec567cb71cb1f8edc489f8295ea4a0ba5113e452a355169849e833cd9ab19",
+          "depth_sha256": "86dd7bdbbfe3dccffe2f023a203f54e5656d691055741fc43bf45f09346b3ce7",
+          "rgb_p99_8bit": 123.0,
+          "depth_visible_fraction": 0.0365234375
+        },
+        {
+          "rgb": "vivre-sa-vie--primary/view-2-rgb.png",
+          "depth": "vivre-sa-vie--primary/view-2-depth.png",
+          "rgb_sha256": "8d82291420c119ee5968a14e8a9d1ca476d95c9d47ee118fe322e11d0048996c",
+          "depth_sha256": "29231432c5a528d0c69cf503284591cb21bc0ea73e2a1f0ab84e8bb1846f49d8",
+          "rgb_p99_8bit": 122.0,
+          "depth_visible_fraction": 0.0326171875
+        },
+        {
+          "rgb": "vivre-sa-vie--primary/view-3-rgb.png",
+          "depth": "vivre-sa-vie--primary/view-3-depth.png",
+          "rgb_sha256": "60005af071dc08868702364dc09b8c0acb0ff8f0782d16c7a2f988d0a7fd1277",
+          "depth_sha256": "0fd1cbf4ed6d0a31ac5ed93c2d736f2f91715bc51dfe74c7ad40422d4492a111",
+          "rgb_p99_8bit": 120.0,
+          "depth_visible_fraction": 0.030846354166666666
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.03600714371883945
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.35066486700048627
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.013271201085830919
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.023992856281160546
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.35066486700048627
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.013271201085830919
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.08399285628116054
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.35066486700048627
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.013271201085830919
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845
+    }
+  },
+  "diagnostics": {
+    "no-texture-check": {
+      "title": "In the Mood for Love",
+      "year": 2000,
+      "role": "New selection",
+      "source_credit": "https://www.janusfilms.com/films/1021",
+      "native_samples": [
+        1296,
+        1228
+      ],
+      "status": "rendered",
+      "source_sha256": "3d589ec068f43032649d45073bca204bbc1a54f74c631b573ef25a77681dffc0",
+      "training_steps": 800,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        463,
+        402
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          451,
+          495,
+          495,
+          532
+        ],
+        "right": [
+          684,
+          462,
+          733,
+          497
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": false,
+      "radial_weight": 0.0,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": null,
+      "views": [
+        {
+          "rgb": "diagnostics/no-texture-check/in-the-mood-for-love--primary/view-1-rgb.png",
+          "depth": "diagnostics/no-texture-check/in-the-mood-for-love--primary/view-1-depth.png",
+          "rgb_sha256": "3f7a774218627eec8d74f25f230248aab99fa0884cadfc65c30bf11c815c361a",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 31.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "diagnostics/no-texture-check/in-the-mood-for-love--primary/view-2-rgb.png",
+          "depth": "diagnostics/no-texture-check/in-the-mood-for-love--primary/view-2-depth.png",
+          "rgb_sha256": "bcaeb97651e866cae7f6100ea491078e8076b05a7aa5496734a606b0e2136ce2",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 30.0,
+          "depth_visible_fraction": 0.0
+        },
+        {
+          "rgb": "diagnostics/no-texture-check/in-the-mood-for-love--primary/view-3-rgb.png",
+          "depth": "diagnostics/no-texture-check/in-the-mood-for-love--primary/view-3-depth.png",
+          "rgb_sha256": "0c2209e138e62a7b3b76df0940fc2ee4653c39a8a46457fc8ae00c25684841de",
+          "depth_sha256": "fb1a2719af302ce5de5608cd6e3420d6268c2171cbf297753c4fd59817eeb9b5",
+          "rgb_p99_8bit": 30.0,
+          "depth_visible_fraction": 0.0
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.1331297146788372
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6260829168989734
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.010744334374280289
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            0.0731297146788372
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.6260829168989734
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010744334374280289
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            0.013129714678837195
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.6260829168989734
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.010744334374280289
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845,
+      "still_key": "in-the-mood-for-love--primary"
+    },
+    "longer-fit-check": {
+      "title": "Apocalypse Now",
+      "year": 1979,
+      "role": "New selection",
+      "source_credit": "https://film-grab.com/2012/11/10/apocalypse-now/",
+      "native_samples": [
+        4076,
+        4110
+      ],
+      "status": "rendered",
+      "source_sha256": "018ee47c87bd7dfd1a27b3dd5592da794130d1501cabc6e6ade5acf23d63c8bb",
+      "training_steps": 6000,
+      "rays_per_step": 512,
+      "requested_rays_per_step": 512,
+      "post_erosion_samples": [
+        2495,
+        2474
+      ],
+      "eye_boxes_xyxy": {
+        "left": [
+          854,
+          194,
+          924,
+          268
+        ],
+        "right": [
+          1237,
+          214,
+          1314,
+          279
+        ]
+      },
+      "pose_mode": "depth",
+      "iris_texture": true,
+      "radial_weight": 0.1,
+      "packages": {
+        "torch": "2.2.1",
+        "nerfstudio": "1.0.2",
+        "tinycudann": "1.7"
+      },
+      "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+      "depth_display_interval": [
+        0.7863644957542419,
+        1.0117753624916077
+      ],
+      "views": [
+        {
+          "rgb": "diagnostics/longer-fit-check/apocalypse-now--primary/view-1-rgb.png",
+          "depth": "diagnostics/longer-fit-check/apocalypse-now--primary/view-1-depth.png",
+          "rgb_sha256": "7347e6068accc9092263fd4e82c1d6112fd52e819ccf9cde8d1861faabd72751",
+          "depth_sha256": "db480618e09073e0254ff3f257a72e985da4942f52e659a8b429a440c64cef47",
+          "rgb_p99_8bit": 158.0,
+          "depth_visible_fraction": 0.0343359375
+        },
+        {
+          "rgb": "diagnostics/longer-fit-check/apocalypse-now--primary/view-2-rgb.png",
+          "depth": "diagnostics/longer-fit-check/apocalypse-now--primary/view-2-depth.png",
+          "rgb_sha256": "6a226b9406a7fc6379e0c6ea5388fa747ec186d8ae0892d75e0073d19fb014e0",
+          "depth_sha256": "6b6b0c96c8d7ce84a857229e8c3276fb6bc88b3b667cff5a0f7817bd4dbd9afa",
+          "rgb_p99_8bit": 155.0,
+          "depth_visible_fraction": 0.03358072916666666
+        },
+        {
+          "rgb": "diagnostics/longer-fit-check/apocalypse-now--primary/view-3-rgb.png",
+          "depth": "diagnostics/longer-fit-check/apocalypse-now--primary/view-3-depth.png",
+          "rgb_sha256": "01eca5373bc70d7ec3145f6e302cd35fefbe251fe78edbcdabef9ecbba11060c",
+          "depth_sha256": "17e7f0c56644cafbb384073c36b8bdfb4d598bc20e338b248e9b6f5e46864242",
+          "rgb_p99_8bit": 152.0,
+          "depth_visible_fraction": 0.03295572916666667
+        }
+      ],
+      "camera_to_worlds": [
+        [
+          [
+            0.9941021766079947,
+            0.0,
+            0.1084475101754176,
+            0.043164681282389386
+          ],
+          [
+            0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4123302582593915
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0,
+            0.024815502930656992
+          ]
+        ],
+        [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.01683531871761061
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -0.4123302582593915
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.024815502930656992
+          ]
+        ],
+        [
+          [
+            0.9941021766079947,
+            -0.0,
+            -0.1084475101754176,
+            -0.07683531871761061
+          ],
+          [
+            -0.1084475101754176,
+            0.0,
+            -0.9941021766079947,
+            -0.4123302582593915
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            0.024815502930656992
+          ]
+        ]
+      ],
+      "focal_px": 251.14969233879845,
+      "still_key": "apocalypse-now--primary"
+    }
+  }
+}

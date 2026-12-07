@@ -1,0 +1,29 @@
+<section id="metrics" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Experimental design · metrics</p>
+<h2>Five numbers, in plain words</h2>
+</div>
+<div class="rows">
+<div class="row first in" style="--i:0">
+<h3>Angular error (°)</h3>
+<p class="txt">Angle between the predicted and the true light direction. Lower is better.</p>
+</div>
+<div class="row in" style="--i:1">
+<h3>Paired gain (°)</h3>
+<p class="txt">Error without eyes minus error with eyes, per person, then averaged. <b>Positive = eyes helped.</b> 95% interval from resampling people.</p>
+</div>
+<div class="row in" style="--i:2">
+<h3>HDR map error</h3>
+<p class="txt">How far the predicted light map is from the reference, direction by direction, in log RGB.</p>
+</div>
+<div class="row in" style="--i:3">
+<h3>Relighting probe error</h3>
+<p class="txt">Render 80 test spheres (dull and shiny) under predicted and true light; compare the renders.</p>
+</div>
+<div class="row in" style="--i:4">
+<h3>Correspondence residual</h3>
+<p class="txt">Distance, in native eye pixels, between where a matching glint is and where the search puts it.</p>
+</div>
+</div>
+<aside>[11:10–12:10 · 1 min] Define each metric before it appears. Angular error: the angle between predicted and true direction. Paired gain: per exposure, portrait-only error minus portrait-plus-eyes error; take each person’s median (direct task) or mean (matched tasks), then average over people. Positive means the eyes helped. The 95% interval comes from bootstrap resampling of test people (6,000 draws for the direct task, 2,000 for matched). Say clearly: this is not the same as the difference between two pooled medians, which is why 13.34 − 9.48 is not 4.76 on the next section’s slide. HDR map error: mean absolute error of log RGB over the supported directions (log(1 + 8L)). Relighting probe error: 40 diffuse and 40 glossy probe renders. Correspondence residual: pixel distance to the true match in the measured POLAR stereo test. Source: report §2.2–2.3 (estimators and bootstrap). Transition: “Now the results.”</aside>
+</section>

@@ -1,7 +1,9 @@
+\newcommand{\CameraMedians}{%
 \begin{table}[H]
 \centering
 \caption{Expanded FaceOLAT pooled per-camera median angular errors, in degrees. Inputs and test rows are paired within task. A dash indicates unscored or unavailable.}
 \label{tab:camera}
+\footnotesize
 \begin{tabular}{llrrrrrrrr}
 \toprule
 Regime & Imaging input & \shortstack{Direct\\Cam06} & \shortstack{Direct\\Cam08} & \shortstack{Direct\\Cam38} & \shortstack{Direct\\Cam39} & \shortstack{Mixed\\Cam06} & \shortstack{Mixed\\Cam08} & \shortstack{Mixed\\Cam38} & \shortstack{Mixed\\Cam39} \\
@@ -16,10 +18,14 @@ Frozen & Portrait + epipolar & 14.45 & 21.28 & 13.81 & 20.40 & 16.10 & 34.75 & 2
 Frozen & Correspondence eyes & 32.05 & 63.08 & 35.61 & 38.97 & 46.46 & 65.00 & 53.02 & 52.57 \\
 Frozen & Portrait + correspondence & 15.58 & 22.13 & 14.50 & 20.63 & 15.84 & 36.44 & 21.89 & 23.64 \\
 Standalone & Portrait & 14.19 & 18.02 & 14.79 & 16.24 & 17.40 & 25.21 & 24.05 & 22.21 \\
+Standalone & Independent eyes & 24.24 & 70.76 & 32.94 & 37.80 & 44.57 & 75.45 & 51.70 & 53.31 \\
 Standalone & Portrait + independent & 15.06 & 18.84 & 16.12 & 17.00 & 19.92 & 28.48 & 25.05 & 23.33 \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table}%
+}
+
+\newcommand{\PairedCameraGains}{%
 \begin{table}[H]
 \centering
 \caption{Independent fusion versus portrait on the expanded task. Entries are subject-weighted gains in degrees and 95\% identity-bootstrap intervals. The visibility strata use a native reflected direction within 12\degmark{} of the known lamp.}
@@ -43,8 +49,10 @@ One eye within threshold & $+5.26 [2.54, 8.82]$ & $+1.81 [-1.50, 5.30]$ & $+1.44
 Both eyes within threshold & $+4.45 [2.85, 6.58]$ & $+3.91 [1.53, 6.40]$ & $+1.73 [0.26, 3.47]$ & $-2.23 [-4.35, -0.06]$ \\
 \bottomrule
 \end{tabular}
-\end{table}
-\clearpage
+\end{table}%
+}
+
+\newcommand{\MatchedLightingEffects}{%
 \begin{table}[H]
 \centering
 \caption{Subject-weighted gains versus each regime's portrait baseline [95\% intervals]. Angle columns are in degrees. A positive value favors the alternative.}
@@ -65,7 +73,10 @@ Frozen & Portrait + correspondence & $-2.78 [-4.50, -1.05]$ & $-0.006 [-0.018, 0
 Standalone & Portrait + independent & $+3.03 [1.30, 4.79]$ & $-0.036 [-0.057, -0.017]$ & $+0.009 [-0.020, 0.034]$ & $+4.33 [2.82, 5.68]$ \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table}%
+}
+
+\newcommand{\WeakFillResults}{%
 \begin{table}[H]
 \centering
 \caption{Strict unknown key and fill recovery at the matched descriptive 10\% false-alarm rate. Both sources must be recovered within 15\degmark{}.}
@@ -79,10 +90,13 @@ Fold & Portrait & Portrait + raw & Portrait + rays & Rays only \\
 3 & 3.5\% & 1.8\% & 8.9\% & 27.5\% \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table}%
+}
+
+\newcommand{\PortraitResidualResults}{%
 \begin{table}[H]
 \centering
-\caption{Matched SPLiT residual ablation. Pooled estimates use 99 qualified portraits for direction and map loss, and 78 for weighted recall. Direction is in degrees.}
+\caption{Matched SPLiT residual ablation (99 qualified portraits, 78 for recall). Direction error is in degrees.}
 \label{tab:split}
 \small
 \begin{tabular}{lrrr}
@@ -95,7 +109,10 @@ Shuffled eye RGB & 25.449 & 0.3195 & 29.0\% \\
 Aligned eye RGB & 25.531 & 0.3175 & 28.7\% \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table}%
+}
+
+\newcommand{\GeometryDevelopmentResults}{%
 \begin{table}[H]
 \centering
 \caption{Development results on 4,096 scenes at archived epoch 36 of the 48-pixel procedural comparison.}
@@ -112,4 +129,5 @@ Epipolar RGB & 0.737 & 0.387 & 15.55 & 81.7\% & 0.582 \\
 All and noncentral cost & 0.749 & 0.387 & 15.73 & 82.2\% & 0.638 \\
 \bottomrule
 \end{tabular}
-\end{table}
+\end{table}%
+}

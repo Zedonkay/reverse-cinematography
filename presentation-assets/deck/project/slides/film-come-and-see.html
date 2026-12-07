@@ -1,0 +1,34 @@
+<section id="film-come-and-see" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Appendix · film example</p>
+<h2><i>Come and See</i>: two eyes, one light estimate</h2>
+</div>
+<div class="film">
+<div class="film-col">
+<p class="film-h"><span class="num-s">1</span>Film still</p>
+<img class="film-img" style="width:600px; height:438px;" src="/_blob/6151e29b3be3ca5fd2381f75aad3067d" alt="Come and See (1985) film still with the viewer's-left eye boxed in blue and the viewer's-right eye boxed in orange.">
+<div class="eyes">
+<img class="film-img" style="width:150px; height:150px;" src="/_blob/7cb96d8a9b434dfef4b013da76f057df" alt="Close-up of the viewer's-left eye.">
+<img class="film-img" style="width:150px; height:150px;" src="/_blob/8c0ba80692c5348a0e2bc9914f0b4c83" alt="Close-up of the viewer's-right eye.">
+<p class="small eye-note">The two corneas are the mirrors.</p>
+</div>
+</div>
+<svg class="film-arrow fragment" data-fragment-index="1" aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M4 20 H28" stroke="#8A8F96" stroke-width="5" stroke-linecap="round"/><polygon points="38,20 24,9 24,31" fill="#8A8F96"/></svg>
+<div class="film-col fragment" data-fragment-index="1">
+<p class="film-h"><span class="num-s">2</span>What each eye sees</p>
+<p class="small pano-l"><b class="cb">Left eye</b> · 2,299 samples</p>
+<img class="film-img" style="width:400px; height:200px;" src="/_blob/50f28fa6d83dfad3fba4efd9cc065af3" alt="Recovered spherical view from the viewer's-left eye, 2,299 traced samples; dark means no samples.">
+<p class="small pano-l"><b class="co">Right eye</b> · 2,494 samples</p>
+<img class="film-img" style="width:400px; height:200px;" src="/_blob/0821c3b7896dd7dc4480e5cd94bce0ba" alt="Recovered spherical view from the viewer's-right eye, 2,494 traced samples; dark means no samples.">
+<p class="small">Brightened for display; dark = no samples</p>
+</div>
+<svg class="film-arrow fragment" data-fragment-index="2" aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M4 20 H28" stroke="#8A8F96" stroke-width="5" stroke-linecap="round"/><polygon points="38,20 24,9 24,31" fill="#8A8F96"/></svg>
+<div class="film-col fragment" data-fragment-index="2">
+<p class="film-h"><span class="num-s">3</span>Predicted light</p>
+<img style="width:488px; height:316px; display:block;" src="/_blob/9c6e3131a47c42274fe297509f808194" alt="Direction overlay: 55 checkpoint predictions in camera azimuth and elevation on the frozen independent-fusion relative HDR backdrop at EV 0. Marker color is the model input (orange portrait, white recovered eyes, blue portrait plus recovered eyes); marker shape is the prediction target (circle dominant direction 22, square lighting centroid 22, triangle brightest direction 11).">
+<div class="legend"><p class="small"><b>Color</b> = model input · <b>shape</b> = prediction target</p><p class="small">55 checkpoints: 25 portrait + eyes, 20 eyes only, 10 portrait only</p></div>
+</div>
+</div>
+<p class="source">Still: <i>Come and See</i> (1985), source credit FilmGrab (film-grab.com/2021/07/07/come-and-see). Outputs: demos/hdr/come-and-see--primary, demos/predictions.json. Qualitative, not scored.</p>
+<aside>[Appendix · before Questions] Optional: show if time allows, or skip ahead to Questions. Two clicks. Column 1 is the original still with the two eyes boxed (blue = the eye on the viewer's left, orange = viewer's right) and enlarged below. Column 2 is what the corneal imaging step recovers: every eye pixel is traced off the fitted cornea and drawn on a full sphere, centre = toward the camera, left/right = image left/right; it is brightened for display and dark areas had no samples (say this aloud where it is not printed on the slide). Column 3 is the direction overlay: the backdrop is the frozen portrait-plus-independent-eyes model's relative HDR map at exposure 0, and each marker is one trained checkpoint's predicted direction in camera coordinates. Marker colour is the model input (orange portrait only, white recovered eyes only, blue portrait plus recovered eyes); marker shape is the prediction target (circle = dominant direction, 22; square = lighting centroid, 22; triangle = brightest direction from matched HDR labels restricted to the corneal field of view, 11). Some markers overlap. The arms are separately fitted on the same split and architecture within each training regime: in the frozen DINOv3 regime, 5 portrait-only, 20 eyes-only and 20 portrait-plus-eyes checkpoints; in the standalone DeiT-Ti regime, 5 portrait-only and 5 portrait-plus-eyes (no eyes-only arm). Totals: 25 with eyes, 20 eyes only, 10 portrait only. Native samples 2,299 / 2,494 (index.csv). Say aloud: film has no measured lights, unknown lens and colour grading, so this is behaviour, not accuracy; nothing here is scored. Source: asset bundle come-and-see--primary; demos/hdr/come-and-see--primary/frozen/combined/ev+0.png; demos/predictions.json. Credit: https://film-grab.com/2021/07/07/come-and-see/ Overlay: presentation handoff stills/come-and-see--primary/direction-overlay.png.</aside>
+</section>

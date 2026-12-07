@@ -1,0 +1,28 @@
+{
+  "film": "Vivre sa vie",
+  "role": "backup",
+  "selected_eye": null,
+  "eyes": {
+    "image-left": {
+      "status": "geometry rejected",
+      "reason": "limbus tilt exceeds the frontal cohort limit",
+      "label": "3box"
+    },
+    "image-right": {
+      "status": "geometry rejected",
+      "reason": "ambiguous gaze sign; supply a label-blind gaze_xy annotation",
+      "label": "3box"
+    }
+  },
+  "face": {
+    "azimuth_deg": -69.14891693255532,
+    "elevation_deg": 14.84165604899061,
+    "half_peak_diameter_deg": 26.133267835408812,
+    "direction": [
+      -0.9033310769901867,
+      0.25614860500576786,
+      0.3440651936731594
+    ]
+  },
+  "fused": null
+}

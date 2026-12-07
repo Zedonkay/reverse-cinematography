@@ -1,0 +1,1669 @@
+{
+  "ray_probe_settings": [
+    {
+      "setting": "legacy-rays/scores/polar-ray-expression01-matched-steps/held-out-people",
+      "examples": 1788,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "scratch": {
+          "face-only": {
+            "native": 11.55289970198542,
+            "half": 11.55289970198542
+          },
+          "raw-eye": {
+            "native": 11.778660379008492,
+            "half": 11.77879908826969
+          },
+          "corneal-rays": {
+            "native": 10.906535148187238,
+            "half": 10.906542455748358
+          },
+          "shuffled-rays": {
+            "native": 11.064535807799423,
+            "half": 11.064556767045202
+          },
+          "eyes-only-raw-eye": {
+            "native": 41.697441241293475,
+            "half": 41.348564537394154
+          },
+          "eyes-only-corneal-rays": {
+            "native": 42.97545882732393,
+            "half": 42.94781493685589
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 50.564426309943734,
+            "half": 49.60548182553559
+          }
+        },
+        "frozen-pretrained": {
+          "face-only": {
+            "native": 23.310260016721166,
+            "half": 23.310260016721166
+          },
+          "raw-eye": {
+            "native": 22.014184809800327,
+            "half": 22.039298494790224
+          },
+          "corneal-rays": {
+            "native": 21.661868012353978,
+            "half": 21.65307040753414
+          },
+          "shuffled-rays": {
+            "native": 22.401906687891323,
+            "half": 22.401753095222396
+          },
+          "eyes-only-raw-eye": {
+            "native": 41.697441241293475,
+            "half": 41.348564537394154
+          },
+          "eyes-only-corneal-rays": {
+            "native": 42.97545882732393,
+            "half": 42.94781493685589
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 50.564426309943734,
+            "half": 49.60548182553559
+          }
+        },
+        "finetuned-pretrained": {
+          "face-only": {
+            "native": 9.17773939284519,
+            "half": 9.17773939284519
+          },
+          "raw-eye": {
+            "native": 11.44880247507786,
+            "half": 11.448873550372753
+          },
+          "corneal-rays": {
+            "native": 10.739807015947449,
+            "half": 10.739732743176305
+          },
+          "shuffled-rays": {
+            "native": 10.606422197492481,
+            "half": 10.606219179078238
+          },
+          "eyes-only-raw-eye": {
+            "native": 41.697441241293475,
+            "half": 41.348564537394154
+          },
+          "eyes-only-corneal-rays": {
+            "native": 42.97545882732393,
+            "half": 42.94781493685589
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 50.564426309943734,
+            "half": 49.60548182553559
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/polar-ray-expression01-runs/held-out-people",
+      "examples": 1788,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "scratch": {
+          "face-only": {
+            "native": 14.511049416357906,
+            "half": 14.511049416357906
+          },
+          "raw-eye": {
+            "native": 16.631231555102655,
+            "half": 16.63126379255647
+          },
+          "corneal-rays": {
+            "native": 19.45081138443327,
+            "half": 19.450694076337705
+          },
+          "shuffled-rays": {
+            "native": 18.297043842071837,
+            "half": 18.29701929113159
+          },
+          "eyes-only-raw-eye": {
+            "native": 46.796201288700104,
+            "half": 46.37191210917179
+          },
+          "eyes-only-corneal-rays": {
+            "native": 46.42411258770049,
+            "half": 46.425476426279516
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 58.441065281162864,
+            "half": 58.317962004034314
+          }
+        },
+        "frozen-pretrained": {
+          "face-only": {
+            "native": 26.386843572785324,
+            "half": 26.386843572785324
+          },
+          "raw-eye": {
+            "native": 24.102753761359878,
+            "half": 24.10335343532364
+          },
+          "corneal-rays": {
+            "native": 25.050313965019498,
+            "half": 25.052190843661226
+          },
+          "shuffled-rays": {
+            "native": 24.062443423091164,
+            "half": 24.062530388134704
+          },
+          "eyes-only-raw-eye": {
+            "native": 46.796201288700104,
+            "half": 46.37191210917179
+          },
+          "eyes-only-corneal-rays": {
+            "native": 46.42411258770049,
+            "half": 46.425476426279516
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 58.441065281162864,
+            "half": 58.317962004034314
+          }
+        },
+        "finetuned-pretrained": {
+          "face-only": {
+            "native": 10.671063405910603,
+            "half": 10.671063405910603
+          },
+          "raw-eye": {
+            "native": 10.62270212793927,
+            "half": 10.622743110307876
+          },
+          "corneal-rays": {
+            "native": 10.33198822970175,
+            "half": 10.33208609546141
+          },
+          "shuffled-rays": {
+            "native": 10.194203194737085,
+            "half": 10.194118834681959
+          },
+          "eyes-only-raw-eye": {
+            "native": 46.796201288700104,
+            "half": 46.37191210917179
+          },
+          "eyes-only-corneal-rays": {
+            "native": 46.42411258770049,
+            "half": 46.425476426279516
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 58.441065281162864,
+            "half": 58.317962004034314
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/polar-ray-runs/held-out-people",
+      "examples": 1788,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "scratch": {
+          "face-only": {
+            "native": 11.705854818312414,
+            "half": 11.705854818312414
+          },
+          "raw-eye": {
+            "native": 17.31913724769182,
+            "half": 17.319085357189845
+          },
+          "corneal-rays": {
+            "native": 13.844358803043914,
+            "half": 13.844279068966982
+          },
+          "shuffled-rays": {
+            "native": 17.65764994774497,
+            "half": 17.65759940272493
+          },
+          "eyes-only-raw-eye": {
+            "native": 39.18872805730226,
+            "half": 38.69477222743184
+          },
+          "eyes-only-corneal-rays": {
+            "native": 37.34818036002534,
+            "half": 36.93035448856769
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 50.0609190997728,
+            "half": 49.03695974250635
+          }
+        },
+        "frozen-pretrained": {
+          "face-only": {
+            "native": 19.698905609025132,
+            "half": 19.698905609025132
+          },
+          "raw-eye": {
+            "native": 18.205430259140545,
+            "half": 18.211036312416763
+          },
+          "corneal-rays": {
+            "native": 18.212530869671813,
+            "half": 18.209221486871023
+          },
+          "shuffled-rays": {
+            "native": 19.510403913145744,
+            "half": 19.509804892359966
+          },
+          "eyes-only-raw-eye": {
+            "native": 39.18872805730226,
+            "half": 38.69477222743184
+          },
+          "eyes-only-corneal-rays": {
+            "native": 37.34818036002534,
+            "half": 36.93035448856769
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 50.0609190997728,
+            "half": 49.03695974250635
+          }
+        },
+        "finetuned-pretrained": {
+          "face-only": {
+            "native": 8.742389059911005,
+            "half": 8.742389059911005
+          },
+          "raw-eye": {
+            "native": 9.209877839799494,
+            "half": 9.2097938234274
+          },
+          "corneal-rays": {
+            "native": 8.691311954010185,
+            "half": 8.691304929337779
+          },
+          "shuffled-rays": {
+            "native": 9.324342168225872,
+            "half": 9.324272926500946
+          },
+          "eyes-only-raw-eye": {
+            "native": 39.18872805730226,
+            "half": 38.69477222743184
+          },
+          "eyes-only-corneal-rays": {
+            "native": 37.34818036002534,
+            "half": 36.93035448856769
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 50.0609190997728,
+            "half": 49.03695974250635
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/polar-ray-runs/held-out-people-and-expression",
+      "examples": 447,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "scratch": {
+          "face-only": {
+            "native": 18.661975751053834,
+            "half": 18.661975751053834
+          },
+          "raw-eye": {
+            "native": 16.133849142348474,
+            "half": 16.13382273542401
+          },
+          "corneal-rays": {
+            "native": 15.676610047051838,
+            "half": 15.67662723869152
+          },
+          "shuffled-rays": {
+            "native": 16.784940503787674,
+            "half": 16.784825136864214
+          },
+          "eyes-only-raw-eye": {
+            "native": 52.18961107650859,
+            "half": 52.17133047330033
+          },
+          "eyes-only-corneal-rays": {
+            "native": 54.6403768435954,
+            "half": 55.022176595608926
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 58.5321227970806,
+            "half": 58.47788649864111
+          }
+        },
+        "frozen-pretrained": {
+          "face-only": {
+            "native": 23.865449312115942,
+            "half": 23.865449312115942
+          },
+          "raw-eye": {
+            "native": 23.1346335221057,
+            "half": 23.133600934573202
+          },
+          "corneal-rays": {
+            "native": 22.345617153075516,
+            "half": 22.347971894155343
+          },
+          "shuffled-rays": {
+            "native": 22.42789252725757,
+            "half": 22.428100743683125
+          },
+          "eyes-only-raw-eye": {
+            "native": 52.18961107650859,
+            "half": 52.17133047330033
+          },
+          "eyes-only-corneal-rays": {
+            "native": 54.6403768435954,
+            "half": 55.022176595608926
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 58.5321227970806,
+            "half": 58.47788649864111
+          }
+        },
+        "finetuned-pretrained": {
+          "face-only": {
+            "native": 11.18035021534302,
+            "half": 11.18035021534302
+          },
+          "raw-eye": {
+            "native": 11.950944245736672,
+            "half": 11.95114001883423
+          },
+          "corneal-rays": {
+            "native": 12.529607282230584,
+            "half": 12.52963405263754
+          },
+          "shuffled-rays": {
+            "native": 11.157901502428972,
+            "half": 11.157889310912264
+          },
+          "eyes-only-raw-eye": {
+            "native": 52.18961107650859,
+            "half": 52.17133047330033
+          },
+          "eyes-only-corneal-rays": {
+            "native": 54.6403768435954,
+            "half": 55.022176595608926
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 58.5321227970806,
+            "half": 58.47788649864111
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/polar-ray-runs/held-out-people-and-lamps",
+      "examples": 480,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "scratch": {
+          "face-only": {
+            "native": 16.243475774272035,
+            "half": 16.243475774272035
+          },
+          "raw-eye": {
+            "native": 20.788421150452148,
+            "half": 20.78840956973533
+          },
+          "corneal-rays": {
+            "native": 18.98522997839997,
+            "half": 18.985410069425903
+          },
+          "shuffled-rays": {
+            "native": 19.12490667407401,
+            "half": 19.12500974559225
+          },
+          "eyes-only-raw-eye": {
+            "native": 33.46043620215108,
+            "half": 33.41248548651735
+          },
+          "eyes-only-corneal-rays": {
+            "native": 34.4589471780695,
+            "half": 34.54163549641768
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 53.84926794419685,
+            "half": 53.74436644564072
+          }
+        },
+        "frozen-pretrained": {
+          "face-only": {
+            "native": 23.937749137791492,
+            "half": 23.937749137791492
+          },
+          "raw-eye": {
+            "native": 23.077835581203303,
+            "half": 23.084603050506363
+          },
+          "corneal-rays": {
+            "native": 22.821160115449068,
+            "half": 22.816257441199074
+          },
+          "shuffled-rays": {
+            "native": 23.279009978659452,
+            "half": 23.278306576423347
+          },
+          "eyes-only-raw-eye": {
+            "native": 33.46043620215108,
+            "half": 33.41248548651735
+          },
+          "eyes-only-corneal-rays": {
+            "native": 34.4589471780695,
+            "half": 34.54163549641768
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 53.84926794419685,
+            "half": 53.74436644564072
+          }
+        },
+        "finetuned-pretrained": {
+          "face-only": {
+            "native": 13.51378086221715,
+            "half": 13.51378086221715
+          },
+          "raw-eye": {
+            "native": 13.725519010455658,
+            "half": 13.7256434633707
+          },
+          "corneal-rays": {
+            "native": 12.807022675126792,
+            "half": 12.807420682286223
+          },
+          "shuffled-rays": {
+            "native": 14.934237800864501,
+            "half": 14.93432877531741
+          },
+          "eyes-only-raw-eye": {
+            "native": 33.46043620215108,
+            "half": 33.41248548651735
+          },
+          "eyes-only-corneal-rays": {
+            "native": 34.4589471780695,
+            "half": 34.54163549641768
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 53.84926794419685,
+            "half": 53.74436644564072
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/polar-synthetic-transfer/held-out-people",
+      "examples": 1788,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "finetuned-synthetic": {
+          "face-only": {
+            "native": 12.0869886626029,
+            "half": 12.0869886626029
+          },
+          "raw-eye": {
+            "native": 10.36763610274133,
+            "half": 10.367593717800924
+          },
+          "corneal-rays": {
+            "native": 14.422690856330913,
+            "half": 14.422751668413529
+          },
+          "shuffled-rays": {
+            "native": 13.687458221436014,
+            "half": 13.687476183181541
+          },
+          "eyes-only-raw-eye": {
+            "native": 39.18872805730226,
+            "half": 38.69477222743184
+          },
+          "eyes-only-corneal-rays": {
+            "native": 37.34818036002534,
+            "half": 36.93035448856769
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 50.0609190997728,
+            "half": 49.03695974250635
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/polar-synthetic-transfer/held-out-people-and-expression",
+      "examples": 447,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "finetuned-synthetic": {
+          "face-only": {
+            "native": 15.948945703989175,
+            "half": 15.948945703989175
+          },
+          "raw-eye": {
+            "native": 18.920363420741403,
+            "half": 18.92029702683423
+          },
+          "corneal-rays": {
+            "native": 15.662167534465492,
+            "half": 15.662152908525744
+          },
+          "shuffled-rays": {
+            "native": 15.731598577843416,
+            "half": 15.73155622344289
+          },
+          "eyes-only-raw-eye": {
+            "native": 52.18961107650859,
+            "half": 52.17133047330033
+          },
+          "eyes-only-corneal-rays": {
+            "native": 54.6403768435954,
+            "half": 55.022176595608926
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 58.5321227970806,
+            "half": 58.47788649864111
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/polar-synthetic-transfer/held-out-people-and-lamps",
+      "examples": 480,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "finetuned-synthetic": {
+          "face-only": {
+            "native": 15.082099848799409,
+            "half": 15.082099848799409
+          },
+          "raw-eye": {
+            "native": 15.617950470124683,
+            "half": 15.618048228137194
+          },
+          "corneal-rays": {
+            "native": 22.3704479213804,
+            "half": 22.370188303664328
+          },
+          "shuffled-rays": {
+            "native": 18.829005536592256,
+            "half": 18.829005255394925
+          },
+          "eyes-only-raw-eye": {
+            "native": 33.46043620215108,
+            "half": 33.41248548651735
+          },
+          "eyes-only-corneal-rays": {
+            "native": 34.4589471780695,
+            "half": 34.54163549641768
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 53.84926794419685,
+            "half": 53.74436644564072
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-dino-runs/held-out-people",
+      "examples": 495,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "DINOv2": {
+          "face-only": {
+            "native": 7.950164593354078,
+            "half": 7.950164593354078
+          },
+          "raw-eye": {
+            "native": 7.862283156810187,
+            "half": 7.862925716260386
+          },
+          "corneal-rays": {
+            "native": 7.766310199088613,
+            "half": 7.769094409481642
+          },
+          "shuffled-rays": {
+            "native": 7.74902871697683,
+            "half": 7.748513162959158
+          },
+          "eyes-only-raw-eye": {
+            "native": 21.71728503673293,
+            "half": 21.980786979922122
+          },
+          "eyes-only-corneal-rays": {
+            "native": 21.45693507041985,
+            "half": 21.322897515907677
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 32.372764171181394,
+            "half": 31.732314080431447
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-dino-runs/held-out-people-and-lamps",
+      "examples": 125,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "DINOv2": {
+          "face-only": {
+            "native": 11.342158380860376,
+            "half": 11.342158380860376
+          },
+          "raw-eye": {
+            "native": 11.210844142655176,
+            "half": 11.20803071938322
+          },
+          "corneal-rays": {
+            "native": 11.699473462668468,
+            "half": 11.69977062966985
+          },
+          "shuffled-rays": {
+            "native": 11.49509094305159,
+            "half": 11.495671745607009
+          },
+          "eyes-only-raw-eye": {
+            "native": 30.612399736011312,
+            "half": 31.094106135138176
+          },
+          "eyes-only-corneal-rays": {
+            "native": 36.8185202728957,
+            "half": 38.147870206158785
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 43.67818769812584,
+            "half": 43.26078482050271
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-finetuned-runs/held-out-people",
+      "examples": 495,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "finetuned-pretrained": {
+          "face-only": {
+            "native": 5.294007518186201,
+            "half": 5.294007518186201
+          },
+          "raw-eye": {
+            "native": 5.269515415932439,
+            "half": 5.269605081960804
+          },
+          "corneal-rays": {
+            "native": 5.084678827780229,
+            "half": 5.084731421539328
+          },
+          "shuffled-rays": {
+            "native": 5.4074943722512465,
+            "half": 5.407425095323636
+          },
+          "eyes-only-raw-eye": {
+            "native": 22.53631053920666,
+            "half": 23.009133487191068
+          },
+          "eyes-only-corneal-rays": {
+            "native": 23.532327940807253,
+            "half": 23.197678226992032
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 33.300337683664885,
+            "half": 32.75642108719542
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-finetuned-runs/held-out-people-and-lamps",
+      "examples": 125,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "finetuned-pretrained": {
+          "face-only": {
+            "native": 11.994528814430334,
+            "half": 11.994528814430334
+          },
+          "raw-eye": {
+            "native": 11.269071375471835,
+            "half": 11.269078405555485
+          },
+          "corneal-rays": {
+            "native": 12.84564661214106,
+            "half": 12.845985545859937
+          },
+          "shuffled-rays": {
+            "native": 12.13329939462895,
+            "half": 12.133062136151812
+          },
+          "eyes-only-raw-eye": {
+            "native": 32.97774116739867,
+            "half": 33.4769476250361
+          },
+          "eyes-only-corneal-rays": {
+            "native": 36.35919060377138,
+            "half": 37.772178915143016
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 46.64161065026881,
+            "half": 46.265145347326516
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-ray-runs/held-out-people",
+      "examples": 495,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "scratch": {
+          "face-only": {
+            "native": 7.799328554899049,
+            "half": 7.799328554899049
+          },
+          "raw-eye": {
+            "native": 7.742870545026038,
+            "half": 7.742619483177109
+          },
+          "corneal-rays": {
+            "native": 7.671565806883266,
+            "half": 7.671977398533393
+          },
+          "shuffled-rays": {
+            "native": 8.112159277442046,
+            "half": 8.112125347690064
+          },
+          "eyes-only-raw-eye": {
+            "native": 22.53631053920666,
+            "half": 23.009133487191068
+          },
+          "eyes-only-corneal-rays": {
+            "native": 23.532327940807253,
+            "half": 23.197678226992032
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 33.300337683664885,
+            "half": 32.75642108719542
+          }
+        },
+        "frozen-pretrained": {
+          "face-only": {
+            "native": 14.48037068130092,
+            "half": 14.48037068130092
+          },
+          "raw-eye": {
+            "native": 13.306657834648593,
+            "half": 13.625234549827825
+          },
+          "corneal-rays": {
+            "native": 13.49556372913783,
+            "half": 13.814611395721329
+          },
+          "shuffled-rays": {
+            "native": 14.57868311904679,
+            "half": 14.560148259117547
+          },
+          "eyes-only-raw-eye": {
+            "native": 22.53631053920666,
+            "half": 23.009133487191068
+          },
+          "eyes-only-corneal-rays": {
+            "native": 23.532327940807253,
+            "half": 23.197678226992032
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 33.300337683664885,
+            "half": 32.75642108719542
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-ray-runs/held-out-people-and-lamps",
+      "examples": 125,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "scratch": {
+          "face-only": {
+            "native": 11.302470568638473,
+            "half": 11.302470568638473
+          },
+          "raw-eye": {
+            "native": 11.201234693801593,
+            "half": 11.20164655627801
+          },
+          "corneal-rays": {
+            "native": 13.43366303315593,
+            "half": 13.433551071232392
+          },
+          "shuffled-rays": {
+            "native": 11.336743760104143,
+            "half": 11.336863056589879
+          },
+          "eyes-only-raw-eye": {
+            "native": 32.97774116739867,
+            "half": 33.4769476250361
+          },
+          "eyes-only-corneal-rays": {
+            "native": 36.35919060377138,
+            "half": 37.772178915143016
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 46.64161065026881,
+            "half": 46.265145347326516
+          }
+        },
+        "frozen-pretrained": {
+          "face-only": {
+            "native": 22.230971110248493,
+            "half": 22.230971110248493
+          },
+          "raw-eye": {
+            "native": 19.096695516388568,
+            "half": 19.265893032650894
+          },
+          "corneal-rays": {
+            "native": 19.980144490368133,
+            "half": 20.102319837265487
+          },
+          "shuffled-rays": {
+            "native": 21.248056111129976,
+            "half": 21.247260629441886
+          },
+          "eyes-only-raw-eye": {
+            "native": 32.97774116739867,
+            "half": 33.4769476250361
+          },
+          "eyes-only-corneal-rays": {
+            "native": 36.35919060377138,
+            "half": 37.772178915143016
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 46.64161065026881,
+            "half": 46.265145347326516
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-synthetic-transfer/held-out-people",
+      "examples": 495,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "finetuned-synthetic": {
+          "face-only": {
+            "native": 7.987417594224957,
+            "half": 7.987417594224957
+          },
+          "raw-eye": {
+            "native": 7.968084471436685,
+            "half": 7.967836333057481
+          },
+          "corneal-rays": {
+            "native": 7.841146704753394,
+            "half": 7.8413166201795965
+          },
+          "shuffled-rays": {
+            "native": 7.930459803982125,
+            "half": 7.93057431848078
+          },
+          "eyes-only-raw-eye": {
+            "native": 22.53631053920666,
+            "half": 23.009133487191068
+          },
+          "eyes-only-corneal-rays": {
+            "native": 23.532327940807253,
+            "half": 23.197678226992032
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 33.300337683664885,
+            "half": 32.75642108719542
+          }
+        }
+      }
+    },
+    {
+      "setting": "legacy-rays/scores/yale-synthetic-transfer/held-out-people-and-lamps",
+      "examples": 125,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "finetuned-synthetic": {
+          "face-only": {
+            "native": 10.880102038436702,
+            "half": 10.880102038436702
+          },
+          "raw-eye": {
+            "native": 13.142631075640637,
+            "half": 13.14231315075405
+          },
+          "corneal-rays": {
+            "native": 12.366600729893184,
+            "half": 12.366625585381888
+          },
+          "shuffled-rays": {
+            "native": 11.9650069819196,
+            "half": 11.965092381203384
+          },
+          "eyes-only-raw-eye": {
+            "native": 32.97774116739867,
+            "half": 33.4769476250361
+          },
+          "eyes-only-corneal-rays": {
+            "native": 36.35919060377138,
+            "half": 37.772178915143016
+          },
+          "eyes-only-shuffled-rays": {
+            "native": 46.64161065026881,
+            "half": 46.265145347326516
+          }
+        }
+      }
+    }
+  ],
+  "full_scale_transfer_settings": [
+    {
+      "setting": "legacy-modalities/polar-raw-eye/held-out-people-and-lamps",
+      "examples": 480,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "combined": 10.577247302684313,
+          "cornea": 62.764170193920535
+        },
+        "scratch": {
+          "combined": 17.310221338023744,
+          "cornea": 36.29346833710248
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/polar-shuffled-rays/held-out-people-and-lamps",
+      "examples": 480,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "combined": 10.194500712087999,
+          "cornea": 91.83518152336279
+        },
+        "scratch": {
+          "combined": 17.753394672150414,
+          "cornea": 44.58983254246414
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/polar-transfer/held-out-people",
+      "examples": 1788,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "full": 7.574228766232612,
+          "combined": 7.924702313003573,
+          "cornea": 67.31224488720332
+        },
+        "scratch": {
+          "full": 12.806370384280697,
+          "combined": 13.703493416867733,
+          "cornea": 41.427972206516685
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/polar-transfer/held-out-people-and-expression",
+      "examples": 447,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "full": 9.124460774621774,
+          "combined": 9.012549211298193,
+          "cornea": 80.83313903459234
+        },
+        "scratch": {
+          "full": 16.574462051459605,
+          "combined": 15.968191494361,
+          "cornea": 48.9098138311832
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/polar-transfer/held-out-people-and-lamps",
+      "examples": 480,
+      "people": 3,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "full": 10.643141223241885,
+          "combined": 10.232304556202143,
+          "cornea": 72.3096378284196
+        },
+        "scratch": {
+          "full": 17.354973865052067,
+          "combined": 17.682060057421527,
+          "cornea": 34.59655667711049
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/yale-raw-eye/held-out-people-and-lamps",
+      "examples": 125,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "combined": 9.59698672740321,
+          "cornea": 52.098148399591445
+        },
+        "scratch": {
+          "combined": 12.857845028609571,
+          "cornea": 46.579261570885066
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/yale-shuffled-rays/held-out-people-and-lamps",
+      "examples": 125,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "combined": 9.429461649986028,
+          "cornea": 53.12226068253319
+        },
+        "scratch": {
+          "combined": 12.705944105659036,
+          "cornea": 42.308153658963384
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/yale-transfer/held-out-people",
+      "examples": 495,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "full": 6.080805778800874,
+          "combined": 5.990377469045341,
+          "cornea": 54.37513480019439
+        },
+        "scratch": {
+          "full": 8.26776156670924,
+          "combined": 8.516655529486655,
+          "cornea": 32.584738243293515
+        }
+      }
+    },
+    {
+      "setting": "legacy-modalities/yale-transfer/held-out-people-and-lamps",
+      "examples": 125,
+      "people": 8,
+      "person_weighted_mean_error_deg": {
+        "frozen-dinov3": {
+          "full": 9.856388348054939,
+          "combined": 9.402223233502202,
+          "cornea": 51.8588262666549
+        },
+        "scratch": {
+          "full": 12.80962131737421,
+          "combined": 12.603133437633957,
+          "cornea": 44.107452751146184
+        }
+      }
+    }
+  ],
+  "source_estimation": [
+    {
+      "study": "corneal-source-scale",
+      "fold": 1,
+      "seed": 0,
+      "budget_epochs": 36,
+      "modes": [
+        "raw"
+      ],
+      "reference_epochs": 36,
+      "reference_scored": true,
+      "held_out_metrics": {
+        "raw": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 14.758056312459903,
+            "width_error": 2.9198575218777343,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.4882154882154882,
+            "precision": 0.4882154882154882,
+            "second_reported": 0.0,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 12.730998972641201,
+            "width_error": 2.191553485493818,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.569023569023569,
+            "precision": 0.5671140939597316,
+            "second_reported": 0.003367003367003367,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 13.70965630525258,
+            "width_error": 4.19255555595243,
+            "fill_recall": 0.29292929292929293,
+            "weighted_recall": 0.5184549901531035,
+            "precision": 0.5480984340044742,
+            "second_reported": 0.5050505050505051,
+            "both_sources": 0.18518518518518517
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 13.807083568808677,
+            "width_error": 4.369615559622818,
+            "fill_recall": 0.29292929292929293,
+            "weighted_recall": 0.5033670033670034,
+            "precision": 0.5083333333333333,
+            "second_reported": 0.6161616161616161,
+            "both_sources": 0.18855218855218855
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 13.632804575262048,
+            "width_error": 4.2041066709732675,
+            "fill_recall": 0.3333333333333333,
+            "weighted_recall": 0.4895622895622895,
+            "precision": 0.5182186234817814,
+            "second_reported": 0.6632996632996633,
+            "both_sources": 0.24242424242424243
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 13.80207762910764,
+            "width_error": 3.457439717998562,
+            "fill_recall": 0.3265993265993266,
+            "weighted_recall": 0.47923681257014583,
+            "precision": 0.5424430641821946,
+            "second_reported": 0.6262626262626263,
+            "both_sources": 0.21212121212121213
+          }
+        }
+      }
+    },
+    {
+      "study": "corneal-source-scale",
+      "fold": 2,
+      "seed": 0,
+      "budget_epochs": 36,
+      "modes": [
+        "raw"
+      ],
+      "reference_epochs": 36,
+      "reference_scored": true,
+      "held_out_metrics": {
+        "raw": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 19.12775686623259,
+            "width_error": 6.263526130626113,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.31986531986531985,
+            "precision": 0.2540106951871658,
+            "second_reported": 0.25925925925925924,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 22.37154280502791,
+            "width_error": 3.213977081526721,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.37373737373737376,
+            "precision": 0.25517241379310346,
+            "second_reported": 0.46464646464646464,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 23.022055830631913,
+            "width_error": 4.7708645847062945,
+            "fill_recall": 0.15151515151515152,
+            "weighted_recall": 0.35480592084365664,
+            "precision": 0.3092369477911647,
+            "second_reported": 0.6767676767676768,
+            "both_sources": 0.0707070707070707
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 23.244235820375984,
+            "width_error": 4.948645257753476,
+            "fill_recall": 0.18181818181818182,
+            "weighted_recall": 0.32611832611832614,
+            "precision": 0.30648330058939094,
+            "second_reported": 0.7138047138047138,
+            "both_sources": 0.09090909090909091
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 23.781539778129112,
+            "width_error": 4.98434633999463,
+            "fill_recall": 0.18518518518518517,
+            "weighted_recall": 0.27946127946127947,
+            "precision": 0.2815533980582524,
+            "second_reported": 0.734006734006734,
+            "both_sources": 0.0707070707070707
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 25.59680368937277,
+            "width_error": 5.060936348461491,
+            "fill_recall": 0.25252525252525254,
+            "weighted_recall": 0.27721661054994384,
+            "precision": 0.3114119922630561,
+            "second_reported": 0.7407407407407407,
+            "both_sources": 0.09764309764309764
+          }
+        }
+      }
+    },
+    {
+      "study": "corneal-source-scale",
+      "fold": 3,
+      "seed": 0,
+      "budget_epochs": 36,
+      "modes": [
+        "raw"
+      ],
+      "reference_epochs": 36,
+      "reference_scored": true,
+      "held_out_metrics": {
+        "raw": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 16.377136870294777,
+            "width_error": 3.462661660001524,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.494949494949495,
+            "precision": 0.4867549668874172,
+            "second_reported": 0.016835016835016835,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 19.56804770707374,
+            "width_error": 2.0958771921224066,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.4612794612794613,
+            "precision": 0.42946708463949845,
+            "second_reported": 0.07407407407407407,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 18.091246308133275,
+            "width_error": 3.114858872760383,
+            "fill_recall": 0.3333333333333333,
+            "weighted_recall": 0.4826249920589543,
+            "precision": 0.5444444444444444,
+            "second_reported": 0.5151515151515151,
+            "both_sources": 0.17845117845117844
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 18.42884516946921,
+            "width_error": 3.168165670281234,
+            "fill_recall": 0.4006734006734007,
+            "weighted_recall": 0.44877344877344877,
+            "precision": 0.5404255319148936,
+            "second_reported": 0.5824915824915825,
+            "both_sources": 0.18518518518518517
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 18.841905183014116,
+            "width_error": 3.0550076337185037,
+            "fill_recall": 0.39057239057239057,
+            "weighted_recall": 0.4417508417508417,
+            "precision": 0.5340425531914894,
+            "second_reported": 0.5824915824915825,
+            "both_sources": 0.19528619528619529
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 19.022039488729444,
+            "width_error": 2.8124436925400738,
+            "fill_recall": 0.36363636363636365,
+            "weighted_recall": 0.4062850729517396,
+            "precision": 0.4978813559322034,
+            "second_reported": 0.5892255892255892,
+            "both_sources": 0.15488215488215487
+          }
+        }
+      }
+    },
+    {
+      "study": "corneal-source-scale",
+      "fold": 4,
+      "seed": 0,
+      "budget_epochs": 36,
+      "modes": [
+        "raw"
+      ],
+      "reference_epochs": 12,
+      "reference_scored": false,
+      "held_out_metrics": {
+        "raw": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 14.040150415928162,
+            "width_error": 3.1697521283193963,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.5791245791245792,
+            "precision": 0.5620915032679739,
+            "second_reported": 0.030303030303030304,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 19.90370578776037,
+            "width_error": 4.595904450269969,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.43434343434343436,
+            "precision": 0.3993808049535604,
+            "second_reported": 0.08754208754208755,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 19.798383384891856,
+            "width_error": 5.464553782078862,
+            "fill_recall": 0.2895622895622896,
+            "weighted_recall": 0.4610888761832158,
+            "precision": 0.5280373831775701,
+            "second_reported": 0.44107744107744107,
+            "both_sources": 0.1750841750841751
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 18.835495542369557,
+            "width_error": 5.419730691040713,
+            "fill_recall": 0.3939393939393939,
+            "weighted_recall": 0.46308321308321304,
+            "precision": 0.566079295154185,
+            "second_reported": 0.5286195286195287,
+            "both_sources": 0.22895622895622897
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 20.48439546226177,
+            "width_error": 5.056742414928353,
+            "fill_recall": 0.42424242424242425,
+            "weighted_recall": 0.4619528619528619,
+            "precision": 0.569593147751606,
+            "second_reported": 0.5723905723905723,
+            "both_sources": 0.2558922558922559
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 23.022763802894584,
+            "width_error": 4.510617529549088,
+            "fill_recall": 0.37037037037037035,
+            "weighted_recall": 0.4421997755331088,
+            "precision": 0.5502183406113537,
+            "second_reported": 0.5420875420875421,
+            "both_sources": 0.20202020202020202
+          }
+        }
+      }
+    },
+    {
+      "study": "corneal-stereo-study",
+      "fold": 1,
+      "seed": 0,
+      "budget_epochs": 36,
+      "modes": [
+        "eyes-independent",
+        "eyes-simple-stereo",
+        "eyes-epipolar",
+        "eyes-epipolar-matched"
+      ],
+      "reference_epochs": 20,
+      "reference_scored": false,
+      "held_out_metrics": {
+        "eyes-independent": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 20.82195178052442,
+            "width_error": 1.7012182191675311,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.15488215488215487,
+            "precision": 0.15488215488215487,
+            "second_reported": 0.0,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 19.036746162817902,
+            "width_error": 0.9789694251889418,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.1447811447811448,
+            "precision": 0.1447811447811448,
+            "second_reported": 0.0,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 19.103484575766267,
+            "width_error": 4.157707742029176,
+            "fill_recall": 0.2053872053872054,
+            "weighted_recall": 0.17362302267962643,
+            "precision": 0.2679425837320574,
+            "second_reported": 0.4074074074074074,
+            "both_sources": 0.06397306397306397
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 19.221272188578364,
+            "width_error": 4.856078408411507,
+            "fill_recall": 0.23905723905723905,
+            "weighted_recall": 0.1669071669071669,
+            "precision": 0.24737945492662475,
+            "second_reported": 0.6060606060606061,
+            "both_sources": 0.06397306397306397
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 19.470998412257277,
+            "width_error": 4.997494950455906,
+            "fill_recall": 0.20875420875420875,
+            "weighted_recall": 0.17104377104377105,
+            "precision": 0.2249488752556237,
+            "second_reported": 0.6464646464646465,
+            "both_sources": 0.05723905723905724
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 19.436339981556486,
+            "width_error": 4.902014771037689,
+            "fill_recall": 0.19528619528619529,
+            "weighted_recall": 0.18855218855218855,
+            "precision": 0.23839662447257384,
+            "second_reported": 0.5959595959595959,
+            "both_sources": 0.06397306397306397
+          }
+        },
+        "eyes-simple-stereo": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 24.26888557526386,
+            "width_error": 5.081844114292919,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.08754208754208755,
+            "precision": 0.08754208754208755,
+            "second_reported": 0.0,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 25.588030620114566,
+            "width_error": 3.3636688547042826,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.08754208754208755,
+            "precision": 0.08754208754208755,
+            "second_reported": 0.0,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 24.854916742674156,
+            "width_error": 4.879618495716866,
+            "fill_recall": 0.07407407407407407,
+            "weighted_recall": 0.08677974715710564,
+            "precision": 0.16161616161616163,
+            "second_reported": 0.0,
+            "both_sources": 0.0
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 24.861693426515103,
+            "width_error": 6.227006856353671,
+            "fill_recall": 0.10437710437710437,
+            "weighted_recall": 0.08633958633958634,
+            "precision": 0.18241042345276873,
+            "second_reported": 0.03367003367003367,
+            "both_sources": 0.0
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 24.3328521271563,
+            "width_error": 7.732175880323431,
+            "fill_recall": 0.12121212121212122,
+            "weighted_recall": 0.09696969696969697,
+            "precision": 0.19626168224299065,
+            "second_reported": 0.08080808080808081,
+            "both_sources": 0.003367003367003367
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 24.2196237274424,
+            "width_error": 8.86610299761656,
+            "fill_recall": 0.13804713804713806,
+            "weighted_recall": 0.11784511784511785,
+            "precision": 0.2225609756097561,
+            "second_reported": 0.10437710437710437,
+            "both_sources": 0.006734006734006734
+          }
+        },
+        "eyes-epipolar": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 22.083101955243045,
+            "width_error": 6.209675937866411,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.22895622895622897,
+            "precision": 0.2138364779874214,
+            "second_reported": 0.0707070707070707,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 22.499259600914574,
+            "width_error": 2.348560806037798,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.24242424242424243,
+            "precision": 0.20930232558139536,
+            "second_reported": 0.15824915824915825,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 22.40195816875431,
+            "width_error": 3.14266353503018,
+            "fill_recall": 0.10437710437710437,
+            "weighted_recall": 0.24731592656120951,
+            "precision": 0.2708860759493671,
+            "second_reported": 0.32996632996632996,
+            "both_sources": 0.016835016835016835
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 22.566442011250867,
+            "width_error": 3.3834401121169257,
+            "fill_recall": 0.13131313131313133,
+            "weighted_recall": 0.23653198653198648,
+            "precision": 0.27764127764127766,
+            "second_reported": 0.37037037037037035,
+            "both_sources": 0.013468013468013467
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 23.239460723940766,
+            "width_error": 3.4618280532316485,
+            "fill_recall": 0.14814814814814814,
+            "weighted_recall": 0.21279461279461281,
+            "precision": 0.2692307692307692,
+            "second_reported": 0.4006734006734007,
+            "both_sources": 0.016835016835016835
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 24.20723588911659,
+            "width_error": 3.3980203756545126,
+            "fill_recall": 0.16498316498316498,
+            "weighted_recall": 0.19865319865319864,
+            "precision": 0.2627906976744186,
+            "second_reported": 0.4478114478114478,
+            "both_sources": 0.020202020202020204
+          }
+        },
+        "eyes-epipolar-matched": {
+          "key_only": {
+            "trials": 297,
+            "direction_error": 20.70092075898904,
+            "width_error": 5.389254386102318,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.2053872053872054,
+            "precision": 0.20065789473684212,
+            "second_reported": 0.02356902356902357,
+            "both_sources": 0.0
+          },
+          "0.0": {
+            "trials": 297,
+            "direction_error": 21.599365910754575,
+            "width_error": 7.542641580620674,
+            "fill_recall": 0.0,
+            "weighted_recall": 0.32323232323232326,
+            "precision": 0.294478527607362,
+            "second_reported": 0.09764309764309764,
+            "both_sources": 0.0
+          },
+          "0.06": {
+            "trials": 297,
+            "direction_error": 21.17256266919047,
+            "width_error": 9.865279922094082,
+            "fill_recall": 0.04377104377104377,
+            "weighted_recall": 0.3232958515977384,
+            "precision": 0.32386363636363635,
+            "second_reported": 0.18518518518518517,
+            "both_sources": 0.006734006734006734
+          },
+          "0.12": {
+            "trials": 297,
+            "direction_error": 21.47552479515918,
+            "width_error": 10.423992094682598,
+            "fill_recall": 0.07407407407407407,
+            "weighted_recall": 0.3145743145743145,
+            "precision": 0.3315508021390374,
+            "second_reported": 0.25925925925925924,
+            "both_sources": 0.020202020202020204
+          },
+          "0.25": {
+            "trials": 297,
+            "direction_error": 21.889095158684544,
+            "width_error": 10.49410321206163,
+            "fill_recall": 0.10101010101010101,
+            "weighted_recall": 0.27070707070707073,
+            "precision": 0.32887700534759357,
+            "second_reported": 0.25925925925925924,
+            "both_sources": 0.030303030303030304
+          },
+          "0.5": {
+            "trials": 297,
+            "direction_error": 23.80667568465333,
+            "width_error": 10.661842431598716,
+            "fill_recall": 0.12794612794612795,
+            "weighted_recall": 0.24242424242424238,
+            "precision": 0.32987012987012987,
+            "second_reported": 0.2962962962962963,
+            "both_sources": 0.020202020202020204
+          }
+        }
+      }
+    }
+  ]
+}

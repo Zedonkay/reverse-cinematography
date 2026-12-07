@@ -1,0 +1,64 @@
+{
+  "film": "Moonlight",
+  "role": "backup",
+  "prior_reading": "The face has a warm, soft gradient from high image-left, with weaker shaping across the far cheek.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/moonlight/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      57.6,
+      47.9
+    ],
+    "Dense corneal projection": [
+      -18.7,
+      23.5
+    ],
+    "Fixed dense fusion": [
+      57.7,
+      47.9
+    ],
+    "LightMatch first-order centroid": [
+      118.0,
+      77.5
+    ],
+    "Gated sparse fusion": [
+      57.6,
+      47.9
+    ],
+    "Learned HDR face-only": [
+      57.6,
+      47.9
+    ],
+    "Learned HDR face-cornea": [
+      56.7,
+      47.9
+    ],
+    "Learned HDR cornea-only": [
+      1.7,
+      0.4
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/moonlight--backup/face-only.png",
+    "Dense corneal projection": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/moonlight--backup/cornea.png",
+    "Fixed dense fusion": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/moonlight--backup/face-cornea.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/moonlight--backup/learned-face-only.png",
+    "Learned HDR face-cornea": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/moonlight--backup/learned-face-cornea.png",
+    "Learned HDR cornea-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/moonlight--backup/learned-cornea-only.png"
+  },
+  "glint": {
+    "pixel": [
+      823.798517408497,
+      203.0467019759705
+    ],
+    "contrast": 0.20591238141059875,
+    "direction": [
+      -0.29588149858267154,
+      0.4268353184321504,
+      0.8545558786500724
+    ],
+    "perturbed_valid_fraction": 1.0,
+    "status": "measured",
+    "spread_deg": 23.945478563785947
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}

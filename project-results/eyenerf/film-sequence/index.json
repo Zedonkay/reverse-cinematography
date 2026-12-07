@@ -1,0 +1,322 @@
+{
+  "source": {
+    "title": "The Seashell and the Clergyman (Germaine Dulac, 1928)",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Seashell_and_the_Clergyman_(1928).webm",
+    "start_seconds": 2278.0,
+    "window_seconds": 3.0,
+    "sampled_fps": 5.0,
+    "scan_sha256": "211252515090fea642f9dfbf027cf09952006a6f01555b039e443564ee2059ad"
+  },
+  "shot": {
+    "native_dimensions": [
+      1440,
+      1080
+    ],
+    "crop_xyxy": [
+      464,
+      406,
+      976,
+      674
+    ],
+    "frames": {
+      "frame-001.png": [
+        2031,
+        2239
+      ],
+      "frame-002.png": [
+        2135,
+        2152
+      ],
+      "frame-003.png": [
+        1805,
+        2429
+      ],
+      "frame-004.png": [
+        2240,
+        2141
+      ],
+      "frame-005.png": [
+        1993,
+        2322
+      ],
+      "frame-006.png": [
+        2096,
+        2431
+      ],
+      "frame-007.png": [
+        1786,
+        2281
+      ],
+      "frame-008.png": [
+        2180,
+        2174
+      ],
+      "frame-009.png": [
+        1861,
+        2668
+      ],
+      "frame-010.png": [
+        2101,
+        2505
+      ],
+      "frame-011.png": [
+        1800,
+        2540
+      ],
+      "frame-012.png": [
+        1832,
+        2217
+      ],
+      "frame-013.png": [
+        1968,
+        2068
+      ],
+      "frame-014.png": [
+        1908,
+        2434
+      ],
+      "frame-015.png": [
+        1861,
+        2330
+      ]
+    },
+    "anchor": "frame-008.png",
+    "rejected": {},
+    "max_eye_midpoint_displacement_px": 30.278614682700344
+  },
+  "virtual_camera": {
+    "camera_to_worlds": [
+      [
+        [
+          0.9941021766079947,
+          0.0,
+          0.1084475101754176,
+          0.07113986349987177
+        ],
+        [
+          0.1084475101754176,
+          0.0,
+          -0.9941021766079947,
+          -0.409305726638466
+        ],
+        [
+          -0.0,
+          1.0,
+          -0.0,
+          0.01607961455987478
+        ]
+      ],
+      [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          0.011139863499871769
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -0.409305726638466
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          0.01607961455987478
+        ]
+      ],
+      [
+        [
+          0.9941021766079947,
+          -0.0,
+          -0.1084475101754176,
+          -0.04886013650012823
+        ],
+        [
+          -0.1084475101754176,
+          0.0,
+          -0.9941021766079947,
+          -0.409305726638466
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          0.01607961455987478
+        ]
+      ]
+    ],
+    "focal_px": 251.14969233879845,
+    "width": 320,
+    "height": 240
+  },
+  "training_protocol": {
+    "rays_per_step": 512,
+    "seed": 42,
+    "pose_mode": "depth",
+    "iris_texture": true,
+    "radial_weight": 0.1,
+    "eyenerf_revision": "9005f9a462a4ca5bcaeb1e101008a2e12798c915",
+    "packages": {
+      "torch": "2.2.1",
+      "nerfstudio": "1.0.2",
+      "tinycudann": "1.7"
+    }
+  },
+  "depth_opacity_threshold": 0.5,
+  "near_depth_threshold_scene_units": 0.02,
+  "depth_display_interval_scene_units": [
+    0.007080312026664615,
+    0.6685437619686126
+  ],
+  "fits": {
+    "800": {
+      "single-frame": {
+        "center_rgb": "800/single-frame/center-rgb.png",
+        "center_depth": "800/single-frame/center-depth.png",
+        "depth_visible_fraction": 0.22859375,
+        "depth_supported_quantiles_p05_p50_p95": [
+          0.3114865720272064,
+          0.37014999985694885,
+          0.5898449420928955
+        ],
+        "fraction_of_supported_depth_below_near_threshold": 0.0,
+        "sampling": {
+          "post_erosion_samples": [
+            1094,
+            1043
+          ],
+          "requested_rays_per_step": 512,
+          "effective_rays_per_step": 512
+        }
+      },
+      "sequence": {
+        "center_rgb": "800/sequence/center-rgb.png",
+        "center_depth": "800/sequence/center-depth.png",
+        "depth_visible_fraction": 0.61578125,
+        "depth_supported_quantiles_p05_p50_p95": [
+          0.12996328473091126,
+          0.4582735002040863,
+          0.7547529160976408
+        ],
+        "fraction_of_supported_depth_below_near_threshold": 0.0,
+        "sampling": {
+          "post_erosion_samples": [
+            991,
+            1069,
+            1055,
+            1035,
+            827,
+            1237,
+            1122,
+            1034,
+            942,
+            1148,
+            1018,
+            1227,
+            783,
+            1138,
+            1094,
+            1043,
+            866,
+            1402,
+            1069,
+            1284,
+            819,
+            1292,
+            872,
+            1071,
+            917,
+            996,
+            901,
+            1252,
+            877,
+            1156
+          ],
+          "requested_rays_per_step": 512,
+          "effective_rays_per_step": 512
+        }
+      }
+    },
+    "2400": {
+      "single-frame": {
+        "center_rgb": "2400/single-frame/center-rgb.png",
+        "center_depth": "2400/single-frame/center-depth.png",
+        "depth_visible_fraction": 0.20893229166666666,
+        "depth_supported_quantiles_p05_p50_p95": [
+          0.28430428355932236,
+          0.32052892446517944,
+          0.5258852243423462
+        ],
+        "fraction_of_supported_depth_below_near_threshold": 0.0,
+        "sampling": {
+          "post_erosion_samples": [
+            1094,
+            1043
+          ],
+          "requested_rays_per_step": 512,
+          "effective_rays_per_step": 512
+        }
+      },
+      "sequence": {
+        "center_rgb": "2400/sequence/center-rgb.png",
+        "center_depth": "2400/sequence/center-depth.png",
+        "depth_visible_fraction": 0.685546875,
+        "depth_supported_quantiles_p05_p50_p95": [
+          0.006284530530683697,
+          0.008489848114550114,
+          0.5241732656955718
+        ],
+        "fraction_of_supported_depth_below_near_threshold": 0.921633428300095,
+        "sampling": {
+          "post_erosion_samples": [
+            991,
+            1069,
+            1055,
+            1035,
+            827,
+            1237,
+            1122,
+            1034,
+            942,
+            1148,
+            1018,
+            1227,
+            783,
+            1138,
+            1094,
+            1043,
+            866,
+            1402,
+            1069,
+            1284,
+            819,
+            1292,
+            872,
+            1071,
+            917,
+            996,
+            901,
+            1252,
+            877,
+            1156
+          ],
+          "requested_rays_per_step": 512,
+          "effective_rays_per_step": 512
+        }
+      }
+    }
+  },
+  "asset_sha256": {
+    "2400/sequence/center-depth.png": "e53a777dd5a55da5730d796d7f0e875968fbf11d2ac93ff80b4d4c9aac85d205",
+    "2400/sequence/center-rgb.png": "6658ed88e9750437d768419a331acaa9d113628679fc5a595214066aa7386ee9",
+    "2400/single-frame/center-depth.png": "65cf04cae40d73f6579076dafdc3ca10e8c83810c2f2a27f45f2d0d80b4c6ac1",
+    "2400/single-frame/center-rgb.png": "b207491f5d014055c411e861535f9de7e7e09a95c241b5dccf7e61e2c1eb16b8",
+    "800/sequence/center-depth.png": "44638362d5fbaf7648a3201a770f46355adff448a750421bd8be3b19a910cdf6",
+    "800/sequence/center-rgb.png": "19e86b91aac97bd6fb5eac113a071afa879a7e3902ec11320a2f611f020ad321",
+    "800/single-frame/center-depth.png": "d24a114dacabfd48f840d0cbce7cb187b49641f5cf663852bcd802ace9c29885",
+    "800/single-frame/center-rgb.png": "57c9c2e24384bd0c241a0920bb10142800b457289d6dbe786db0bc0fe1ce00e1",
+    "comparison.png": "2293103c429ec32c8e18c21f6c4b3b29809803f30fa33cbbeeb244e540fb8915"
+  }
+}

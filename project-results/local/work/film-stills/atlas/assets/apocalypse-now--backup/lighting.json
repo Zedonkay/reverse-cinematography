@@ -1,0 +1,16 @@
+{
+  "film": "Apocalypse Now",
+  "role": "backup",
+  "prior_reading": "The image-right cheek and brow form a narrow island of warm light. The surrounding frame gives little evidence of fill.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/apocalypse-now/backup.jpg",
+  "estimates": {
+    "LightMatch first-order centroid": [
+      65.4,
+      48.3
+    ]
+  },
+  "images": {},
+  "glint": {
+    "status": "no qualified limbus"
+  }
+}

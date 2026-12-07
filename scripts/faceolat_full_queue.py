@@ -14,9 +14,6 @@ from scripts import faceolat_full as full
 from scripts import faceolat_lighting as lighting
 from scripts.faceolat_compute import LANES, gpu_lane
 
-SCRATCH = ('portrait', 'combined')
-
-
 def build_examples(root, experiment, task):
     snapshot = read_json(root/'first-cohort.json')
     roles = read_json(root/'identity-plan.json')
@@ -74,9 +71,9 @@ def run(root, experiment):
         raise ValueError('The finalized calibrated bases are still being staged.')
 
     direct_frozen = pending_runs(experiment, 'direct', 'frozen', lighting.ARMS)
-    direct_scratch = pending_runs(experiment, 'direct', 'scratch', SCRATCH)
+    direct_scratch = pending_runs(experiment, 'direct', 'scratch', lighting.STANDALONE_ARMS)
     mixed = (pending_runs(experiment, 'mixed', 'frozen', lighting.ARMS) +
-             pending_runs(experiment, 'mixed', 'scratch', SCRATCH))
+             pending_runs(experiment, 'mixed', 'scratch', lighting.STANDALONE_ARMS))
     print(f'Queue has {len(direct_frozen)} direct frozen, {len(direct_scratch)} direct scratch, '
           f'and {len(mixed)} mixed runs pending', flush=True)
 

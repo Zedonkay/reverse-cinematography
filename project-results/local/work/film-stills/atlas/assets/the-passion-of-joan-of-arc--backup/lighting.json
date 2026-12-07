@@ -1,0 +1,32 @@
+{
+  "film": "The Passion of Joan of Arc",
+  "role": "backup",
+  "prior_reading": "The forehead and image-left cheek retain soft tonal detail, while the far cheek and eye sockets are darker.",
+  "source": "/home/ishayu/reverse-cinematography/work/film-stills/frames/the-passion-of-joan-of-arc/backup.jpg",
+  "estimates": {
+    "SPLiT": [
+      -51.3,
+      23.4
+    ],
+    "LightMatch first-order centroid": [
+      -37.9,
+      76.5
+    ],
+    "Gated sparse fusion": [
+      -51.3,
+      23.4
+    ],
+    "Learned HDR face-only": [
+      -46.8,
+      28.1
+    ]
+  },
+  "images": {
+    "SPLiT": "/data/ishayu/datasets/reverse-cinematography-controlled-20261123/film/maps/the-passion-of-joan-of-arc--backup/face-only.png",
+    "Learned HDR face-only": "/data/ishayu/datasets/reverse-cinematography-film-analysis/maps/the-passion-of-joan-of-arc--backup/learned-face-only.png"
+  },
+  "glint": {
+    "status": "no qualified limbus"
+  },
+  "sparse_fusion_gate": "too few stable eye rays"
+}
